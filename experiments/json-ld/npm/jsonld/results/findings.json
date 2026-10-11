@@ -1,0 +1,123 @@
+{
+  "target": "lib",
+  "backend": "jelly",
+  "analysisMillis": 665,
+  "jelly": {
+    "functions": 223,
+    "funEdges": 648,
+    "files": 26
+  },
+  "composites": [
+    {
+      "container": "_buildIriMap",
+      "component": "_buildIriMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_deepCompare",
+      "component": "_deepCompare",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_filterSubject",
+      "component": "_filterSubject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_cleanupPreserve",
+      "component": "_cleanupPreserve",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_nodeMatch",
+      "component": "_nodeMatch",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_listToRDF",
+      "component": "_listToRDF",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_objectToRDF",
+      "component": "_objectToRDF",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_labelBlankNodes",
+      "component": "_labelBlankNodes",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "loadDocument",
+      "component": "loadDocument",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "_buildIriMap",
+      "componentType": "_buildIriMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_deepCompare",
+      "componentType": "_deepCompare",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_filterSubject",
+      "componentType": "_filterSubject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_cleanupPreserve",
+      "componentType": "_cleanupPreserve",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_nodeMatch",
+      "componentType": "_nodeMatch",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_listToRDF",
+      "componentType": "_listToRDF",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_objectToRDF",
+      "componentType": "_objectToRDF",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_labelBlankNodes",
+      "componentType": "_labelBlankNodes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "loadDocument",
+      "componentType": "loadDocument",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": []
+}

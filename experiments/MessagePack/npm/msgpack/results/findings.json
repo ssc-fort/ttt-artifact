@@ -1,0 +1,110 @@
+{
+  "target": "dist.cjs",
+  "backend": "jelly",
+  "analysisMillis": 352,
+  "jelly": {
+    "functions": 155,
+    "funEdges": 242,
+    "files": 17
+  },
+  "composites": [
+    {
+      "container": "Decoder",
+      "component": "Decoder",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Encoder",
+      "component": "Encoder",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "Decoder.decode",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.decodeMulti",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.decodeAsync",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.decodeMultiAsync",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.pushMapState",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.pushArrayState",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeSharedRef",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encode",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.doEncode",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObject",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeArray",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeMap",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "Decoder.decode",
+      "entryPoint": "decode",
+      "callPathLength": 2
+    },
+    {
+      "method": "Decoder.decodeMulti",
+      "entryPoint": "decodeMulti",
+      "callPathLength": 2
+    },
+    {
+      "method": "Decoder.pushMapState",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    },
+    {
+      "method": "Decoder.pushArrayState",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    }
+  ]
+}

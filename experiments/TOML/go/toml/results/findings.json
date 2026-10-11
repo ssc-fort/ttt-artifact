@@ -1,0 +1,115 @@
+{
+  "target": "github.com/BurntSushi/toml",
+  "analysisMillis": 214,
+  "composites": [],
+  "traversals": [],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/BurntSushi/toml.MetaData).unify",
+      "entryPoint": "(*github.com/BurntSushi/toml.Decoder).Decode",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/BurntSushi/toml.MetaData).unifyArray",
+      "entryPoint": "(*github.com/BurntSushi/toml.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/BurntSushi/toml.MetaData).unifyMap",
+      "entryPoint": "(*github.com/BurntSushi/toml.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/BurntSushi/toml.MetaData).unifySlice",
+      "entryPoint": "(*github.com/BurntSushi/toml.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/BurntSushi/toml.MetaData).unifySliceArray",
+      "entryPoint": "(*github.com/BurntSushi/toml.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/BurntSushi/toml.MetaData).unifyStruct",
+      "entryPoint": "(*github.com/BurntSushi/toml.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/BurntSushi/toml.markDecodedRecursive",
+      "entryPoint": "(*github.com/BurntSushi/toml.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*github.com/BurntSushi/toml.MetaData).unify",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:204:22",
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:209:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:276:24"
+    },
+    {
+      "func": "(*github.com/BurntSushi/toml.MetaData).unifyArray",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:397:27"
+    },
+    {
+      "func": "(*github.com/BurntSushi/toml.MetaData).unifyMap",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:204:22",
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:209:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:366:18"
+    },
+    {
+      "func": "(*github.com/BurntSushi/toml.MetaData).unifySlice",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:413:27"
+    },
+    {
+      "func": "(*github.com/BurntSushi/toml.MetaData).unifySliceArray",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:204:22",
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:209:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:419:18"
+    },
+    {
+      "func": "(*github.com/BurntSushi/toml.MetaData).unifyStruct",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:204:22",
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:209:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:330:20"
+    },
+    {
+      "func": "github.com/BurntSushi/toml.markDecodedRecursive",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:204:22",
+        "github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:209:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:206:24"
+    }
+  ],
+  "entryPoints": 48
+}

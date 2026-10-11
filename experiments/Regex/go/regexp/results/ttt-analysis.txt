@@ -1,0 +1,20 @@
+go-ttt — regexp  (62 entry points, 167 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION  ON  HEAP-FLOW  TRIGGERED
+  (none)
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION               VIA                  TRIGGERED  SITE
+  (*regexp.machine).add  input-derived index  yes        /usr/local/go/src/regexp/exec.go:340:12
+  regexp.minInputLen     input-derived index  yes        /usr/local/go/src/regexp/regexp.go:285:21
+    resolves via (*regexp.machine).add (slice index) at /usr/local/go/src/regexp/exec.go:322:18
+    resolves via (*regexp.machine).add (slice index) at /usr/local/go/src/regexp/exec.go:331:10
+    resolves via (*regexp.machine).add (slice index) at /usr/local/go/src/regexp/exec.go:333:16
+    resolves via (*regexp.machine).add (slice index) at /usr/local/go/src/regexp/exec.go:353:15

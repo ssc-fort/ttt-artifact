@@ -1,0 +1,31 @@
+==================================================================
+TTT analysis report (Jelly backend): lib
+time: 0.7 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [9]
+  _buildIriMap -> _buildIriMap [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _deepCompare -> _deepCompare [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _filterSubject -> _filterSubject [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _cleanupPreserve -> _cleanupPreserve [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _nodeMatch -> _nodeMatch [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _listToRDF -> _listToRDF [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _objectToRDF -> _objectToRDF [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _labelBlankNodes -> _labelBlankNodes [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  loadDocument -> loadDocument [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [9]
+  _buildIriMap   (component _buildIriMap) [confirmed]
+  _deepCompare   (component _deepCompare) [confirmed]
+  _filterSubject   (component _filterSubject) [confirmed]
+  _cleanupPreserve   (component _cleanupPreserve) [confirmed]
+  _nodeMatch   (component _nodeMatch) [confirmed]
+  _listToRDF   (component _listToRDF) [confirmed]
+  _objectToRDF   (component _objectToRDF) [confirmed]
+  _labelBlankNodes   (component _labelBlankNodes) [confirmed]
+  loadDocument   (component loadDocument) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [0]
+
+lib                      time=0.7s  jelly_functions=223  edges=648  topology=9  traversals=9  triggered=0
+wrote findings JSON to $ARTIFACT_ROOT/experiments/json-ld/npm/jsonld/results/findings.json

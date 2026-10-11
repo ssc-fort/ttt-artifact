@@ -1,0 +1,1967 @@
+{
+  "target": "tomlkit",
+  "analysisMillis": 53,
+  "composites": [
+    {
+      "container": "items.DottedKey",
+      "component": "items.DottedKey",
+      "intermediate": null,
+      "field": "_keys",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "items.SingleKey",
+      "component": "items.SingleKey",
+      "intermediate": null,
+      "field": "_keys",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_compat",
+      "component": "_compat",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_utils",
+      "component": "_utils",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "api",
+      "component": "api",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "container.Container",
+      "component": "container.Container",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "container.OutOfOrderTableProxy",
+      "component": "container.OutOfOrderTableProxy",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "container",
+      "component": "container",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.ParseError",
+      "component": "exceptions.ParseError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.MixedArrayTypesError",
+      "component": "exceptions.MixedArrayTypesError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidNumberError",
+      "component": "exceptions.InvalidNumberError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidDateTimeError",
+      "component": "exceptions.InvalidDateTimeError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidDateError",
+      "component": "exceptions.InvalidDateError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidTimeError",
+      "component": "exceptions.InvalidTimeError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidNumberOrDateError",
+      "component": "exceptions.InvalidNumberOrDateError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidUnicodeValueError",
+      "component": "exceptions.InvalidUnicodeValueError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.UnexpectedCharError",
+      "component": "exceptions.UnexpectedCharError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.EmptyKeyError",
+      "component": "exceptions.EmptyKeyError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.EmptyTableNameError",
+      "component": "exceptions.EmptyTableNameError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidCharInStringError",
+      "component": "exceptions.InvalidCharInStringError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.UnexpectedEofError",
+      "component": "exceptions.UnexpectedEofError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InternalParserError",
+      "component": "exceptions.InternalParserError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.NonExistentKey",
+      "component": "exceptions.NonExistentKey",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.KeyAlreadyPresent",
+      "component": "exceptions.KeyAlreadyPresent",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidControlChar",
+      "component": "exceptions.InvalidControlChar",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "exceptions.InvalidStringError",
+      "component": "exceptions.InvalidStringError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.Integer",
+      "component": "items.Integer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.Float",
+      "component": "items.Float",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.Bool",
+      "component": "items.Bool",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.DateTime",
+      "component": "items.DateTime",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.Date",
+      "component": "items.Date",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.Time",
+      "component": "items.Time",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.Array",
+      "component": "items.Array",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.AbstractTable",
+      "component": "items.AbstractTable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.Table",
+      "component": "items.Table",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.InlineTable",
+      "component": "items.InlineTable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.String",
+      "component": "items.String",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.AoT",
+      "component": "items.AoT",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.Null",
+      "component": "items.Null",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items",
+      "component": "items",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "parser.Parser",
+      "component": "parser.Parser",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "source._StateHandler",
+      "component": "source._StateHandler",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "source.Source",
+      "component": "source.Source",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "toml_file.TOMLFile",
+      "component": "toml_file.TOMLFile",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.DottedKey",
+      "component": "items.DottedKey",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "items.SingleKey",
+      "component": "items.SingleKey",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "_compat.decode",
+      "componentType": "_compat",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.merge_dicts",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "api.parse",
+      "componentType": "api",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.unwrap",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.parsing",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._renders_table_header",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._validate_out_of_order_table",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.append",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._validate_table_candidate",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._render_table",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.__len__",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.copy",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.unwrap",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__setitem__",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__delitem__",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__len__",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.ends_with_whitespace",
+      "componentType": "container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container._equal_with_nan",
+      "componentType": "container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.ParseError.__init__",
+      "componentType": "exceptions.ParseError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.MixedArrayTypesError.__init__",
+      "componentType": "exceptions.MixedArrayTypesError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidNumberError.__init__",
+      "componentType": "exceptions.InvalidNumberError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidDateTimeError.__init__",
+      "componentType": "exceptions.InvalidDateTimeError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidDateError.__init__",
+      "componentType": "exceptions.InvalidDateError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidTimeError.__init__",
+      "componentType": "exceptions.InvalidTimeError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidNumberOrDateError.__init__",
+      "componentType": "exceptions.InvalidNumberOrDateError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidUnicodeValueError.__init__",
+      "componentType": "exceptions.InvalidUnicodeValueError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.UnexpectedCharError.__init__",
+      "componentType": "exceptions.UnexpectedCharError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.EmptyKeyError.__init__",
+      "componentType": "exceptions.EmptyKeyError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.EmptyTableNameError.__init__",
+      "componentType": "exceptions.EmptyTableNameError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidCharInStringError.__init__",
+      "componentType": "exceptions.InvalidCharInStringError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.UnexpectedEofError.__init__",
+      "componentType": "exceptions.UnexpectedEofError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InternalParserError.__init__",
+      "componentType": "exceptions.InternalParserError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.NonExistentKey.__init__",
+      "componentType": "exceptions.NonExistentKey",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.KeyAlreadyPresent.__init__",
+      "componentType": "exceptions.KeyAlreadyPresent",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidControlChar.__init__",
+      "componentType": "exceptions.InvalidControlChar",
+      "flowConfirmed": true
+    },
+    {
+      "method": "exceptions.InvalidStringError.__init__",
+      "componentType": "exceptions.InvalidStringError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__new__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__init__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__abs__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__add__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__and__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__ceil__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__floor__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__floordiv__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__invert__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__lshift__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__mod__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__mul__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__neg__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__or__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__pos__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__pow__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__radd__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rand__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rfloordiv__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rlshift__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rmod__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rmul__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__ror__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__round__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rpow__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rrshift__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rshift__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rxor__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__sub__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rsub__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__trunc__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__xor__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__rtruediv__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Integer.__truediv__",
+      "componentType": "items.Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__new__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__init__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__abs__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__add__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__floordiv__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__mod__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__mul__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__neg__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__pos__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__pow__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__radd__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__rfloordiv__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__rmod__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__rmul__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__round__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__rpow__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__rtruediv__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__truediv__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__sub__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Float.__rsub__",
+      "componentType": "items.Float",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Bool.__init__",
+      "componentType": "items.Bool",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.DateTime.__new__",
+      "componentType": "items.DateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.DateTime.__init__",
+      "componentType": "items.DateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.DateTime.__add__",
+      "componentType": "items.DateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.DateTime.__sub__",
+      "componentType": "items.DateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.DateTime.replace",
+      "componentType": "items.DateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.DateTime.astimezone",
+      "componentType": "items.DateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Date.__new__",
+      "componentType": "items.Date",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Date.__init__",
+      "componentType": "items.Date",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Date.__add__",
+      "componentType": "items.Date",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Date.__sub__",
+      "componentType": "items.Date",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Date.replace",
+      "componentType": "items.Date",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Time.__new__",
+      "componentType": "items.Time",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Time.__init__",
+      "componentType": "items.Time",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Time.replace",
+      "componentType": "items.Time",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.__init__",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.unwrap",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.as_string",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.clear",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.__len__",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.__getitem__",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.__setitem__",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.insert",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.__delitem__",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AbstractTable.__init__",
+      "componentType": "items.AbstractTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AbstractTable.unwrap",
+      "componentType": "items.AbstractTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AbstractTable.remove",
+      "componentType": "items.AbstractTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AbstractTable.item",
+      "componentType": "items.AbstractTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AbstractTable.setdefault",
+      "componentType": "items.AbstractTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AbstractTable.copy",
+      "componentType": "items.AbstractTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AbstractTable.__setitem__",
+      "componentType": "items.AbstractTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Table.__init__",
+      "componentType": "items.Table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Table.append",
+      "componentType": "items.Table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Table.as_string",
+      "componentType": "items.Table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Table.indent",
+      "componentType": "items.Table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Table.invalidate_display_name",
+      "componentType": "items.Table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.InlineTable.__init__",
+      "componentType": "items.InlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.InlineTable.append",
+      "componentType": "items.InlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.InlineTable.as_string",
+      "componentType": "items.InlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.InlineTable._render_dotted",
+      "componentType": "items.InlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.InlineTable.__setitem__",
+      "componentType": "items.InlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.String.__new__",
+      "componentType": "items.String",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.String.__init__",
+      "componentType": "items.String",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.String.__add__",
+      "componentType": "items.String",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AoT.__init__",
+      "componentType": "items.AoT",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AoT.unwrap",
+      "componentType": "items.AoT",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AoT.__delitem__",
+      "componentType": "items.AoT",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AoT.insert",
+      "componentType": "items.AoT",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AoT.invalidate_display_name",
+      "componentType": "items.AoT",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AoT.as_string",
+      "componentType": "items.AoT",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Null.__init__",
+      "componentType": "items.Null",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.item",
+      "componentType": "items",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.extract",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.inc",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.inc_n",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.consume",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.end",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.mark",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.parse_error",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser._parse_table",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "source._StateHandler.__enter__",
+      "componentType": "source._StateHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "source._StateHandler.__exit__",
+      "componentType": "source._StateHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "source.Source.__init__",
+      "componentType": "source.Source",
+      "flowConfirmed": true
+    },
+    {
+      "method": "toml_file.TOMLFile.read",
+      "componentType": "toml_file.TOMLFile",
+      "flowConfirmed": true
+    },
+    {
+      "method": "toml_file.TOMLFile.write",
+      "componentType": "toml_file.TOMLFile",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Date._new",
+      "componentType": "items.Date",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.DateTime._new",
+      "componentType": "items.DateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._remove_at",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy._remove_table",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._handle_dotted_key",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._insert_at",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._get_last_index_before_table",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.add",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._raw_append",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy._merge_aot_fragment",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.__init__",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array._group_values",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._render_aot_table",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._render_aot",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Table.is_super_table",
+      "componentType": "items.Table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._render_simple_item",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.as_string",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.DottedKey.__init__",
+      "componentType": "items.DottedKey",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.String.from_raw",
+      "componentType": "items.String",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AoT.__setitem__",
+      "componentType": "items.AoT",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.validate",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__init__",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.item",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.__getitem__",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__getitem__",
+      "componentType": "container.OutOfOrderTableProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Array.item",
+      "componentType": "items.Array",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.escape_string",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.SingleKey.__init__",
+      "componentType": "items.SingleKey",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.AbstractTable.__delitem__",
+      "componentType": "items.AbstractTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.remove",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.__delitem__",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._replace_at",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container._replace",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "container.Container.__setitem__",
+      "componentType": "container.Container",
+      "flowConfirmed": true
+    },
+    {
+      "method": "items.Time._new",
+      "componentType": "items.Time",
+      "flowConfirmed": true
+    },
+    {
+      "method": "api.time",
+      "componentType": "api",
+      "flowConfirmed": true
+    },
+    {
+      "method": "api.datetime",
+      "componentType": "api",
+      "flowConfirmed": true
+    },
+    {
+      "method": "api.date",
+      "componentType": "api",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.parse_rfc3339",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser._parse_aot",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser._parse_nested",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser._parse_value",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser._parse_key_value",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser._parse_item",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parser.Parser.parse",
+      "componentType": "parser.Parser",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "parser.Parser._parse_table",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "parser.Parser.inc_n",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "container.Container.__getitem__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 4
+    },
+    {
+      "method": "container.Container.__setitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.InvalidUnicodeValueError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Table.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Date.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "exceptions.InvalidNumberOrDateError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.OutOfOrderTableProxy._remove_table",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.DateTime._new",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "container.Container._validate_out_of_order_table",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.InlineTable.__setitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.InvalidCharInStringError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Time._new",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "container.OutOfOrderTableProxy._merge_aot_fragment",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.Array.__setitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Table.append",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "items.DateTime.replace",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "parser.Parser.parse",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 0
+    },
+    {
+      "method": "container.Container._render_simple_item",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.Integer.__new__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AoT.insert",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.InlineTable._render_dotted",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.Date.__new__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "exceptions.MixedArrayTypesError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AoT.__delitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "container.Container._get_last_index_before_table",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.String.__new__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AoT.as_string",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Time.replace",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.Array.clear",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AbstractTable.item",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.String.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container.item",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "parser.Parser.end",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "items.AoT.__setitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.DateTime.__new__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "items.Table.as_string",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Array.insert",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "api.datetime",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "parser.Parser._parse_aot",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "exceptions.InternalParserError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AbstractTable.__delitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "parser.Parser._parse_item",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "parser.Parser.inc",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container._renders_table_header",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "source.Source.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.DottedKey.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.DateTime.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "items.Array.__getitem__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 4
+    },
+    {
+      "method": "exceptions.EmptyTableNameError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Date._new",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "exceptions.InvalidTimeError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container._validate_table_candidate",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AbstractTable.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "parser.Parser.parse_error",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "items.InlineTable.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Integer.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AbstractTable.remove",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__getitem__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 4
+    },
+    {
+      "method": "items.Date.replace",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.Float.__new__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container.parsing",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "_compat.decode",
+      "entryPoint": "api.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.validate",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.AbstractTable.__setitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "parser.Parser.mark",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "container.ends_with_whitespace",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "api.time",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "parser.Parser._parse_nested",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "parser.Parser.extract",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "items.item",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container._handle_dotted_key",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.ParseError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container.__delitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "items.Time.__new__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "exceptions.InvalidDateError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Bool.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.KeyAlreadyPresent.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container._replace_at",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "exceptions.InvalidStringError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.UnexpectedCharError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.SingleKey.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container._render_table",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.Array.item",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "exceptions.NonExistentKey.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Array.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "parser.Parser.__init__",
+      "entryPoint": "api.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "items.Array.__delitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "parser.Parser._parse_key_value",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.InvalidNumberError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Table.invalidate_display_name",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.InvalidControlChar.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__delitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "items.InlineTable.append",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "container.Container._replace",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.InvalidDateTimeError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AoT.invalidate_display_name",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Array.as_string",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Float.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Null.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.Table.is_super_table",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.String.from_raw",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "parser.Parser.consume",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.AoT.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "api.date",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container.as_string",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container._insert_at",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "items.AbstractTable.setdefault",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.Time.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "items.Array._group_values",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "_utils.escape_string",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 3
+    },
+    {
+      "method": "items.InlineTable.as_string",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container._render_aot",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "container.Container._raw_append",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "exceptions.EmptyKeyError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    },
+    {
+      "method": "container.Container.remove",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "parser.Parser._parse_value",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 0
+    },
+    {
+      "method": "_utils.parse_rfc3339",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 1
+    },
+    {
+      "method": "container.OutOfOrderTableProxy.__setitem__",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "api.parse",
+      "entryPoint": "api.parse",
+      "callPathLength": 0
+    },
+    {
+      "method": "container.Container._remove_at",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "container.Container.add",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "container.Container._render_aot_table",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "container.Container.append",
+      "entryPoint": "parser.Parser.parse",
+      "callPathLength": 1
+    },
+    {
+      "method": "exceptions.UnexpectedEofError.__init__",
+      "entryPoint": "parser.Parser._parse_value",
+      "callPathLength": 2
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "target": "lib",
+  "backend": "jelly",
+  "analysisMillis": 451,
+  "jelly": {
+    "functions": 379,
+    "funEdges": 429,
+    "files": 34
+  },
+  "composites": [
+    {
+      "container": "main",
+      "component": "main",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "validateAstNode",
+      "component": "validateAstNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "argEquals",
+      "component": "argEquals",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "main",
+      "componentType": "main",
+      "flowConfirmed": true
+    },
+    {
+      "method": "validateAstNode",
+      "componentType": "validateAstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "argEquals",
+      "componentType": "argEquals",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "main",
+      "entryPoint": "precompile",
+      "callPathLength": 3
+    },
+    {
+      "method": "validateAstNode",
+      "entryPoint": "parse",
+      "callPathLength": 4
+    }
+  ]
+}

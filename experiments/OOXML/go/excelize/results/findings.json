@@ -1,0 +1,428 @@
+{
+  "target": "github.com/xuri/excelize/v2",
+  "analysisMillis": 1030,
+  "composites": [
+    {
+      "container": "github.com/xuri/excelize/v2.formulaArg",
+      "component": "github.com/xuri/excelize/v2.formulaArg",
+      "intermediate": null,
+      "field": "List",
+      "kind": "COLLECTION",
+      "topology": "SELF",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/xuri/excelize/v2.newListFormulaArg (parameter) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:997:39"
+      ],
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:301:2"
+    },
+    {
+      "container": "github.com/xuri/excelize/v2.formulaArg",
+      "component": "github.com/xuri/excelize/v2.formulaArg",
+      "intermediate": null,
+      "field": "Matrix",
+      "kind": "COLLECTION",
+      "topology": "SELF",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/xuri/excelize/v2.newMatrixFormulaArg (parameter) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:992:43",
+        "UNKNOWN: (*github.com/xuri/excelize/v2.File).rangeResolver (phi/dynamic call result) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1951:8"
+      ],
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:302:2"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).calcCellValue",
+      "componentType": "github.com/xuri/excelize/v2.File",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:951:16"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).cellResolver",
+      "componentType": "github.com/xuri/excelize/v2.File",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1809:16"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).evalInfixExp",
+      "componentType": "github.com/xuri/excelize/v2.File",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1032:16"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).getFromStringItem",
+      "componentType": "github.com/xuri/excelize/v2.File",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/rows.go:357:16"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parse3DReference",
+      "componentType": "github.com/xuri/excelize/v2.File",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1695:16"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parseReference",
+      "componentType": "github.com/xuri/excelize/v2.File",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1649:16"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parseToken",
+      "componentType": "github.com/xuri/excelize/v2.File",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1550:16"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).rangeResolver",
+      "componentType": "github.com/xuri/excelize/v2.File",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1871:16"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.compareFormulaArgList",
+      "componentType": "github.com/xuri/excelize/v2.formulaArg",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:15262:6"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.compareFormulaArgMatrix",
+      "componentType": "github.com/xuri/excelize/v2.formulaArg",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:15280:6"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.formulaFuncs).countSum",
+      "componentType": "github.com/xuri/excelize/v2.formulaArg",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:8046:25"
+    },
+    {
+      "method": "(github.com/xuri/excelize/v2.formulaArg).ToNumber",
+      "componentType": "github.com/xuri/excelize/v2.formulaArg",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:333:22"
+    },
+    {
+      "method": "(github.com/xuri/excelize/v2.formulaArg).Value",
+      "componentType": "github.com/xuri/excelize/v2.formulaArg",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:310:22"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.compareFormulaArg",
+      "componentType": "github.com/xuri/excelize/v2.formulaArg",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:15225:6"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).calcCellValue",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).CalcCellValue",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).cellResolver",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).CalcCellValue",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).evalInfixExp",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).CalcCellValue",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).getFromStringItem",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).GetCellValue$1",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parse3DReference",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).INDIRECT",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parseReference",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).INDIRECT",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parseToken",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).CalcCellValue",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).rangeResolver",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).INDIRECT",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.formulaFuncs).countSum",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).AVERAGE",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/xuri/excelize/v2.formulaArg).ToNumber",
+      "entryPoint": "(github.com/xuri/excelize/v2.formulaArg).ToNumber",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/xuri/excelize/v2.formulaArg).Value",
+      "entryPoint": "(github.com/xuri/excelize/v2.formulaArg).Value",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.compareFormulaArg",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).HLOOKUP",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.compareFormulaArgList",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).HLOOKUP",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.compareFormulaArgMatrix",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).HLOOKUP",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).calcCellValue",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).CalcCellValue",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).cellResolver",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).CalcCellValue",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).evalInfixExp",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).CalcCellValue",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parse3DReference",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).INDIRECT",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parseReference",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).INDIRECT",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).parseToken",
+      "entryPoint": "(*github.com/xuri/excelize/v2.File).CalcCellValue",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.File).rangeResolver",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).INDIRECT",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.numberFormat).currencyLanguageHandler",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).DOLLAR",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/xuri/excelize/v2.numberFormat).numberHandler",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).DOLLAR",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.compareFormulaArgList",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).HLOOKUP",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.compareFormulaArgMatrix",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).HLOOKUP",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.det",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).MDETERM",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.getODDFPRICE",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).ODDFYIELD",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/xuri/excelize/v2.textJoin",
+      "entryPoint": "(*github.com/xuri/excelize/v2.formulaFuncs).TEXTJOIN",
+      "callPathLength": 2,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*github.com/xuri/excelize/v2.File).calcCellValue",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1823:21",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1824:19",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1832:30",
+        "(*github.com/xuri/excelize/v2.File).getCellStringFunc (slice index) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/cell.go:1518:32"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:959:24"
+    },
+    {
+      "func": "(*github.com/xuri/excelize/v2.File).cellResolver",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1823:21",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1824:19",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1832:30",
+        "(*github.com/xuri/excelize/v2.File).GetCellType (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/cell.go:95:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1826:29"
+    },
+    {
+      "func": "(*github.com/xuri/excelize/v2.File).evalInfixExp",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/xuri/excelize/v2.calculate (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1432:28",
+        "github.com/xuri/excelize/v2.isOperatorPrefixToken (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1513:24"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1046:25"
+    },
+    {
+      "func": "(*github.com/xuri/excelize/v2.File).parse3DReference",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1703:34"
+    },
+    {
+      "func": "(*github.com/xuri/excelize/v2.File).parseReference",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/xuri/excelize/v2.ColumnNameToNumber (array index) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/lib.go:211:12",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1823:21",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1824:19",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1832:30"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1652:28"
+    },
+    {
+      "func": "(*github.com/xuri/excelize/v2.File).parseToken",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/xuri/excelize/v2.isOperatorPrefixToken (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1513:24",
+        "github.com/xuri/excelize/v2.calculate (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1432:28",
+        "github.com/xuri/excelize/v2.getPriority (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:967:21"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1557:34"
+    },
+    {
+      "func": "(*github.com/xuri/excelize/v2.File).rangeResolver",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1823:21",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1824:19",
+        "(*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1832:30",
+        "(*github.com/xuri/excelize/v2.xlsxWorksheet).checkSheet (slice index) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/excelize.go:399:17"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1945:36"
+    },
+    {
+      "func": "(*github.com/xuri/excelize/v2.numberFormat).currencyLanguageHandler",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/numfmt.go:5719:23"
+    },
+    {
+      "func": "(*github.com/xuri/excelize/v2.numberFormat).numberHandler",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/xuri/excelize/v2.handleDigitsLiteral (slice index) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/numfmt.go:5417:33"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/numfmt.go:5582:32"
+    },
+    {
+      "func": "github.com/xuri/excelize/v2.compareFormulaArgList",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:15270:32"
+    },
+    {
+      "func": "github.com/xuri/excelize/v2.compareFormulaArgMatrix",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:15296:33"
+    },
+    {
+      "func": "github.com/xuri/excelize/v2.det",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:4992:33"
+    },
+    {
+      "func": "github.com/xuri/excelize/v2.getODDFPRICE",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:17889:21"
+    },
+    {
+      "func": "github.com/xuri/excelize/v2.textJoin",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:14754:25"
+    }
+  ],
+  "entryPoints": 709
+}

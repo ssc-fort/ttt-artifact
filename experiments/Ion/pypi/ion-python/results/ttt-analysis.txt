@@ -1,0 +1,334 @@
+note: PyCG exceeded 25s — falling back to the AST call graph.
+==================================================================
+TTT analysis report: ion
+time: 25.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [33]
+  Multimap -> Multimap [COLLECTION] (field __store)   [core.Multimap <: core.Multimap]
+  IonPyDict -> IonPyDict [COLLECTION] (field __store)   [simple_types.IonPyDict <: simple_types.IonPyDict]
+  SymbolTable -> SymbolTable [COLLECTION] (field __symbols)   [symbols.SymbolTable <: symbols.SymbolTable]
+  SymbolTable -> SymbolTable [COLLECTION] (field __mapping)   [symbols.SymbolTable <: symbols.SymbolTable]
+  BufferTree -> BufferTree [COLLECTION] (field __container_lengths)   [writer_buffer.BufferTree <: writer_buffer.BufferTree]
+  BufferTree -> BufferTree [COLLECTION] (field __container_nodes)   [writer_buffer.BufferTree <: writer_buffer.BufferTree]
+  MultimapValue -> MultimapValue [COLLECTION] (field __store)   [core.MultimapValue <: core.MultimapValue]
+  Timestamp -> Timestamp [INFERRED] (field (inferred: recursive self/param descent))   [core.Timestamp <: core.Timestamp]
+  Multimap -> Multimap [INFERRED] (field (inferred: recursive self/param descent))   [core.Multimap <: core.Multimap]
+  IonToJSONEncoder -> IonToJSONEncoder [INFERRED] (field (inferred: recursive self/param descent))   [json_encoder.IonToJSONEncoder <: json_encoder.IonToJSONEncoder]
+  _IonManagedThunkEvent -> _IonManagedThunkEvent [INFERRED] (field (inferred: recursive self/param descent))   [reader_managed._IonManagedThunkEvent <: reader_managed._IonManagedThunkEvent]
+  _CompositeTransition -> _CompositeTransition [INFERRED] (field (inferred: recursive self/param descent))   [reader_text._CompositeTransition <: reader_text._CompositeTransition]
+  reader_text -> reader_text [INFERRED] (field (inferred: recursive self/param descent))   [reader_text <: reader_text]
+  IonPyDecimal -> IonPyDecimal [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyDecimal <: simple_types.IonPyDecimal]
+  IonPyBytes -> IonPyBytes [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyBytes <: simple_types.IonPyBytes]
+  IonPyInt -> IonPyInt [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyInt <: simple_types.IonPyInt]
+  IonPyBool -> IonPyBool [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyBool <: simple_types.IonPyBool]
+  IonPyFloat -> IonPyFloat [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyFloat <: simple_types.IonPyFloat]
+  IonPyText -> IonPyText [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyText <: simple_types.IonPyText]
+  IonPyTimestamp -> IonPyTimestamp [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyTimestamp <: simple_types.IonPyTimestamp]
+  IonPySymbol -> IonPySymbol [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPySymbol <: simple_types.IonPySymbol]
+  IonPyList -> IonPyList [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyList <: simple_types.IonPyList]
+  IonPyStdDict -> IonPyStdDict [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyStdDict <: simple_types.IonPyStdDict]
+  IonPyDict -> IonPyDict [INFERRED] (field (inferred: recursive self/param descent))   [simple_types.IonPyDict <: simple_types.IonPyDict]
+  simpleion -> simpleion [INFERRED] (field (inferred: recursive self/param descent))   [simpleion <: simpleion]
+  SymbolTable -> SymbolTable [INFERRED] (field (inferred: recursive self/param descent))   [symbols.SymbolTable <: symbols.SymbolTable]
+  _RecordMetaClass -> _RecordMetaClass [INFERRED] (field (inferred: recursive self/param descent))   [util._RecordMetaClass <: util._RecordMetaClass]
+  _EnumMetaClass -> _EnumMetaClass [INFERRED] (field (inferred: recursive self/param descent))   [util._EnumMetaClass <: util._EnumMetaClass]
+  Enum -> Enum [INFERRED] (field (inferred: recursive self/param descent))   [util.Enum <: util.Enum]
+  writer_binary_raw -> writer_binary_raw [INFERRED] (field (inferred: recursive self/param descent))   [writer_binary_raw <: writer_binary_raw]
+  BufferTree -> BufferTree [INFERRED] (field (inferred: recursive self/param descent))   [writer_buffer.BufferTree <: writer_buffer.BufferTree]
+  writer_text -> writer_text [INFERRED] (field (inferred: recursive self/param descent))   [writer_text <: writer_text]
+  MultimapValue -> MultimapValue [INFERRED] (field (inferred: recursive self/param descent))   [core.MultimapValue <: core.MultimapValue]
+
+METHODS with a composite-typed parameter  [236]
+  core.Timestamp.__new__
+  core.Timestamp.__init__
+  core.Timestamp.__repr__
+  core.Timestamp.adjust_from_utc_fields
+  core.Multimap.__init__
+  core.Multimap.__getitem__
+  core.Multimap.__delitem__
+  core.Multimap.__setitem__
+  core.Multimap.__len__
+  core.Multimap.__iter__
+  core.Multimap.__str__
+  core.Multimap.__repr__
+  core.Multimap.add_item
+  core.Multimap.get_all_values
+  core.Multimap.iteritems
+  core.Multimap.items
+  json_encoder.IonToJSONEncoder.isinstance
+  json_encoder.IonToJSONEncoder.default
+  reader_managed._IonManagedThunkEvent.__new__
+  reader_managed._IonManagedThunkEvent.field_name
+  reader_managed._IonManagedThunkEvent.annotations
+  reader_managed._IonManagedThunkEvent.derive_annotations
+  reader_managed._IonManagedThunkEvent.derive_field_name
+  reader_text._CompositeTransition.__new__
+  reader_text._CompositeTransition.__init__
+  reader_text._illegal_character
+  reader_text._defaultdict
+  reader_text._merge_mappings
+  reader_text._seq
+  reader_text._ends_value
+  reader_text._is_escaped
+  reader_text._as_symbol
+  reader_text._decode
+  reader_text._parse_number
+  reader_text._base_10
+  reader_text._base_n
+  reader_text._number_negative_start_handler
+  reader_text._number_zero_start_handler
+  reader_text._number_or_timestamp_handler
+  reader_text._number_slash_end_handler
+  reader_text._numeric_handler_factory
+  reader_text._exponent_handler_factory
+  reader_text._coefficient_handler_factory
+  reader_text._radix_int_handler_factory
+  reader_text._timestamp_zero_start_handler
+  reader_text._parse_timestamp
+  reader_text._timestamp_handler
+  reader_text._comment_handler
+  reader_text._sexp_slash_handler
+  reader_text._validate_quoted_text
+  reader_text._is_escaped_newline
+  reader_text._long_string_handler
+  reader_text._typed_null_handler
+  reader_text._symbol_or_keyword_handler
+  reader_text._inf_or_operator_handler_factory
+  reader_text._operator_symbol_handler
+  reader_text._symbol_token_end
+  reader_text._unquoted_symbol_handler
+  reader_text._symbol_identifier_or_unquoted_symbol_handler
+  reader_text._quoted_text_handler_factory
+  reader_text._short_string_handler_factory
+  reader_text._quoted_symbol_handler_factory
+  reader_text._single_quote_handler_factory
+  reader_text._struct_or_lob_handler
+  reader_text._parse_lob
+  reader_text._lob_start_handler
+  reader_text._lob_end_handler_factory
+  reader_text._blob_end_handler_factory
+  reader_text._clob_end_handler_factory
+  reader_text._container_start_handler_factory
+  reader_text._read_data_handler
+  reader_text._container_handler
+  reader_text._skip_trampoline
+  reader_text._next_code_point_handler
+  reader_text.reader
+  simple_types.IonPyDecimal.__new__
+  simple_types.IonPyDecimal.__copy__
+  simple_types.IonPyDecimal._to_constructor_args
+  simple_types.IonPyDecimal.from_event
+  simple_types.IonPyDecimal.from_value
+  simple_types.IonPyDecimal.to_event
+  simple_types.IonPyBytes.__new__
+  simple_types.IonPyBytes.__copy__
+  simple_types.IonPyBytes._to_constructor_args
+  simple_types.IonPyBytes.from_event
+  simple_types.IonPyBytes.from_value
+  simple_types.IonPyBytes.to_event
+  simple_types.IonPyInt.__new__
+  simple_types.IonPyInt.__copy__
+  simple_types.IonPyInt._to_constructor_args
+  simple_types.IonPyInt.from_event
+  simple_types.IonPyInt.from_value
+  simple_types.IonPyInt.to_event
+  simple_types.IonPyBool.__repr__
+  simple_types.IonPyBool.__new__
+  simple_types.IonPyBool.__copy__
+  simple_types.IonPyBool._to_constructor_args
+  simple_types.IonPyBool.from_event
+  simple_types.IonPyBool.from_value
+  simple_types.IonPyBool.to_event
+  simple_types.IonPyFloat.__new__
+  simple_types.IonPyFloat.__copy__
+  simple_types.IonPyFloat._to_constructor_args
+  simple_types.IonPyFloat.from_event
+  simple_types.IonPyFloat.from_value
+  simple_types.IonPyFloat.to_event
+  simple_types.IonPyText.__new__
+  simple_types.IonPyText.__copy__
+  simple_types.IonPyText._to_constructor_args
+  simple_types.IonPyText.from_event
+  simple_types.IonPyText.from_value
+  simple_types.IonPyText.to_event
+  simple_types.IonPyTimestamp.__new__
+  simple_types.IonPyTimestamp.__copy__
+  simple_types.IonPyTimestamp._to_constructor_args
+  simple_types.IonPyTimestamp.from_event
+  simple_types.IonPyTimestamp.from_value
+  simple_types.IonPyTimestamp.to_event
+  simple_types.IonPySymbol.__new__
+  simple_types.IonPySymbol.__copy__
+  simple_types.IonPySymbol._to_constructor_args
+  simple_types.IonPySymbol.from_event
+  simple_types.IonPySymbol.from_value
+  simple_types.IonPySymbol.to_event
+  simple_types.IonPyList.__init__
+  simple_types.IonPyList.__copy__
+  simple_types.IonPyList._to_constructor_args
+  simple_types.IonPyList.from_event
+  simple_types.IonPyList.from_value
+  simple_types.IonPyList.to_event
+  simple_types.IonPyList._factory
+  simple_types.IonPyStdDict.__init__
+  simple_types.IonPyDict.__init__
+  simple_types.IonPyDict.__getitem__
+  simple_types.IonPyDict.__delitem__
+  simple_types.IonPyDict.__setitem__
+  simple_types.IonPyDict.__len__
+  simple_types.IonPyDict.__iter__
+  simple_types.IonPyDict.__str__
+  simple_types.IonPyDict.__repr__
+  simple_types.IonPyDict.add_item
+  simple_types.IonPyDict.get_all_values
+  simple_types.IonPyDict.iteritems
+  simple_types.IonPyDict.items
+  simple_types.IonPyDict.__copy__
+  simple_types.IonPyDict._to_constructor_args
+  simple_types.IonPyDict.from_event
+  simple_types.IonPyDict.from_value
+  simple_types.IonPyDict._factory
+  simple_types.IonPyDict.to_event
+  simpleion.dump
+  simpleion.dumps
+  simpleion.load
+  simpleion.loads
+  simpleion.dump_python
+  simpleion._ion_type
+  simpleion._dump
+  simpleion.load_python
+  simpleion._load_iteratively
+  simpleion._load
+  simpleion.dump_extension
+  simpleion.load_extension
+  symbols.SymbolTable.__init__
+  symbols.SymbolTable.__import_location
+  symbols.SymbolTable.__new_sid
+  symbols.SymbolTable.__add
+  symbols.SymbolTable.__add_shared
+  symbols.SymbolTable.__add_import
+  symbols.SymbolTable.__add_text
+  symbols.SymbolTable.intern
+  symbols.SymbolTable.get
+  symbols.SymbolTable.__getitem__
+  symbols.SymbolTable.__len__
+  symbols.SymbolTable.__iter__
+  symbols.SymbolTable.__eq__
+  symbols.SymbolTable.__ne__
+  util._RecordMetaClass.__new__
+  util._EnumMetaClass.__init__
+  util._EnumMetaClass.__getitem__
+  util._EnumMetaClass.__iter__
+  util.Enum.__new__
+  util.Enum.__init__
+  util.Enum.__init_subclass__
+  util.Enum.__getnewargs__
+  util.Enum.__str__
+  writer_binary_raw._null
+  writer_binary_raw._serialize_bool
+  writer_binary_raw._write_length
+  writer_binary_raw._write_int_value
+  writer_binary_raw._serialize_int
+  writer_binary_raw._serialize_float
+  writer_binary_raw._write_decimal_value
+  writer_binary_raw._write_timestamp_fractional_seconds
+  writer_binary_raw._serialize_decimal
+  writer_binary_raw._serialize_string
+  writer_binary_raw._serialize_symbol
+  writer_binary_raw._serialize_lob_value
+  writer_binary_raw._serialize_timestamp
+  writer_binary_raw._serialize_annotation_wrapper
+  writer_binary_raw._serialize_container
+  writer_binary_raw._raw_writer_coroutine
+  writer_binary_raw._raw_binary_writer
+  writer_buffer.BufferTree.__init__
+  writer_buffer.BufferTree.__reset
+  writer_buffer.BufferTree.__depth_traverse
+  writer_buffer.BufferTree.start_container
+  writer_buffer.BufferTree.end_container
+  writer_buffer.BufferTree.add_scalar_value
+  writer_buffer.BufferTree.drain
+  writer_text._serialize_bool
+  writer_text._serialize_scalar_from_string_representation_factory
+  writer_text._float_str
+  writer_text._decimal_str
+  writer_text._bytes_utc_offset
+  writer_text._bytes_datetime
+  writer_text._is_printable_ascii
+  writer_text._escape
+  writer_text._bytes_text
+  writer_text._symbol_needs_quotes
+  writer_text._serialize_symbol_value
+  writer_text._serialize_symbol
+  writer_text._serialize_string
+  writer_text._serialize_clob
+  writer_text._serialize_blob
+  writer_text._serialize_field_name
+  writer_text._serialize_annotation_value
+  writer_text._serialize_container_factory
+  writer_text._raw_writer_coroutine
+  writer_text.raw_writer
+  core.MultimapValue.__init__
+  core.MultimapValue.insert
+  core.MultimapValue.__len__
+  core.MultimapValue.__getitem__
+  core.MultimapValue.__setitem__
+  core.MultimapValue.__delitem__
+  core.MultimapValue.__iter__
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [33]
+  core.Timestamp.__new__   (component Timestamp) [confirmed]
+  core.Multimap.__init__   (component Multimap) [confirmed]
+  json_encoder.IonToJSONEncoder.isinstance   (component IonToJSONEncoder) [confirmed]
+  json_encoder.IonToJSONEncoder.default   (component IonToJSONEncoder) [confirmed]
+  reader_managed._IonManagedThunkEvent.__new__   (component _IonManagedThunkEvent) [confirmed]
+  reader_managed._IonManagedThunkEvent.derive_annotations   (component _IonManagedThunkEvent) [confirmed]
+  reader_managed._IonManagedThunkEvent.derive_field_name   (component _IonManagedThunkEvent) [confirmed]
+  reader_text._CompositeTransition.__new__   (component _CompositeTransition) [confirmed]
+  reader_text._container_handler   (component reader_text) [confirmed]
+  simple_types.IonPyDecimal.__new__   (component IonPyDecimal) [confirmed]
+  simple_types.IonPyBytes.__new__   (component IonPyBytes) [confirmed]
+  simple_types.IonPyInt.__new__   (component IonPyInt) [confirmed]
+  simple_types.IonPyBool.__new__   (component IonPyBool) [confirmed]
+  simple_types.IonPyFloat.__new__   (component IonPyFloat) [confirmed]
+  simple_types.IonPyText.__new__   (component IonPyText) [confirmed]
+  simple_types.IonPyTimestamp.__new__   (component IonPyTimestamp) [confirmed]
+  simple_types.IonPySymbol.__new__   (component IonPySymbol) [confirmed]
+  simple_types.IonPyList.__init__   (component IonPyList) [confirmed]
+  simple_types.IonPyStdDict.__init__   (component IonPyStdDict) [confirmed]
+  simple_types.IonPyDict.__init__   (component IonPyDict) [confirmed]
+  simpleion._dump   (component simpleion) [confirmed]
+  simpleion._load   (component simpleion) [confirmed]
+  symbols.SymbolTable.get   (component SymbolTable) [confirmed]
+  util._RecordMetaClass.__new__   (component _RecordMetaClass) [confirmed]
+  util._EnumMetaClass.__init__   (component _EnumMetaClass) [confirmed]
+  util.Enum.__new__   (component Enum) [confirmed]
+  util.Enum.__init__   (component Enum) [confirmed]
+  util.Enum.__init_subclass__   (component Enum) [confirmed]
+  writer_binary_raw._raw_writer_coroutine   (component writer_binary_raw) [confirmed]
+  writer_buffer.BufferTree.__depth_traverse   (component BufferTree) [confirmed]
+  writer_text._raw_writer_coroutine   (component writer_text) [confirmed]
+  core.MultimapValue.__setitem__   (component MultimapValue) [confirmed]
+  core.MultimapValue.insert   (component MultimapValue) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [16]
+  simpleion._load   reachable from _load  (call path 0)
+  json_encoder.IonToJSONEncoder.isinstance   reachable from loads  (call path 1)
+  reader_managed._IonManagedThunkEvent.__new__   reachable from load  (call path 4)
+  simple_types.IonPyInt.__new__   reachable from load  (call path 5)
+  simple_types.IonPyDecimal.__new__   reachable from load  (call path 5)
+  util.Enum.__new__   reachable from load  (call path 5)
+  simple_types.IonPyBool.__new__   reachable from load  (call path 5)
+  util._RecordMetaClass.__new__   reachable from load  (call path 5)
+  simple_types.IonPyBytes.__new__   reachable from load  (call path 5)
+  simple_types.IonPyTimestamp.__new__   reachable from load  (call path 5)
+  simple_types.IonPySymbol.__new__   reachable from load  (call path 5)
+  simple_types.IonPyFloat.__new__   reachable from load  (call path 5)
+  symbols.SymbolTable.get   reachable from load  (call path 4)
+  reader_text._CompositeTransition.__new__   reachable from load  (call path 5)
+  core.Timestamp.__new__   reachable from load  (call path 5)
+  simple_types.IonPyText.__new__   reachable from load  (call path 5)
+
+ion                      time= 25.1s  topology=33    methods(composite)=236   traversals=33   triggered=16  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Ion/pypi/ion-python/results/findings.json

@@ -1,0 +1,365 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/Templating/mvn/handlebars/lib/handlebars-4.4.0.jar
+time: 13.7 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [53]
+  Composite[cont=Handlebars, comp=HelperRegistry, field=registry, kind=FIELD]
+  Composite[cont=CompositeTemplateLoader, comp=TemplateLoader, field=delegates, kind=ARRAY]
+  Composite[cont=Context, comp=Context, field=parent, kind=FIELD]
+  Composite[cont=Context, comp=Context, field=extendedContext, kind=FIELD]
+  Composite[cont=SubstituteLoggingEvent, comp=SubstituteLoggingEvent, field=logger via SubstituteLogger, kind=INDIRECT]
+  Composite[cont=SubstituteLogger, comp=Logger, field=_delegate, kind=FIELD]
+  Composite[cont=SubstituteLogger, comp=SubstituteLogger, field=eventRecordingLogger via EventRecordingLogger, kind=INDIRECT]
+  Composite[cont=SubstituteLogger, comp=SubstituteLogger, field=eventQueue via SubstituteLoggingEvent, kind=INDIRECT]
+  Composite[cont=Context$CompositeValueResolver, comp=ValueResolver, field=resolvers, kind=COLLECTION]
+  Composite[cont=EventRecordingLogger, comp=Logger, field=logger via SubstituteLogger, kind=INDIRECT]
+  Composite[cont=ATN, comp=ATN, field=states via ATNState, kind=INDIRECT]
+  Composite[cont=RuleContext, comp=RuleContext, field=parent, kind=FIELD]
+  Composite[cont=Recognizer$1, comp=List, field=this$0 via Recognizer, kind=INDIRECT]
+  Composite[cont=ProxyErrorListener, comp=ANTLRErrorListener, field=delegates, kind=COLLECTION]
+  Composite[cont=Parser, comp=Parser, field=_tracer via Parser$TraceListener, kind=INDIRECT]
+  Composite[cont=DFAState, comp=DFAState, field=edges, kind=ARRAY]
+  Composite[cont=ATNState, comp=ATNState, field=atn via ATN, kind=INDIRECT]
+  Composite[cont=ATNState, comp=ATNState, field=transitions via Transition, kind=INDIRECT]
+  Composite[cont=ParserRuleContext, comp=ParseTree, field=children, kind=COLLECTION]
+  Composite[cont=ParserRuleContext, comp=RuleContext, field=exception via RecognitionException, kind=INDIRECT]
+  Composite[cont=Transition, comp=Transition, field=target via ATNState, kind=INDIRECT]
+  Composite[cont=RuleTransition, comp=Transition, field=followState via ATNState, kind=INDIRECT]
+  Composite[cont=SingletonPredictionContext, comp=PredictionContext, field=parent, kind=FIELD]
+  Composite[cont=BlockEndState, comp=BlockEndState, field=startState via BlockStartState, kind=INDIRECT]
+  Composite[cont=BlockStartState, comp=BlockStartState, field=endState via BlockEndState, kind=INDIRECT]
+  Composite[cont=Lexer, comp=TokenSource, field=_tokenFactorySourcePair, kind=FIELD]
+  Composite[cont=AggregateTranslator, comp=CharSequenceTranslator, field=translators, kind=COLLECTION]
+  Composite[cont=ClassUtils$2, comp=Iterator, field=interfaces, kind=FIELD]
+  Composite[cont=ClassUtils$2, comp=Iterator, field=val$wrapped, kind=FIELD]
+  Composite[cont=BasicMarker, comp=Marker, field=referenceList, kind=COLLECTION]
+  Composite[cont=Parser$TraceListener, comp=Parser$TraceListener, field=this$0 via Parser, kind=INDIRECT]
+  Composite[cont=TerminalNodeImpl, comp=ParseTree, field=parent, kind=FIELD]
+  Composite[cont=Variable, comp=Template, field=emptyVar, kind=FIELD]
+  Composite[cont=Block, comp=Template, field=body, kind=FIELD]
+  Composite[cont=Block, comp=Template, field=inverse, kind=FIELD]
+  Composite[cont=TemplateList, comp=Template, field=nodes, kind=COLLECTION]
+  Composite[cont=TemplateList, comp=BaseTemplate, field=decorators, kind=COLLECTION]
+  Composite[cont=Partial, comp=Template, field=path, kind=FIELD]
+  Composite[cont=Partial, comp=Template, field=partial, kind=FIELD]
+  Composite[cont=ArrayPredictionContext, comp=PredictionContext, field=parents, kind=ARRAY]
+  Composite[cont=SemanticContext$OR, comp=SemanticContext, field=opnds, kind=ARRAY]
+  Composite[cont=SemanticContext$AND, comp=SemanticContext, field=opnds, kind=ARRAY]
+  Composite[cont=LoopEndState, comp=ATNState, field=loopBackState, kind=FIELD]
+  Composite[cont=PartialBlockForwardingTemplate, comp=Template, field=block, kind=FIELD]
+  Composite[cont=PartialBlockForwardingTemplate, comp=Template, field=parentPartialBlock, kind=FIELD]
+  Composite[cont=PartialBlockForwardingTemplate, comp=Template, field=callee, kind=FIELD]
+  Composite[cont=Partial$1, comp=TemplateSource, field=val$source, kind=FIELD]
+  Composite[cont=ForwardingTemplate, comp=Template, field=template, kind=FIELD]
+  Composite[cont=LexerIndexedCustomAction, comp=LexerAction, field=action, kind=FIELD]
+  Composite[cont=AggregateTranslator, comp=CharSequenceTranslator, field=translators, kind=ARRAY]
+  Composite[cont=StringHelpers$19$1, comp=Map, field=this$0 via StringHelpers$19, kind=INDIRECT]
+  Composite[cont=ForwardingTemplateSource, comp=TemplateSource, field=source, kind=FIELD]
+  Composite[cont=Handlebars$lambda_newEscapeChain_2__8, comp=EscapingStrategy, field=cap0, kind=ARRAY]
+
+METHODS with a composite-typed parameter  [1269]
+  <com.github.jknack.handlebars.Handlebars: void <init>(com.github.jknack.handlebars.io.TemplateLoader)>
+  <com.github.jknack.handlebars.Handlebars: void <init>()>
+  <com.github.jknack.handlebars.Handlebars: java.lang.String precompile(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: java.lang.String precompileInline(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Template compile(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Template compile(java.lang.String,java.lang.String,java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Template compileInline(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Template compileInline(java.lang.String,java.lang.String,java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Template compile(com.github.jknack.handlebars.io.TemplateSource)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Template compile(com.github.jknack.handlebars.io.TemplateSource,java.lang.String,java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Helper helper(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelper(java.lang.String,com.github.jknack.handlebars.Helper)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelperMissing(com.github.jknack.handlebars.Helper)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.Object)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.Class)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.net.URI)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.io.File)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.io.Reader)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.io.InputStream)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: java.util.Set helpers()>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.io.TemplateLoader getLoader()>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.cache.TemplateCache getCache()>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.EscapingStrategy getEscapingStrategy()>
+  <com.github.jknack.handlebars.Handlebars: boolean stringParams()>
+  <com.github.jknack.handlebars.Handlebars: boolean prettyPrint()>
+  <com.github.jknack.handlebars.Handlebars: void setPrettyPrint(boolean)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars prettyPrint(boolean)>
+  <com.github.jknack.handlebars.Handlebars: void setStringParams(boolean)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars stringParams(boolean)>
+  <com.github.jknack.handlebars.Handlebars: boolean infiniteLoops()>
+  <com.github.jknack.handlebars.Handlebars: void setInfiniteLoops(boolean)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars infiniteLoops(boolean)>
+  <com.github.jknack.handlebars.Handlebars: boolean deletePartialAfterMerge()>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars deletePartialAfterMerge(boolean)>
+  <com.github.jknack.handlebars.Handlebars: void setDeletePartialAfterMerge(boolean)>
+  <com.github.jknack.handlebars.Handlebars: void setEndDelimiter(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars endDelimiter(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: java.lang.String getEndDelimiter()>
+  <com.github.jknack.handlebars.Handlebars: void setStartDelimiter(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars startDelimiter(java.lang.String)>
+  <com.github.jknack.handlebars.Handlebars: java.lang.String getStartDelimiter()>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars 'with'(com.github.jknack.handlebars.io.TemplateLoader[])>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars 'with'(com.github.jknack.handlebars.ParserFactory)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars 'with'(com.github.jknack.handlebars.cache.TemplateCache)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars 'with'(com.github.jknack.handlebars.HelperRegistry)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars 'with'(com.github.jknack.handlebars.EscapingStrategy)>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars 'with'(com.github.jknack.handlebars.EscapingStrategy[])>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Formatter$Chain getFormatter()>
+  <com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars 'with'(com.github.jknack.handlebars.Formatter)>
+  ... (1219 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [81]
+  Traversal[<com.github.jknack.handlebars.Handlebars: java.lang.String precompileInline(java.lang.String)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Helper helper(java.lang.String)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelper(java.lang.String,com.github.jknack.handlebars.Helper)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.Object)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.Class)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.net.URI)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.io.File)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.io.Reader)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.io.InputStream)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.lang.String)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: java.util.Set helpers()>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Decorator decorator(java.lang.String)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerDecorator(java.lang.String,com.github.jknack.handlebars.Decorator)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars setCharset(java.nio.charset.Charset)>  on Handlebars (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.Handlebars: java.lang.String lambda$precompile$0(java.lang.String)>  on Handlebars]
+  Traversal[<com.github.jknack.handlebars.internal.TemplateBuilder: com.github.jknack.handlebars.Template visit(com.github.jknack.handlebars.internal.antlr.tree.ParseTree)>  on ParseTree]
+  Traversal[<com.github.jknack.handlebars.internal.TemplateBuilder: java.util.Map hash(java.util.List)>  on List]
+  Traversal[<com.github.jknack.handlebars.internal.TemplateBuilder: java.util.List params(java.util.List)>  on List]
+  Traversal[<com.github.jknack.handlebars.internal.TemplateBuilder: com.github.jknack.handlebars.internal.TemplateBuilder$PartialInfo staticPath(com.github.jknack.handlebars.internal.antlr.Token,com.github.jknack.handlebars.internal.antlr.tree.TerminalNode,java.util.List)>  on List]
+  Traversal[<com.github.jknack.handlebars.internal.HelperResolver: java.lang.String paramsToString(java.util.List)>  on List (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.Block: java.lang.String text()>  on Block]
+  Traversal[<com.github.jknack.handlebars.internal.Block: java.lang.String text(boolean,boolean)>  on Block]
+  Traversal[<com.github.jknack.handlebars.internal.PartialBlockForwardingTemplate: java.lang.String text()>  on PartialBlockForwardingTemplate (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.Partial$1: long lastModified()>  on Partial$1 (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.Partial$1: java.lang.String filename()>  on Partial$1 (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.Partial$1: java.lang.String content(java.nio.charset.Charset)>  on Partial$1 (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.ForwardingTemplate: java.lang.String text()>  on ForwardingTemplate (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.ForwardingTemplate: java.lang.String filename()>  on ForwardingTemplate (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.ForwardingTemplate: int[] position()>  on ForwardingTemplate (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.TemplateList: java.lang.String text()>  on TemplateList (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.Variable: java.lang.String text()>  on Variable]
+  Traversal[<com.github.jknack.handlebars.internal.Partial: java.lang.String text()>  on Partial]
+  Traversal[<com.github.jknack.handlebars.io.CompositeTemplateLoader: com.github.jknack.handlebars.io.TemplateSource sourceAt(java.lang.String)>  on CompositeTemplateLoader (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.io.CompositeTemplateLoader: void setCharset(java.nio.charset.Charset)>  on CompositeTemplateLoader (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.io.ForwardingTemplateSource: java.lang.String content(java.nio.charset.Charset)>  on ForwardingTemplateSource (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.io.ForwardingTemplateSource: java.lang.String filename()>  on ForwardingTemplateSource (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.io.ForwardingTemplateSource: long lastModified()>  on ForwardingTemplateSource (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.ProxyErrorListener: void syntaxError(com.github.jknack.handlebars.internal.antlr.Recognizer,java.lang.Object,int,int,java.lang.String,com.github.jknack.handlebars.internal.antlr.RecognitionException)>  on ProxyErrorListener (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.ProxyErrorListener: void reportAmbiguity(com.github.jknack.handlebars.internal.antlr.Parser,com.github.jknack.handlebars.internal.antlr.dfa.DFA,int,int,boolean,java.util.BitSet,com.github.jknack.handlebars.internal.antlr.atn.ATNConfigSet)>  on ProxyErrorListener (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.ProxyErrorListener: void reportAttemptingFullContext(com.github.jknack.handlebars.internal.antlr.Parser,com.github.jknack.handlebars.internal.antlr.dfa.DFA,int,int,java.util.BitSet,com.github.jknack.handlebars.internal.antlr.atn.ATNConfigSet)>  on ProxyErrorListener (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.ProxyErrorListener: void reportContextSensitivity(com.github.jknack.handlebars.internal.antlr.Parser,com.github.jknack.handlebars.internal.antlr.dfa.DFA,int,int,int,com.github.jknack.handlebars.internal.antlr.atn.ATNConfigSet)>  on ProxyErrorListener (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.RuleContext: java.lang.String getText()>  on RuleContext (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.RuleContext: java.lang.Object accept(com.github.jknack.handlebars.internal.antlr.tree.ParseTreeVisitor)>  on RuleContext (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.ArrayPredictionContext: void <init>(com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext)>  on ArrayPredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.ArrayPredictionContext: void <init>(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext[],int[])>  on ArrayPredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.LL1Analyzer: void _LOOK(com.github.jknack.handlebars.internal.antlr.atn.ATNState,com.github.jknack.handlebars.internal.antlr.atn.ATNState,com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,com.github.jknack.handlebars.internal.antlr.misc.IntervalSet,java.util.Set,java.util.BitSet,boolean,boolean)>  on ATNState]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.LexerIndexedCustomAction: void execute(com.github.jknack.handlebars.internal.antlr.Lexer)>  on LexerIndexedCustomAction (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext fromRuleContext(com.github.jknack.handlebars.internal.antlr.atn.ATN,com.github.jknack.handlebars.internal.antlr.RuleContext)>  on ATN]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: int calculateHashCode(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,int)>  on PredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: int calculateHashCode(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext[],int[])>  on PredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext merge(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,boolean,com.github.jknack.handlebars.internal.antlr.misc.DoubleKeyMap)>  on PredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext mergeSingletons(com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext,com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext,boolean,com.github.jknack.handlebars.internal.antlr.misc.DoubleKeyMap)>  on SingletonPredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext mergeRoot(com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext,com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext,boolean)>  on SingletonPredictionContext (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext mergeArrays(com.github.jknack.handlebars.internal.antlr.atn.ArrayPredictionContext,com.github.jknack.handlebars.internal.antlr.atn.ArrayPredictionContext,boolean,com.github.jknack.handlebars.internal.antlr.misc.DoubleKeyMap)>  on ArrayPredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext getCachedContext(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,com.github.jknack.handlebars.internal.antlr.atn.PredictionContextCache,java.util.IdentityHashMap)>  on PredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.SemanticContext$AND: boolean eval(com.github.jknack.handlebars.internal.antlr.Recognizer,com.github.jknack.handlebars.internal.antlr.RuleContext)>  on SemanticContext$AND (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.SemanticContext$AND: com.github.jknack.handlebars.internal.antlr.atn.SemanticContext evalPrecedence(com.github.jknack.handlebars.internal.antlr.Recognizer,com.github.jknack.handlebars.internal.antlr.RuleContext)>  on SemanticContext$AND (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.SemanticContext$OR: boolean eval(com.github.jknack.handlebars.internal.antlr.Recognizer,com.github.jknack.handlebars.internal.antlr.RuleContext)>  on SemanticContext$OR (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.SemanticContext$OR: com.github.jknack.handlebars.internal.antlr.atn.SemanticContext evalPrecedence(com.github.jknack.handlebars.internal.antlr.Recognizer,com.github.jknack.handlebars.internal.antlr.RuleContext)>  on SemanticContext$OR (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext: void <init>(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,int)>  on SingletonPredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext: com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext create(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,int)>  on PredictionContext]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.tree.AbstractParseTreeVisitor: java.lang.Object visit(com.github.jknack.handlebars.internal.antlr.tree.ParseTree)>  on ParseTree (flow unconfirmed)]
+  Traversal[<com.github.jknack.handlebars.internal.antlr.tree.ParseTreeWalker: void walk(com.github.jknack.handlebars.internal.antlr.tree.ParseTreeListener,com.github.jknack.handlebars.internal.antlr.tree.ParseTree)>  on ParseTree]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isEnabledForLevel(org.slf4j.event.Level)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isTraceEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isInfoEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void info(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isWarnEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String,java.lang.Object,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isErrorEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.apache.commons.lang3.ClassUtils$2: boolean hasNext()>  on ClassUtils$2 (flow unconfirmed)]
+  Traversal[<org.apache.commons.lang3.ClassUtils$2: java.lang.Class next()>  on ClassUtils$2]
+  Traversal[<org.apache.commons.lang3.ClassUtils$2: void walkInterfaces(java.util.Set,java.lang.Class)>  on ClassUtils$2]
+  Traversal[<org.apache.commons.lang3.text.translate.AggregateTranslator: int translate(java.lang.CharSequence,int,java.io.Writer)>  on AggregateTranslator (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [81]
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: java.lang.String precompileInline(java.lang.String)>  reachable from precompile  (depth 5)]
+      path: precompile -> get -> get -> lambda$precompile$0 -> precompileInline
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Helper helper(java.lang.String)>  reachable from compile  (depth 11)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitAmpvar -> newVar -> helper
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelper(java.lang.String,com.github.jknack.handlebars.Helper)>  reachable from <init>  (depth 4)]
+      path: <init> -> <init> -> registerBuiltinsHelpers -> registerHelper
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.Object)>  reachable from registerHelpers  (depth 1)]
+      path: registerHelpers
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.Class)>  reachable from registerHelpers  (depth 1)]
+      path: registerHelpers
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.net.URI)>  reachable from registerHelpers  (depth 1)]
+      path: registerHelpers
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.io.File)>  reachable from registerHelpers  (depth 1)]
+      path: registerHelpers
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.io.Reader)>  reachable from registerHelpers  (depth 1)]
+      path: registerHelpers
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.io.InputStream)>  reachable from registerHelpers  (depth 1)]
+      path: registerHelpers
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerHelpers(java.lang.String,java.lang.String)>  reachable from registerHelpers  (depth 1)]
+      path: registerHelpers
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: java.util.Set helpers()>  reachable from helpers  (depth 1)]
+      path: helpers
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Decorator decorator(java.lang.String)>  reachable from compile  (depth 11)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitAmpvar -> newVar -> decorator
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars registerDecorator(java.lang.String,com.github.jknack.handlebars.Decorator)>  reachable from <init>  (depth 4)]
+      path: <init> -> <init> -> registerBuiltinsHelpers -> registerDecorator
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: com.github.jknack.handlebars.Handlebars setCharset(java.nio.charset.Charset)>  reachable from setCharset  (depth 1)]
+      path: setCharset
+  TriggeredTraversal[<com.github.jknack.handlebars.Handlebars: java.lang.String lambda$precompile$0(java.lang.String)>  reachable from precompile  (depth 4)]
+      path: precompile -> get -> get -> lambda$precompile$0
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.TemplateBuilder: com.github.jknack.handlebars.Template visit(com.github.jknack.handlebars.internal.antlr.tree.ParseTree)>  reachable from compile  (depth 6)]
+      path: compile -> compile -> compile -> get -> parse -> visit
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.TemplateBuilder: java.util.Map hash(java.util.List)>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitAmpvar -> hash
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.TemplateBuilder: java.util.List params(java.util.List)>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitAmpvar -> params
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.TemplateBuilder: com.github.jknack.handlebars.internal.TemplateBuilder$PartialInfo staticPath(com.github.jknack.handlebars.internal.antlr.Token,com.github.jknack.handlebars.internal.antlr.tree.TerminalNode,java.util.List)>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitLiteralPath -> staticPath
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.HelperResolver: java.lang.String paramsToString(java.util.List)>  reachable from compile  (depth 11)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> text -> paramsToString
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.Block: java.lang.String text()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> text
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.Block: java.lang.String text(boolean,boolean)>  reachable from compile  (depth 11)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> text -> text
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.PartialBlockForwardingTemplate: java.lang.String text()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> text
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.Partial$1: long lastModified()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> registerBuiltinsHelpers -> registerDecorator -> put -> equals -> equals -> lastModified
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.Partial$1: java.lang.String filename()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> registerBuiltinsHelpers -> registerDecorator -> put -> equals -> equals -> filename
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.Partial$1: java.lang.String content(java.nio.charset.Charset)>  reachable from precompile  (depth 5)]
+      path: precompile -> get -> get -> lambda$precompile$0 -> content
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.ForwardingTemplate: java.lang.String text()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> text
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.ForwardingTemplate: java.lang.String filename()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitBody -> filename
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.ForwardingTemplate: int[] position()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitBody -> position
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.TemplateList: java.lang.String text()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> text
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.Variable: java.lang.String text()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> text
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.Partial: java.lang.String text()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> text
+  TriggeredTraversal[<com.github.jknack.handlebars.io.CompositeTemplateLoader: com.github.jknack.handlebars.io.TemplateSource sourceAt(java.lang.String)>  reachable from precompile  (depth 5)]
+      path: precompile -> get -> get -> lambda$precompile$0 -> sourceAt
+  TriggeredTraversal[<com.github.jknack.handlebars.io.CompositeTemplateLoader: void setCharset(java.nio.charset.Charset)>  reachable from setCharset  (depth 2)]
+      path: setCharset -> setCharset
+  TriggeredTraversal[<com.github.jknack.handlebars.io.ForwardingTemplateSource: java.lang.String content(java.nio.charset.Charset)>  reachable from precompile  (depth 5)]
+      path: precompile -> get -> get -> lambda$precompile$0 -> content
+  TriggeredTraversal[<com.github.jknack.handlebars.io.ForwardingTemplateSource: java.lang.String filename()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> toString -> hashCode -> filename
+  TriggeredTraversal[<com.github.jknack.handlebars.io.ForwardingTemplateSource: long lastModified()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> toString -> hashCode -> lastModified
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.ProxyErrorListener: void syntaxError(com.github.jknack.handlebars.internal.antlr.Recognizer,java.lang.Object,int,int,java.lang.String,com.github.jknack.handlebars.internal.antlr.RecognitionException)>  reachable from compile  (depth 9)]
+      path: compile -> compile -> compile -> get -> parse -> template -> reportError -> notifyErrorListeners -> syntaxError
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.ProxyErrorListener: void reportAmbiguity(com.github.jknack.handlebars.internal.antlr.Parser,com.github.jknack.handlebars.internal.antlr.dfa.DFA,int,int,boolean,java.util.BitSet,com.github.jknack.handlebars.internal.antlr.atn.ATNConfigSet)>  reachable from compile  (depth 11)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> execATN -> reportAmbiguity -> reportAmbiguity
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.ProxyErrorListener: void reportAttemptingFullContext(com.github.jknack.handlebars.internal.antlr.Parser,com.github.jknack.handlebars.internal.antlr.dfa.DFA,int,int,java.util.BitSet,com.github.jknack.handlebars.internal.antlr.atn.ATNConfigSet)>  reachable from compile  (depth 11)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> execATN -> reportAttemptingFullContext -> reportAttemptingFullContext
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.ProxyErrorListener: void reportContextSensitivity(com.github.jknack.handlebars.internal.antlr.Parser,com.github.jknack.handlebars.internal.antlr.dfa.DFA,int,int,int,com.github.jknack.handlebars.internal.antlr.atn.ATNConfigSet)>  reachable from compile  (depth 12)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> execATN -> execATNWithFullContext -> reportContextSensitivity -> reportContextSensitivity
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.RuleContext: java.lang.String getText()>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitCharParam -> getText
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.RuleContext: java.lang.Object accept(com.github.jknack.handlebars.internal.antlr.tree.ParseTreeVisitor)>  reachable from compile  (depth 8)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.ArrayPredictionContext: void <init>(com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> <init>
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.ArrayPredictionContext: void <init>(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext[],int[])>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> mergeSingletons -> <init>
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.LL1Analyzer: void _LOOK(com.github.jknack.handlebars.internal.antlr.atn.ATNState,com.github.jknack.handlebars.internal.antlr.atn.ATNState,com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,com.github.jknack.handlebars.internal.antlr.misc.IntervalSet,java.util.Set,java.util.BitSet,boolean,boolean)>  reachable from compile  (depth 13)]
+      path: compile -> compile -> compile -> get -> parse -> template -> recover -> getErrorRecoverySet -> nextTokens -> nextTokens -> LOOK -> LOOK -> _LOOK
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.LexerIndexedCustomAction: void execute(com.github.jknack.handlebars.internal.antlr.Lexer)>  reachable from compile  (depth 17)]
+      path: compile -> compile -> compile -> get -> parse -> template -> exitRule -> LT -> sync -> fetch -> nextToken -> match -> execATN -> failOrAccept -> accept -> execute -> execute
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext fromRuleContext(com.github.jknack.handlebars.internal.antlr.atn.ATN,com.github.jknack.handlebars.internal.antlr.RuleContext)>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> computeStartState -> fromRuleContext
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: int calculateHashCode(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> mergeSingletons -> create -> <init> -> calculateHashCode
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: int calculateHashCode(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext[],int[])>  reachable from <init>  (depth 13)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> mergeSingletons -> <init> -> calculateHashCode
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext merge(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,boolean,com.github.jknack.handlebars.internal.antlr.misc.DoubleKeyMap)>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext mergeSingletons(com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext,com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext,boolean,com.github.jknack.handlebars.internal.antlr.misc.DoubleKeyMap)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> mergeSingletons
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext mergeRoot(com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext,com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext,boolean)>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> mergeSingletons -> mergeRoot
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext mergeArrays(com.github.jknack.handlebars.internal.antlr.atn.ArrayPredictionContext,com.github.jknack.handlebars.internal.antlr.atn.ArrayPredictionContext,boolean,com.github.jknack.handlebars.internal.antlr.misc.DoubleKeyMap)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> mergeArrays
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.PredictionContext: com.github.jknack.handlebars.internal.antlr.atn.PredictionContext getCachedContext(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,com.github.jknack.handlebars.internal.antlr.atn.PredictionContextCache,java.util.IdentityHashMap)>  reachable from compile  (depth 12)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> addDFAState -> optimizeConfigs -> getCachedContext -> getCachedContext
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.SemanticContext$AND: boolean eval(com.github.jknack.handlebars.internal.antlr.Recognizer,com.github.jknack.handlebars.internal.antlr.RuleContext)>  reachable from compile  (depth 12)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> execATN -> evalSemanticContext -> evalSemanticContext -> eval
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.SemanticContext$AND: com.github.jknack.handlebars.internal.antlr.atn.SemanticContext evalPrecedence(com.github.jknack.handlebars.internal.antlr.Recognizer,com.github.jknack.handlebars.internal.antlr.RuleContext)>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> applyPrecedenceFilter -> evalPrecedence
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.SemanticContext$OR: boolean eval(com.github.jknack.handlebars.internal.antlr.Recognizer,com.github.jknack.handlebars.internal.antlr.RuleContext)>  reachable from compile  (depth 12)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> execATN -> evalSemanticContext -> evalSemanticContext -> eval
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.SemanticContext$OR: com.github.jknack.handlebars.internal.antlr.atn.SemanticContext evalPrecedence(com.github.jknack.handlebars.internal.antlr.Recognizer,com.github.jknack.handlebars.internal.antlr.RuleContext)>  reachable from compile  (depth 10)]
+      path: compile -> compile -> compile -> get -> parse -> template -> body -> adaptivePredict -> applyPrecedenceFilter -> evalPrecedence
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext: void <init>(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> mergeSingletons -> create -> <init>
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext: com.github.jknack.handlebars.internal.antlr.atn.SingletonPredictionContext create(com.github.jknack.handlebars.internal.antlr.atn.PredictionContext,int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> add -> add -> add -> merge -> mergeSingletons -> create
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.tree.AbstractParseTreeVisitor: java.lang.Object visit(com.github.jknack.handlebars.internal.antlr.tree.ParseTree)>  reachable from compile  (depth 7)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit
+  TriggeredTraversal[<com.github.jknack.handlebars.internal.antlr.tree.ParseTreeWalker: void walk(com.github.jknack.handlebars.internal.antlr.tree.ParseTreeListener,com.github.jknack.handlebars.internal.antlr.tree.ParseTree)>  reachable from compile  (depth 6)]
+      path: compile -> compile -> compile -> get -> parse -> walk
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isEnabledForLevel(org.slf4j.event.Level)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> getLogger -> getLogger -> getILoggerFactory -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isTraceEnabled()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> getLogger -> getLogger -> getILoggerFactory -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isTraceEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String,java.lang.Object)>  reachable from precompile  (depth 6)]
+      path: precompile -> get -> get -> lambda$precompile$0 -> sourceAt -> trace
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> getLogger -> getLogger -> getILoggerFactory -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isDebugEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String)>  reachable from compile  (depth 6)]
+      path: compile -> compile -> compile -> get -> parse -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object)>  reachable from compile  (depth 6)]
+      path: compile -> compile -> compile -> get -> cacheGet -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <init> -> registerBuiltinsHelpers -> registerHelper -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isInfoEnabled()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> getLogger -> getLogger -> getILoggerFactory -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isInfoEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void info(java.lang.String)>  reachable from log  (depth 2)]
+      path: log -> info
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isWarnEnabled()>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> registerBuiltinsHelpers -> registerDecorator -> put -> equals -> equals -> lastModified -> lastModified -> warn -> isWarnEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> registerBuiltinsHelpers -> registerDecorator -> put -> equals -> equals -> lastModified -> lastModified -> warn -> warn
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String,java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <init> -> registerBuiltinsHelpers -> registerDecorator -> warn
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isErrorEnabled()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> getLogger -> getLogger -> getILoggerFactory -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isErrorEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String)>  reachable from error  (depth 2)]
+      path: error -> error
+  TriggeredTraversal[<org.apache.commons.lang3.ClassUtils$2: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> hasNext
+  TriggeredTraversal[<org.apache.commons.lang3.ClassUtils$2: java.lang.Class next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next
+  TriggeredTraversal[<org.apache.commons.lang3.ClassUtils$2: void walkInterfaces(java.util.Set,java.lang.Class)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <init> -> <init> -> <init> -> next -> walkInterfaces
+  TriggeredTraversal[<org.apache.commons.lang3.text.translate.AggregateTranslator: int translate(java.lang.CharSequence,int,java.io.Writer)>  reachable from compile  (depth 19)]
+      path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> toString -> toString -> appendFieldsIn -> append -> append -> appendFieldStart -> escapeJson -> translate -> translate -> translate
+
+$ARTIFACT_ROOT/experiments/Templating/mvn/handlebars/lib/handlebars-4.4.0.jar time= 13.7s  topology=53    methods(composite)=1269  traversals=81   triggered=81 
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Templating/mvn/handlebars/results/findings.json

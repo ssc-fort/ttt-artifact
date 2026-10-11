@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/Regex/go/regexp2/results/ttt-analysis.txt",
+  "note": "traceable to the triggered traversals (*regexp2/v2/syntax.RegexNode).ComputeMinLength and the syntax.CharSet recursion, reached from Compile \u2014 the API this PoV calls. regexp2 is a port of .NET's backtracking engine, the vulnerable counterpart to Go's stdlib RE2."
+}

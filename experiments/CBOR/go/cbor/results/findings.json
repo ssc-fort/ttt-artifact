@@ -1,0 +1,359 @@
+{
+  "target": "github.com/fxamacker/cbor/v2",
+  "analysisMillis": 1284,
+  "composites": [],
+  "traversals": [
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToArray",
+      "componentType": "github.com/fxamacker/cbor/v2.typeInfo",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2383:19"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToSlice",
+      "componentType": "github.com/fxamacker/cbor/v2.typeInfo",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2361:19"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToStruct",
+      "componentType": "github.com/fxamacker/cbor/v2.typeInfo",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2580:19"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseMapToMap",
+      "componentType": "github.com/fxamacker/cbor/v2.typeInfo",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2477:19"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct",
+      "componentType": "github.com/fxamacker/cbor/v2.typeInfo",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2714:19"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseToValue",
+      "componentType": "github.com/fxamacker/cbor/v2.typeInfo",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:1404:19"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).decodeToStructField",
+      "componentType": "github.com/fxamacker/cbor/v2.typeInfo",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2682:19"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).decodeToStructField",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToArray",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToSlice",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToStruct",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseMapToMap",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseToValue",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).decodeToStructField",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToArray",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToSlice",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToStruct",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseMapToMap",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).skip",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteArrayOrMap",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.ByteString).UnmarshalCBOR",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.ByteString).UnmarshalCBOR",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.decoder).wellformedInternal",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.ByteString).UnmarshalCBOR",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.diagnose).diag",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.diagMode).Diagnose",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.diagnose).encodeByteString",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.diagMode).Diagnose",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/fxamacker/cbor/v2.diagnose).item",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.diagMode).Diagnose",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/fxamacker/cbor/v2.getTypeInfo",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/fxamacker/cbor/v2.newTypeInfo",
+      "entryPoint": "(*github.com/fxamacker/cbor/v2.Decoder).Decode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).decodeToStructField",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).parseToValue (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:1470:43",
+        "(*github.com/fxamacker/cbor/v2.decoder).skip (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2932:26",
+        "(*github.com/fxamacker/cbor/v2.decoder).nextCBORNil (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3043:15",
+        "(*github.com/fxamacker/cbor/v2.decoder).nextCBORNil (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3043:40"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2703:23"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToArray",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).foundBreak (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3025:23",
+        "(*github.com/fxamacker/cbor/v2.decoder).parseToValue (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:1470:43",
+        "(*github.com/fxamacker/cbor/v2.decoder).skip (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2932:26",
+        "(*github.com/fxamacker/cbor/v2.decoder).getHead (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2973:33"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2393:32"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToSlice",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).parseToValue (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:1470:43",
+        "(*github.com/fxamacker/cbor/v2.decoder).foundBreak (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3025:23",
+        "(*github.com/fxamacker/cbor/v2.decoder).getHead (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2973:33",
+        "(*github.com/fxamacker/cbor/v2.decoder).getHead (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2982:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2374:31"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).parseArrayToStruct",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/fxamacker/cbor/v2.getDecodingStructType (map lookup) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:151:34",
+        "github.com/fxamacker/cbor/v2.getDecodingStructType (map lookup) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:141:36",
+        "(*github.com/fxamacker/cbor/v2.decoder).nextCBORType (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3039:23",
+        "(*github.com/fxamacker/cbor/v2.decoder).skip (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2932:26"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2638:30"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).parseMapToMap",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).parseMapToMap (map lookup) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2561:21",
+        "(*github.com/fxamacker/cbor/v2.decoder).foundBreak (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3025:23",
+        "(*github.com/fxamacker/cbor/v2.decoder).parseToValue (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:1470:43",
+        "(*github.com/fxamacker/cbor/v2.decoder).skip (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2932:26"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2511:30"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2785:29",
+        "(*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2841:29",
+        "github.com/fxamacker/cbor/v2.getDecodingStructType (map lookup) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:151:34",
+        "github.com/fxamacker/cbor/v2.getDecodingStructType (map lookup) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:141:36"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2789:42"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).skip",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).skip (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2932:26",
+        "(*github.com/fxamacker/cbor/v2.decoder).getHead (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2973:33",
+        "(*github.com/fxamacker/cbor/v2.decoder).getHead (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2982:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2936:11"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteArrayOrMap",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteArrayOrMap (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:250:24",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedInternal (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:186:41",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedInternal (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:197:21",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:222:24"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:255:37"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:222:24",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:227:36",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedInternal (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:186:41",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedInternal (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:197:21"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:234:39"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.decoder).wellformedInternal",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedInternal (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:186:41",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedInternal (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:197:21",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:222:24",
+        "(*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:227:36"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:114:39"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.diagnose).diag",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.diagnose).item (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:240:26",
+        "(*github.com/fxamacker/cbor/v2.diagnose).item (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:245:27",
+        "(*github.com/fxamacker/cbor/v2.decoder).foundBreak (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3025:23",
+        "(*github.com/fxamacker/cbor/v2.decoder).nextCBORType (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3039:23"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:202:25"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.diagnose).encodeByteString",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.diagnose).encodeTextString (array index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:580:14",
+        "(*github.com/fxamacker/cbor/v2.diagnose).item (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:240:26",
+        "(*github.com/fxamacker/cbor/v2.diagnose).item (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:245:27"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:498:27"
+    },
+    {
+      "func": "(*github.com/fxamacker/cbor/v2.diagnose).item",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/fxamacker/cbor/v2.diagnose).item (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:240:26",
+        "(*github.com/fxamacker/cbor/v2.diagnose).item (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:245:27",
+        "(*github.com/fxamacker/cbor/v2.decoder).foundBreak (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3025:23",
+        "(*github.com/fxamacker/cbor/v2.decoder).nextCBORType (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3039:23"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:269:21"
+    },
+    {
+      "func": "github.com/fxamacker/cbor/v2.getTypeInfo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:404:22"
+    },
+    {
+      "func": "github.com/fxamacker/cbor/v2.newTypeInfo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:85:35"
+    }
+  ],
+  "entryPoints": 106
+}

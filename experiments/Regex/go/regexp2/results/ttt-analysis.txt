@@ -1,0 +1,57 @@
+go-ttt — github.com/dlclark/regexp2/v2/...  (220 entry points, 547 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER         FIELD     COMPONENT         KIND  EDGE   ALIASING
+  syntax.RegexNode  Children  syntax.RegexNode  SELF  SLICE  ALIASABLE
+
+  evidence for aliasable edges:
+    syntax.RegexNode.Children  ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).addChild (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:267:4
+    syntax.RegexNode.Children  ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1326:18
+    syntax.RegexNode.Children  ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1343:5
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                                           ON                HEAP-FLOW  TRIGGERED
+  (*github.com/dlclark/regexp2/v2/syntax.CharSet).equals                             syntax.CharSet    yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.CharSet).prepareASCIIBitmap                 syntax.CharSet    yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).ComputeMinLength                 syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild                     syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).addChild                         syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).canBeMadeAtomic                  syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).computeMaxLength                 syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).eliminateEndingBacktracking      syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet  syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixText          syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).findAndMakeLoopsAtomic           syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).isIntrinsicallyAtomic            syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).processNode                      syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduce                           syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceAlternation                syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceAtomic                     syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceBackreferenceConditional   syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceExpressionConditional      syntax.RegexNode  yes        yes
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceLookaround                 syntax.RegexNode  yes        yes
+  github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext                            syntax.RegexNode  yes        yes
+  github.com/dlclark/regexp2/v2/syntax.findLeadingOrTrailingAnchor                   syntax.RegexNode  yes        yes
+  github.com/dlclark/regexp2/v2/syntax.findLeadingPositiveLookahead                  syntax.RegexNode  yes        yes
+  github.com/dlclark/regexp2/v2/syntax.findPrefixesCore                              syntax.RegexNode  yes        yes
+  github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass                         syntax.RegexNode  yes        yes
+  github.com/dlclark/regexp2/v2/syntax.tryFindPrefix                                 syntax.RegexNode  yes        yes
+  github.com/dlclark/regexp2/v2/syntax.tryFindRawFixedSets                           syntax.RegexNode  yes        yes
+  (github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn                              syntax.CharSet    no         yes
+  (github.com/dlclark/regexp2/v2/syntax.CharSet).Copy                                syntax.CharSet    no         yes
+  (github.com/dlclark/regexp2/v2/syntax.CharSet).String                              syntax.CharSet    no         yes
+  (github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow                          syntax.CharSet    no         yes
+  (github.com/dlclark/regexp2/v2/syntax.CharSet).mapHashFill                         syntax.CharSet    no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                                                 VIA                  TRIGGERED  SITE
+  (*github.com/dlclark/regexp2/v2/syntax.CharSet).prepareASCIIBitmap       input-derived index  yes        $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:361:27
+  (*github.com/dlclark/regexp2/v2/syntax.RegexNode).isIntrinsicallyAtomic  input-derived index  yes        $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:796:69
+  (github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn                    input-derived index  yes        $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:301:21
+  (github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow                input-derived index  yes        $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:349:22
+  github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext                  input-derived index  yes        $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/writer.go:248:34
+  github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass               input-derived index  yes        $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:139:31
+    resolves via (github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16
+    resolves via (github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31
+    resolves via (github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23
+    resolves via github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:118:24

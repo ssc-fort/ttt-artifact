@@ -1,0 +1,522 @@
+{
+  "target": "github.com/dlclark/regexp2/v2/...",
+  "analysisMillis": 547,
+  "composites": [
+    {
+      "container": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "component": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION",
+      "topology": "SELF",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).addChild (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:267:4",
+        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1326:18",
+        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1343:5"
+      ],
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:60:2"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).equals",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:1264:19"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).prepareASCIIBitmap",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:356:19"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ComputeMinLength",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1981:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:285:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).addChild",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:263:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).canBeMadeAtomic",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:968:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).computeMaxLength",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:2051:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).eliminateEndingBacktracking",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:845:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1277:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixText",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1162:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).findAndMakeLoopsAtomic",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:374:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).isIntrinsicallyAtomic",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:783:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).processNode",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:397:24"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduce",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:475:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceAlternation",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1131:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceAtomic",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:575:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceBackreferenceConditional",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:532:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceExpressionConditional",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:545:21"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceLookaround",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:505:21"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/writer.go:230:6"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.findLeadingOrTrailingAnchor",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefix.go:883:6"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.findLeadingPositiveLookahead",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:1418:6"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.findPrefixesCore",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:451:6"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:49:6"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.tryFindPrefix",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:247:6"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.tryFindRawFixedSets",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:759:6"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:297:18"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).Copy",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:170:18"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).String",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:188:18"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:304:18"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).mapHashFill",
+      "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:230:18"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).equals",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).Equals",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).prepareASCIIBitmap",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.Code).PrepareCharSetASCIIBitmaps",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ComputeMinLength",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ComputeMinLength",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).addChild",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).canBeMadeAtomic",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).FindLastExpressionInLoopForAutoAtomic",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).computeMaxLength",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).eliminateEndingBacktracking",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixText",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).findAndMakeLoopsAtomic",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).isIntrinsicallyAtomic",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).processNode",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduce",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceAlternation",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceAtomic",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceBackreferenceConditional",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceExpressionConditional",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceLookaround",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
+      "entryPoint": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).Copy",
+      "entryPoint": "(github.com/dlclark/regexp2/v2/syntax.CharSet).Copy",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).String",
+      "entryPoint": "(github.com/dlclark/regexp2/v2/syntax.CharSet).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow",
+      "entryPoint": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).mapHashFill",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).Hash",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.findLeadingOrTrailingAnchor",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.findLeadingPositiveLookahead",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.findPrefixesCore",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.tryFindPrefix",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.tryFindRawFixedSets",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).prepareASCIIBitmap",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.Code).PrepareCharSetASCIIBitmaps",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).isIntrinsicallyAtomic",
+      "entryPoint": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
+      "entryPoint": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow",
+      "entryPoint": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass",
+      "entryPoint": "github.com/dlclark/regexp2/v2/syntax.Parse",
+      "callPathLength": 5,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).prepareASCIIBitmap",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:361:27"
+    },
+    {
+      "func": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).isIntrinsicallyAtomic",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:796:69"
+    },
+    {
+      "func": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:301:21"
+    },
+    {
+      "func": "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:349:22"
+    },
+    {
+      "func": "github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/writer.go:248:34"
+    },
+    {
+      "func": "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:118:24"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:139:31"
+    }
+  ],
+  "entryPoints": 220
+}

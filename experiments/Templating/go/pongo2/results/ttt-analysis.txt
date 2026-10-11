@@ -1,0 +1,122 @@
+go-ttt — github.com/flosch/pongo2/v6  (183 entry points, 1403 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER                FIELD          COMPONENT                        KIND      EDGE   ALIASING
+  v6.NodeWrapper           nodes          v6.INode                         IFACE     SLICE  ALIASABLE
+  v6.TemplateSet           templateCache  v6.TemplateSet via v6.Template   INDIRECT  MAP    ALIASABLE
+  v6.nodeDocument          Nodes          v6.INode                         IFACE     SLICE  ALIASABLE
+  v6.nodeFilteredVariable  filterChain    v6.IEvaluator via v6.filterCall  INDIRECT  SLICE  ALIASABLE
+  v6.tagIfNode             wrappers       v6.INode via v6.NodeWrapper      INDIRECT  SLICE  ALIASABLE
+
+  evidence for aliasable edges:
+    v6.NodeWrapper.nodes  ALIASED: (*github.com/flosch/pongo2/v6.Parser).WrapUntilTag (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:261:11
+    v6.TemplateSet.templateCache  ALIASED: (*github.com/flosch/pongo2/v6.TemplateSet).FromCache (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:208:20
+    v6.nodeDocument.Nodes  ALIASED: (*github.com/flosch/pongo2/v6.Parser).parseDocument (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:55:7
+    v6.nodeFilteredVariable.filterChain  ALIASED: (*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:735:5
+    v6.tagIfNode.wrappers  ALIASED: github.com/flosch/pongo2/v6.tagIfParser (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:46:10
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                                ON                       HEAP-FLOW  TRIGGERED
+  (*github.com/flosch/pongo2/v6.Error).Error                              v6.Error                 yes        yes
+  (*github.com/flosch/pongo2/v6.Expression).Evaluate                      v6.Expression            yes        yes
+  (*github.com/flosch/pongo2/v6.Expression).FilterApplied                 v6.Expression            yes        yes
+  (*github.com/flosch/pongo2/v6.Expression).GetPositionToken              v6.Expression            yes        yes
+  (*github.com/flosch/pongo2/v6.NodeWrapper).Execute                      v6.NodeWrapper           yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).ParseExpression                   v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).WrapUntilTag                      v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseDocElement                   v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseDocument                     v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseFactor                       v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseFilter                       v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parsePower                        v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseRelationalExpression         v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseSimpleExpression             v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseTerm                         v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteral            v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter  v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Template).ExecuteWriter                   v6.Template              yes        yes
+  (*github.com/flosch/pongo2/v6.Template).execute                         v6.Template              yes        yes
+  (*github.com/flosch/pongo2/v6.Template).newBufferAndExecute             v6.Template              yes        yes
+  (*github.com/flosch/pongo2/v6.Template).parse                           v6.Template              yes        yes
+  (*github.com/flosch/pongo2/v6.TemplateSet).FromFile                     v6.TemplateSet           yes        yes
+  (*github.com/flosch/pongo2/v6.filterCall).Execute                       v6.filterCall            yes        yes
+  (*github.com/flosch/pongo2/v6.nodeDocument).Execute                     v6.nodeDocument          yes        yes
+  (*github.com/flosch/pongo2/v6.nodeFilteredVariable).Evaluate            v6.nodeFilteredVariable  yes        yes
+  (*github.com/flosch/pongo2/v6.power).Evaluate                           v6.power                 yes        yes
+  (*github.com/flosch/pongo2/v6.power).FilterApplied                      v6.power                 yes        yes
+  (*github.com/flosch/pongo2/v6.power).GetPositionToken                   v6.power                 yes        yes
+  (*github.com/flosch/pongo2/v6.relationalExpression).Evaluate            v6.relationalExpression  yes        yes
+  (*github.com/flosch/pongo2/v6.relationalExpression).FilterApplied       v6.relationalExpression  yes        yes
+  (*github.com/flosch/pongo2/v6.relationalExpression).GetPositionToken    v6.relationalExpression  yes        yes
+  (*github.com/flosch/pongo2/v6.simpleExpression).Evaluate                v6.simpleExpression      yes        yes
+  (*github.com/flosch/pongo2/v6.simpleExpression).FilterApplied           v6.simpleExpression      yes        yes
+  (*github.com/flosch/pongo2/v6.simpleExpression).GetPositionToken        v6.simpleExpression      yes        yes
+  (*github.com/flosch/pongo2/v6.tagAutoescapeNode).Execute                v6.tagAutoescapeNode     yes        yes
+  (*github.com/flosch/pongo2/v6.tagFilterNode).Execute                    v6.tagFilterNode         yes        yes
+  (*github.com/flosch/pongo2/v6.tagIfEqualNode).Execute                   v6.tagIfEqualNode        yes        yes
+  (*github.com/flosch/pongo2/v6.tagIfNode).Execute                        v6.tagIfNode             yes        yes
+  (*github.com/flosch/pongo2/v6.tagIfNotEqualNode).Execute                v6.tagIfNotEqualNode     yes        yes
+  (*github.com/flosch/pongo2/v6.tagIfchangedNode).Execute                 v6.tagIfchangedNode      yes        yes
+  (*github.com/flosch/pongo2/v6.tagSpacelessNode).Execute                 v6.tagSpacelessNode      yes        yes
+  (*github.com/flosch/pongo2/v6.tagWithNode).Execute                      v6.tagWithNode           yes        yes
+  (*github.com/flosch/pongo2/v6.term).Evaluate                            v6.term                  yes        yes
+  (*github.com/flosch/pongo2/v6.term).FilterApplied                       v6.term                  yes        yes
+  (*github.com/flosch/pongo2/v6.term).GetPositionToken                    v6.term                  yes        yes
+  (*github.com/flosch/pongo2/v6.variableResolver).Evaluate                v6.variableResolver      yes        yes
+  (*github.com/flosch/pongo2/v6.variableResolver).resolve                 v6.variableResolver      yes        yes
+  github.com/flosch/pongo2/v6.tagAutoescapeParser                         v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagBlockParser                              v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagExtendsParser                            v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagFilterParser                             v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagForParser                                v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagIfEqualParser                            v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagIfNotEqualParser                         v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagIfParser                                 v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagIfchangedParser                          v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagImportParser                             v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagIncludeParser                            v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagMacroParser                              v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagSSIParser                                v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagSpacelessParser                          v6.Parser                yes        yes
+  github.com/flosch/pongo2/v6.tagWithParser                               v6.Parser                yes        yes
+  (*github.com/flosch/pongo2/v6.Parser).parseTagElement                   v6.Parser                no         yes
+  (*github.com/flosch/pongo2/v6.tagForNode).Execute                       v6.tagForNode            no         yes
+  github.com/flosch/pongo2/v6.newTemplate                                 v6.TemplateSet           no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                                                VIA                  TRIGGERED  SITE
+  (*github.com/flosch/pongo2/v6.Parser).ParseExpression                   input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:495:44
+  (*github.com/flosch/pongo2/v6.Parser).parseDocElement                   input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:27:33
+  (*github.com/flosch/pongo2/v6.Parser).parseDocument                     input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:51:33
+  (*github.com/flosch/pongo2/v6.Parser).parseFactor                       input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:338:33
+  (*github.com/flosch/pongo2/v6.Parser).parseFilter                       input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/filters.go:129:37
+  (*github.com/flosch/pongo2/v6.Parser).parsePower                        input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:354:30
+  (*github.com/flosch/pongo2/v6.Parser).parseRelationalExpression         input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:461:39
+  (*github.com/flosch/pongo2/v6.Parser).parseSimpleExpression             input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:426:27
+  (*github.com/flosch/pongo2/v6.Parser).parseTagElement                   input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:129:19
+  (*github.com/flosch/pongo2/v6.Parser).parseTerm                         input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:379:30
+  (*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteral            input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:652:43
+  (*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter  input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:715:43
+  (*github.com/flosch/pongo2/v6.Template).ExecuteWriter                   input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:198:37
+  (*github.com/flosch/pongo2/v6.Template).execute                         input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:173:31
+  (*github.com/flosch/pongo2/v6.Template).newBufferAndExecute             input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:188:23
+  (*github.com/flosch/pongo2/v6.Template).parse                           input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:39:38
+  (*github.com/flosch/pongo2/v6.TemplateSet).FromFile                     input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:251:20
+  (*github.com/flosch/pongo2/v6.nodeDocument).Execute                     input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/nodes.go:10:19
+  (*github.com/flosch/pongo2/v6.tagBlockNode).Execute                     input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:46:29
+  (*github.com/flosch/pongo2/v6.tagIncludeNode).Execute                   input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_include.go:55:35
+  (*github.com/flosch/pongo2/v6.tagSSINode).Execute                       input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ssi.go:20:31
+  github.com/flosch/pongo2/v6.tagExtendsParser                            input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_extends.go:30:51
+  github.com/flosch/pongo2/v6.tagImportParser                             input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_import.go:42:39
+  github.com/flosch/pongo2/v6.tagIncludeParser                            input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_include.go:91:48
+  github.com/flosch/pongo2/v6.tagSSIParser                                input-derived index  yes        $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ssi.go:39:50
+    resolves via (*github.com/flosch/pongo2/v6.Parser).Get (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18
+    resolves via (*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21
+    resolves via (*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:96:21
+    resolves via (*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:103:45
+    resolves via (*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:731:49
+    resolves via (*github.com/flosch/pongo2/v6.Parser).parseFilter (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/filters.go:115:29
+    resolves via github.com/flosch/pongo2/v6.newParser (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:50:23
+    resolves via (*github.com/flosch/pongo2/v6.tagBlockNode).Execute (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:41:31
+    resolves via (*github.com/flosch/pongo2/v6.tagBlockNode).getBlockWrappers (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:17:17
+    resolves via github.com/flosch/pongo2/v6.tagImportParser (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_import.go:62:43

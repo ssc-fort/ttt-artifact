@@ -1,0 +1,914 @@
+{
+  "target": "dist",
+  "backend": "jelly",
+  "analysisMillis": 790,
+  "jelly": {
+    "functions": 523,
+    "funEdges": 1391,
+    "files": 75
+  },
+  "composites": [
+    {
+      "container": "addEvents",
+      "component": "addEvents",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "visit_",
+      "component": "visit_",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "visitAsync_",
+      "component": "visitAsync_",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "resolveCollection",
+      "component": "resolveCollection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "composeCollection",
+      "component": "composeCollection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "composeNode",
+      "component": "composeNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "resolveBlockMap",
+      "component": "resolveBlockMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "resolveBlockSeq",
+      "component": "resolveBlockSeq",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "resolveFlowCollection",
+      "component": "resolveFlowCollection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "containsNewline",
+      "component": "containsNewline",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "applyReviver",
+      "component": "applyReviver",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "createNode",
+      "component": "createNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Document",
+      "component": "Document",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "addPairToJSMap",
+      "component": "addPairToJSMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyKey",
+      "component": "stringifyKey",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Alias",
+      "component": "Alias",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "getAliasCount",
+      "component": "getAliasCount",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "collectionFromPath",
+      "component": "collectionFromPath",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Collection",
+      "component": "Collection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "createPair",
+      "component": "createPair",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Pair",
+      "component": "Pair",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Scalar",
+      "component": "Scalar",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "toJS",
+      "component": "toJS",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "YAMLMap",
+      "component": "YAMLMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "add",
+      "component": "add",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "YAMLSeq",
+      "component": "YAMLSeq",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyToken",
+      "component": "stringifyToken",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_visit",
+      "component": "_visit",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Parser",
+      "component": "Parser",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "intStringify",
+      "component": "intStringify",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "addMergeToJSMap",
+      "component": "addMergeToJSMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "mergeValue",
+      "component": "mergeValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "YAMLOMap",
+      "component": "YAMLOMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "createPairs",
+      "component": "createPairs",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "YAMLSet",
+      "component": "YAMLSet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringify",
+      "component": "stringify",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyCollection",
+      "component": "stringifyCollection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyDocument",
+      "component": "stringifyDocument",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyPair",
+      "component": "stringifyPair",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "addEvents",
+      "componentType": "addEvents",
+      "flowConfirmed": true
+    },
+    {
+      "method": "visit_",
+      "componentType": "visit_",
+      "flowConfirmed": true
+    },
+    {
+      "method": "visitAsync_",
+      "componentType": "visitAsync_",
+      "flowConfirmed": true
+    },
+    {
+      "method": "resolveCollection",
+      "componentType": "resolveCollection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "composeCollection",
+      "componentType": "composeCollection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "composeNode",
+      "componentType": "composeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "resolveBlockMap",
+      "componentType": "resolveBlockMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "resolveBlockSeq",
+      "componentType": "resolveBlockSeq",
+      "flowConfirmed": true
+    },
+    {
+      "method": "resolveFlowCollection",
+      "componentType": "resolveFlowCollection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "containsNewline",
+      "componentType": "containsNewline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "applyReviver",
+      "componentType": "applyReviver",
+      "flowConfirmed": true
+    },
+    {
+      "method": "createNode",
+      "componentType": "createNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.clone",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.add",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.addIn",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.createNode",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.delete",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.deleteIn",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.get",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.getIn",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.has",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.hasIn",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.set",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.setIn",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.toJS",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Document.toString",
+      "componentType": "Document",
+      "flowConfirmed": true
+    },
+    {
+      "method": "addPairToJSMap",
+      "componentType": "addPairToJSMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyKey",
+      "componentType": "stringifyKey",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Alias.toJSON",
+      "componentType": "Alias",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getAliasCount",
+      "componentType": "getAliasCount",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectionFromPath",
+      "componentType": "collectionFromPath",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Collection.addIn",
+      "componentType": "Collection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Collection.deleteIn",
+      "componentType": "Collection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Collection.getIn",
+      "componentType": "Collection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Collection.hasIn",
+      "componentType": "Collection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Collection.setIn",
+      "componentType": "Collection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "createPair",
+      "componentType": "createPair",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Pair.clone",
+      "componentType": "Pair",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Pair.toJSON",
+      "componentType": "Pair",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Pair.toString",
+      "componentType": "Pair",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Scalar.toJSON",
+      "componentType": "Scalar",
+      "flowConfirmed": true
+    },
+    {
+      "method": "toJS",
+      "componentType": "toJS",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLMap.from",
+      "componentType": "YAMLMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "add",
+      "componentType": "add",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLMap.toJSON",
+      "componentType": "YAMLMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLMap.toString",
+      "componentType": "YAMLMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLSeq.toJSON",
+      "componentType": "YAMLSeq",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLSeq.toString",
+      "componentType": "YAMLSeq",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLSeq.from",
+      "componentType": "YAMLSeq",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyToken",
+      "componentType": "stringifyToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_visit",
+      "componentType": "_visit",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.step",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.pop",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.document",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.scalar",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.blockMap",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.blockSequence",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.flowCollection",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "intStringify",
+      "componentType": "intStringify",
+      "flowConfirmed": true
+    },
+    {
+      "method": "addMergeToJSMap",
+      "componentType": "addMergeToJSMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "mergeValue",
+      "componentType": "mergeValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLOMap.toJSON",
+      "componentType": "YAMLOMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLOMap.from",
+      "componentType": "YAMLOMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "createPairs",
+      "componentType": "createPairs",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLSet.toJSON",
+      "componentType": "YAMLSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLSet.toString",
+      "componentType": "YAMLSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "YAMLSet.from",
+      "componentType": "YAMLSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringify",
+      "componentType": "stringify",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyCollection",
+      "componentType": "stringifyCollection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyDocument",
+      "componentType": "stringifyDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyPair",
+      "componentType": "stringifyPair",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "visit_",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "resolveCollection",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "composeCollection",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 6
+    },
+    {
+      "method": "composeNode",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 5
+    },
+    {
+      "method": "resolveBlockMap",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "resolveBlockSeq",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "resolveFlowCollection",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "containsNewline",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 9
+    },
+    {
+      "method": "applyReviver",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 9
+    },
+    {
+      "method": "createNode",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 6
+    },
+    {
+      "method": "Document.add",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "Document.createNode",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 5
+    },
+    {
+      "method": "Document.delete",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "Document.get",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "Document.set",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "Document.toJS",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "Document.toString",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "addPairToJSMap",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "stringifyKey",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 9
+    },
+    {
+      "method": "Alias.toJSON",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "getAliasCount",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "collectionFromPath",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 11
+    },
+    {
+      "method": "createPair",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "Pair.toJSON",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "Pair.toString",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "Scalar.toJSON",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "toJS",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "YAMLMap.from",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "add",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 8
+    },
+    {
+      "method": "YAMLMap.toJSON",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "YAMLMap.toString",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "YAMLSeq.toJSON",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "YAMLSeq.toString",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "YAMLSeq.from",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "Parser.step",
+      "entryPoint": "parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "Parser.pop",
+      "entryPoint": "parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "Parser.document",
+      "entryPoint": "parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "Parser.scalar",
+      "entryPoint": "parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "Parser.blockMap",
+      "entryPoint": "parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "Parser.blockSequence",
+      "entryPoint": "parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "Parser.flowCollection",
+      "entryPoint": "parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "intStringify",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 14
+    },
+    {
+      "method": "addMergeToJSMap",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 9
+    },
+    {
+      "method": "mergeValue",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "YAMLOMap.toJSON",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "YAMLOMap.from",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "createPairs",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "YAMLSet.toJSON",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "YAMLSet.toString",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 10
+    },
+    {
+      "method": "YAMLSet.from",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 7
+    },
+    {
+      "method": "stringify",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 12
+    },
+    {
+      "method": "stringifyCollection",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 11
+    },
+    {
+      "method": "stringifyDocument",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 11
+    },
+    {
+      "method": "stringifyPair",
+      "entryPoint": "parseAllDocuments",
+      "callPathLength": 11
+    }
+  ]
+}

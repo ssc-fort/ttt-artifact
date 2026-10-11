@@ -1,0 +1,1529 @@
+==================================================================
+TTT analysis report: openpyxl
+time: 0.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [204]
+  ChartBase -> ChartBase [COLLECTION] (field _charts)   [chart._chart.ChartBase <: chart._chart.ChartBase]
+  Chartsheet -> Chartsheet [COLLECTION] (field _charts)   [chartsheet.chartsheet.Chartsheet <: chartsheet.chartsheet.Chartsheet]
+  CustomPropertyList -> CustomPropertyList [COLLECTION] (field props)   [packaging.custom.CustomPropertyList <: packaging.custom.CustomPropertyList]
+  ConditionalFormatList -> ConditionalFormatList [COLLECTION] (field conditionalFormat)   [pivot.table.ConditionalFormatList <: pivot.table.ConditionalFormatList]
+  IndexedList -> IndexedList [COLLECTION] (field _dict)   [utils.indexed_list.IndexedList <: utils.indexed_list.IndexedList]
+  Workbook -> Workbook [COLLECTION] (field _sheets)   [workbook.workbook.Workbook <: workbook.workbook.Workbook]
+  Workbook -> Workbook [COLLECTION] (field _pivots)   [workbook.workbook.Workbook <: workbook.workbook.Workbook]
+  Workbook -> Workbook [COLLECTION] (field _external_links)   [workbook.workbook.Workbook <: workbook.workbook.Workbook]
+  Workbook -> Workbook [COLLECTION] (field views)   [workbook.workbook.Workbook <: workbook.workbook.Workbook]
+  Workbook -> Workbook [COLLECTION] (field _date_formats)   [workbook.workbook.Workbook <: workbook.workbook.Workbook]
+  Workbook -> Workbook [COLLECTION] (field _timedelta_formats)   [workbook.workbook.Workbook <: workbook.workbook.Workbook]
+  MultiCellRange -> MultiCellRange [COLLECTION] (field ranges)   [worksheet.cell_range.MultiCellRange <: worksheet.cell_range.MultiCellRange]
+  Worksheet -> Worksheet [COLLECTION] (field _cells)   [worksheet.worksheet.Worksheet <: worksheet.worksheet.Worksheet]
+  Worksheet -> Worksheet [COLLECTION] (field _charts)   [worksheet.worksheet.Worksheet <: worksheet.worksheet.Worksheet]
+  Worksheet -> Worksheet [COLLECTION] (field _images)   [worksheet.worksheet.Worksheet <: worksheet.worksheet.Worksheet]
+  Worksheet -> Worksheet [COLLECTION] (field _comments)   [worksheet.worksheet.Worksheet <: worksheet.worksheet.Worksheet]
+  Worksheet -> Worksheet [COLLECTION] (field _pivots)   [worksheet.worksheet.Worksheet <: worksheet.worksheet.Worksheet]
+  Worksheet -> Worksheet [COLLECTION] (field _hyperlinks)   [worksheet.worksheet.Worksheet <: worksheet.worksheet.Worksheet]
+  Tokenizer -> Tokenizer [COLLECTION] (field items)   [formula.tokenizer.Tokenizer <: formula.tokenizer.Tokenizer]
+  Tokenizer -> Tokenizer [COLLECTION] (field token_stack)   [formula.tokenizer.Tokenizer <: formula.tokenizer.Tokenizer]
+  Tokenizer -> Tokenizer [COLLECTION] (field token)   [formula.tokenizer.Tokenizer <: formula.tokenizer.Tokenizer]
+  WorkSheetParser -> WorkSheetParser [COLLECTION] (field shared_formulae)   [worksheet._reader.WorkSheetParser <: worksheet._reader.WorkSheetParser]
+  WorkSheetParser -> WorkSheetParser [COLLECTION] (field row_dimensions)   [worksheet._reader.WorkSheetParser <: worksheet._reader.WorkSheetParser]
+  WorkSheetParser -> WorkSheetParser [COLLECTION] (field column_dimensions)   [worksheet._reader.WorkSheetParser <: worksheet._reader.WorkSheetParser]
+  WorkSheetParser -> WorkSheetParser [COLLECTION] (field number_formats)   [worksheet._reader.WorkSheetParser <: worksheet._reader.WorkSheetParser]
+  WorkSheetParser -> WorkSheetParser [COLLECTION] (field formatting)   [worksheet._reader.WorkSheetParser <: worksheet._reader.WorkSheetParser]
+  WorkbookParser -> WorkbookParser [COLLECTION] (field sheets)   [reader.workbook.WorkbookParser <: reader.workbook.WorkbookParser]
+  ConditionalFormattingList -> ConditionalFormattingList [COLLECTION] (field _cf_rules)   [formatting.formatting.ConditionalFormattingList <: formatting.formatting.ConditionalFormattingList]
+  ExcelReader -> ExcelReader [COLLECTION] (field shared_strings)   [reader.excel.ExcelReader <: reader.excel.ExcelReader]
+  WorksheetReader -> WorksheetReader [COLLECTION] (field tables)   [worksheet._reader.WorksheetReader <: worksheet._reader.WorksheetReader]
+  ExcelWriter -> ExcelWriter [COLLECTION] (field vba_modified)   [writer.excel.ExcelWriter <: writer.excel.ExcelWriter]
+  ExcelWriter -> ExcelWriter [COLLECTION] (field _tables)   [writer.excel.ExcelWriter <: writer.excel.ExcelWriter]
+  ExcelWriter -> ExcelWriter [COLLECTION] (field _charts)   [writer.excel.ExcelWriter <: writer.excel.ExcelWriter]
+  ExcelWriter -> ExcelWriter [COLLECTION] (field _images)   [writer.excel.ExcelWriter <: writer.excel.ExcelWriter]
+  ExcelWriter -> ExcelWriter [COLLECTION] (field _drawings)   [writer.excel.ExcelWriter <: writer.excel.ExcelWriter]
+  ExcelWriter -> ExcelWriter [COLLECTION] (field _comments)   [writer.excel.ExcelWriter <: writer.excel.ExcelWriter]
+  ExcelWriter -> ExcelWriter [COLLECTION] (field _pivots)   [writer.excel.ExcelWriter <: writer.excel.ExcelWriter]
+  Cell -> Cell [INFERRED] (field (inferred: recursive self/param descent))   [cell.cell.Cell <: cell.cell.Cell]
+  MergedCell -> MergedCell [INFERRED] (field (inferred: recursive self/param descent))   [cell.cell.MergedCell <: cell.cell.MergedCell]
+  TextBlock -> TextBlock [INFERRED] (field (inferred: recursive self/param descent))   [cell.rich_text.TextBlock <: cell.rich_text.TextBlock]
+  CellRichText -> CellRichText [INFERRED] (field (inferred: recursive self/param descent))   [cell.rich_text.CellRichText <: cell.rich_text.CellRichText]
+  _3DBase -> _3DBase [INFERRED] (field (inferred: recursive self/param descent))   [chart._3d._3DBase <: chart._3d._3DBase]
+  ChartBase -> ChartBase [INFERRED] (field (inferred: recursive self/param descent))   [chart._chart.ChartBase <: chart._chart.ChartBase]
+  _chart -> _chart [INFERRED] (field (inferred: recursive self/param descent))   [chart._chart <: chart._chart]
+  _AreaChartBase -> _AreaChartBase [INFERRED] (field (inferred: recursive self/param descent))   [chart.area_chart._AreaChartBase <: chart.area_chart._AreaChartBase]
+  AreaChart -> AreaChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.area_chart.AreaChart <: chart.area_chart.AreaChart]
+  AreaChart3D -> AreaChart3D [INFERRED] (field (inferred: recursive self/param descent))   [chart.area_chart.AreaChart3D <: chart.area_chart.AreaChart3D]
+  NumericAxis -> NumericAxis [INFERRED] (field (inferred: recursive self/param descent))   [chart.axis.NumericAxis <: chart.axis.NumericAxis]
+  TextAxis -> TextAxis [INFERRED] (field (inferred: recursive self/param descent))   [chart.axis.TextAxis <: chart.axis.TextAxis]
+  DateAxis -> DateAxis [INFERRED] (field (inferred: recursive self/param descent))   [chart.axis.DateAxis <: chart.axis.DateAxis]
+  SeriesAxis -> SeriesAxis [INFERRED] (field (inferred: recursive self/param descent))   [chart.axis.SeriesAxis <: chart.axis.SeriesAxis]
+  _BarChartBase -> _BarChartBase [INFERRED] (field (inferred: recursive self/param descent))   [chart.bar_chart._BarChartBase <: chart.bar_chart._BarChartBase]
+  BarChart -> BarChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.bar_chart.BarChart <: chart.bar_chart.BarChart]
+  BarChart3D -> BarChart3D [INFERRED] (field (inferred: recursive self/param descent))   [chart.bar_chart.BarChart3D <: chart.bar_chart.BarChart3D]
+  BubbleChart -> BubbleChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.bubble_chart.BubbleChart <: chart.bubble_chart.BubbleChart]
+  ChartSpace -> ChartSpace [INFERRED] (field (inferred: recursive self/param descent))   [chart.chartspace.ChartSpace <: chart.chartspace.ChartSpace]
+  NumberValueDescriptor -> NumberValueDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [chart.data_source.NumberValueDescriptor <: chart.data_source.NumberValueDescriptor]
+  NumberFormatDescriptor -> NumberFormatDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [chart.descriptors.NumberFormatDescriptor <: chart.descriptors.NumberFormatDescriptor]
+  DataLabel -> DataLabel [INFERRED] (field (inferred: recursive self/param descent))   [chart.label.DataLabel <: chart.label.DataLabel]
+  DataLabelList -> DataLabelList [INFERRED] (field (inferred: recursive self/param descent))   [chart.label.DataLabelList <: chart.label.DataLabelList]
+  _LineChartBase -> _LineChartBase [INFERRED] (field (inferred: recursive self/param descent))   [chart.line_chart._LineChartBase <: chart.line_chart._LineChartBase]
+  LineChart -> LineChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.line_chart.LineChart <: chart.line_chart.LineChart]
+  LineChart3D -> LineChart3D [INFERRED] (field (inferred: recursive self/param descent))   [chart.line_chart.LineChart3D <: chart.line_chart.LineChart3D]
+  _PieChartBase -> _PieChartBase [INFERRED] (field (inferred: recursive self/param descent))   [chart.pie_chart._PieChartBase <: chart.pie_chart._PieChartBase]
+  PieChart -> PieChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.pie_chart.PieChart <: chart.pie_chart.PieChart]
+  DoughnutChart -> DoughnutChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.pie_chart.DoughnutChart <: chart.pie_chart.DoughnutChart]
+  ProjectedPieChart -> ProjectedPieChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.pie_chart.ProjectedPieChart <: chart.pie_chart.ProjectedPieChart]
+  PlotArea -> PlotArea [INFERRED] (field (inferred: recursive self/param descent))   [chart.plotarea.PlotArea <: chart.plotarea.PlotArea]
+  RadarChart -> RadarChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.radar_chart.RadarChart <: chart.radar_chart.RadarChart]
+  ScatterChart -> ScatterChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.scatter_chart.ScatterChart <: chart.scatter_chart.ScatterChart]
+  Series -> Series [INFERRED] (field (inferred: recursive self/param descent))   [chart.series.Series <: chart.series.Series]
+  StockChart -> StockChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.stock_chart.StockChart <: chart.stock_chart.StockChart]
+  _SurfaceChartBase -> _SurfaceChartBase [INFERRED] (field (inferred: recursive self/param descent))   [chart.surface_chart._SurfaceChartBase <: chart.surface_chart._SurfaceChartBase]
+  SurfaceChart3D -> SurfaceChart3D [INFERRED] (field (inferred: recursive self/param descent))   [chart.surface_chart.SurfaceChart3D <: chart.surface_chart.SurfaceChart3D]
+  SurfaceChart -> SurfaceChart [INFERRED] (field (inferred: recursive self/param descent))   [chart.surface_chart.SurfaceChart <: chart.surface_chart.SurfaceChart]
+  Text -> Text [INFERRED] (field (inferred: recursive self/param descent))   [chart.text.Text <: chart.text.Text]
+  TitleDescriptor -> TitleDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [chart.title.TitleDescriptor <: chart.title.TitleDescriptor]
+  Chartsheet -> Chartsheet [INFERRED] (field (inferred: recursive self/param descent))   [chartsheet.chartsheet.Chartsheet <: chartsheet.chartsheet.Chartsheet]
+  CommentSheet -> CommentSheet [INFERRED] (field (inferred: recursive self/param descent))   [comments.comment_sheet.CommentSheet <: comments.comment_sheet.CommentSheet]
+  Singleton -> Singleton [INFERRED] (field (inferred: recursive self/param descent))   [compat.singleton.Singleton <: compat.singleton.Singleton]
+  Cached -> Cached [INFERRED] (field (inferred: recursive self/param descent))   [compat.singleton.Cached <: compat.singleton.Cached]
+  MetaStrict -> MetaStrict [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.MetaStrict <: descriptors.MetaStrict]
+  MetaSerialisable -> MetaSerialisable [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.MetaSerialisable <: descriptors.MetaSerialisable]
+  Typed -> Typed [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.Typed <: descriptors.base.Typed]
+  Convertible -> Convertible [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.Convertible <: descriptors.base.Convertible]
+  Max -> Max [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.Max <: descriptors.base.Max]
+  Min -> Min [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.Min <: descriptors.base.Min]
+  Set -> Set [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.Set <: descriptors.base.Set]
+  NoneSet -> NoneSet [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.NoneSet <: descriptors.base.NoneSet]
+  Bool -> Bool [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.Bool <: descriptors.base.Bool]
+  Length -> Length [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.Length <: descriptors.base.Length]
+  Default -> Default [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.Default <: descriptors.base.Default]
+  MatchPattern -> MatchPattern [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.MatchPattern <: descriptors.base.MatchPattern]
+  DateTime -> DateTime [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.base.DateTime <: descriptors.base.DateTime]
+  ElementList -> ElementList [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.container.ElementList <: descriptors.container.ElementList]
+  Percentage -> Percentage [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.excel.Percentage <: descriptors.excel.Percentage]
+  CellRange -> CellRange [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.excel.CellRange <: descriptors.excel.CellRange]
+  Nested -> Nested [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.nested.Nested <: descriptors.nested.Nested]
+  Sequence -> Sequence [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.sequence.Sequence <: descriptors.sequence.Sequence]
+  NestedSequence -> NestedSequence [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.sequence.NestedSequence <: descriptors.sequence.NestedSequence]
+  MultiSequence -> MultiSequence [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.sequence.MultiSequence <: descriptors.sequence.MultiSequence]
+  Serialisable -> Serialisable [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.serialisable.Serialisable <: descriptors.serialisable.Serialisable]
+  AutoSlotProperties -> AutoSlotProperties [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.slots.AutoSlotProperties <: descriptors.slots.AutoSlotProperties]
+  ColorChoiceDescriptor -> ColorChoiceDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [drawing.colors.ColorChoiceDescriptor <: drawing.colors.ColorChoiceDescriptor]
+  GlowEffect -> GlowEffect [INFERRED] (field (inferred: recursive self/param descent))   [drawing.effect.GlowEffect <: drawing.effect.GlowEffect]
+  InnerShadowEffect -> InnerShadowEffect [INFERRED] (field (inferred: recursive self/param descent))   [drawing.effect.InnerShadowEffect <: drawing.effect.InnerShadowEffect]
+  OuterShadow -> OuterShadow [INFERRED] (field (inferred: recursive self/param descent))   [drawing.effect.OuterShadow <: drawing.effect.OuterShadow]
+  PresetShadowEffect -> PresetShadowEffect [INFERRED] (field (inferred: recursive self/param descent))   [drawing.effect.PresetShadowEffect <: drawing.effect.PresetShadowEffect]
+  AbsoluteAnchor -> AbsoluteAnchor [INFERRED] (field (inferred: recursive self/param descent))   [drawing.spreadsheet_drawing.AbsoluteAnchor <: drawing.spreadsheet_drawing.AbsoluteAnchor]
+  OneCellAnchor -> OneCellAnchor [INFERRED] (field (inferred: recursive self/param descent))   [drawing.spreadsheet_drawing.OneCellAnchor <: drawing.spreadsheet_drawing.OneCellAnchor]
+  TwoCellAnchor -> TwoCellAnchor [INFERRED] (field (inferred: recursive self/param descent))   [drawing.spreadsheet_drawing.TwoCellAnchor <: drawing.spreadsheet_drawing.TwoCellAnchor]
+  ValueDescriptor -> ValueDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [formatting.rule.ValueDescriptor <: formatting.rule.ValueDescriptor]
+  Translator -> Translator [INFERRED] (field (inferred: recursive self/param descent))   [formula.translate.Translator <: formula.translate.Translator]
+  QualifiedDateTime -> QualifiedDateTime [INFERRED] (field (inferred: recursive self/param descent))   [packaging.core.QualifiedDateTime <: packaging.core.QualifiedDateTime]
+  _CustomDocumentProperty -> _CustomDocumentProperty [INFERRED] (field (inferred: recursive self/param descent))   [packaging.custom._CustomDocumentProperty <: packaging.custom._CustomDocumentProperty]
+  _CustomDocumentPropertyList -> _CustomDocumentPropertyList [INFERRED] (field (inferred: recursive self/param descent))   [packaging.custom._CustomDocumentPropertyList <: packaging.custom._CustomDocumentPropertyList]
+  CustomPropertyList -> CustomPropertyList [INFERRED] (field (inferred: recursive self/param descent))   [packaging.custom.CustomPropertyList <: packaging.custom.CustomPropertyList]
+  ExtendedProperties -> ExtendedProperties [INFERRED] (field (inferred: recursive self/param descent))   [packaging.extended.ExtendedProperties <: packaging.extended.ExtendedProperties]
+  Manifest -> Manifest [INFERRED] (field (inferred: recursive self/param descent))   [packaging.manifest.Manifest <: packaging.manifest.Manifest]
+  RelationshipList -> RelationshipList [INFERRED] (field (inferred: recursive self/param descent))   [packaging.relationship.RelationshipList <: packaging.relationship.RelationshipList]
+  WorkbookPackage -> WorkbookPackage [INFERRED] (field (inferred: recursive self/param descent))   [packaging.workbook.WorkbookPackage <: packaging.workbook.WorkbookPackage]
+  CacheDefinition -> CacheDefinition [INFERRED] (field (inferred: recursive self/param descent))   [pivot.cache.CacheDefinition <: pivot.cache.CacheDefinition]
+  RecordList -> RecordList [INFERRED] (field (inferred: recursive self/param descent))   [pivot.record.RecordList <: pivot.record.RecordList]
+  ConditionalFormatList -> ConditionalFormatList [INFERRED] (field (inferred: recursive self/param descent))   [pivot.table.ConditionalFormatList <: pivot.table.ConditionalFormatList]
+  TableDefinition -> TableDefinition [INFERRED] (field (inferred: recursive self/param descent))   [pivot.table.TableDefinition <: pivot.table.TableDefinition]
+  StyleArray -> StyleArray [INFERRED] (field (inferred: recursive self/param descent))   [styles.cell_style.StyleArray <: styles.cell_style.StyleArray]
+  RGB -> RGB [INFERRED] (field (inferred: recursive self/param descent))   [styles.colors.RGB <: styles.colors.RGB]
+  Color -> Color [INFERRED] (field (inferred: recursive self/param descent))   [styles.colors.Color <: styles.colors.Color]
+  ColorDescriptor -> ColorDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [styles.colors.ColorDescriptor <: styles.colors.ColorDescriptor]
+  DifferentialStyleList -> DifferentialStyleList [INFERRED] (field (inferred: recursive self/param descent))   [styles.differential.DifferentialStyleList <: styles.differential.DifferentialStyleList]
+  Fill -> Fill [INFERRED] (field (inferred: recursive self/param descent))   [styles.fills.Fill <: styles.fills.Fill]
+  PatternFill -> PatternFill [INFERRED] (field (inferred: recursive self/param descent))   [styles.fills.PatternFill <: styles.fills.PatternFill]
+  StopList -> StopList [INFERRED] (field (inferred: recursive self/param descent))   [styles.fills.StopList <: styles.fills.StopList]
+  GradientFill -> GradientFill [INFERRED] (field (inferred: recursive self/param descent))   [styles.fills.GradientFill <: styles.fills.GradientFill]
+  Font -> Font [INFERRED] (field (inferred: recursive self/param descent))   [styles.fonts.Font <: styles.fonts.Font]
+  NamedStyle -> NamedStyle [INFERRED] (field (inferred: recursive self/param descent))   [styles.named_styles.NamedStyle <: styles.named_styles.NamedStyle]
+  NamedStyleList -> NamedStyleList [INFERRED] (field (inferred: recursive self/param descent))   [styles.named_styles.NamedStyleList <: styles.named_styles.NamedStyleList]
+  NumberFormatDescriptor -> NumberFormatDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [styles.numbers.NumberFormatDescriptor <: styles.numbers.NumberFormatDescriptor]
+  StyleProxy -> StyleProxy [INFERRED] (field (inferred: recursive self/param descent))   [styles.proxy.StyleProxy <: styles.proxy.StyleProxy]
+  Stylesheet -> Stylesheet [INFERRED] (field (inferred: recursive self/param descent))   [styles.stylesheet.Stylesheet <: styles.stylesheet.Stylesheet]
+  BoundDictionary -> BoundDictionary [INFERRED] (field (inferred: recursive self/param descent))   [utils.bound_dictionary.BoundDictionary <: utils.bound_dictionary.BoundDictionary]
+  IndexedList -> IndexedList [INFERRED] (field (inferred: recursive self/param descent))   [utils.indexed_list.IndexedList <: utils.indexed_list.IndexedList]
+  DefinedNameDict -> DefinedNameDict [INFERRED] (field (inferred: recursive self/param descent))   [workbook.defined_name.DefinedNameDict <: workbook.defined_name.DefinedNameDict]
+  ExternalLink -> ExternalLink [INFERRED] (field (inferred: recursive self/param descent))   [workbook.external_link.external.ExternalLink <: workbook.external_link.external.ExternalLink]
+  WorkbookProtection -> WorkbookProtection [INFERRED] (field (inferred: recursive self/param descent))   [workbook.protection.WorkbookProtection <: workbook.protection.WorkbookProtection]
+  Workbook -> Workbook [INFERRED] (field (inferred: recursive self/param descent))   [workbook.workbook.Workbook <: workbook.workbook.Workbook]
+  WriteOnlyWorksheet -> WriteOnlyWorksheet [INFERRED] (field (inferred: recursive self/param descent))   [worksheet._write_only.WriteOnlyWorksheet <: worksheet._write_only.WriteOnlyWorksheet]
+  WorksheetWriter -> WorksheetWriter [INFERRED] (field (inferred: recursive self/param descent))   [worksheet._writer.WorksheetWriter <: worksheet._writer.WorksheetWriter]
+  MultiCellRange -> MultiCellRange [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.cell_range.MultiCellRange <: worksheet.cell_range.MultiCellRange]
+  DataValidationList -> DataValidationList [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.datavalidation.DataValidationList <: worksheet.datavalidation.DataValidationList]
+  Dimension -> Dimension [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.dimensions.Dimension <: worksheet.dimensions.Dimension]
+  RowDimension -> RowDimension [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.dimensions.RowDimension <: worksheet.dimensions.RowDimension]
+  ColumnDimension -> ColumnDimension [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.dimensions.ColumnDimension <: worksheet.dimensions.ColumnDimension]
+  DimensionHolder -> DimensionHolder [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.dimensions.DimensionHolder <: worksheet.dimensions.DimensionHolder]
+  StringFilter -> StringFilter [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.filters.StringFilter <: worksheet.filters.StringFilter]
+  MergeCell -> MergeCell [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.merge.MergeCell <: worksheet.merge.MergeCell]
+  MergedCellRange -> MergedCellRange [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.merge.MergedCellRange <: worksheet.merge.MergedCellRange]
+  PrintPageSetup -> PrintPageSetup [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.page.PrintPageSetup <: worksheet.page.PrintPageSetup]
+  RowBreak -> RowBreak [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.pagebreak.RowBreak <: worksheet.pagebreak.RowBreak]
+  PrintArea -> PrintArea [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.print_settings.PrintArea <: worksheet.print_settings.PrintArea]
+  SheetProtection -> SheetProtection [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.protection.SheetProtection <: worksheet.protection.SheetProtection]
+  Related -> Related [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.related.Related <: worksheet.related.Related]
+  ScenarioList -> ScenarioList [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.scenario.ScenarioList <: worksheet.scenario.ScenarioList]
+  TableColumn -> TableColumn [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.table.TableColumn <: worksheet.table.TableColumn]
+  TableNameDescriptor -> TableNameDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.table.TableNameDescriptor <: worksheet.table.TableNameDescriptor]
+  Table -> Table [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.table.Table <: worksheet.table.Table]
+  TablePartList -> TablePartList [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.table.TablePartList <: worksheet.table.TablePartList]
+  TableList -> TableList [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.table.TableList <: worksheet.table.TableList]
+  Worksheet -> Worksheet [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.worksheet.Worksheet <: worksheet.worksheet.Worksheet]
+  Tokenizer -> Tokenizer [INFERRED] (field (inferred: recursive self/param descent))   [formula.tokenizer.Tokenizer <: formula.tokenizer.Tokenizer]
+  NestedBool -> NestedBool [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.nested.NestedBool <: descriptors.nested.NestedBool]
+  ValueSequence -> ValueSequence [INFERRED] (field (inferred: recursive self/param descent))   [descriptors.sequence.ValueSequence <: descriptors.sequence.ValueSequence]
+  functions -> functions [INFERRED] (field (inferred: recursive self/param descent))   [xml.functions <: xml.functions]
+  escape -> escape [INFERRED] (field (inferred: recursive self/param descent))   [utils.escape <: utils.escape]
+  HeaderFooterItem -> HeaderFooterItem [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.header_footer.HeaderFooterItem <: worksheet.header_footer.HeaderFooterItem]
+  WorkSheetParser -> WorkSheetParser [INFERRED] (field (inferred: recursive self/param descent))   [worksheet._reader.WorkSheetParser <: worksheet._reader.WorkSheetParser]
+  ReadOnlyWorksheet -> ReadOnlyWorksheet [INFERRED] (field (inferred: recursive self/param descent))   [worksheet._read_only.ReadOnlyWorksheet <: worksheet._read_only.ReadOnlyWorksheet]
+  shape_writer -> shape_writer [INFERRED] (field (inferred: recursive self/param descent))   [comments.shape_writer <: comments.shape_writer]
+  ShapeWriter -> ShapeWriter [INFERRED] (field (inferred: recursive self/param descent))   [comments.shape_writer.ShapeWriter <: comments.shape_writer.ShapeWriter]
+  cell -> cell [INFERRED] (field (inferred: recursive self/param descent))   [utils.cell <: utils.cell]
+  WorkbookWriter -> WorkbookWriter [INFERRED] (field (inferred: recursive self/param descent))   [workbook._writer.WorkbookWriter <: workbook._writer.WorkbookWriter]
+  _writer -> _writer [INFERRED] (field (inferred: recursive self/param descent))   [worksheet._writer <: worksheet._writer]
+  CellStyle -> CellStyle [INFERRED] (field (inferred: recursive self/param descent))   [styles.cell_style.CellStyle <: styles.cell_style.CellStyle]
+  CellStyleList -> CellStyleList [INFERRED] (field (inferred: recursive self/param descent))   [styles.cell_style.CellStyleList <: styles.cell_style.CellStyleList]
+  _NamedCellStyleList -> _NamedCellStyleList [INFERRED] (field (inferred: recursive self/param descent))   [styles.named_styles._NamedCellStyleList <: styles.named_styles._NamedCellStyleList]
+  Reference -> Reference [INFERRED] (field (inferred: recursive self/param descent))   [chart.reference.Reference <: chart.reference.Reference]
+  Comment -> Comment [INFERRED] (field (inferred: recursive self/param descent))   [comments.comments.Comment <: comments.comments.Comment]
+  WorkbookParser -> WorkbookParser [INFERRED] (field (inferred: recursive self/param descent))   [reader.workbook.WorkbookParser <: reader.workbook.WorkbookParser]
+  CellRange -> CellRange [INFERRED] (field (inferred: recursive self/param descent))   [worksheet.cell_range.CellRange <: worksheet.cell_range.CellRange]
+  ConditionalFormattingList -> ConditionalFormattingList [INFERRED] (field (inferred: recursive self/param descent))   [formatting.formatting.ConditionalFormattingList <: formatting.formatting.ConditionalFormattingList]
+  Image -> Image [INFERRED] (field (inferred: recursive self/param descent))   [drawing.image.Image <: drawing.image.Image]
+  StyleableObject -> StyleableObject [INFERRED] (field (inferred: recursive self/param descent))   [styles.styleable.StyleableObject <: styles.styleable.StyleableObject]
+  compat -> compat [INFERRED] (field (inferred: recursive self/param descent))   [compat <: compat]
+  Relationship -> Relationship [INFERRED] (field (inferred: recursive self/param descent))   [packaging.relationship.Relationship <: packaging.relationship.Relationship]
+  cell -> cell [INFERRED] (field (inferred: recursive self/param descent))   [cell.cell <: cell.cell]
+  DefinedName -> DefinedName [INFERRED] (field (inferred: recursive self/param descent))   [workbook.defined_name.DefinedName <: workbook.defined_name.DefinedName]
+  ExcelReader -> ExcelReader [INFERRED] (field (inferred: recursive self/param descent))   [reader.excel.ExcelReader <: reader.excel.ExcelReader]
+  stylesheet -> stylesheet [INFERRED] (field (inferred: recursive self/param descent))   [styles.stylesheet <: styles.stylesheet]
+  WorksheetReader -> WorksheetReader [INFERRED] (field (inferred: recursive self/param descent))   [worksheet._reader.WorksheetReader <: worksheet._reader.WorksheetReader]
+  relationship -> relationship [INFERRED] (field (inferred: recursive self/param descent))   [packaging.relationship <: packaging.relationship]
+  drawings -> drawings [INFERRED] (field (inferred: recursive self/param descent))   [reader.drawings <: reader.drawings]
+  external -> external [INFERRED] (field (inferred: recursive self/param descent))   [workbook.external_link.external <: workbook.external_link.external]
+  excel -> excel [INFERRED] (field (inferred: recursive self/param descent))   [writer.excel <: writer.excel]
+  ExcelWriter -> ExcelWriter [INFERRED] (field (inferred: recursive self/param descent))   [writer.excel.ExcelWriter <: writer.excel.ExcelWriter]
+
+METHODS with a composite-typed parameter  [736]
+  cell.cell.Cell.__init__
+  cell.cell.Cell.coordinate
+  cell.cell.Cell.col_idx
+  cell.cell.Cell.column_letter
+  cell.cell.Cell.encoding
+  cell.cell.Cell.base_date
+  cell.cell.Cell.__repr__
+  cell.cell.Cell.check_string
+  cell.cell.Cell.check_error
+  cell.cell.Cell._bind_value
+  cell.cell.Cell.value
+  cell.cell.Cell.internal_value
+  cell.cell.Cell.hyperlink
+  cell.cell.Cell.is_date
+  cell.cell.Cell.offset
+  cell.cell.Cell.comment
+  cell.cell.MergedCell.__init__
+  cell.cell.MergedCell.__repr__
+  cell.rich_text.TextBlock.__init__
+  cell.rich_text.TextBlock.__eq__
+  cell.rich_text.TextBlock.__str__
+  cell.rich_text.TextBlock.__repr__
+  cell.rich_text.TextBlock.to_tree
+  cell.rich_text.CellRichText.__init__
+  cell.rich_text.CellRichText._check_element
+  cell.rich_text.CellRichText._check_rich_text
+  cell.rich_text.CellRichText.from_tree
+  cell.rich_text.CellRichText._opt
+  cell.rich_text.CellRichText.__iadd__
+  cell.rich_text.CellRichText.__add__
+  cell.rich_text.CellRichText.__setitem__
+  cell.rich_text.CellRichText.append
+  cell.rich_text.CellRichText.extend
+  cell.rich_text.CellRichText.__repr__
+  cell.rich_text.CellRichText.__str__
+  cell.rich_text.CellRichText.as_list
+  cell.rich_text.CellRichText.to_tree
+  chart._3d._3DBase.__init__
+  chart._chart.ChartBase.__init__
+  chart._chart.ChartBase.__hash__
+  chart._chart.ChartBase.__iadd__
+  chart._chart.ChartBase.to_tree
+  chart._chart.ChartBase._reindex
+  chart._chart.ChartBase._write
+  chart._chart.ChartBase._axes
+  chart._chart.ChartBase.set_categories
+  chart._chart.ChartBase.add_data
+  chart._chart.ChartBase.append
+  chart._chart.ChartBase.path
+  chart._chart.PlotArea
+  chart.area_chart._AreaChartBase.__init__
+  chart.area_chart.AreaChart.__init__
+  chart.area_chart.AreaChart3D.__init__
+  chart.axis.NumericAxis.__init__
+  chart.axis.NumericAxis.from_tree
+  chart.axis.TextAxis.__init__
+  chart.axis.DateAxis.__init__
+  chart.axis.SeriesAxis.__init__
+  chart.bar_chart._BarChartBase.__init__
+  chart.bar_chart.BarChart.__init__
+  chart.bar_chart.BarChart3D.__init__
+  chart.bubble_chart.BubbleChart.__init__
+  chart.chartspace.ChartSpace.__init__
+  chart.chartspace.ChartSpace.to_tree
+  chart.data_source.NumberValueDescriptor.__set__
+  chart.descriptors.NumberFormatDescriptor.__set__
+  chart.label.DataLabel.__init__
+  chart.label.DataLabelList.__init__
+  chart.line_chart._LineChartBase.__init__
+  chart.line_chart.LineChart.__init__
+  chart.line_chart.LineChart3D.__init__
+  chart.pie_chart._PieChartBase.__init__
+  chart.pie_chart.PieChart.__init__
+  chart.pie_chart.DoughnutChart.__init__
+  chart.pie_chart.ProjectedPieChart.__init__
+  chart.plotarea.PlotArea.__init__
+  chart.plotarea.PlotArea.to_tree
+  chart.plotarea.PlotArea.from_tree
+  chart.radar_chart.RadarChart.__init__
+  chart.scatter_chart.ScatterChart.__init__
+  chart.series.Series.__init__
+  chart.series.Series.to_tree
+  chart.stock_chart.StockChart.__init__
+  chart.surface_chart._SurfaceChartBase.__init__
+  chart.surface_chart.SurfaceChart3D.__init__
+  chart.surface_chart.SurfaceChart.__init__
+  chart.text.Text.__init__
+  chart.text.Text.to_tree
+  chart.title.TitleDescriptor.__set__
+  chartsheet.chartsheet.Chartsheet.__init__
+  chartsheet.chartsheet.Chartsheet.add_chart
+  chartsheet.chartsheet.Chartsheet.to_tree
+  comments.comment_sheet.CommentSheet.__init__
+  comments.comment_sheet.CommentSheet.to_tree
+  comments.comment_sheet.CommentSheet.comments
+  comments.comment_sheet.CommentSheet.from_comments
+  comments.comment_sheet.CommentSheet.write_shapes
+  comments.comment_sheet.CommentSheet.path
+  compat.singleton.Singleton.__init__
+  compat.singleton.Singleton.__call__
+  compat.singleton.Cached.__init__
+  compat.singleton.Cached.__call__
+  descriptors.MetaStrict.__new__
+  descriptors.MetaSerialisable.__new__
+  descriptors.base.Typed.__init__
+  descriptors.base.Typed.__set__
+  descriptors.base.Typed.__repr__
+  descriptors.base.Convertible.__set__
+  descriptors.base.Max.__init__
+  descriptors.base.Max.__set__
+  descriptors.base.Min.__init__
+  descriptors.base.Min.__set__
+  descriptors.base.Set.__init__
+  descriptors.base.Set.__set__
+  descriptors.base.NoneSet.__init__
+  descriptors.base.NoneSet.__set__
+  descriptors.base.Bool.__set__
+  descriptors.base.Length.__init__
+  descriptors.base.Length.__set__
+  descriptors.base.Default.__init__
+  descriptors.base.Default.__call__
+  descriptors.base.MatchPattern.__init__
+  descriptors.base.MatchPattern.__set__
+  descriptors.base.DateTime.__set__
+  descriptors.container.ElementList.tagname
+  descriptors.container.ElementList.expected_type
+  descriptors.container.ElementList.from_tree
+  descriptors.container.ElementList.to_tree
+  descriptors.container.ElementList.append
+  descriptors.excel.Percentage.__set__
+  descriptors.excel.CellRange.__set__
+  descriptors.nested.Nested.__set__
+  descriptors.nested.Nested.from_tree
+  descriptors.nested.Nested.to_tree
+  descriptors.sequence.Sequence.__set__
+  descriptors.sequence.Sequence.to_tree
+  descriptors.sequence.NestedSequence.to_tree
+  descriptors.sequence.NestedSequence.from_tree
+  descriptors.sequence.MultiSequence.__set__
+  descriptors.sequence.MultiSequence.to_tree
+  descriptors.serialisable.Serialisable.tagname
+  descriptors.serialisable.Serialisable.from_tree
+  descriptors.serialisable.Serialisable.to_tree
+  descriptors.serialisable.Serialisable.__iter__
+  descriptors.serialisable.Serialisable.__eq__
+  descriptors.serialisable.Serialisable.__ne__
+  descriptors.serialisable.Serialisable.__repr__
+  descriptors.serialisable.Serialisable.__hash__
+  descriptors.serialisable.Serialisable.__add__
+  descriptors.serialisable.Serialisable.__copy__
+  descriptors.slots.AutoSlotProperties.__new__
+  drawing.colors.ColorChoiceDescriptor.__set__
+  drawing.effect.GlowEffect.__init__
+  drawing.effect.InnerShadowEffect.__init__
+  drawing.effect.OuterShadow.__init__
+  drawing.effect.PresetShadowEffect.__init__
+  drawing.spreadsheet_drawing.AbsoluteAnchor.__init__
+  drawing.spreadsheet_drawing.OneCellAnchor.__init__
+  drawing.spreadsheet_drawing.TwoCellAnchor.__init__
+  formatting.rule.ValueDescriptor.__set__
+  formula.translate.Translator.__init__
+  formula.translate.Translator.get_tokens
+  formula.translate.Translator.translate_row
+  formula.translate.Translator.translate_col
+  formula.translate.Translator.strip_ws_name
+  formula.translate.Translator.translate_range
+  formula.translate.Translator.translate_formula
+  packaging.core.QualifiedDateTime.to_tree
+  packaging.custom._CustomDocumentProperty.__init__
+  packaging.custom._CustomDocumentProperty.type
+  packaging.custom._CustomDocumentProperty.to_tree
+  packaging.custom._CustomDocumentPropertyList.__init__
+  packaging.custom._CustomDocumentPropertyList.__len__
+  packaging.custom._CustomDocumentPropertyList.to_tree
+  packaging.custom.CustomPropertyList.__init__
+  packaging.custom.CustomPropertyList.from_tree
+  packaging.custom.CustomPropertyList.append
+  packaging.custom.CustomPropertyList.to_tree
+  packaging.custom.CustomPropertyList.__len__
+  packaging.custom.CustomPropertyList.names
+  packaging.custom.CustomPropertyList.__getitem__
+  packaging.custom.CustomPropertyList.__delitem__
+  packaging.custom.CustomPropertyList.__repr__
+  packaging.custom.CustomPropertyList.__iter__
+  packaging.extended.ExtendedProperties.__init__
+  packaging.extended.ExtendedProperties.to_tree
+  packaging.manifest.Manifest.__init__
+  packaging.manifest.Manifest.filenames
+  packaging.manifest.Manifest.extensions
+  packaging.manifest.Manifest.to_tree
+  packaging.manifest.Manifest.__contains__
+  packaging.manifest.Manifest.find
+  packaging.manifest.Manifest.findall
+  packaging.manifest.Manifest.append
+  packaging.manifest.Manifest._write
+  packaging.manifest.Manifest._register_mimetypes
+  packaging.manifest.Manifest._write_vba
+  packaging.relationship.RelationshipList.append
+  packaging.relationship.RelationshipList.find
+  packaging.relationship.RelationshipList.get
+  packaging.relationship.RelationshipList.to_dict
+  packaging.relationship.RelationshipList.to_tree
+  packaging.workbook.WorkbookPackage.__init__
+  packaging.workbook.WorkbookPackage.to_tree
+  packaging.workbook.WorkbookPackage.active
+  pivot.cache.CacheDefinition.__init__
+  pivot.cache.CacheDefinition.to_tree
+  pivot.cache.CacheDefinition.path
+  pivot.cache.CacheDefinition._write
+  pivot.cache.CacheDefinition._write_rels
+  pivot.record.RecordList.__init__
+  pivot.record.RecordList.count
+  pivot.record.RecordList.to_tree
+  pivot.record.RecordList.path
+  pivot.record.RecordList._write
+  pivot.record.RecordList._write_rels
+  pivot.table.ConditionalFormatList.__init__
+  pivot.table.ConditionalFormatList.by_priority
+  pivot.table.ConditionalFormatList._dedupe
+  pivot.table.ConditionalFormatList.count
+  pivot.table.ConditionalFormatList.to_tree
+  pivot.table.TableDefinition.__init__
+  pivot.table.TableDefinition.to_tree
+  pivot.table.TableDefinition.path
+  pivot.table.TableDefinition._write
+  pivot.table.TableDefinition._write_rels
+  pivot.table.TableDefinition.formatted_fields
+  pivot.table.TableDefinition.summary
+  styles.cell_style.StyleArray.__new__
+  styles.cell_style.StyleArray.__hash__
+  styles.cell_style.StyleArray.__copy__
+  styles.cell_style.StyleArray.__deepcopy__
+  styles.colors.RGB.__set__
+  styles.colors.Color.__init__
+  styles.colors.Color.value
+  styles.colors.Color.__iter__
+  styles.colors.Color.index
+  styles.colors.Color.__add__
+  styles.colors.ColorDescriptor.__set__
+  styles.differential.DifferentialStyleList.__init__
+  styles.differential.DifferentialStyleList.append
+  styles.differential.DifferentialStyleList.add
+  styles.differential.DifferentialStyleList.__bool__
+  styles.differential.DifferentialStyleList.__getitem__
+  styles.differential.DifferentialStyleList.count
+  styles.fills.Fill.from_tree
+  styles.fills.PatternFill.__init__
+  styles.fills.PatternFill._from_tree
+  styles.fills.PatternFill.to_tree
+  styles.fills.StopList.__set__
+  styles.fills.GradientFill.__init__
+  styles.fills.GradientFill.__iter__
+  styles.fills.GradientFill.to_tree
+  styles.fonts.Font.__init__
+  styles.fonts.Font.from_tree
+  styles.named_styles.NamedStyle.__init__
+  styles.named_styles.NamedStyle.__setattr__
+  styles.named_styles.NamedStyle.__iter__
+  styles.named_styles.NamedStyle.bind
+  styles.named_styles.NamedStyle._recalculate
+  styles.named_styles.NamedStyle.as_tuple
+  styles.named_styles.NamedStyle.as_xf
+  styles.named_styles.NamedStyle.as_name
+  styles.named_styles.NamedStyleList.__init__
+  styles.named_styles.NamedStyleList.names
+  styles.named_styles.NamedStyleList.__getitem__
+  styles.named_styles.NamedStyleList.append
+  styles.numbers.NumberFormatDescriptor.__set__
+  styles.proxy.StyleProxy.__init__
+  styles.proxy.StyleProxy.__repr__
+  styles.proxy.StyleProxy.__getattr__
+  styles.proxy.StyleProxy.__setattr__
+  styles.proxy.StyleProxy.__copy__
+  styles.proxy.StyleProxy.__add__
+  styles.proxy.StyleProxy.copy
+  styles.proxy.StyleProxy.__eq__
+  styles.proxy.StyleProxy.__ne__
+  styles.stylesheet.Stylesheet.__init__
+  styles.stylesheet.Stylesheet.from_tree
+  styles.stylesheet.Stylesheet._merge_named_styles
+  styles.stylesheet.Stylesheet._expand_named_style
+  styles.stylesheet.Stylesheet._split_named_styles
+  styles.stylesheet.Stylesheet.custom_formats
+  styles.stylesheet.Stylesheet._normalise_numbers
+  styles.stylesheet.Stylesheet.to_tree
+  utils.bound_dictionary.BoundDictionary.__init__
+  utils.bound_dictionary.BoundDictionary.__getitem__
+  utils.indexed_list.IndexedList.__init__
+  utils.indexed_list.IndexedList._rebuild_dict
+  utils.indexed_list.IndexedList.__contains__
+  utils.indexed_list.IndexedList.index
+  utils.indexed_list.IndexedList.append
+  utils.indexed_list.IndexedList.add
+  workbook.defined_name.DefinedNameDict.__setitem__
+  workbook.defined_name.DefinedNameDict.add
+  workbook.external_link.external.ExternalLink.__init__
+  workbook.external_link.external.ExternalLink.to_tree
+  workbook.external_link.external.ExternalLink.path
+  workbook.protection.WorkbookProtection.__init__
+  workbook.protection.WorkbookProtection.set_workbook_password
+  workbook.protection.WorkbookProtection.workbookPassword
+  workbook.protection.WorkbookProtection.set_revisions_password
+  workbook.protection.WorkbookProtection.revisionsPassword
+  workbook.protection.WorkbookProtection.from_tree
+  workbook.workbook.Workbook.__init__
+  workbook.workbook.Workbook._setup_styles
+  workbook.workbook.Workbook.epoch
+  workbook.workbook.Workbook.read_only
+  workbook.workbook.Workbook.data_only
+  workbook.workbook.Workbook.write_only
+  workbook.workbook.Workbook.excel_base_date
+  workbook.workbook.Workbook.active
+  workbook.workbook.Workbook.create_sheet
+  workbook.workbook.Workbook._add_sheet
+  workbook.workbook.Workbook.move_sheet
+  workbook.workbook.Workbook.remove
+  workbook.workbook.Workbook.remove_sheet
+  workbook.workbook.Workbook.create_chartsheet
+  workbook.workbook.Workbook.get_sheet_by_name
+  workbook.workbook.Workbook.__contains__
+  workbook.workbook.Workbook.index
+  workbook.workbook.Workbook.get_index
+  workbook.workbook.Workbook.__getitem__
+  workbook.workbook.Workbook.__delitem__
+  workbook.workbook.Workbook.__iter__
+  workbook.workbook.Workbook.get_sheet_names
+  workbook.workbook.Workbook.worksheets
+  workbook.workbook.Workbook.chartsheets
+  workbook.workbook.Workbook.sheetnames
+  workbook.workbook.Workbook.create_named_range
+  workbook.workbook.Workbook.add_named_style
+  workbook.workbook.Workbook.named_styles
+  workbook.workbook.Workbook.mime_type
+  workbook.workbook.Workbook.save
+  workbook.workbook.Workbook.style_names
+  workbook.workbook.Workbook.copy_worksheet
+  workbook.workbook.Workbook.close
+  workbook.workbook.Workbook._duplicate_name
+  worksheet._write_only.WriteOnlyWorksheet.__init__
+  worksheet._write_only.WriteOnlyWorksheet.closed
+  worksheet._write_only.WriteOnlyWorksheet._write_rows
+  worksheet._write_only.WriteOnlyWorksheet._get_writer
+  worksheet._write_only.WriteOnlyWorksheet.close
+  worksheet._write_only.WriteOnlyWorksheet.append
+  worksheet._write_only.WriteOnlyWorksheet._values_to_row
+  worksheet._write_only.WriteOnlyWorksheet._already_saved
+  worksheet._write_only.WriteOnlyWorksheet._invalid_row
+  worksheet._writer.WorksheetWriter.__init__
+  worksheet._writer.WorksheetWriter.write_properties
+  worksheet._writer.WorksheetWriter.write_dimensions
+  worksheet._writer.WorksheetWriter.write_format
+  worksheet._writer.WorksheetWriter.write_views
+  worksheet._writer.WorksheetWriter.write_cols
+  worksheet._writer.WorksheetWriter.write_top
+  worksheet._writer.WorksheetWriter.rows
+  worksheet._writer.WorksheetWriter.write_rows
+  worksheet._writer.WorksheetWriter.write_row
+  worksheet._writer.WorksheetWriter.write_protection
+  worksheet._writer.WorksheetWriter.write_scenarios
+  worksheet._writer.WorksheetWriter.write_filter
+  worksheet._writer.WorksheetWriter.write_sort
+  worksheet._writer.WorksheetWriter.write_merged_cells
+  worksheet._writer.WorksheetWriter.write_formatting
+  worksheet._writer.WorksheetWriter.write_validations
+  worksheet._writer.WorksheetWriter.write_hyperlinks
+  worksheet._writer.WorksheetWriter.write_print
+  worksheet._writer.WorksheetWriter.write_margins
+  worksheet._writer.WorksheetWriter.write_page
+  worksheet._writer.WorksheetWriter.write_header
+  worksheet._writer.WorksheetWriter.write_breaks
+  worksheet._writer.WorksheetWriter.write_drawings
+  worksheet._writer.WorksheetWriter.write_legacy
+  worksheet._writer.WorksheetWriter.write_tables
+  worksheet._writer.WorksheetWriter.get_stream
+  worksheet._writer.WorksheetWriter.write_tail
+  worksheet._writer.WorksheetWriter.write
+  worksheet._writer.WorksheetWriter.close
+  worksheet._writer.WorksheetWriter.read
+  worksheet._writer.WorksheetWriter.cleanup
+  worksheet.cell_range.MultiCellRange.__init__
+  worksheet.cell_range.MultiCellRange.__contains__
+  worksheet.cell_range.MultiCellRange.__repr__
+  worksheet.cell_range.MultiCellRange.__str__
+  worksheet.cell_range.MultiCellRange.__hash__
+  worksheet.cell_range.MultiCellRange.sorted
+  worksheet.cell_range.MultiCellRange.add
+  worksheet.cell_range.MultiCellRange.__iadd__
+  worksheet.cell_range.MultiCellRange.__eq__
+  worksheet.cell_range.MultiCellRange.__ne__
+  worksheet.cell_range.MultiCellRange.__bool__
+  worksheet.cell_range.MultiCellRange.remove
+  worksheet.cell_range.MultiCellRange.__iter__
+  worksheet.cell_range.MultiCellRange.__copy__
+  worksheet.datavalidation.DataValidationList.__init__
+  worksheet.datavalidation.DataValidationList.count
+  worksheet.datavalidation.DataValidationList.__len__
+  worksheet.datavalidation.DataValidationList.append
+  worksheet.datavalidation.DataValidationList.to_tree
+  worksheet.dimensions.Dimension.__init__
+  worksheet.dimensions.Dimension.__iter__
+  worksheet.dimensions.Dimension.__copy__
+  worksheet.dimensions.Dimension.__repr__
+  worksheet.dimensions.RowDimension.__init__
+  worksheet.dimensions.RowDimension.customFormat
+  worksheet.dimensions.RowDimension.customHeight
+  worksheet.dimensions.ColumnDimension.__init__
+  worksheet.dimensions.ColumnDimension.customWidth
+  worksheet.dimensions.ColumnDimension.reindex
+  worksheet.dimensions.ColumnDimension.range
+  worksheet.dimensions.ColumnDimension.to_tree
+  worksheet.dimensions.DimensionHolder.__init__
+  worksheet.dimensions.DimensionHolder.group
+  worksheet.dimensions.DimensionHolder.to_tree
+  worksheet.filters.StringFilter.__init__
+  worksheet.filters.StringFilter._escape
+  worksheet.filters.StringFilter._unescape
+  worksheet.filters.StringFilter._guess_operator
+  worksheet.filters.StringFilter.to_tree
+  worksheet.merge.MergeCell.__init__
+  worksheet.merge.MergeCell.__copy__
+  worksheet.merge.MergedCellRange.__init__
+  worksheet.merge.MergedCellRange._get_borders
+  worksheet.merge.MergedCellRange.format
+  worksheet.merge.MergedCellRange.__contains__
+  worksheet.merge.MergedCellRange.__copy__
+  worksheet.page.PrintPageSetup.__init__
+  worksheet.page.PrintPageSetup.__bool__
+  worksheet.page.PrintPageSetup.sheet_properties
+  worksheet.page.PrintPageSetup.fitToPage
+  worksheet.page.PrintPageSetup.autoPageBreaks
+  worksheet.page.PrintPageSetup.from_tree
+  worksheet.pagebreak.RowBreak.__init__
+  worksheet.pagebreak.RowBreak.__bool__
+  worksheet.pagebreak.RowBreak.__len__
+  worksheet.pagebreak.RowBreak.count
+  worksheet.pagebreak.RowBreak.manualBreakCount
+  worksheet.pagebreak.RowBreak.append
+  worksheet.print_settings.PrintArea.from_string
+  worksheet.print_settings.PrintArea.__init__
+  worksheet.print_settings.PrintArea.__str__
+  worksheet.print_settings.PrintArea.__eq__
+  worksheet.protection.SheetProtection.__init__
+  worksheet.protection.SheetProtection.set_password
+  worksheet.protection.SheetProtection.enable
+  worksheet.protection.SheetProtection.disable
+  worksheet.protection.SheetProtection.__bool__
+  worksheet.related.Related.__init__
+  worksheet.related.Related.to_tree
+  worksheet.scenario.ScenarioList.__init__
+  worksheet.scenario.ScenarioList.append
+  worksheet.scenario.ScenarioList.__bool__
+  worksheet.table.TableColumn.__init__
+  worksheet.table.TableColumn.__iter__
+  worksheet.table.TableColumn.from_tree
+  worksheet.table.TableNameDescriptor.__set__
+  worksheet.table.Table.__init__
+  worksheet.table.Table.to_tree
+  worksheet.table.Table.path
+  worksheet.table.Table._write
+  worksheet.table.Table._initialise_columns
+  worksheet.table.Table.column_names
+  worksheet.table.TablePartList.__init__
+  worksheet.table.TablePartList.append
+  worksheet.table.TablePartList.count
+  worksheet.table.TablePartList.__bool__
+  worksheet.table.TableList.add
+  worksheet.table.TableList.get
+  worksheet.table.TableList.items
+  worksheet.worksheet.Worksheet.__init__
+  worksheet.worksheet.Worksheet._setup
+  worksheet.worksheet.Worksheet.sheet_view
+  worksheet.worksheet.Worksheet.selected_cell
+  worksheet.worksheet.Worksheet.active_cell
+  worksheet.worksheet.Worksheet.array_formulae
+  worksheet.worksheet.Worksheet.show_gridlines
+  worksheet.worksheet.Worksheet.freeze_panes
+  worksheet.worksheet.Worksheet.cell
+  worksheet.worksheet.Worksheet._get_cell
+  worksheet.worksheet.Worksheet._add_cell
+  worksheet.worksheet.Worksheet.__getitem__
+  worksheet.worksheet.Worksheet.__setitem__
+  worksheet.worksheet.Worksheet.__iter__
+  worksheet.worksheet.Worksheet.__delitem__
+  worksheet.worksheet.Worksheet.min_row
+  worksheet.worksheet.Worksheet.max_row
+  worksheet.worksheet.Worksheet.min_column
+  worksheet.worksheet.Worksheet.max_column
+  worksheet.worksheet.Worksheet.calculate_dimension
+  worksheet.worksheet.Worksheet.dimensions
+  worksheet.worksheet.Worksheet.iter_rows
+  worksheet.worksheet.Worksheet._cells_by_row
+  worksheet.worksheet.Worksheet.rows
+  worksheet.worksheet.Worksheet.values
+  worksheet.worksheet.Worksheet.iter_cols
+  worksheet.worksheet.Worksheet._cells_by_col
+  worksheet.worksheet.Worksheet.columns
+  worksheet.worksheet.Worksheet.column_groups
+  worksheet.worksheet.Worksheet.set_printer_settings
+  worksheet.worksheet.Worksheet.add_data_validation
+  worksheet.worksheet.Worksheet.add_chart
+  worksheet.worksheet.Worksheet.add_image
+  worksheet.worksheet.Worksheet.add_table
+  worksheet.worksheet.Worksheet.tables
+  worksheet.worksheet.Worksheet.add_pivot
+  worksheet.worksheet.Worksheet.merge_cells
+  worksheet.worksheet.Worksheet._clean_merge_range
+  worksheet.worksheet.Worksheet.merged_cell_ranges
+  worksheet.worksheet.Worksheet.unmerge_cells
+  worksheet.worksheet.Worksheet.append
+  worksheet.worksheet.Worksheet._move_cells
+  worksheet.worksheet.Worksheet.insert_rows
+  worksheet.worksheet.Worksheet.insert_cols
+  worksheet.worksheet.Worksheet.delete_rows
+  worksheet.worksheet.Worksheet.delete_cols
+  worksheet.worksheet.Worksheet.move_range
+  worksheet.worksheet.Worksheet._move_cell
+  worksheet.worksheet.Worksheet._invalid_row
+  worksheet.worksheet.Worksheet._add_column
+  worksheet.worksheet.Worksheet._add_row
+  worksheet.worksheet.Worksheet.print_title_rows
+  worksheet.worksheet.Worksheet.print_title_cols
+  worksheet.worksheet.Worksheet.print_titles
+  worksheet.worksheet.Worksheet.print_area
+  formula.tokenizer.Tokenizer.__init__
+  formula.tokenizer.Tokenizer._parse
+  formula.tokenizer.Tokenizer._parse_string
+  formula.tokenizer.Tokenizer._parse_brackets
+  formula.tokenizer.Tokenizer._parse_error
+  formula.tokenizer.Tokenizer._parse_whitespace
+  formula.tokenizer.Tokenizer._parse_operator
+  formula.tokenizer.Tokenizer._parse_opener
+  formula.tokenizer.Tokenizer._parse_closer
+  formula.tokenizer.Tokenizer._parse_separator
+  formula.tokenizer.Tokenizer.check_scientific_notation
+  formula.tokenizer.Tokenizer.assert_empty_token
+  formula.tokenizer.Tokenizer.save_token
+  formula.tokenizer.Tokenizer.render
+  descriptors.nested.NestedBool.from_tree
+  descriptors.sequence.ValueSequence.to_tree
+  descriptors.sequence.ValueSequence.from_tree
+  xml.functions.localname
+  xml.functions.whitespace
+  utils.escape.escape
+  utils.escape.unescape
+  worksheet.header_footer.HeaderFooterItem.__init__
+  worksheet.header_footer.HeaderFooterItem.__str__
+  worksheet.header_footer.HeaderFooterItem.__bool__
+  worksheet.header_footer.HeaderFooterItem.to_tree
+  worksheet.header_footer.HeaderFooterItem.from_tree
+  worksheet._reader.WorkSheetParser.__init__
+  worksheet._reader.WorkSheetParser.parse
+  worksheet._reader.WorkSheetParser.parse_dimensions
+  worksheet._reader.WorkSheetParser.parse_cell
+  worksheet._reader.WorkSheetParser.parse_formula
+  worksheet._reader.WorkSheetParser.parse_column_dimensions
+  worksheet._reader.WorkSheetParser.parse_row
+  worksheet._reader.WorkSheetParser.parse_formatting
+  worksheet._reader.WorkSheetParser.parse_sheet_protection
+  worksheet._reader.WorkSheetParser.parse_extensions
+  worksheet._reader.WorkSheetParser.parse_legacy
+  worksheet._reader.WorkSheetParser.parse_row_breaks
+  worksheet._reader.WorkSheetParser.parse_col_breaks
+  worksheet._reader.WorkSheetParser.parse_custom_views
+  worksheet._read_only.ReadOnlyWorksheet.__init__
+  worksheet._read_only.ReadOnlyWorksheet._get_size
+  worksheet._read_only.ReadOnlyWorksheet._get_source
+  worksheet._read_only.ReadOnlyWorksheet._cells_by_row
+  worksheet._read_only.ReadOnlyWorksheet._get_row
+  worksheet._read_only.ReadOnlyWorksheet._get_cell
+  worksheet._read_only.ReadOnlyWorksheet.calculate_dimension
+  worksheet._read_only.ReadOnlyWorksheet._calculate_dimension
+  worksheet._read_only.ReadOnlyWorksheet.reset_dimensions
+  worksheet._read_only.ReadOnlyWorksheet.min_row
+  worksheet._read_only.ReadOnlyWorksheet.max_row
+  worksheet._read_only.ReadOnlyWorksheet.min_column
+  worksheet._read_only.ReadOnlyWorksheet.max_column
+  comments.shape_writer._shape_factory
+  comments.shape_writer.ShapeWriter.__init__
+  comments.shape_writer.ShapeWriter.add_comment_shapetype
+  comments.shape_writer.ShapeWriter.add_comment_shape
+  comments.shape_writer.ShapeWriter.write
+  utils.cell.get_column_interval
+  utils.cell.coordinate_from_string
+  utils.cell.absolute_coordinate
+  utils.cell.get_column_letter
+  utils.cell.column_index_from_string
+  utils.cell.range_boundaries
+  utils.cell.rows_from_range
+  utils.cell.cols_from_range
+  utils.cell.coordinate_to_tuple
+  utils.cell.range_to_tuple
+  utils.cell.quote_sheetname
+  workbook._writer.WorkbookWriter.__init__
+  workbook._writer.WorkbookWriter.write_properties
+  workbook._writer.WorkbookWriter.write_worksheets
+  workbook._writer.WorkbookWriter.write_refs
+  workbook._writer.WorkbookWriter.write_names
+  workbook._writer.WorkbookWriter.write_pivots
+  workbook._writer.WorkbookWriter.write_views
+  workbook._writer.WorkbookWriter.write
+  workbook._writer.WorkbookWriter.write_rels
+  workbook._writer.WorkbookWriter.write_root_rels
+  worksheet._writer._openpyxl_shutdown
+  worksheet._writer.create_temporary_file
+  styles.cell_style.CellStyle.__init__
+  styles.cell_style.CellStyle.to_array
+  styles.cell_style.CellStyle.from_array
+  styles.cell_style.CellStyle.applyProtection
+  styles.cell_style.CellStyle.applyAlignment
+  styles.cell_style.CellStyleList.__init__
+  styles.cell_style.CellStyleList.count
+  styles.cell_style.CellStyleList.__getitem__
+  styles.cell_style.CellStyleList._to_array
+  styles.named_styles._NamedCellStyleList.__init__
+  styles.named_styles._NamedCellStyleList.count
+  styles.named_styles._NamedCellStyleList.remove_duplicates
+  chart.reference.Reference.__init__
+  chart.reference.Reference.__repr__
+  chart.reference.Reference.__str__
+  chart.reference.Reference.__len__
+  chart.reference.Reference.__eq__
+  chart.reference.Reference.rows
+  chart.reference.Reference.cols
+  chart.reference.Reference.pop
+  chart.reference.Reference.sheetname
+  comments.comments.Comment.__init__
+  comments.comments.Comment.parent
+  comments.comments.Comment.__eq__
+  comments.comments.Comment.__repr__
+  comments.comments.Comment.__copy__
+  comments.comments.Comment.bind
+  comments.comments.Comment.unbind
+  comments.comments.Comment.text
+  reader.workbook.WorkbookParser.__init__
+  reader.workbook.WorkbookParser.rels
+  reader.workbook.WorkbookParser.parse
+  reader.workbook.WorkbookParser.find_sheets
+  reader.workbook.WorkbookParser.assign_names
+  reader.workbook.WorkbookParser.pivot_caches
+  worksheet.cell_range.CellRange.__init__
+  worksheet.cell_range.CellRange.bounds
+  worksheet.cell_range.CellRange.coord
+  worksheet.cell_range.CellRange.rows
+  worksheet.cell_range.CellRange.cols
+  worksheet.cell_range.CellRange.cells
+  worksheet.cell_range.CellRange._check_title
+  worksheet.cell_range.CellRange.__repr__
+  worksheet.cell_range.CellRange.__hash__
+  worksheet.cell_range.CellRange.__str__
+  worksheet.cell_range.CellRange.__copy__
+  worksheet.cell_range.CellRange.shift
+  worksheet.cell_range.CellRange.__ne__
+  worksheet.cell_range.CellRange.__eq__
+  worksheet.cell_range.CellRange.issubset
+  worksheet.cell_range.CellRange.__lt__
+  worksheet.cell_range.CellRange.__superset
+  worksheet.cell_range.CellRange.issuperset
+  worksheet.cell_range.CellRange.__contains__
+  worksheet.cell_range.CellRange.__gt__
+  worksheet.cell_range.CellRange.isdisjoint
+  worksheet.cell_range.CellRange.intersection
+  worksheet.cell_range.CellRange.union
+  worksheet.cell_range.CellRange.__iter__
+  worksheet.cell_range.CellRange.expand
+  worksheet.cell_range.CellRange.shrink
+  worksheet.cell_range.CellRange.size
+  worksheet.cell_range.CellRange.top
+  worksheet.cell_range.CellRange.bottom
+  worksheet.cell_range.CellRange.left
+  worksheet.cell_range.CellRange.right
+  formatting.formatting.ConditionalFormattingList.__init__
+  formatting.formatting.ConditionalFormattingList.add
+  formatting.formatting.ConditionalFormattingList.__bool__
+  formatting.formatting.ConditionalFormattingList.__len__
+  formatting.formatting.ConditionalFormattingList.__iter__
+  formatting.formatting.ConditionalFormattingList.__getitem__
+  formatting.formatting.ConditionalFormattingList.__delitem__
+  formatting.formatting.ConditionalFormattingList.__setitem__
+  drawing.image.Image.__init__
+  drawing.image.Image._data
+  drawing.image.Image.path
+  styles.styleable.StyleableObject.__init__
+  styles.styleable.StyleableObject.style_id
+  styles.styleable.StyleableObject.has_style
+  compat.deprecated
+  packaging.relationship.Relationship.__init__
+  cell.cell.get_type
+  cell.cell.get_time_format
+  cell.cell.WriteOnlyCell
+  workbook.defined_name.DefinedName.__init__
+  workbook.defined_name.DefinedName.type
+  workbook.defined_name.DefinedName.destinations
+  workbook.defined_name.DefinedName.is_reserved
+  workbook.defined_name.DefinedName.is_external
+  workbook.defined_name.DefinedName.__iter__
+  reader.excel.ExcelReader.__init__
+  reader.excel.ExcelReader.read_manifest
+  reader.excel.ExcelReader.read_strings
+  reader.excel.ExcelReader.read_workbook
+  reader.excel.ExcelReader.read_properties
+  reader.excel.ExcelReader.read_custom
+  reader.excel.ExcelReader.read_theme
+  reader.excel.ExcelReader.read_chartsheet
+  reader.excel.ExcelReader.read_worksheets
+  reader.excel.ExcelReader.read
+  styles.stylesheet.apply_stylesheet
+  styles.stylesheet.write_stylesheet
+  worksheet._reader.WorksheetReader.__init__
+  worksheet._reader.WorksheetReader.bind_cells
+  worksheet._reader.WorksheetReader.bind_formatting
+  worksheet._reader.WorksheetReader.bind_tables
+  worksheet._reader.WorksheetReader.bind_merged_cells
+  worksheet._reader.WorksheetReader.bind_hyperlinks
+  worksheet._reader.WorksheetReader.normalize_merged_cell_link
+  worksheet._reader.WorksheetReader.bind_col_dimensions
+  worksheet._reader.WorksheetReader.bind_row_dimensions
+  worksheet._reader.WorksheetReader.bind_properties
+  worksheet._reader.WorksheetReader.bind_all
+  packaging.relationship.get_rels_path
+  packaging.relationship.get_dependents
+  packaging.relationship.get_rel
+  reader.drawings.find_images
+  workbook.external_link.external.read_external_link
+  writer.excel.save_workbook
+  writer.excel.ExcelWriter.__init__
+  writer.excel.ExcelWriter.write_data
+  writer.excel.ExcelWriter._merge_vba
+  writer.excel.ExcelWriter._write_images
+  writer.excel.ExcelWriter._write_charts
+  writer.excel.ExcelWriter._write_drawing
+  writer.excel.ExcelWriter._write_chartsheets
+  writer.excel.ExcelWriter._write_comment
+  writer.excel.ExcelWriter.write_worksheet
+  writer.excel.ExcelWriter._write_worksheets
+  writer.excel.ExcelWriter._write_external_links
+  writer.excel.ExcelWriter.save
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [312]
+  cell.cell.Cell.__init__   (component Cell) [confirmed]
+  cell.cell.MergedCell.__init__   (component MergedCell) [confirmed]
+  cell.rich_text.TextBlock.to_tree   (component TextBlock) [confirmed]
+  cell.rich_text.CellRichText.__init__   (component CellRichText) [confirmed]
+  cell.rich_text.CellRichText.from_tree   (component CellRichText) [confirmed]
+  cell.rich_text.CellRichText.__iadd__   (component CellRichText) [confirmed]
+  cell.rich_text.CellRichText.__setitem__   (component CellRichText) [confirmed]
+  cell.rich_text.CellRichText.append   (component CellRichText) [confirmed]
+  cell.rich_text.CellRichText.extend   (component CellRichText) [confirmed]
+  cell.rich_text.CellRichText.to_tree   (component CellRichText) [confirmed]
+  chart._3d._3DBase.__init__   (component _3DBase) [confirmed]
+  chart._chart.ChartBase.__init__   (component ChartBase) [confirmed]
+  chart._chart.ChartBase.to_tree   (component ChartBase) [confirmed]
+  chart._chart.ChartBase.append   (component ChartBase) [confirmed]
+  chart._chart.PlotArea   (component _chart) [confirmed]
+  chart.area_chart._AreaChartBase.__init__   (component _AreaChartBase) [confirmed]
+  chart.area_chart.AreaChart.__init__   (component AreaChart) [confirmed]
+  chart.area_chart.AreaChart3D.__init__   (component AreaChart3D) [confirmed]
+  chart.axis.NumericAxis.__init__   (component NumericAxis) [confirmed]
+  chart.axis.NumericAxis.from_tree   (component NumericAxis) [confirmed]
+  chart.axis.TextAxis.__init__   (component TextAxis) [confirmed]
+  chart.axis.DateAxis.__init__   (component DateAxis) [confirmed]
+  chart.axis.SeriesAxis.__init__   (component SeriesAxis) [confirmed]
+  chart.bar_chart._BarChartBase.__init__   (component _BarChartBase) [confirmed]
+  chart.bar_chart.BarChart.__init__   (component BarChart) [confirmed]
+  chart.bar_chart.BarChart3D.__init__   (component BarChart3D) [confirmed]
+  chart.bubble_chart.BubbleChart.__init__   (component BubbleChart) [confirmed]
+  chart.chartspace.ChartSpace.to_tree   (component ChartSpace) [confirmed]
+  chart.data_source.NumberValueDescriptor.__set__   (component NumberValueDescriptor) [confirmed]
+  chart.descriptors.NumberFormatDescriptor.__set__   (component NumberFormatDescriptor) [confirmed]
+  chart.label.DataLabel.__init__   (component DataLabel) [confirmed]
+  chart.label.DataLabelList.__init__   (component DataLabelList) [confirmed]
+  chart.line_chart._LineChartBase.__init__   (component _LineChartBase) [confirmed]
+  chart.line_chart.LineChart.__init__   (component LineChart) [confirmed]
+  chart.line_chart.LineChart3D.__init__   (component LineChart3D) [confirmed]
+  chart.pie_chart._PieChartBase.__init__   (component _PieChartBase) [confirmed]
+  chart.pie_chart.PieChart.__init__   (component PieChart) [confirmed]
+  chart.pie_chart.DoughnutChart.__init__   (component DoughnutChart) [confirmed]
+  chart.pie_chart.ProjectedPieChart.__init__   (component ProjectedPieChart) [confirmed]
+  chart.plotarea.PlotArea.to_tree   (component PlotArea) [confirmed]
+  chart.plotarea.PlotArea.from_tree   (component PlotArea) [confirmed]
+  chart.radar_chart.RadarChart.__init__   (component RadarChart) [confirmed]
+  chart.scatter_chart.ScatterChart.__init__   (component ScatterChart) [confirmed]
+  chart.series.Series.to_tree   (component Series) [confirmed]
+  chart.stock_chart.StockChart.__init__   (component StockChart) [confirmed]
+  chart.surface_chart._SurfaceChartBase.__init__   (component _SurfaceChartBase) [confirmed]
+  chart.surface_chart.SurfaceChart3D.__init__   (component SurfaceChart3D) [confirmed]
+  chart.surface_chart.SurfaceChart.__init__   (component SurfaceChart) [confirmed]
+  chart.text.Text.to_tree   (component Text) [confirmed]
+  chart.title.TitleDescriptor.__set__   (component TitleDescriptor) [confirmed]
+  chartsheet.chartsheet.Chartsheet.__init__   (component Chartsheet) [confirmed]
+  chartsheet.chartsheet.Chartsheet.to_tree   (component Chartsheet) [confirmed]
+  comments.comment_sheet.CommentSheet.to_tree   (component CommentSheet) [confirmed]
+  compat.singleton.Singleton.__init__   (component Singleton) [confirmed]
+  compat.singleton.Singleton.__call__   (component Singleton) [confirmed]
+  compat.singleton.Cached.__init__   (component Cached) [confirmed]
+  compat.singleton.Cached.__call__   (component Cached) [confirmed]
+  descriptors.MetaStrict.__new__   (component MetaStrict) [confirmed]
+  descriptors.MetaSerialisable.__new__   (component MetaSerialisable) [confirmed]
+  descriptors.base.Typed.__init__   (component Typed) [confirmed]
+  descriptors.base.Typed.__set__   (component Typed) [confirmed]
+  descriptors.base.Convertible.__set__   (component Convertible) [confirmed]
+  descriptors.base.Max.__init__   (component Max) [confirmed]
+  descriptors.base.Max.__set__   (component Max) [confirmed]
+  descriptors.base.Min.__init__   (component Min) [confirmed]
+  descriptors.base.Min.__set__   (component Min) [confirmed]
+  descriptors.base.Set.__init__   (component Set) [confirmed]
+  descriptors.base.Set.__set__   (component Set) [confirmed]
+  descriptors.base.NoneSet.__init__   (component NoneSet) [confirmed]
+  descriptors.base.NoneSet.__set__   (component NoneSet) [confirmed]
+  descriptors.base.Bool.__set__   (component Bool) [confirmed]
+  descriptors.base.Length.__init__   (component Length) [confirmed]
+  descriptors.base.Length.__set__   (component Length) [confirmed]
+  descriptors.base.Default.__init__   (component Default) [confirmed]
+  descriptors.base.MatchPattern.__init__   (component MatchPattern) [confirmed]
+  descriptors.base.MatchPattern.__set__   (component MatchPattern) [confirmed]
+  descriptors.base.DateTime.__set__   (component DateTime) [confirmed]
+  descriptors.container.ElementList.from_tree   (component ElementList) [confirmed]
+  descriptors.container.ElementList.to_tree   (component ElementList) [confirmed]
+  descriptors.container.ElementList.append   (component ElementList) [confirmed]
+  descriptors.excel.Percentage.__set__   (component Percentage) [confirmed]
+  descriptors.excel.CellRange.__set__   (component CellRange) [confirmed]
+  descriptors.nested.Nested.__set__   (component Nested) [confirmed]
+  descriptors.sequence.Sequence.__set__   (component Sequence) [confirmed]
+  descriptors.sequence.Sequence.to_tree   (component Sequence) [confirmed]
+  descriptors.sequence.NestedSequence.to_tree   (component NestedSequence) [confirmed]
+  descriptors.sequence.NestedSequence.from_tree   (component NestedSequence) [confirmed]
+  descriptors.sequence.MultiSequence.__set__   (component MultiSequence) [confirmed]
+  descriptors.sequence.MultiSequence.to_tree   (component MultiSequence) [confirmed]
+  descriptors.serialisable.Serialisable.from_tree   (component Serialisable) [confirmed]
+  descriptors.serialisable.Serialisable.to_tree   (component Serialisable) [confirmed]
+  descriptors.slots.AutoSlotProperties.__new__   (component AutoSlotProperties) [confirmed]
+  drawing.colors.ColorChoiceDescriptor.__set__   (component ColorChoiceDescriptor) [confirmed]
+  drawing.effect.GlowEffect.__init__   (component GlowEffect) [confirmed]
+  drawing.effect.InnerShadowEffect.__init__   (component InnerShadowEffect) [confirmed]
+  drawing.effect.OuterShadow.__init__   (component OuterShadow) [confirmed]
+  drawing.effect.PresetShadowEffect.__init__   (component PresetShadowEffect) [confirmed]
+  drawing.spreadsheet_drawing.AbsoluteAnchor.__init__   (component AbsoluteAnchor) [confirmed]
+  drawing.spreadsheet_drawing.OneCellAnchor.__init__   (component OneCellAnchor) [confirmed]
+  drawing.spreadsheet_drawing.TwoCellAnchor.__init__   (component TwoCellAnchor) [confirmed]
+  formatting.rule.ValueDescriptor.__set__   (component ValueDescriptor) [confirmed]
+  formula.translate.Translator.translate_range   (component Translator) [confirmed]
+  packaging.core.QualifiedDateTime.to_tree   (component QualifiedDateTime) [confirmed]
+  packaging.custom._CustomDocumentProperty.to_tree   (component _CustomDocumentProperty) [confirmed]
+  packaging.custom._CustomDocumentPropertyList.to_tree   (component _CustomDocumentPropertyList) [confirmed]
+  packaging.custom.CustomPropertyList.from_tree   (component CustomPropertyList) [confirmed]
+  packaging.custom.CustomPropertyList.append   (component CustomPropertyList) [confirmed]
+  packaging.custom.CustomPropertyList.to_tree   (component CustomPropertyList) [confirmed]
+  packaging.extended.ExtendedProperties.to_tree   (component ExtendedProperties) [confirmed]
+  packaging.manifest.Manifest.to_tree   (component Manifest) [confirmed]
+  packaging.manifest.Manifest.append   (component Manifest) [confirmed]
+  packaging.relationship.RelationshipList.append   (component RelationshipList) [confirmed]
+  packaging.relationship.RelationshipList.to_tree   (component RelationshipList) [confirmed]
+  packaging.workbook.WorkbookPackage.to_tree   (component WorkbookPackage) [confirmed]
+  pivot.cache.CacheDefinition.to_tree   (component CacheDefinition) [confirmed]
+  pivot.record.RecordList.to_tree   (component RecordList) [confirmed]
+  pivot.table.ConditionalFormatList.to_tree   (component ConditionalFormatList) [confirmed]
+  pivot.table.TableDefinition.to_tree   (component TableDefinition) [confirmed]
+  styles.cell_style.StyleArray.__new__   (component StyleArray) [confirmed]
+  styles.colors.RGB.__set__   (component RGB) [confirmed]
+  styles.colors.Color.__add__   (component Color) [confirmed]
+  styles.colors.ColorDescriptor.__set__   (component ColorDescriptor) [confirmed]
+  styles.differential.DifferentialStyleList.append   (component DifferentialStyleList) [confirmed]
+  styles.fills.Fill.from_tree   (component Fill) [confirmed]
+  styles.fills.PatternFill.to_tree   (component PatternFill) [confirmed]
+  styles.fills.StopList.__set__   (component StopList) [confirmed]
+  styles.fills.GradientFill.to_tree   (component GradientFill) [confirmed]
+  styles.fonts.Font.from_tree   (component Font) [confirmed]
+  styles.named_styles.NamedStyle.__setattr__   (component NamedStyle) [confirmed]
+  styles.named_styles.NamedStyleList.__init__   (component NamedStyleList) [confirmed]
+  styles.named_styles.NamedStyleList.__getitem__   (component NamedStyleList) [confirmed]
+  styles.named_styles.NamedStyleList.append   (component NamedStyleList) [confirmed]
+  styles.numbers.NumberFormatDescriptor.__set__   (component NumberFormatDescriptor) [confirmed]
+  styles.proxy.StyleProxy.__setattr__   (component StyleProxy) [confirmed]
+  styles.proxy.StyleProxy.copy   (component StyleProxy) [confirmed]
+  styles.stylesheet.Stylesheet.from_tree   (component Stylesheet) [confirmed]
+  styles.stylesheet.Stylesheet.to_tree   (component Stylesheet) [confirmed]
+  utils.bound_dictionary.BoundDictionary.__init__   (component BoundDictionary) [confirmed]
+  utils.bound_dictionary.BoundDictionary.__getitem__   (component BoundDictionary) [confirmed]
+  utils.indexed_list.IndexedList.append   (component IndexedList) [confirmed]
+  workbook.defined_name.DefinedNameDict.__setitem__   (component DefinedNameDict) [confirmed]
+  workbook.external_link.external.ExternalLink.to_tree   (component ExternalLink) [confirmed]
+  workbook.protection.WorkbookProtection.from_tree   (component WorkbookProtection) [confirmed]
+  workbook.workbook.Workbook.remove   (component Workbook) [confirmed]
+  workbook.workbook.Workbook.index   (component Workbook) [confirmed]
+  workbook.workbook.Workbook.copy_worksheet   (component Workbook) [confirmed]
+  workbook.workbook.Workbook.close   (component Workbook) [confirmed]
+  worksheet._write_only.WriteOnlyWorksheet.__init__   (component WriteOnlyWorksheet) [confirmed]
+  worksheet._write_only.WriteOnlyWorksheet.close   (component WriteOnlyWorksheet) [confirmed]
+  worksheet._writer.WorksheetWriter.close   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.read   (component WorksheetWriter) [confirmed]
+  worksheet.cell_range.MultiCellRange.sorted   (component MultiCellRange) [confirmed]
+  worksheet.cell_range.MultiCellRange.add   (component MultiCellRange) [confirmed]
+  worksheet.cell_range.MultiCellRange.remove   (component MultiCellRange) [confirmed]
+  worksheet.datavalidation.DataValidationList.append   (component DataValidationList) [confirmed]
+  worksheet.datavalidation.DataValidationList.to_tree   (component DataValidationList) [confirmed]
+  worksheet.dimensions.Dimension.__init__   (component Dimension) [confirmed]
+  worksheet.dimensions.RowDimension.__init__   (component RowDimension) [confirmed]
+  worksheet.dimensions.ColumnDimension.__init__   (component ColumnDimension) [confirmed]
+  worksheet.dimensions.DimensionHolder.__init__   (component DimensionHolder) [confirmed]
+  worksheet.dimensions.DimensionHolder.to_tree   (component DimensionHolder) [confirmed]
+  worksheet.filters.StringFilter.to_tree   (component StringFilter) [confirmed]
+  worksheet.merge.MergeCell.__init__   (component MergeCell) [confirmed]
+  worksheet.merge.MergedCellRange.__init__   (component MergedCellRange) [confirmed]
+  worksheet.page.PrintPageSetup.from_tree   (component PrintPageSetup) [confirmed]
+  worksheet.pagebreak.RowBreak.append   (component RowBreak) [confirmed]
+  worksheet.print_settings.PrintArea.__init__   (component PrintArea) [confirmed]
+  worksheet.print_settings.PrintArea.__eq__   (component PrintArea) [confirmed]
+  worksheet.protection.SheetProtection.set_password   (component SheetProtection) [confirmed]
+  worksheet.related.Related.to_tree   (component Related) [confirmed]
+  worksheet.scenario.ScenarioList.append   (component ScenarioList) [confirmed]
+  worksheet.table.TableColumn.__iter__   (component TableColumn) [confirmed]
+  worksheet.table.TableColumn.from_tree   (component TableColumn) [confirmed]
+  worksheet.table.TableNameDescriptor.__set__   (component TableNameDescriptor) [confirmed]
+  worksheet.table.Table.to_tree   (component Table) [confirmed]
+  worksheet.table.TablePartList.append   (component TablePartList) [confirmed]
+  worksheet.table.TableList.get   (component TableList) [confirmed]
+  worksheet.table.TableList.items   (component TableList) [confirmed]
+  worksheet.worksheet.Worksheet.__init__   (component Worksheet) [confirmed]
+  formula.tokenizer.Tokenizer.save_token   (component Tokenizer) [confirmed]
+  formula.tokenizer.Tokenizer.check_scientific_notation   (component Tokenizer) [confirmed]
+  worksheet._write_only.WriteOnlyWorksheet._invalid_row   (component WriteOnlyWorksheet) [confirmed]
+  worksheet._write_only.WriteOnlyWorksheet._get_writer   (component WriteOnlyWorksheet) [confirmed]
+  styles.fills.PatternFill._from_tree   (component PatternFill) [confirmed]
+  descriptors.nested.NestedBool.from_tree   (component NestedBool) [confirmed]
+  descriptors.sequence.ValueSequence.from_tree   (component ValueSequence) [confirmed]
+  descriptors.nested.Nested.from_tree   (component Nested) [confirmed]
+  xml.functions.localname   (component functions) [confirmed]
+  utils.escape.unescape   (component escape) [confirmed]
+  worksheet.header_footer.HeaderFooterItem.from_tree   (component HeaderFooterItem) [confirmed]
+  worksheet._reader.WorkSheetParser.parse_dimensions   (component WorkSheetParser) [confirmed]
+  worksheet._read_only.ReadOnlyWorksheet._get_size   (component ReadOnlyWorksheet) [confirmed]
+  worksheet._read_only.ReadOnlyWorksheet.__init__   (component ReadOnlyWorksheet) [confirmed]
+  worksheet._writer.WorksheetWriter.write_dimensions   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_properties   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_format   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_views   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_cols   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_top   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_row   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.rows   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_rows   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write   (component WorksheetWriter) [confirmed]
+  comments.shape_writer._shape_factory   (component shape_writer) [confirmed]
+  comments.shape_writer.ShapeWriter.add_comment_shape   (component ShapeWriter) [confirmed]
+  comments.shape_writer.ShapeWriter.write   (component ShapeWriter) [confirmed]
+  utils.cell.quote_sheetname   (component cell) [confirmed]
+  workbook._writer.WorkbookWriter.write_names   (component WorkbookWriter) [confirmed]
+  workbook._writer.WorkbookWriter.write_pivots   (component WorkbookWriter) [confirmed]
+  workbook._writer.WorkbookWriter.write_refs   (component WorkbookWriter) [confirmed]
+  workbook._writer.WorkbookWriter.write_worksheets   (component WorkbookWriter) [confirmed]
+  workbook._writer.WorkbookWriter.write   (component WorkbookWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.get_stream   (component WorksheetWriter) [confirmed]
+  worksheet._writer.create_temporary_file   (component _writer) [confirmed]
+  worksheet._writer.WorksheetWriter.__init__   (component WorksheetWriter) [confirmed]
+  styles.stylesheet.Stylesheet._normalise_numbers   (component Stylesheet) [confirmed]
+  styles.cell_style.CellStyle.to_array   (component CellStyle) [confirmed]
+  styles.cell_style.CellStyleList._to_array   (component CellStyleList) [confirmed]
+  styles.named_styles._NamedCellStyleList.remove_duplicates   (component _NamedCellStyleList) [confirmed]
+  styles.named_styles.NamedStyle.__init__   (component NamedStyle) [confirmed]
+  styles.stylesheet.Stylesheet._expand_named_style   (component Stylesheet) [confirmed]
+  styles.stylesheet.Stylesheet._merge_named_styles   (component Stylesheet) [confirmed]
+  styles.stylesheet.Stylesheet.__init__   (component Stylesheet) [confirmed]
+  chart.reference.Reference.__init__   (component Reference) [confirmed]
+  worksheet.merge.MergedCellRange._get_borders   (component MergedCellRange) [confirmed]
+  styles.named_styles.NamedStyle._recalculate   (component NamedStyle) [confirmed]
+  styles.named_styles.NamedStyle.bind   (component NamedStyle) [confirmed]
+  comments.comments.Comment.bind   (component Comment) [confirmed]
+  workbook.workbook.Workbook.add_named_style   (component Workbook) [confirmed]
+  workbook.workbook.Workbook._setup_styles   (component Workbook) [confirmed]
+  workbook.workbook.Workbook.__init__   (component Workbook) [confirmed]
+  reader.workbook.WorkbookParser.__init__   (component WorkbookParser) [confirmed]
+  worksheet.worksheet.Worksheet._setup   (component Worksheet) [confirmed]
+  utils.indexed_list.IndexedList.__init__   (component IndexedList) [confirmed]
+  formula.translate.Translator.__init__   (component Translator) [confirmed]
+  worksheet.cell_range.MultiCellRange.__init__   (component MultiCellRange) [confirmed]
+  worksheet._writer.WorksheetWriter.write_merged_cells   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_formatting   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_legacy   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_page   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_hyperlinks   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_print   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_filter   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_header   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_validations   (component WorksheetWriter) [confirmed]
+  worksheet.table.Table._initialise_columns   (component Table) [confirmed]
+  worksheet._writer.WorksheetWriter.write_tables   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_scenarios   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_drawings   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_breaks   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_margins   (component WorksheetWriter) [confirmed]
+  pivot.table.ConditionalFormatList._dedupe   (component ConditionalFormatList) [confirmed]
+  utils.cell.range_boundaries   (component cell) [confirmed]
+  utils.cell.get_column_interval   (component cell) [confirmed]
+  worksheet.dimensions.DimensionHolder.group   (component DimensionHolder) [confirmed]
+  utils.cell.range_to_tuple   (component cell) [confirmed]
+  worksheet.cell_range.CellRange.__init__   (component CellRange) [confirmed]
+  utils.indexed_list.IndexedList.add   (component IndexedList) [confirmed]
+  formatting.formatting.ConditionalFormattingList.add   (component ConditionalFormattingList) [confirmed]
+  styles.differential.DifferentialStyleList.add   (component DifferentialStyleList) [confirmed]
+  worksheet._writer.WorksheetWriter.write_protection   (component WorksheetWriter) [confirmed]
+  worksheet._writer.WorksheetWriter.write_tail   (component WorksheetWriter) [confirmed]
+  drawing.image.Image.__init__   (component Image) [confirmed]
+  chart.reference.Reference.pop   (component Reference) [confirmed]
+  styles.styleable.StyleableObject.__init__   (component StyleableObject) [confirmed]
+  utils.cell.get_column_letter   (component cell) [confirmed]
+  worksheet.dimensions.ColumnDimension.range   (component ColumnDimension) [confirmed]
+  worksheet.worksheet.Worksheet._get_cell   (component Worksheet) [confirmed]
+  worksheet.worksheet.Worksheet.cell   (component Worksheet) [confirmed]
+  worksheet.worksheet.Worksheet._cells_by_row   (component Worksheet) [confirmed]
+  worksheet.worksheet.Worksheet.iter_rows   (component Worksheet) [confirmed]
+  worksheet.worksheet.Worksheet.values   (component Worksheet) [confirmed]
+  packaging.relationship.RelationshipList.get   (component RelationshipList) [confirmed]
+  compat.deprecated   (component compat) [confirmed]
+  worksheet.merge.MergedCellRange.format   (component MergedCellRange) [confirmed]
+  packaging.relationship.Relationship.__init__   (component Relationship) [confirmed]
+  cell.cell.WriteOnlyCell   (component cell) [confirmed]
+  worksheet._write_only.WriteOnlyWorksheet._values_to_row   (component WriteOnlyWorksheet) [confirmed]
+  worksheet._write_only.WriteOnlyWorksheet._write_rows   (component WriteOnlyWorksheet) [confirmed]
+  worksheet._write_only.WriteOnlyWorksheet.append   (component WriteOnlyWorksheet) [confirmed]
+  formula.tokenizer.Tokenizer._parse   (component Tokenizer) [confirmed]
+  formula.tokenizer.Tokenizer.__init__   (component Tokenizer) [confirmed]
+  workbook.defined_name.DefinedName.type   (component DefinedName) [confirmed]
+  worksheet.worksheet.Worksheet._invalid_row   (component Worksheet) [confirmed]
+  worksheet.worksheet.Worksheet.append   (component Worksheet) [confirmed]
+  cell.rich_text.CellRichText._opt   (component CellRichText) [confirmed]
+  reader.excel.ExcelReader.read_theme   (component ExcelReader) [confirmed]
+  reader.excel.ExcelReader.read_custom   (component ExcelReader) [confirmed]
+  reader.excel.ExcelReader.read_manifest   (component ExcelReader) [confirmed]
+  reader.excel.ExcelReader.read_properties   (component ExcelReader) [confirmed]
+  styles.stylesheet.apply_stylesheet   (component stylesheet) [confirmed]
+  reader.excel.ExcelReader.read_chartsheet   (component ExcelReader) [confirmed]
+  worksheet._reader.WorksheetReader.bind_cells   (component WorksheetReader) [confirmed]
+  worksheet._reader.WorksheetReader.bind_all   (component WorksheetReader) [confirmed]
+  packaging.relationship.get_rel   (component relationship) [confirmed]
+  reader.drawings.find_images   (component drawings) [confirmed]
+  reader.excel.ExcelReader.read_worksheets   (component ExcelReader) [confirmed]
+  packaging.relationship.get_dependents   (component relationship) [confirmed]
+  workbook.external_link.external.read_external_link   (component external) [confirmed]
+  reader.workbook.WorkbookParser.parse   (component WorkbookParser) [confirmed]
+  reader.excel.ExcelReader.read_workbook   (component ExcelReader) [confirmed]
+  reader.excel.ExcelReader.read   (component ExcelReader) [confirmed]
+  pivot.table.TableDefinition._write_rels   (component TableDefinition) [confirmed]
+  pivot.table.TableDefinition._write   (component TableDefinition) [confirmed]
+  pivot.cache.CacheDefinition._write_rels   (component CacheDefinition) [confirmed]
+  pivot.cache.CacheDefinition._write   (component CacheDefinition) [confirmed]
+  writer.excel.save_workbook   (component excel) [confirmed]
+  workbook.workbook.Workbook.save   (component Workbook) [confirmed]
+  writer.excel.ExcelWriter._write_images   (component ExcelWriter) [confirmed]
+  writer.excel.ExcelWriter.write_data   (component ExcelWriter) [confirmed]
+  writer.excel.ExcelWriter.save   (component ExcelWriter) [confirmed]
+  drawing.image.Image._data   (component Image) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [262]
+  workbook.workbook.Workbook.add_named_style   reachable from load_workbook  (call path 3)
+  worksheet.pagebreak.RowBreak.append   reachable from load_workbook  (call path 3)
+  packaging.relationship.get_dependents   reachable from load_workbook  (call path 3)
+  worksheet.worksheet.Worksheet._get_cell   reachable from load_workbook  (call path 7)
+  worksheet.dimensions.ColumnDimension.range   reachable from load_workbook  (call path 5)
+  worksheet.table.Table._initialise_columns   reachable from load_workbook  (call path 5)
+  workbook._writer.WorkbookWriter.write   reachable from load_workbook  (call path 6)
+  formula.tokenizer.Tokenizer.__init__   reachable from load_workbook  (call path 5)
+  worksheet.related.Related.to_tree   reachable from load_workbook  (call path 5)
+  worksheet._write_only.WriteOnlyWorksheet._invalid_row   reachable from load_workbook  (call path 4)
+  utils.escape.unescape   reachable from load_workbook  (call path 4)
+  chart.pie_chart.PieChart.__init__   reachable from load_workbook  (call path 5)
+  worksheet.worksheet.Worksheet._cells_by_row   reachable from load_workbook  (call path 6)
+  utils.cell.range_to_tuple   reachable from load_workbook  (call path 6)
+  styles.named_styles.NamedStyle.bind   reachable from load_workbook  (call path 3)
+  chart.chartspace.ChartSpace.to_tree   reachable from load_workbook  (call path 5)
+  chart.stock_chart.StockChart.__init__   reachable from load_workbook  (call path 5)
+  descriptors.container.ElementList.to_tree   reachable from load_workbook  (call path 5)
+  descriptors.sequence.MultiSequence.to_tree   reachable from load_workbook  (call path 5)
+  packaging.custom.CustomPropertyList.append   reachable from load_workbook  (call path 3)
+  chart.axis.DateAxis.__init__   reachable from load_workbook  (call path 5)
+  styles.fills.PatternFill._from_tree   reachable from load_workbook  (call path 4)
+  drawing.effect.GlowEffect.__init__   reachable from load_workbook  (call path 5)
+  pivot.record.RecordList.to_tree   reachable from load_workbook  (call path 5)
+  styles.stylesheet.Stylesheet._normalise_numbers   reachable from load_workbook  (call path 6)
+  packaging.manifest.Manifest.to_tree   reachable from load_workbook  (call path 5)
+  styles.fills.GradientFill.to_tree   reachable from load_workbook  (call path 5)
+  utils.cell.range_boundaries   reachable from load_workbook  (call path 6)
+  packaging.relationship.RelationshipList.get   reachable from load_workbook  (call path 3)
+  worksheet._writer.WorksheetWriter.write_tail   reachable from load_workbook  (call path 3)
+  styles.stylesheet.Stylesheet.from_tree   reachable from load_workbook  (call path 3)
+  worksheet._writer.WorksheetWriter.write_margins   reachable from load_workbook  (call path 4)
+  compat.deprecated   reachable from load_workbook  (call path 5)
+  workbook._writer.WorkbookWriter.write_worksheets   reachable from load_workbook  (call path 7)
+  worksheet.dimensions.Dimension.__init__   reachable from load_workbook  (call path 5)
+  chart.label.DataLabel.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_views   reachable from load_workbook  (call path 5)
+  chart.line_chart.LineChart.__init__   reachable from load_workbook  (call path 5)
+  packaging.extended.ExtendedProperties.to_tree   reachable from load_workbook  (call path 5)
+  worksheet._reader.WorksheetReader.bind_all   reachable from load_workbook  (call path 3)
+  comments.comments.Comment.bind   reachable from load_workbook  (call path 3)
+  styles.fills.Fill.from_tree   reachable from load_workbook  (call path 3)
+  chart.bar_chart.BarChart3D.__init__   reachable from load_workbook  (call path 5)
+  chart.pie_chart._PieChartBase.__init__   reachable from load_workbook  (call path 5)
+  chartsheet.chartsheet.Chartsheet.__init__   reachable from load_workbook  (call path 5)
+  cell.cell.MergedCell.__init__   reachable from load_workbook  (call path 4)
+  chart.plotarea.PlotArea.to_tree   reachable from load_workbook  (call path 5)
+  chart.axis.NumericAxis.from_tree   reachable from load_workbook  (call path 3)
+  chart.bar_chart._BarChartBase.__init__   reachable from load_workbook  (call path 5)
+  worksheet.table.TableList.get   reachable from load_workbook  (call path 3)
+  chart.surface_chart.SurfaceChart3D.__init__   reachable from load_workbook  (call path 5)
+  cell.rich_text.CellRichText.to_tree   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_validations   reachable from load_workbook  (call path 4)
+  worksheet._write_only.WriteOnlyWorksheet.append   reachable from load_workbook  (call path 3)
+  worksheet.worksheet.Worksheet.append   reachable from load_workbook  (call path 3)
+  descriptors.MetaStrict.__new__   reachable from load_workbook  (call path 7)
+  styles.proxy.StyleProxy.copy   reachable from load_workbook  (call path 4)
+  descriptors.slots.AutoSlotProperties.__new__   reachable from load_workbook  (call path 7)
+  worksheet._writer.WorksheetWriter.write_format   reachable from load_workbook  (call path 5)
+  worksheet.dimensions.DimensionHolder.group   reachable from load_workbook  (call path 4)
+  worksheet.cell_range.MultiCellRange.add   reachable from load_workbook  (call path 4)
+  reader.excel.ExcelReader.read   reachable from load_workbook  (call path 1)
+  chart.bar_chart.BarChart.__init__   reachable from load_workbook  (call path 5)
+  worksheet.datavalidation.DataValidationList.to_tree   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_merged_cells   reachable from load_workbook  (call path 4)
+  worksheet.worksheet.Worksheet.iter_rows   reachable from load_workbook  (call path 5)
+  cell.rich_text.CellRichText.from_tree   reachable from load_workbook  (call path 3)
+  workbook.workbook.Workbook.index   reachable from load_workbook  (call path 5)
+  xml.functions.localname   reachable from load_workbook  (call path 4)
+  worksheet._writer.WorksheetWriter.write_hyperlinks   reachable from load_workbook  (call path 4)
+  packaging.relationship.Relationship.__init__   reachable from load_workbook  (call path 5)
+  formula.translate.Translator.__init__   reachable from load_workbook  (call path 5)
+  styles.fonts.Font.from_tree   reachable from load_workbook  (call path 3)
+  worksheet._writer.WorksheetWriter.write_tables   reachable from load_workbook  (call path 4)
+  chart.area_chart.AreaChart.__init__   reachable from load_workbook  (call path 5)
+  packaging.relationship.get_rel   reachable from load_workbook  (call path 4)
+  styles.named_styles._NamedCellStyleList.remove_duplicates   reachable from load_workbook  (call path 7)
+  worksheet._write_only.WriteOnlyWorksheet.close   reachable from load_workbook  (call path 2)
+  worksheet._write_only.WriteOnlyWorksheet._values_to_row   reachable from load_workbook  (call path 5)
+  worksheet.worksheet.Worksheet.__init__   reachable from load_workbook  (call path 4)
+  utils.indexed_list.IndexedList.__init__   reachable from load_workbook  (call path 3)
+  comments.comment_sheet.CommentSheet.to_tree   reachable from load_workbook  (call path 5)
+  styles.fills.PatternFill.to_tree   reachable from load_workbook  (call path 5)
+  descriptors.base.Typed.__init__   reachable from load_workbook  (call path 5)
+  styles.styleable.StyleableObject.__init__   reachable from load_workbook  (call path 5)
+  chart.line_chart._LineChartBase.__init__   reachable from load_workbook  (call path 5)
+  chart._3d._3DBase.__init__   reachable from load_workbook  (call path 5)
+  worksheet._write_only.WriteOnlyWorksheet.__init__   reachable from load_workbook  (call path 4)
+  drawing.image.Image.__init__   reachable from load_workbook  (call path 4)
+  worksheet.cell_range.MultiCellRange.sorted   reachable from load_workbook  (call path 5)
+  packaging.custom.CustomPropertyList.to_tree   reachable from load_workbook  (call path 5)
+  workbook.protection.WorkbookProtection.from_tree   reachable from load_workbook  (call path 3)
+  worksheet.scenario.ScenarioList.append   reachable from load_workbook  (call path 3)
+  worksheet.header_footer.HeaderFooterItem.from_tree   reachable from load_workbook  (call path 3)
+  worksheet._writer.WorksheetWriter.write_properties   reachable from load_workbook  (call path 5)
+  workbook.workbook.Workbook._setup_styles   reachable from load_workbook  (call path 5)
+  packaging.workbook.WorkbookPackage.to_tree   reachable from load_workbook  (call path 5)
+  cell.rich_text.CellRichText.extend   reachable from load_workbook  (call path 8)
+  chart.pie_chart.ProjectedPieChart.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_print   reachable from load_workbook  (call path 4)
+  chart.plotarea.PlotArea.from_tree   reachable from load_workbook  (call path 3)
+  pivot.table.ConditionalFormatList.to_tree   reachable from load_workbook  (call path 5)
+  chart.axis.NumericAxis.__init__   reachable from load_workbook  (call path 5)
+  packaging.relationship.RelationshipList.append   reachable from load_workbook  (call path 3)
+  descriptors.serialisable.Serialisable.to_tree   reachable from load_workbook  (call path 5)
+  chart.scatter_chart.ScatterChart.__init__   reachable from load_workbook  (call path 5)
+  drawing.spreadsheet_drawing.TwoCellAnchor.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_page   reachable from load_workbook  (call path 4)
+  worksheet.print_settings.PrintArea.__init__   reachable from load_workbook  (call path 5)
+  descriptors.sequence.ValueSequence.from_tree   reachable from load_workbook  (call path 3)
+  packaging.custom.CustomPropertyList.from_tree   reachable from load_workbook  (call path 3)
+  worksheet.page.PrintPageSetup.from_tree   reachable from load_workbook  (call path 3)
+  chart.surface_chart._SurfaceChartBase.__init__   reachable from load_workbook  (call path 5)
+  descriptors.base.MatchPattern.__init__   reachable from load_workbook  (call path 5)
+  chart._chart.PlotArea   reachable from load_workbook  (call path 6)
+  reader.excel.ExcelReader.read_chartsheet   reachable from load_workbook  (call path 3)
+  worksheet.merge.MergedCellRange._get_borders   reachable from load_workbook  (call path 6)
+  chart.text.Text.to_tree   reachable from load_workbook  (call path 5)
+  workbook._writer.WorkbookWriter.write_pivots   reachable from load_workbook  (call path 7)
+  workbook._writer.WorkbookWriter.write_names   reachable from load_workbook  (call path 7)
+  reader.workbook.WorkbookParser.__init__   reachable from load_workbook  (call path 3)
+  chart.pie_chart.DoughnutChart.__init__   reachable from load_workbook  (call path 5)
+  chart.area_chart.AreaChart3D.__init__   reachable from load_workbook  (call path 5)
+  chart._chart.ChartBase.to_tree   reachable from load_workbook  (call path 5)
+  chart.series.Series.to_tree   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.read   reachable from load_workbook  (call path 1)
+  styles.stylesheet.Stylesheet.to_tree   reachable from load_workbook  (call path 5)
+  worksheet.worksheet.Worksheet._invalid_row   reachable from load_workbook  (call path 4)
+  chartsheet.chartsheet.Chartsheet.to_tree   reachable from load_workbook  (call path 5)
+  worksheet.merge.MergedCellRange.__init__   reachable from load_workbook  (call path 5)
+  reader.workbook.WorkbookParser.parse   reachable from load_workbook  (call path 3)
+  styles.cell_style.CellStyleList._to_array   reachable from load_workbook  (call path 6)
+  worksheet.datavalidation.DataValidationList.append   reachable from load_workbook  (call path 3)
+  worksheet._writer.WorksheetWriter.write_protection   reachable from load_workbook  (call path 4)
+  packaging.relationship.RelationshipList.to_tree   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_drawings   reachable from load_workbook  (call path 4)
+  packaging.core.QualifiedDateTime.to_tree   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.get_stream   reachable from load_workbook  (call path 5)
+  descriptors.nested.Nested.from_tree   reachable from load_workbook  (call path 3)
+  compat.singleton.Cached.__init__   reachable from load_workbook  (call path 5)
+  pivot.table.TableDefinition.to_tree   reachable from load_workbook  (call path 5)
+  worksheet.dimensions.DimensionHolder.__init__   reachable from load_workbook  (call path 5)
+  chart.reference.Reference.pop   reachable from load_workbook  (call path 4)
+  worksheet._writer.WorksheetWriter.close   reachable from load_workbook  (call path 2)
+  worksheet._writer.WorksheetWriter.write_row   reachable from load_workbook  (call path 4)
+  formula.tokenizer.Tokenizer._parse   reachable from load_workbook  (call path 6)
+  utils.cell.get_column_letter   reachable from load_workbook  (call path 5)
+  workbook.external_link.external.read_external_link   reachable from load_workbook  (call path 4)
+  drawing.effect.PresetShadowEffect.__init__   reachable from load_workbook  (call path 5)
+  cell.rich_text.CellRichText.__init__   reachable from load_workbook  (call path 5)
+  utils.indexed_list.IndexedList.append   reachable from load_workbook  (call path 3)
+  worksheet.worksheet.Worksheet._setup   reachable from load_workbook  (call path 5)
+  worksheet.table.Table.to_tree   reachable from load_workbook  (call path 5)
+  styles.stylesheet.apply_stylesheet   reachable from load_workbook  (call path 2)
+  worksheet._writer.WorksheetWriter.write_header   reachable from load_workbook  (call path 4)
+  worksheet.dimensions.RowDimension.__init__   reachable from load_workbook  (call path 5)
+  chart.axis.SeriesAxis.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_cols   reachable from load_workbook  (call path 5)
+  worksheet.table.TableList.items   reachable from load_workbook  (call path 3)
+  workbook._writer.WorkbookWriter.write_refs   reachable from load_workbook  (call path 7)
+  cell.rich_text.TextBlock.to_tree   reachable from load_workbook  (call path 5)
+  descriptors.base.Min.__init__   reachable from load_workbook  (call path 5)
+  chart.line_chart.LineChart3D.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_filter   reachable from load_workbook  (call path 4)
+  worksheet._writer.create_temporary_file   reachable from load_workbook  (call path 5)
+  descriptors.sequence.NestedSequence.from_tree   reachable from load_workbook  (call path 3)
+  descriptors.MetaSerialisable.__new__   reachable from load_workbook  (call path 7)
+  compat.singleton.Singleton.__init__   reachable from load_workbook  (call path 5)
+  descriptors.serialisable.Serialisable.from_tree   reachable from load_workbook  (call path 3)
+  worksheet._writer.WorksheetWriter.write_dimensions   reachable from load_workbook  (call path 5)
+  comments.shape_writer.ShapeWriter.write   reachable from load_workbook  (call path 6)
+  reader.excel.ExcelReader.read_properties   reachable from load_workbook  (call path 2)
+  styles.cell_style.StyleArray.__new__   reachable from load_workbook  (call path 6)
+  worksheet.merge.MergeCell.__init__   reachable from load_workbook  (call path 5)
+  pivot.cache.CacheDefinition.to_tree   reachable from load_workbook  (call path 5)
+  chart.label.DataLabelList.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_rows   reachable from load_workbook  (call path 3)
+  chart.surface_chart.SurfaceChart.__init__   reachable from load_workbook  (call path 5)
+  styles.named_styles.NamedStyleList.append   reachable from load_workbook  (call path 3)
+  descriptors.base.Set.__init__   reachable from load_workbook  (call path 5)
+  drawing.spreadsheet_drawing.AbsoluteAnchor.__init__   reachable from load_workbook  (call path 4)
+  chart.reference.Reference.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write_legacy   reachable from load_workbook  (call path 4)
+  worksheet._writer.WorksheetWriter.rows   reachable from load_workbook  (call path 4)
+  worksheet._read_only.ReadOnlyWorksheet._get_size   reachable from load_workbook  (call path 4)
+  packaging.manifest.Manifest.append   reachable from load_workbook  (call path 3)
+  descriptors.base.NoneSet.__init__   reachable from load_workbook  (call path 5)
+  styles.named_styles.NamedStyleList.__init__   reachable from load_workbook  (call path 5)
+  chart.axis.TextAxis.__init__   reachable from load_workbook  (call path 5)
+  reader.excel.ExcelReader.read_worksheets   reachable from load_workbook  (call path 2)
+  styles.stylesheet.Stylesheet._merge_named_styles   reachable from load_workbook  (call path 6)
+  chart._chart.ChartBase.__init__   reachable from load_workbook  (call path 5)
+  chart.area_chart._AreaChartBase.__init__   reachable from load_workbook  (call path 5)
+  worksheet.dimensions.DimensionHolder.to_tree   reachable from load_workbook  (call path 5)
+  worksheet.filters.StringFilter.to_tree   reachable from load_workbook  (call path 5)
+  styles.differential.DifferentialStyleList.add   reachable from load_workbook  (call path 4)
+  formatting.formatting.ConditionalFormattingList.add   reachable from load_workbook  (call path 4)
+  reader.drawings.find_images   reachable from load_workbook  (call path 3)
+  styles.stylesheet.Stylesheet.__init__   reachable from load_workbook  (call path 5)
+  worksheet.cell_range.MultiCellRange.__init__   reachable from load_workbook  (call path 5)
+  reader.excel.ExcelReader.read_custom   reachable from load_workbook  (call path 2)
+  worksheet.cell_range.MultiCellRange.remove   reachable from load_workbook  (call path 6)
+  cell.cell.WriteOnlyCell   reachable from load_workbook  (call path 6)
+  packaging.custom._CustomDocumentPropertyList.to_tree   reachable from load_workbook  (call path 5)
+  pivot.table.ConditionalFormatList._dedupe   reachable from load_workbook  (call path 6)
+  worksheet._writer.WorksheetWriter.write_breaks   reachable from load_workbook  (call path 4)
+  worksheet._write_only.WriteOnlyWorksheet._get_writer   reachable from load_workbook  (call path 3)
+  workbook.workbook.Workbook.close   reachable from load_workbook  (call path 2)
+  worksheet._writer.WorksheetWriter.write_scenarios   reachable from load_workbook  (call path 4)
+  worksheet.table.TablePartList.append   reachable from load_workbook  (call path 3)
+  worksheet._reader.WorksheetReader.bind_cells   reachable from load_workbook  (call path 4)
+  formula.tokenizer.Tokenizer.save_token   reachable from load_workbook  (call path 7)
+  drawing.effect.InnerShadowEffect.__init__   reachable from load_workbook  (call path 5)
+  utils.cell.get_column_interval   reachable from load_workbook  (call path 5)
+  descriptors.nested.NestedBool.from_tree   reachable from load_workbook  (call path 3)
+  comments.shape_writer._shape_factory   reachable from load_workbook  (call path 8)
+  drawing.spreadsheet_drawing.OneCellAnchor.__init__   reachable from load_workbook  (call path 5)
+  workbook.workbook.Workbook.__init__   reachable from load_workbook  (call path 4)
+  formula.tokenizer.Tokenizer.check_scientific_notation   reachable from load_workbook  (call path 7)
+  descriptors.container.ElementList.append   reachable from load_workbook  (call path 3)
+  chart._chart.ChartBase.append   reachable from load_workbook  (call path 3)
+  reader.excel.ExcelReader.read_theme   reachable from load_workbook  (call path 2)
+  packaging.custom._CustomDocumentProperty.to_tree   reachable from load_workbook  (call path 5)
+  worksheet._reader.WorkSheetParser.parse_dimensions   reachable from load_workbook  (call path 5)
+  cell.rich_text.CellRichText.append   reachable from load_workbook  (call path 3)
+  worksheet.table.TableColumn.from_tree   reachable from load_workbook  (call path 3)
+  styles.cell_style.CellStyle.to_array   reachable from load_workbook  (call path 7)
+  worksheet.cell_range.CellRange.__init__   reachable from load_workbook  (call path 5)
+  workbook.external_link.external.ExternalLink.to_tree   reachable from load_workbook  (call path 5)
+  workbook.workbook.Workbook.remove   reachable from load_workbook  (call path 6)
+  worksheet._writer.WorksheetWriter.write_top   reachable from load_workbook  (call path 4)
+  descriptors.base.Default.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.__init__   reachable from load_workbook  (call path 4)
+  utils.bound_dictionary.BoundDictionary.__init__   reachable from load_workbook  (call path 5)
+  worksheet.worksheet.Worksheet.cell   reachable from load_workbook  (call path 6)
+  descriptors.base.Length.__init__   reachable from load_workbook  (call path 5)
+  chart.radar_chart.RadarChart.__init__   reachable from load_workbook  (call path 5)
+  worksheet._write_only.WriteOnlyWorksheet._write_rows   reachable from load_workbook  (call path 4)
+  styles.named_styles.NamedStyle._recalculate   reachable from load_workbook  (call path 4)
+  worksheet._read_only.ReadOnlyWorksheet.__init__   reachable from load_workbook  (call path 3)
+  descriptors.sequence.Sequence.to_tree   reachable from load_workbook  (call path 5)
+  styles.stylesheet.Stylesheet._expand_named_style   reachable from load_workbook  (call path 7)
+  styles.named_styles.NamedStyle.__init__   reachable from load_workbook  (call path 5)
+  worksheet.dimensions.ColumnDimension.__init__   reachable from load_workbook  (call path 5)
+  descriptors.sequence.NestedSequence.to_tree   reachable from load_workbook  (call path 5)
+  descriptors.base.Max.__init__   reachable from load_workbook  (call path 5)
+  reader.excel.ExcelReader.read_workbook   reachable from load_workbook  (call path 2)
+  utils.indexed_list.IndexedList.add   reachable from load_workbook  (call path 4)
+  descriptors.container.ElementList.from_tree   reachable from load_workbook  (call path 3)
+  utils.cell.quote_sheetname   reachable from load_workbook  (call path 8)
+  cell.cell.Cell.__init__   reachable from load_workbook  (call path 4)
+  workbook.defined_name.DefinedName.type   reachable from load_workbook  (call path 4)
+  worksheet.worksheet.Worksheet.values   reachable from load_workbook  (call path 4)
+  reader.excel.ExcelReader.read_manifest   reachable from load_workbook  (call path 2)
+  comments.shape_writer.ShapeWriter.add_comment_shape   reachable from load_workbook  (call path 7)
+  styles.differential.DifferentialStyleList.append   reachable from load_workbook  (call path 3)
+  drawing.effect.OuterShadow.__init__   reachable from load_workbook  (call path 5)
+  worksheet._writer.WorksheetWriter.write   reachable from load_workbook  (call path 6)
+  formula.translate.Translator.translate_range   reachable from load_workbook  (call path 8)
+  worksheet._writer.WorksheetWriter.write_formatting   reachable from load_workbook  (call path 4)
+  chart.bubble_chart.BubbleChart.__init__   reachable from load_workbook  (call path 5)
+  worksheet.merge.MergedCellRange.format   reachable from load_workbook  (call path 3)
+
+openpyxl                 time=  0.1s  topology=204   methods(composite)=736   traversals=312  triggered=262  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/OOXML/pypi/openpyxl/results/findings.json

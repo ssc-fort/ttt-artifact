@@ -1,0 +1,126 @@
+{
+  "target": "pickle",
+  "analysisMillis": 181,
+  "composites": [
+    {
+      "container": "pickle._Unpickler",
+      "component": "pickle._Unpickler",
+      "intermediate": null,
+      "field": "memo",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "pickle._Unpickler",
+      "component": "pickle._Unpickler",
+      "intermediate": null,
+      "field": "metastack",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "pickle._Unpickler",
+      "component": "pickle._Unpickler",
+      "intermediate": null,
+      "field": "stack",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "pickle._Pickler",
+      "component": "pickle._Pickler",
+      "intermediate": null,
+      "field": "memo",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "pickle._Framer",
+      "component": "pickle._Framer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "pickle._Unframer",
+      "component": "pickle._Unframer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "pickle._Unpickler",
+      "component": "pickle._Unpickler",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "pickle._Pickler",
+      "component": "pickle._Pickler",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "pickle._Framer.write",
+      "componentType": "pickle._Framer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Unframer.readinto",
+      "componentType": "pickle._Unframer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Unframer.read",
+      "componentType": "pickle._Unframer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Unframer.readline",
+      "componentType": "pickle._Unframer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Unpickler.load_frame",
+      "componentType": "pickle._Unpickler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Pickler.save_global",
+      "componentType": "pickle._Pickler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Pickler.save_pers",
+      "componentType": "pickle._Pickler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Pickler._batch_setitems",
+      "componentType": "pickle._Pickler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Pickler._batch_appends",
+      "componentType": "pickle._Pickler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Pickler.save_reduce",
+      "componentType": "pickle._Pickler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pickle._Pickler.save",
+      "componentType": "pickle._Pickler",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "pickle._Unframer.read",
+      "entryPoint": "pickle._Unpickler.load",
+      "callPathLength": 1
+    }
+  ]
+}

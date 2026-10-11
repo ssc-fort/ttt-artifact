@@ -1,0 +1,12 @@
+module cbor-04-flat-array
+
+go 1.26.4
+
+require (
+	github.com/fxamacker/cbor/v2 v2.9.3
+	go-ttt v0.0.0
+)
+
+require github.com/x448/float16 v0.8.4 // indirect
+
+replace go-ttt => ../../../../../../../go-ttt

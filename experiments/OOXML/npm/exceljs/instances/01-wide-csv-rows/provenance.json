@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/OOXML/npm/exceljs/results/findings.json",
+  "match": "CSV.read / StringChunk.toBuffer (streaming CSV parse), reachable from read",
+  "note": "Jelly-TTT-informed (Jelly call-graph backend), hand-crafted payload: exceljs has no sibling npm PoV instance to port, so a wide CSV is fed to Workbook.csv.read to drive the CSV.read / StringChunk.toBuffer traversals Jelly flagged as reachable from the read entry."
+}

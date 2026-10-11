@@ -1,0 +1,90 @@
+==================================================================
+TTT analysis report: msgpack
+time: 0.0 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [5]
+  ExtType -> ExtType [INFERRED] (field (inferred: recursive self/param descent))   [ext.ExtType <: ext.ExtType]
+  Unpacker -> Unpacker [INFERRED] (field (inferred: recursive self/param descent))   [fallback.Unpacker <: fallback.Unpacker]
+  Packer -> Packer [INFERRED] (field (inferred: recursive self/param descent))   [fallback.Packer <: fallback.Packer]
+  Timestamp -> Timestamp [INFERRED] (field (inferred: recursive self/param descent))   [ext.Timestamp <: ext.Timestamp]
+  fallback -> fallback [INFERRED] (field (inferred: recursive self/param descent))   [fallback <: fallback]
+
+METHODS with a composite-typed parameter  [49]
+  ext.ExtType.__new__
+  fallback.Unpacker.__init__
+  fallback.Unpacker.feed
+  fallback.Unpacker._consume
+  fallback.Unpacker._got_extradata
+  fallback.Unpacker._get_extradata
+  fallback.Unpacker.read_bytes
+  fallback.Unpacker._read
+  fallback.Unpacker._reserve
+  fallback.Unpacker._read_header
+  fallback.Unpacker._unpack
+  fallback.Unpacker.__iter__
+  fallback.Unpacker.__next__
+  fallback.Unpacker.skip
+  fallback.Unpacker.unpack
+  fallback.Unpacker.read_array_header
+  fallback.Unpacker.read_map_header
+  fallback.Unpacker.tell
+  fallback.Packer.__init__
+  fallback.Packer._pack
+  fallback.Packer.pack
+  fallback.Packer.pack_map_pairs
+  fallback.Packer.pack_array_header
+  fallback.Packer.pack_map_header
+  fallback.Packer.pack_ext_type
+  fallback.Packer._pack_array_header
+  fallback.Packer._pack_map_header
+  fallback.Packer._pack_map_pairs
+  fallback.Packer._pack_raw_header
+  fallback.Packer._pack_bin_header
+  fallback.Packer.bytes
+  fallback.Packer.reset
+  fallback.Packer.getbuffer
+  ext.Timestamp.__init__
+  ext.Timestamp.__repr__
+  ext.Timestamp.__eq__
+  ext.Timestamp.__ne__
+  ext.Timestamp.__hash__
+  ext.Timestamp.from_bytes
+  ext.Timestamp.to_bytes
+  ext.Timestamp.from_unix
+  ext.Timestamp.to_unix
+  ext.Timestamp.from_unix_nano
+  ext.Timestamp.to_unix_nano
+  ext.Timestamp.to_datetime
+  ext.Timestamp.from_datetime
+  fallback._check_type_strict
+  fallback._get_data_from_buffer
+  fallback.unpackb
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [16]
+  pack   (component ) [confirmed]
+  ext.ExtType.__new__   (component ExtType) [confirmed]
+  fallback.Unpacker._unpack   (component Unpacker) [confirmed]
+  fallback.Packer._pack   (component Packer) [confirmed]
+  fallback.Packer.getbuffer   (component Packer) [confirmed]
+  ext.Timestamp.to_bytes   (component Timestamp) [confirmed]
+  fallback.Packer._pack_map_header   (component Packer) [confirmed]
+  fallback.Packer._pack_map_pairs   (component Packer) [confirmed]
+  fallback.Packer._pack_raw_header   (component Packer) [confirmed]
+  fallback.Packer._pack_bin_header   (component Packer) [confirmed]
+  fallback.Packer._pack_array_header   (component Packer) [confirmed]
+  fallback.Packer.pack   (component Packer) [confirmed]
+  fallback.Unpacker.unpack   (component Unpacker) [confirmed]
+  ext.Timestamp.from_bytes   (component Timestamp) [confirmed]
+  fallback.unpackb   (component fallback) [confirmed]
+  unpack   (component ) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [5]
+  unpack   reachable from _unpack  (call path 2)
+  fallback.unpackb   reachable from unpackb  (call path 0)
+  fallback.Unpacker.unpack   reachable from _unpack  (call path 2)
+  ext.Timestamp.from_bytes   reachable from _unpack  (call path 1)
+  fallback.Unpacker._unpack   reachable from _unpack  (call path 0)
+
+msgpack                  time=  0.0s  topology=5     methods(composite)=49    traversals=16   triggered=5  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/results/findings.json

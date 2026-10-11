@@ -1,0 +1,937 @@
+{
+  "target": "odf",
+  "analysisMillis": 1957,
+  "composites": [
+    {
+      "container": "element.Element",
+      "component": "element.Element",
+      "intermediate": null,
+      "field": "childNodes",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "element.Element",
+      "component": "element.Element",
+      "intermediate": null,
+      "field": "attributes",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2moinmoin.ODF2MoinMoin",
+      "component": "odf2moinmoin.ODF2MoinMoin",
+      "intermediate": null,
+      "field": "footnotes",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2moinmoin.ODF2MoinMoin",
+      "component": "odf2moinmoin.ODF2MoinMoin",
+      "intermediate": null,
+      "field": "textStyles",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2moinmoin.ODF2MoinMoin",
+      "component": "odf2moinmoin.ODF2MoinMoin",
+      "intermediate": null,
+      "field": "paragraphStyles",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2moinmoin.ODF2MoinMoin",
+      "component": "odf2moinmoin.ODF2MoinMoin",
+      "intermediate": null,
+      "field": "listStyles",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2moinmoin.ODF2MoinMoin",
+      "component": "odf2moinmoin.ODF2MoinMoin",
+      "intermediate": null,
+      "field": "fixedFonts",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2moinmoin.ODF2MoinMoin",
+      "component": "odf2moinmoin.ODF2MoinMoin",
+      "intermediate": null,
+      "field": "elements",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.TagStack",
+      "component": "odf2xhtml.TagStack",
+      "intermediate": null,
+      "field": "stack",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "elements",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "notedict",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "lines",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "data",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "htmlstack",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "pstack",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "listtypes",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "headinglevels",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "anchors",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "stylestack",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "styledict",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "metatags",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "notebody",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "_csslines",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "opendocument.OpenDocument",
+      "component": "opendocument.OpenDocument",
+      "intermediate": null,
+      "field": "childobjects",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "opendocument.OpenDocument",
+      "component": "opendocument.OpenDocument",
+      "intermediate": null,
+      "field": "_extra",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "opendocument.OpenDocument",
+      "component": "opendocument.OpenDocument",
+      "intermediate": null,
+      "field": "Pictures",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "opendocument.OpenDocument",
+      "component": "opendocument.OpenDocument",
+      "intermediate": null,
+      "field": "element_dict",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "opendocument.OpenDocument",
+      "component": "opendocument.OpenDocument",
+      "intermediate": null,
+      "field": "_styles_dict",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "opendocument.OpenDocument",
+      "component": "opendocument.OpenDocument",
+      "intermediate": null,
+      "field": "_styles_ooo_fix",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "element.Node",
+      "component": "element.Node",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "element.Element",
+      "component": "element.Element",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "odf2moinmoin.ODF2MoinMoin",
+      "component": "odf2moinmoin.ODF2MoinMoin",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "odf2xhtml.TagStack",
+      "component": "odf2xhtml.TagStack",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "odf2xhtml.ODF2XHTML",
+      "component": "odf2xhtml.ODF2XHTML",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "opendocument.OpenDocument",
+      "component": "opendocument.OpenDocument",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "teletype",
+      "component": "teletype",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "office",
+      "component": "office",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "presentation",
+      "component": "presentation",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "meta",
+      "component": "meta",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "text",
+      "component": "text",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "table",
+      "component": "table",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "opendocument",
+      "component": "opendocument",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "userfield.UserFields",
+      "component": "userfield.UserFields",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "attrconverters.AttrConverters",
+      "component": "attrconverters.AttrConverters",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "element.CDATASection",
+      "component": "element.CDATASection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "element.Text",
+      "component": "element.Text",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "element.Node.appendChild",
+      "componentType": "element.Node",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element._setOwnerDoc",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.toXml",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element._getElementsByObj",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.listToString",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.tableToString",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.textToString",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2xhtml.TagStack.pop",
+      "componentType": "odf2xhtml.TagStack",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2xhtml.ODF2XHTML.load",
+      "componentType": "odf2xhtml.ODF2XHTML",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2xhtml.ODF2XHTML._walknode",
+      "componentType": "odf2xhtml.ODF2XHTML",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.rebuild_caches",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.remove_from_caches",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.toXml",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument._parseoneelement",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument._savePictures",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument._saveXmlObjects",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "teletype.addTextToElement",
+      "componentType": "teletype",
+      "flowConfirmed": true
+    },
+    {
+      "method": "teletype.extractText",
+      "componentType": "teletype",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.setAttribute",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.addCDATA",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.addText",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2xhtml.ODF2XHTML.endElementNS",
+      "componentType": "odf2xhtml.ODF2XHTML",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2xhtml.ODF2XHTML.startElementNS",
+      "componentType": "odf2xhtml.ODF2XHTML",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.Body",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "presentation.Settings",
+      "componentType": "presentation",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.Settings",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.Document",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Node.removeChild",
+      "componentType": "element.Node",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.addElement",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.Scripts",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "meta.Generator",
+      "componentType": "meta",
+      "flowConfirmed": true
+    },
+    {
+      "method": "text.Meta",
+      "componentType": "text",
+      "flowConfirmed": true
+    },
+    {
+      "method": "table.Body",
+      "componentType": "table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.Styles",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.Meta",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.MasterStyles",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.FontFaceDecls",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "office.AutomaticStyles",
+      "componentType": "office",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.__init__",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.load",
+      "componentType": "opendocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.extractParagraphProperties",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.extractTextProperties",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.processStyles",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.processListStyles",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.getAttribute",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.processFontDeclarations",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.load",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "userfield.UserFields.loaddoc",
+      "componentType": "userfield.UserFields",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.allowed_attributes",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "attrconverters.AttrConverters.convert",
+      "componentType": "attrconverters.AttrConverters",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.setAttrNS",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.__register_stylename",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.build_caches",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.getElementsByType",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "userfield.UserFields.list_fields_and_values",
+      "componentType": "userfield.UserFields",
+      "flowConfirmed": true
+    },
+    {
+      "method": "userfield.UserFields.list_values",
+      "componentType": "userfield.UserFields",
+      "flowConfirmed": true
+    },
+    {
+      "method": "userfield.UserFields.get",
+      "componentType": "userfield.UserFields",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.getAttrNS",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.__init__",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.settingsxml",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.metaxml",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.contentxml",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.write_close_tag",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Element.write_open_tag",
+      "componentType": "element.Element",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.stylesxml",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.CDATASection.toXml",
+      "componentType": "element.CDATASection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.__manifestxml",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.__zipwrite",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "opendocument.OpenDocument.write",
+      "componentType": "opendocument.OpenDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "element.Text.toXml",
+      "componentType": "element.Text",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.inline_markup",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.paragraphToString",
+      "componentType": "odf2moinmoin.ODF2MoinMoin",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "element.Element.getAttrNS",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 3
+    },
+    {
+      "method": "odf2xhtml.ODF2XHTML.startElementNS",
+      "entryPoint": "odf2xhtml.ODF2XHTML.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "office.MasterStyles",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "office.Styles",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "table.Body",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "text.Meta",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "odf2xhtml.ODF2XHTML._walknode",
+      "entryPoint": "odf2xhtml.ODF2XHTML.load",
+      "callPathLength": 1
+    },
+    {
+      "method": "userfield.UserFields.loaddoc",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "office.Scripts",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "userfield.UserFields.list_values",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 3
+    },
+    {
+      "method": "opendocument.OpenDocument.__register_stylename",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 4
+    },
+    {
+      "method": "odf2xhtml.ODF2XHTML.load",
+      "entryPoint": "odf2xhtml.ODF2XHTML.load",
+      "callPathLength": 0
+    },
+    {
+      "method": "office.Settings",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.processListStyles",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 1
+    },
+    {
+      "method": "office.AutomaticStyles",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.processFontDeclarations",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 1
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.load",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 0
+    },
+    {
+      "method": "office.Meta",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "element.Element.allowed_attributes",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 3
+    },
+    {
+      "method": "userfield.UserFields.get",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "opendocument.load",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 0
+    },
+    {
+      "method": "odf2xhtml.TagStack.pop",
+      "entryPoint": "odf2xhtml.ODF2XHTML.load",
+      "callPathLength": 3
+    },
+    {
+      "method": "office.Document",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "office.Body",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "element.Element.getAttribute",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "element.Element._setOwnerDoc",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 3
+    },
+    {
+      "method": "attrconverters.AttrConverters.convert",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "element.Element.__init__",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 3
+    },
+    {
+      "method": "element.Element._getElementsByObj",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "odf2xhtml.ODF2XHTML.endElementNS",
+      "entryPoint": "odf2xhtml.ODF2XHTML.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "element.Element.setAttrNS",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 4
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.extractTextProperties",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "element.Node.removeChild",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 4
+    },
+    {
+      "method": "element.Element.setAttribute",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 4
+    },
+    {
+      "method": "meta.Generator",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.extractParagraphProperties",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "opendocument.OpenDocument.build_caches",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 3
+    },
+    {
+      "method": "element.Element.addElement",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "opendocument.OpenDocument.remove_from_caches",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "opendocument.OpenDocument.getElementsByType",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 1
+    },
+    {
+      "method": "office.FontFaceDecls",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "opendocument.OpenDocument.__init__",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 1
+    },
+    {
+      "method": "opendocument.OpenDocument.rebuild_caches",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "userfield.UserFields.list_fields_and_values",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 4
+    },
+    {
+      "method": "odf2moinmoin.ODF2MoinMoin.processStyles",
+      "entryPoint": "odf2moinmoin.ODF2MoinMoin.load",
+      "callPathLength": 1
+    },
+    {
+      "method": "element.Node.appendChild",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 3
+    },
+    {
+      "method": "presentation.Settings",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 2
+    },
+    {
+      "method": "element.Element.addText",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 4
+    },
+    {
+      "method": "element.Element.addCDATA",
+      "entryPoint": "opendocument.load",
+      "callPathLength": 4
+    }
+  ]
+}

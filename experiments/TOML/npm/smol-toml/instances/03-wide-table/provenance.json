@@ -1,0 +1,5 @@
+{
+  "kind": "manual",
+  "param": null,
+  "note": "Hand-designed, and not traceable to any finding of the static TTT analysis: parseKey appears nowhere in experiments/TOML/npm/smol-toml/results/ttt-analysis.txt, and the flat table it builds is not reported as a composite either. The analysis reports only the recursive value-parsing functions (extractValue, parseInlineTable, parseArray) and the stringify family -- an unbounded indexOf is not a recursive traversal over a composite, so the model cannot express it. Found by re-running a wide flat table on a doubling schedule rather than the harness's +1 escalation, after the same schedule change exposed the eemeli/yaml duplicate-key scan. Reported upstream: see disclosures/smol-toml/01-unbounded-dot-scan."
+}

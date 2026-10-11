@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/Protobuf/pypi/protobuf/instances/01-nested-groups",
+  "note": "ported from the protobuf (pypi) instance. google.golang.org/protobuf HAS been analysed and reports 311 triggers, but they are descriptor resolution (protogen.Message.resolveDependencies, filedesc), protojson, and the testing/protopack test helper \u2014 not the binary wire decoder this PoV drives through proto.Unmarshal. So the instance is not traceable to a finding."
+}

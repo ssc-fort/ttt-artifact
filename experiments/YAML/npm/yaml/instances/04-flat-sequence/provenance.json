@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/YAML/npm/js-yaml/instances/04-flat-sequence",
+  "note": "Payload shape ported from the sibling npm library js-yaml onto eemeli/yaml; predates this library's analysis run. Width rather than depth: the control for 01-nested-flow-sequence, hitting the same traversal with a flat collection so depth is ruled out as the cost driver."
+}

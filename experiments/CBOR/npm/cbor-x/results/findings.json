@@ -1,0 +1,533 @@
+{
+  "target": "dist",
+  "backend": "jelly",
+  "analysisMillis": 4524,
+  "jelly": {
+    "functions": 870,
+    "funEdges": 2485,
+    "files": 7
+  },
+  "composites": [
+    {
+      "container": "Decoder",
+      "component": "Decoder",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "readObject",
+      "component": "readObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "encode",
+      "component": "encode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Encoder",
+      "component": "Encoder",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "findRepetitiveStrings",
+      "component": "findRepetitiveStrings",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "U",
+      "component": "U",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "M",
+      "component": "M",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "F",
+      "component": "F",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "b",
+      "component": "b",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "we",
+      "component": "we",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "ke",
+      "component": "ke",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "k",
+      "component": "k",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "S",
+      "component": "S",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "ge",
+      "component": "ge",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Oe",
+      "component": "Oe",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "saveStructures",
+      "component": "saveStructures",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "Decoder.decode",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readObject",
+      "componentType": "readObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.decode",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readObject",
+      "componentType": "readObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "encode",
+      "componentType": "encode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObjectAsIterable",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.tryEncode",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObjectAsAsyncIterable",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "findRepetitiveStrings",
+      "componentType": "findRepetitiveStrings",
+      "flowConfirmed": true
+    },
+    {
+      "method": "U.mapDecode",
+      "componentType": "U",
+      "flowConfirmed": true
+    },
+    {
+      "method": "U.decode",
+      "componentType": "U",
+      "flowConfirmed": true
+    },
+    {
+      "method": "M",
+      "componentType": "M",
+      "flowConfirmed": true
+    },
+    {
+      "method": "F",
+      "componentType": "F",
+      "flowConfirmed": true
+    },
+    {
+      "method": "b",
+      "componentType": "b",
+      "flowConfirmed": true
+    },
+    {
+      "method": "we.k",
+      "componentType": "we",
+      "flowConfirmed": true
+    },
+    {
+      "method": "we.U",
+      "componentType": "we",
+      "flowConfirmed": true
+    },
+    {
+      "method": "we.I",
+      "componentType": "we",
+      "flowConfirmed": true
+    },
+    {
+      "method": "we.S",
+      "componentType": "we",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ke",
+      "componentType": "ke",
+      "flowConfirmed": true
+    },
+    {
+      "method": "encode",
+      "componentType": "encode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.decode",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readObject",
+      "componentType": "readObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "encode",
+      "componentType": "encode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObjectAsIterable",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.tryEncode",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObjectAsAsyncIterable",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "findRepetitiveStrings",
+      "componentType": "findRepetitiveStrings",
+      "flowConfirmed": true
+    },
+    {
+      "method": "k.mapDecode",
+      "componentType": "k",
+      "flowConfirmed": true
+    },
+    {
+      "method": "k.decode",
+      "componentType": "k",
+      "flowConfirmed": true
+    },
+    {
+      "method": "S",
+      "componentType": "S",
+      "flowConfirmed": true
+    },
+    {
+      "method": "F",
+      "componentType": "F",
+      "flowConfirmed": true
+    },
+    {
+      "method": "b",
+      "componentType": "b",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ge.k",
+      "componentType": "ge",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ge.U",
+      "componentType": "ge",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Oe",
+      "componentType": "Oe",
+      "flowConfirmed": true
+    },
+    {
+      "method": "encode",
+      "componentType": "encode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.decode",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readObject",
+      "componentType": "readObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "encode",
+      "componentType": "encode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObjectAsIterable",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.tryEncode",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObjectAsAsyncIterable",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "findRepetitiveStrings",
+      "componentType": "findRepetitiveStrings",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decoder.decode",
+      "componentType": "Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readObject",
+      "componentType": "readObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "encode",
+      "componentType": "encode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObjectAsIterable",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.tryEncode",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Encoder.encodeObjectAsAsyncIterable",
+      "componentType": "Encoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "findRepetitiveStrings",
+      "componentType": "findRepetitiveStrings",
+      "flowConfirmed": true
+    },
+    {
+      "method": "saveStructures",
+      "componentType": "saveStructures",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "Decoder.decode",
+      "entryPoint": "decode",
+      "callPathLength": 8
+    },
+    {
+      "method": "readObject",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    },
+    {
+      "method": "Decoder.decode",
+      "entryPoint": "decode",
+      "callPathLength": 8
+    },
+    {
+      "method": "readObject",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    },
+    {
+      "method": "U.mapDecode",
+      "entryPoint": "decode",
+      "callPathLength": 9
+    },
+    {
+      "method": "U.decode",
+      "entryPoint": "decode",
+      "callPathLength": 7
+    },
+    {
+      "method": "M",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    },
+    {
+      "method": "F",
+      "entryPoint": "decode",
+      "callPathLength": 5
+    },
+    {
+      "method": "b",
+      "entryPoint": "decode",
+      "callPathLength": 6
+    },
+    {
+      "method": "we.k",
+      "entryPoint": "decode",
+      "callPathLength": 5
+    },
+    {
+      "method": "we.U",
+      "entryPoint": "decode",
+      "callPathLength": 6
+    },
+    {
+      "method": "we.I",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    },
+    {
+      "method": "we.S",
+      "entryPoint": "decode",
+      "callPathLength": 5
+    },
+    {
+      "method": "ke",
+      "entryPoint": "decode",
+      "callPathLength": 6
+    },
+    {
+      "method": "encode",
+      "entryPoint": "decode",
+      "callPathLength": 7
+    },
+    {
+      "method": "Decoder.decode",
+      "entryPoint": "decode",
+      "callPathLength": 8
+    },
+    {
+      "method": "readObject",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    },
+    {
+      "method": "k.mapDecode",
+      "entryPoint": "decode",
+      "callPathLength": 9
+    },
+    {
+      "method": "k.decode",
+      "entryPoint": "decode",
+      "callPathLength": 7
+    },
+    {
+      "method": "S",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    },
+    {
+      "method": "F",
+      "entryPoint": "decode",
+      "callPathLength": 5
+    },
+    {
+      "method": "b",
+      "entryPoint": "decode",
+      "callPathLength": 6
+    },
+    {
+      "method": "ge.k",
+      "entryPoint": "decode",
+      "callPathLength": 5
+    },
+    {
+      "method": "ge.U",
+      "entryPoint": "decode",
+      "callPathLength": 6
+    },
+    {
+      "method": "Oe",
+      "entryPoint": "decode",
+      "callPathLength": 6
+    },
+    {
+      "method": "encode",
+      "entryPoint": "decode",
+      "callPathLength": 7
+    },
+    {
+      "method": "Decoder.decode",
+      "entryPoint": "decode",
+      "callPathLength": 8
+    },
+    {
+      "method": "readObject",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    },
+    {
+      "method": "Decoder.decode",
+      "entryPoint": "decode",
+      "callPathLength": 1
+    },
+    {
+      "method": "readObject",
+      "entryPoint": "decode",
+      "callPathLength": 4
+    }
+  ]
+}

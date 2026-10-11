@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/Ion/pypi/ion-python/instances/02-nested-struct",
+  "note": "ported from the ion-python instance. ion-go HAS been analysed, but every triggered traversal it reports is on the ENCODER (ion.Encoder.encodeArray/encodeMap/encodePtr/encodeValue); nothing on the reader path this PoV drives through Unmarshal. So the instance is not traceable to a finding."
+}

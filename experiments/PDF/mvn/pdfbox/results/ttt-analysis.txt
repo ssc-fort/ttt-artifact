@@ -1,0 +1,1327 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/commons-logging-1.3.5.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/fontbox-3.0.7.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/pdfbox-3.0.7.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/pdfbox-io-3.0.7.jar
+time: 17.0 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [78]
+  Composite[cont=SubstituteLoggingEvent, comp=SubstituteLoggingEvent, field=logger via SubstituteLogger, kind=INDIRECT]
+  Composite[cont=SubstituteLogger, comp=Logger, field=_delegate, kind=FIELD]
+  Composite[cont=SubstituteLogger, comp=SubstituteLogger, field=eventRecordingLogger via EventRecordingLogger, kind=INDIRECT]
+  Composite[cont=SubstituteLogger, comp=SubstituteLogger, field=eventQueue via SubstituteLoggingEvent, kind=INDIRECT]
+  Composite[cont=EventRecordingLogger, comp=Logger, field=logger via SubstituteLogger, kind=INDIRECT]
+  Composite[cont=BasicMarker, comp=Marker, field=referenceList, kind=COLLECTION]
+  Composite[cont=WeakHashtable$1, comp=Enumeration, field=val$enumer, kind=FIELD]
+  Composite[cont=CFFCIDFont, comp=CFFCIDFont, field=reader via CFFCIDFont$PrivateType1CharStringReader, kind=INDIRECT]
+  Composite[cont=CFFCIDFont$PrivateType1CharStringReader, comp=CFFCIDFont$PrivateType1CharStringReader, field=this$0 via CFFCIDFont, kind=INDIRECT]
+  Composite[cont=CFFType1Font, comp=CFFType1Font, field=reader via CFFType1Font$PrivateType1CharStringReader, kind=INDIRECT]
+  Composite[cont=EmbeddedCharset, comp=CFFCharset, field=charset, kind=FIELD]
+  Composite[cont=RandomAccessReadView, comp=RandomAccessRead, field=randomAccessRead, kind=FIELD]
+  Composite[cont=CFFType1Font$PrivateType1CharStringReader, comp=CFFType1Font$PrivateType1CharStringReader, field=this$0 via CFFType1Font, kind=INDIRECT]
+  Composite[cont=GlyfCompositeDescript, comp=GlyphDescription, field=descriptions, kind=COLLECTION]
+  Composite[cont=RandomAccessReadBuffer, comp=RandomAccessReadBuffer, field=rarbCopies, kind=COLLECTION]
+  Composite[cont=ScratchFile, comp=ScratchFile, field=buffers via ScratchFileBuffer, kind=INDIRECT]
+  Composite[cont=ScratchFileBuffer, comp=ScratchFileBuffer, field=pageHandler via ScratchFile, kind=INDIRECT]
+  Composite[cont=TTCDataStream, comp=TTFDataStream, field=stream, kind=FIELD]
+  Composite[cont=RandomAccessReadBufferedFile, comp=RandomAccessReadBufferedFile, field=rafCopies, kind=COLLECTION]
+  Composite[cont=RandomAccessReadBufferedFile$1, comp=Map, field=this$0 via RandomAccessReadBufferedFile, kind=INDIRECT]
+  Composite[cont=Type1Font, comp=Type1CharStringReader, field=charStringCache via Type1CharString, kind=INDIRECT]
+  Composite[cont=PDDocument, comp=PDDocument, field=documentCatalog via PDDocumentCatalog, kind=INDIRECT]
+  Composite[cont=COSDocument, comp=COSBase, field=objectPool via COSObject, kind=INDIRECT]
+  Composite[cont=COSDocument, comp=COSBase, field=trailer via COSDictionary, kind=INDIRECT]
+  Composite[cont=COSDictionary, comp=COSBase, field=items, kind=COLLECTION]
+  Composite[cont=COSDictionary, comp=COSUpdateInfo, field=updateState via COSUpdateState, kind=INDIRECT]
+  Composite[cont=PDDocumentCatalog, comp=PDDocumentCatalog, field=document via PDDocument, kind=INDIRECT]
+  Composite[cont=PDAcroForm, comp=PDAcroForm, field=fieldCache via PDField, kind=INDIRECT]
+  Composite[cont=PDField, comp=PDField, field=acroForm via PDAcroForm, kind=INDIRECT]
+  Composite[cont=COSArray, comp=COSBase, field=objects, kind=COLLECTION]
+  Composite[cont=COSArray, comp=COSUpdateInfo, field=updateState via COSUpdateState, kind=INDIRECT]
+  Composite[cont=COSObject, comp=COSBase, field=baseObject, kind=FIELD]
+  Composite[cont=COSObject, comp=COSUpdateInfo, field=updateState via COSUpdateState, kind=INDIRECT]
+  Composite[cont=COSArrayList, comp=List, field=array via COSArray, kind=INDIRECT]
+  Composite[cont=COSArrayList, comp=List, field=actual, kind=COLLECTION]
+  Composite[cont=PDDeviceRGB, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDPattern, comp=PDColorSpace, field=underlyingColorSpace, kind=FIELD]
+  Composite[cont=SequenceRandomAccessRead, comp=RandomAccessRead, field=readerList, kind=COLLECTION]
+  Composite[cont=SequenceRandomAccessRead, comp=RandomAccessRead, field=currentRandomAccessRead, kind=FIELD]
+  Composite[cont=PDType0Font, comp=PDType0Font, field=descendantFont via PDCIDFont, kind=INDIRECT]
+  Composite[cont=PDType0Font, comp=PDType0Font, field=embedder via PDCIDFontType2Embedder, kind=INDIRECT]
+  Composite[cont=COSDictionaryMap, comp=Map, field=map via COSDictionary, kind=INDIRECT]
+  Composite[cont=COSDictionaryMap, comp=Map, field=actuals, kind=COLLECTION]
+  Composite[cont=PDDeviceCMYK, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDDeviceGray, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDDeviceN, comp=PDColorSpace, field=alternateColorSpace, kind=FIELD]
+  Composite[cont=PDDeviceN, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDDeviceN, comp=PDColorSpace, field=processColorSpace, kind=FIELD]
+  Composite[cont=PDDeviceN, comp=PDColorSpace, field=spotColorSpaces via PDSeparation, kind=INDIRECT]
+  Composite[cont=PDLab, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDCalGray, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDICCBased, comp=PDColorSpace, field=alternateColorSpace, kind=FIELD]
+  Composite[cont=PDICCBased, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDSeparation, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDSeparation, comp=PDColorSpace, field=alternateColorSpace, kind=FIELD]
+  Composite[cont=PDIndexed, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDIndexed, comp=PDColorSpace, field=baseColorSpace, kind=FIELD]
+  Composite[cont=PDCalRGB, comp=PDColorSpace, field=initialColor via PDColor, kind=INDIRECT]
+  Composite[cont=PDCIDFont, comp=PDCIDFont, field=parent via PDType0Font, kind=INDIRECT]
+  Composite[cont=PDType3Font, comp=PDFont, field=resources via PDResources, kind=INDIRECT]
+  Composite[cont=PDCIDFontType2Embedder, comp=PDCIDFontType2Embedder, field=parent via PDType0Font, kind=INDIRECT]
+  Composite[cont=PDNumberTreeNode, comp=COSObjectable, field=valueType, kind=FIELD]
+  Composite[cont=PDNameTreeNode, comp=PDNameTreeNode, field=parent, kind=FIELD]
+  Composite[cont=DefaultResourceCache, comp=ResourceCache, field=extGStates via PDExtendedGraphicsState, kind=INDIRECT]
+  Composite[cont=PDFunctionType3, comp=PDFunction, field=functionsArray, kind=ARRAY]
+  Composite[cont=DictionaryEncoding, comp=Encoding, field=baseEncoding, kind=FIELD]
+  Composite[cont=CCITTFaxDecoderStream$Node, comp=CCITTFaxDecoderStream$Node, field=left, kind=FIELD]
+  Composite[cont=CCITTFaxDecoderStream$Node, comp=CCITTFaxDecoderStream$Node, field=right, kind=FIELD]
+  Composite[cont=FileSystemFontProvider, comp=FileSystemFontProvider, field=fontInfoList via FileSystemFontProvider$FSFontInfo, kind=INDIRECT]
+  Composite[cont=FileSystemFontProvider$FSFontInfo, comp=FileSystemFontProvider$FSFontInfo, field=parent via FileSystemFontProvider, kind=INDIRECT]
+  Composite[cont=PDFStreamEngine, comp=PDFStreamEngine, field=operators via OperatorProcessor, kind=INDIRECT]
+  Composite[cont=OperatorProcessor, comp=OperatorProcessor, field=context via PDFStreamEngine, kind=INDIRECT]
+  Composite[cont=PDParentTreeValue, comp=COSObjectable, field=obj, kind=FIELD]
+  Composite[cont=PageDrawer, comp=PageDrawer, field=tilingPaintFactory via TilingPaintFactory, kind=INDIRECT]
+  Composite[cont=PageDrawer, comp=PageDrawer, field=transparencyGroupStack via PageDrawer$TransparencyGroup, kind=INDIRECT]
+  Composite[cont=TilingPaintFactory, comp=TilingPaintFactory, field=drawer via PageDrawer, kind=INDIRECT]
+  Composite[cont=PageDrawer$TransparencyGroup, comp=PageDrawer$TransparencyGroup, field=this$0 via PageDrawer, kind=INDIRECT]
+  Composite[cont=RandomAccessReadMemoryMappedFile$lambda_close_0__40, comp=Consumer, field=cap0 via RandomAccessReadMemoryMappedFile, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [3034]
+  <org.slf4j.event.SubstituteLoggingEvent: void <init>()>
+  <org.slf4j.event.SubstituteLoggingEvent: org.slf4j.event.Level getLevel()>
+  <org.slf4j.event.SubstituteLoggingEvent: void setLevel(org.slf4j.event.Level)>
+  <org.slf4j.event.SubstituteLoggingEvent: java.util.List getMarkers()>
+  <org.slf4j.event.SubstituteLoggingEvent: void addMarker(org.slf4j.Marker)>
+  <org.slf4j.event.SubstituteLoggingEvent: java.lang.String getLoggerName()>
+  <org.slf4j.event.SubstituteLoggingEvent: void setLoggerName(java.lang.String)>
+  <org.slf4j.event.SubstituteLoggingEvent: org.slf4j.helpers.SubstituteLogger getLogger()>
+  <org.slf4j.event.SubstituteLoggingEvent: void setLogger(org.slf4j.helpers.SubstituteLogger)>
+  <org.slf4j.event.SubstituteLoggingEvent: java.lang.String getMessage()>
+  <org.slf4j.event.SubstituteLoggingEvent: void setMessage(java.lang.String)>
+  <org.slf4j.event.SubstituteLoggingEvent: java.lang.Object[] getArgumentArray()>
+  <org.slf4j.event.SubstituteLoggingEvent: void setArgumentArray(java.lang.Object[])>
+  <org.slf4j.event.SubstituteLoggingEvent: java.util.List getArguments()>
+  <org.slf4j.event.SubstituteLoggingEvent: long getTimeStamp()>
+  <org.slf4j.event.SubstituteLoggingEvent: void setTimeStamp(long)>
+  <org.slf4j.event.SubstituteLoggingEvent: java.lang.String getThreadName()>
+  <org.slf4j.event.SubstituteLoggingEvent: void setThreadName(java.lang.String)>
+  <org.slf4j.event.SubstituteLoggingEvent: java.lang.Throwable getThrowable()>
+  <org.slf4j.event.SubstituteLoggingEvent: void setThrowable(java.lang.Throwable)>
+  <org.slf4j.event.SubstituteLoggingEvent: java.util.List getKeyValuePairs()>
+  <org.slf4j.helpers.SubstituteLogger: void <init>(java.lang.String,java.util.Queue,boolean)>
+  <org.slf4j.helpers.SubstituteLogger: java.lang.String getName()>
+  <org.slf4j.helpers.SubstituteLogger: org.slf4j.spi.LoggingEventBuilder makeLoggingEventBuilder(org.slf4j.event.Level)>
+  <org.slf4j.helpers.SubstituteLogger: org.slf4j.spi.LoggingEventBuilder atLevel(org.slf4j.event.Level)>
+  <org.slf4j.helpers.SubstituteLogger: boolean isEnabledForLevel(org.slf4j.event.Level)>
+  <org.slf4j.helpers.SubstituteLogger: boolean isTraceEnabled()>
+  <org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String)>
+  <org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String,java.lang.Object)>
+  <org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String,java.lang.Object,java.lang.Object)>
+  <org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String,java.lang.Object[])>
+  <org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String,java.lang.Throwable)>
+  <org.slf4j.helpers.SubstituteLogger: boolean isTraceEnabled(org.slf4j.Marker)>
+  <org.slf4j.helpers.SubstituteLogger: void trace(org.slf4j.Marker,java.lang.String)>
+  <org.slf4j.helpers.SubstituteLogger: void trace(org.slf4j.Marker,java.lang.String,java.lang.Object)>
+  <org.slf4j.helpers.SubstituteLogger: void trace(org.slf4j.Marker,java.lang.String,java.lang.Object,java.lang.Object)>
+  <org.slf4j.helpers.SubstituteLogger: void trace(org.slf4j.Marker,java.lang.String,java.lang.Object[])>
+  <org.slf4j.helpers.SubstituteLogger: void trace(org.slf4j.Marker,java.lang.String,java.lang.Throwable)>
+  <org.slf4j.helpers.SubstituteLogger: org.slf4j.spi.LoggingEventBuilder atTrace()>
+  <org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>
+  <org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String)>
+  <org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object)>
+  <org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object,java.lang.Object)>
+  <org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object[])>
+  <org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Throwable)>
+  <org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled(org.slf4j.Marker)>
+  <org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String)>
+  <org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String,java.lang.Object)>
+  <org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String,java.lang.Object,java.lang.Object)>
+  <org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String,java.lang.Object[])>
+  ... (2984 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [394]
+  Traversal[<org.apache.commons.logging.impl.WeakHashtable$1: boolean hasMoreElements()>  on WeakHashtable$1 (flow unconfirmed)]
+  Traversal[<org.apache.commons.logging.impl.WeakHashtable$1: java.lang.Object nextElement()>  on WeakHashtable$1 (flow unconfirmed)]
+  Traversal[<org.apache.commons.logging.impl.WeakHashtable: void putAll(java.util.Map)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.CFFParser$DictData: java.util.List getArray(java.lang.String,java.util.List)>  on List (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.CFFParser$DictData: java.util.List getDelta(java.lang.String,java.util.List)>  on List (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.CFFParser: void concatenateMatrix(java.util.List,java.util.List)>  on List (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.CFFParser: void parseCIDFontDicts(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFParser$DictData,org.apache.fontbox.cff.CFFCIDFont,int)>  on CFFCIDFont (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.CFFParser: void parseType1Dicts(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFParser$DictData,org.apache.fontbox.cff.CFFType1Font,org.apache.fontbox.cff.CFFCharset)>  on CFFType1Font]
+  Traversal[<org.apache.fontbox.cff.CFFParser: org.apache.fontbox.cff.CFFEncoding readEncoding(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFCharset)>  on CFFCharset]
+  Traversal[<org.apache.fontbox.cff.CFFParser: org.apache.fontbox.cff.CFFParser$Format0Encoding readFormat0Encoding(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFCharset,int)>  on CFFCharset]
+  Traversal[<org.apache.fontbox.cff.CFFParser: org.apache.fontbox.cff.CFFParser$Format1Encoding readFormat1Encoding(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFCharset,int)>  on CFFCharset]
+  Traversal[<org.apache.fontbox.cff.CFFType1Font: void addToPrivateDict(java.lang.String,java.lang.Object)>  on CFFType1Font (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.EmbeddedCharset: void addSID(int,int,java.lang.String)>  on EmbeddedCharset (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.EmbeddedCharset: void addCID(int,int)>  on EmbeddedCharset (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.EmbeddedCharset: int getSIDForGID(int)>  on EmbeddedCharset (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.CFFTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void initData(org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void initSubtable(org.apache.fontbox.ttf.CmapTable,int,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype8(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype10(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype12(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype13(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype14(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype6(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype4(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype2(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype0(org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: java.util.Map readScriptList(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.ScriptTable readScriptTable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LangSysTable readLangSysTable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.FeatureListTable readFeatureList(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.FeatureTable readFeatureTable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupListTable readLookupList(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readLookupSubtable(org.apache.fontbox.ttf.TTFDataStream,long,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupTable readLookupTable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readSingleLookupSubTable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readMultipleSubstitutionSubtable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readAlternateSubstitutionSubtable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readLigatureSubstitutionSubtable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.gsub.LigatureSetTable readLigatureSetTable(org.apache.fontbox.ttf.TTFDataStream,long,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.gsub.LigatureTable readLigatureTable(org.apache.fontbox.ttf.TTFDataStream,long,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.CoverageTable readCoverageTable(org.apache.fontbox.ttf.TTFDataStream,long)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.RangeRecord readRangeRecord(org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.HeaderTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.HorizontalHeaderTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.HorizontalMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.IndexToLocationTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.KerningSubtable$PairData0Format0: void read(org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.KerningSubtable: void read(org.apache.fontbox.ttf.TTFDataStream,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.KerningSubtable: void readSubtable0(org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.KerningSubtable: void readSubtable0Format0(org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.KerningSubtable: void readSubtable0Format2(org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.KerningSubtable: void readSubtable1(org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.KerningTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.MaximumProfileTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.NameRecord: void initData(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.NamingTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.NamingTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream,boolean)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.OS2WindowsMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.PostScriptTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.RandomAccessReadDataStream: void <init>(org.apache.pdfbox.io.RandomAccessRead)>  on RandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: int read()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: long readLong()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: void seek(long)>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: int read(byte[],int,int)>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: long getCurrentPosition()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: long getOriginalDataSize()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: float read32Fixed()>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: java.lang.String readString(int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: java.lang.String readString(int,java.nio.charset.Charset)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: int readSignedByte()>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: int readUnsignedByte()>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: long readUnsignedInt()>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: int readUnsignedShort()>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: int[] readUnsignedByteArray(int)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: int[] readUnsignedShortArray(int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: short readSignedShort()>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: java.util.Calendar readInternationalDate()>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTFDataStream: byte[] read(int)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.VerticalHeaderTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.VerticalMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.VerticalOriginTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: org.apache.fontbox.ttf.model.GsubData getGsubData(java.util.Map,org.apache.fontbox.ttf.table.common.FeatureListTable,org.apache.fontbox.ttf.table.common.LookupListTable)>  on Map]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor$ScriptTableDetails getSupportedLanguage(java.util.Map)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void populateGsubData(java.util.Map,org.apache.fontbox.ttf.table.common.LangSysTable,org.apache.fontbox.ttf.table.common.FeatureListTable,org.apache.fontbox.ttf.table.common.LookupListTable)>  on Map]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void populateGsubData(java.util.Map,org.apache.fontbox.ttf.table.common.FeatureRecord,org.apache.fontbox.ttf.table.common.LookupListTable)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractData(java.util.Map,org.apache.fontbox.ttf.table.common.LookupTable)>  on Map]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromSingleSubstTableFormat1Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeSingleSubstFormat1)>  on Map]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromSingleSubstTableFormat2Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeSingleSubstFormat2)>  on Map]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromMultipleSubstitutionFormat1Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeMultipleSubstitutionFormat1)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromLigatureSubstitutionSubstFormat1Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeLigatureSubstitutionSubstFormat1)>  on Map]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromAlternateSubstitutionSubstFormat1Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeAlternateSubstitutionFormat1)>  on Map]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromLigatureTable(java.util.Map,org.apache.fontbox.ttf.table.gsub.LigatureTable)>  on Map]
+  Traversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void putNewSubstitutionEntry(java.util.Map,int,java.util.List)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSArray: void add(org.apache.pdfbox.cos.COSBase)>  on COSArray]
+  Traversal[<org.apache.pdfbox.cos.COSArray: void add(org.apache.pdfbox.pdmodel.common.COSObjectable)>  on COSArray]
+  Traversal[<org.apache.pdfbox.cos.COSArray: void clear()>  on COSArray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSArray: void set(int,org.apache.pdfbox.cos.COSBase)>  on COSArray]
+  Traversal[<org.apache.pdfbox.cos.COSArray: org.apache.pdfbox.cos.COSBase getObject(int)>  on COSArray]
+  Traversal[<org.apache.pdfbox.cos.COSArray: org.apache.pdfbox.cos.COSBase remove(int)>  on COSArray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSArray: float[] toFloatArray()>  on COSArray]
+  Traversal[<org.apache.pdfbox.cos.COSArray: void setFloatArray(float[])>  on COSArray]
+  Traversal[<org.apache.pdfbox.cos.COSArray: java.util.List toCOSNameStringList()>  on COSArray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSArray: org.apache.pdfbox.cos.COSBase maybeWrap(org.apache.pdfbox.cos.COSBase)>  on COSArray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSArray: void lambda$ofCOSStrings$5(org.apache.pdfbox.cos.COSArray,java.lang.String)>  on COSArray]
+  Traversal[<org.apache.pdfbox.cos.COSArray: void lambda$new$0(org.apache.pdfbox.pdmodel.common.COSObjectable)>  on COSArray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: int size()>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: void clear()>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSBase getDictionaryObject(java.lang.String)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSBase getDictionaryObject(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSBase getDictionaryObject(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: void setItem(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSBase)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: void setInt(org.apache.pdfbox.cos.COSName,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: void setLong(org.apache.pdfbox.cos.COSName,long)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSName getCOSName(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSDictionary getCOSDictionary(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSStream getCOSStream(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSArray getCOSArray(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getNameAsString(java.lang.String)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getNameAsString(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getNameAsString(java.lang.String,java.lang.String)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getNameAsString(org.apache.pdfbox.cos.COSName,java.lang.String)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getString(java.lang.String)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getString(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: boolean getBoolean(org.apache.pdfbox.cos.COSName,boolean)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: boolean getBoolean(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName,boolean)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: int getInt(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: int getInt(java.lang.String,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: int getInt(org.apache.pdfbox.cos.COSName,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: int getInt(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: long getLong(org.apache.pdfbox.cos.COSName,long)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: float getFloat(java.lang.String)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: float getFloat(org.apache.pdfbox.cos.COSName)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: float getFloat(java.lang.String,float)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: float getFloat(org.apache.pdfbox.cos.COSName,float)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: void removeItem(org.apache.pdfbox.cos.COSName)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSBase getItem(org.apache.pdfbox.cos.COSName)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.util.Set keySet()>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.util.Set entrySet()>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: void addAll(org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: boolean containsKey(org.apache.pdfbox.cos.COSName)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSDictionary asUnmodifiableDictionary()>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getDictionaryString(org.apache.pdfbox.cos.COSBase,java.util.List)>  on COSBase]
+  Traversal[<org.apache.pdfbox.cos.COSDocument: void <init>(org.apache.pdfbox.io.RandomAccessStreamCache$StreamCacheCreateFunction,org.apache.pdfbox.cos.ICOSParser)>  on COSDocument]
+  Traversal[<org.apache.pdfbox.cos.COSDocument: org.apache.pdfbox.io.RandomAccessStreamCache getStreamCache(org.apache.pdfbox.io.RandomAccessStreamCache$StreamCacheCreateFunction)>  on COSDocument (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDocument: org.apache.pdfbox.cos.COSStream createCOSStream(org.apache.pdfbox.cos.COSDictionary,long,long)>  on COSDocument]
+  Traversal[<org.apache.pdfbox.cos.COSDocument: void close()>  on COSDocument]
+  Traversal[<org.apache.pdfbox.cos.COSDocument: org.apache.pdfbox.cos.COSObject getObjectFromPool(org.apache.pdfbox.cos.COSObjectKey)>  on COSDocument (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSDocument: org.apache.pdfbox.cos.COSObject lambda$getObjectFromPool$1(org.apache.pdfbox.cos.COSObjectKey)>  on COSDocument (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.cos.COSInputStream: org.apache.pdfbox.cos.COSInputStream create(java.util.List,org.apache.pdfbox.cos.COSDictionary,java.io.InputStream,org.apache.pdfbox.filter.DecodeOptions)>  on List]
+  Traversal[<org.apache.pdfbox.cos.COSObject: org.apache.pdfbox.cos.COSBase getObject()>  on COSObject]
+  Traversal[<org.apache.pdfbox.cos.COSStream: void <init>(org.apache.pdfbox.io.RandomAccessStreamCache,org.apache.pdfbox.io.RandomAccessReadView)>  on RandomAccessReadView]
+  Traversal[<org.apache.pdfbox.cos.COSUpdateState: void setOriginDocumentState(org.apache.pdfbox.cos.COSDocumentState)>  on COSUpdateState]
+  Traversal[<org.apache.pdfbox.cos.COSUpdateState: void setOriginDocumentState(org.apache.pdfbox.cos.COSDocumentState,boolean)>  on COSUpdateState]
+  Traversal[<org.apache.pdfbox.cos.COSUpdateState: void update(org.apache.pdfbox.cos.COSBase)>  on COSUpdateState]
+  Traversal[<org.apache.pdfbox.cos.COSUpdateState: void dereferenceChild(org.apache.pdfbox.cos.COSBase)>  on COSUpdateState]
+  Traversal[<org.apache.pdfbox.filter.ASCII85Filter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.ASCII85Filter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.ASCIIHexFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.ASCIIHexFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.CCITTFaxFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.CCITTFaxFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.CryptFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.CryptFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.DCTFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int,org.apache.pdfbox.filter.DecodeOptions)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.DCTFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.Filter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int,org.apache.pdfbox.filter.DecodeOptions)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.Filter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.Filter: org.apache.pdfbox.cos.COSDictionary getDecodeParams(org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.Filter: org.apache.pdfbox.io.RandomAccessRead decode(java.io.InputStream,java.util.List,org.apache.pdfbox.cos.COSDictionary,org.apache.pdfbox.filter.DecodeOptions,java.util.List)>  on List]
+  Traversal[<org.apache.pdfbox.filter.FlateFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.FlateFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.IdentityFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.IdentityFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.JBIG2Filter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int,org.apache.pdfbox.filter.DecodeOptions)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.JBIG2Filter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.JPXFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int,org.apache.pdfbox.filter.DecodeOptions)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.JPXFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.LZWFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.LZWFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.Predictor: java.io.OutputStream wrapPredictor(java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.filter.RunLengthDecodeFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.filter.RunLengthDecodeFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdfparser.BaseParser: boolean parseCOSDictionaryNameValuePair(org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.pdfparser.BruteForceParser: void <init>(org.apache.pdfbox.io.RandomAccessRead,org.apache.pdfbox.cos.COSDocument)>  on RandomAccessRead]
+  Traversal[<org.apache.pdfbox.pdfparser.BruteForceParser: boolean lambda$bfSearchForObjStreams$3(java.util.Map,java.util.Map$Entry)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdfparser.BruteForceParser: boolean lambda$bfSearchForObjStreams$2(java.util.Map,java.util.Map$Entry)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdfparser.BruteForceParser: boolean lambda$bfSearchForObjStreams$0(java.util.Map,java.util.Map$Entry)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdfparser.COSParser: void <init>(org.apache.pdfbox.io.RandomAccessRead)>  on RandomAccessRead]
+  Traversal[<org.apache.pdfbox.pdfparser.COSParser: void <init>(org.apache.pdfbox.io.RandomAccessRead,java.lang.String,java.io.InputStream,java.lang.String)>  on RandomAccessRead]
+  Traversal[<org.apache.pdfbox.pdfparser.COSParser: void <init>(org.apache.pdfbox.io.RandomAccessRead,java.lang.String,java.io.InputStream,java.lang.String,org.apache.pdfbox.io.RandomAccessStreamCache$StreamCacheCreateFunction)>  on RandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdfparser.COSParser: org.apache.pdfbox.cos.COSBase dereferenceCOSObject(org.apache.pdfbox.cos.COSObject)>  on COSObject]
+  Traversal[<org.apache.pdfbox.pdfparser.COSParser: org.apache.pdfbox.cos.COSNumber getLength(org.apache.pdfbox.cos.COSBase)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdfparser.COSParser: org.apache.pdfbox.cos.COSStream parseCOSStream(org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.pdfparser.COSParser: int checkPagesDictionary(org.apache.pdfbox.cos.COSDictionary,java.util.Set)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.pdfparser.PDFObjectStreamParser: void <init>(org.apache.pdfbox.cos.COSStream,org.apache.pdfbox.cos.COSDocument)>  on COSDocument (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.DefaultResourceCache: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace getColorSpace(org.apache.pdfbox.cos.COSObject)>  on DefaultResourceCache (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.DefaultResourceCache: void put(org.apache.pdfbox.cos.COSObject,org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace)>  on DefaultResourceCache (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.PDDocument: void close()>  on PDDocument]
+  Traversal[<org.apache.pdfbox.pdmodel.PDPageTree: void sanitizeType(org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.pdmodel.PDPageTree: void access$400(org.apache.pdfbox.cos.COSDictionary)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.pdmodel.PDResources: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace getColorSpace(org.apache.pdfbox.cos.COSName)>  on PDResources]
+  Traversal[<org.apache.pdfbox.pdmodel.PDResources: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace getColorSpace(org.apache.pdfbox.cos.COSName,boolean)>  on PDResources]
+  Traversal[<org.apache.pdfbox.pdmodel.PDResources: boolean hasColorSpace(org.apache.pdfbox.cos.COSName)>  on PDResources]
+  Traversal[<org.apache.pdfbox.pdmodel.PDResources: org.apache.pdfbox.cos.COSObject getIndirect(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName)>  on PDResources]
+  Traversal[<org.apache.pdfbox.pdmodel.PDResources: org.apache.pdfbox.cos.COSBase get(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName)>  on PDResources]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: int size()>  on COSArrayList (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: boolean isEmpty()>  on COSArrayList (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: boolean contains(java.lang.Object)>  on COSArrayList (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.util.Iterator iterator()>  on COSArrayList (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.lang.Object[] toArray(java.lang.Object[])>  on COSArrayList (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: boolean add(java.lang.Object)>  on COSArrayList]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: void clear()>  on COSArrayList]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.lang.Object get(int)>  on COSArrayList (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.lang.Object set(int,java.lang.Object)>  on COSArrayList]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.lang.Object remove(int)>  on COSArrayList]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: int indexOf(java.lang.Object)>  on COSArrayList (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.util.List subList(int,int)>  on COSArrayList (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: int size()>  on COSDictionaryMap]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: boolean containsKey(java.lang.Object)>  on COSDictionaryMap (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.lang.Object get(java.lang.Object)>  on COSDictionaryMap (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.lang.Object put(java.lang.Object,java.lang.Object)>  on COSDictionaryMap]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.lang.Object remove(java.lang.Object)>  on COSDictionaryMap]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: void clear()>  on COSDictionaryMap]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.util.Set keySet()>  on COSDictionaryMap (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.util.Collection values()>  on COSDictionaryMap (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.util.Set entrySet()>  on COSDictionaryMap (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.common.PDRectangle: void <init>(org.apache.pdfbox.cos.COSArray)>  on COSArray]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: void <init>(org.apache.pdfbox.cos.COSBase)>  on PDFunction]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.pdmodel.common.function.PDFunction create(org.apache.pdfbox.cos.COSBase)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: int getNumberOfOutputParameters()>  on PDFunction]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.pdmodel.common.PDRange getRangeForOutput(int)>  on PDFunction]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: int getNumberOfInputParameters()>  on PDFunction]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.pdmodel.common.PDRange getDomainForInput(int)>  on PDFunction]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.cos.COSArray getRangeValues()>  on PDFunction]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.cos.COSArray getDomainValues()>  on PDFunction]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: float[] clipToRange(float[])>  on PDFunction]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType0: void <init>(org.apache.pdfbox.cos.COSBase)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType2: void <init>(org.apache.pdfbox.cos.COSBase)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: void <init>(org.apache.pdfbox.cos.COSBase)>  on PDFunctionType3]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: float[] eval(float[])>  on PDFunctionType3]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: org.apache.pdfbox.cos.COSArray getFunctions()>  on PDFunctionType3]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: org.apache.pdfbox.cos.COSArray getBounds()>  on PDFunctionType3]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: org.apache.pdfbox.cos.COSArray getEncode()>  on PDFunctionType3]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: org.apache.pdfbox.pdmodel.common.PDRange getEncodeForParameter(int)>  on PDFunctionType3]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType4: void <init>(org.apache.pdfbox.cos.COSBase)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionTypeIdentity: void <init>(org.apache.pdfbox.cos.COSBase)>  on COSBase (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.documentinterchange.logicalstructure.PDParentTreeValue: org.apache.pdfbox.cos.COSBase getCOSObject()>  on PDParentTreeValue (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.documentinterchange.taggedpdf.PDFourColours: void <init>(org.apache.pdfbox.cos.COSArray)>  on COSArray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.encryption.SecurityHandler: void decrypt(org.apache.pdfbox.cos.COSBase,long,long)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdmodel.encryption.SecurityHandler: void decryptDictionary(org.apache.pdfbox.cos.COSDictionary,long,long)>  on COSDictionary]
+  Traversal[<org.apache.pdfbox.pdmodel.encryption.SecurityHandler: void decryptArray(org.apache.pdfbox.cos.COSArray,long,long)>  on COSArray]
+  Traversal[<org.apache.pdfbox.pdmodel.font.PDType0Font: java.lang.String getBaseFont()>  on PDType0Font]
+  Traversal[<org.apache.pdfbox.pdmodel.font.PDType0Font: java.lang.String getName()>  on PDType0Font]
+  Traversal[<org.apache.pdfbox.pdmodel.font.PDType3Font: java.lang.String getName()>  on PDType3Font]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCIEDictionaryBasedColorSpace: void <init>(org.apache.pdfbox.cos.COSArray)>  on COSArray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalGray: void <init>(org.apache.pdfbox.cos.COSArray)>  on PDCalGray]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalGray: java.lang.String getName()>  on PDCalGray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalGray: float[] toRGB(float[])>  on PDCalGray]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalGray: float getGamma()>  on PDCalGray]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: void <init>(org.apache.pdfbox.cos.COSArray)>  on PDCalRGB]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: java.lang.String getName()>  on PDCalRGB (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: float[] toRGB(float[])>  on PDCalRGB]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: org.apache.pdfbox.pdmodel.graphics.color.PDGamma getGamma()>  on PDCalRGB]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: float[] getMatrix()>  on PDCalRGB]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColor: void <init>(float[],org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace)>  on PDColor (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColor: int toRGB()>  on PDColor (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace create(org.apache.pdfbox.cos.COSBase)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace create(org.apache.pdfbox.cos.COSBase,org.apache.pdfbox.pdmodel.PDResources)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace create(org.apache.pdfbox.cos.COSBase,org.apache.pdfbox.pdmodel.PDResources,boolean)>  on COSBase]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace createFromCOSObject(org.apache.pdfbox.cos.COSObject,org.apache.pdfbox.pdmodel.PDResources)>  on COSObject]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceCMYK: void <init>()>  on PDDeviceCMYK]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceCMYK: java.lang.String getName()>  on PDDeviceCMYK (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceGray: void <init>()>  on PDDeviceGray]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceGray: java.lang.String getName()>  on PDDeviceGray (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: void <init>(org.apache.pdfbox.cos.COSArray,org.apache.pdfbox.pdmodel.PDResources)>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: void initColorConversionCache(org.apache.pdfbox.pdmodel.PDResources)>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.awt.image.BufferedImage toRGBImage(java.awt.image.WritableRaster)>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.awt.image.BufferedImage toRGBWithAttributes(java.awt.image.WritableRaster)>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.awt.image.BufferedImage toRGBWithTintTransform(java.awt.image.WritableRaster)>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: float[] toRGB(float[])>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: float[] toRGBWithAttributes(float[])>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: float[] toRGBWithTintTransform(float[])>  on PDDeviceN (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: boolean isNChannel()>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.lang.String getName()>  on PDDeviceN (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: int getNumberOfComponents()>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.util.List getColorantNames()>  on PDDeviceN]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceNAttributes: java.util.Map getColorants(org.apache.pdfbox.pdmodel.PDResources)>  on PDResources]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceRGB: void <init>()>  on PDDeviceRGB]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceRGB: java.lang.String getName()>  on PDDeviceRGB (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: void <init>(org.apache.pdfbox.cos.COSArray)>  on PDICCBased]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: org.apache.pdfbox.pdmodel.graphics.color.PDICCBased create(org.apache.pdfbox.cos.COSArray,org.apache.pdfbox.pdmodel.PDResources)>  on COSArray]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: void checkArray(org.apache.pdfbox.cos.COSArray)>  on COSArray]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: java.lang.String getName()>  on PDICCBased (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: void loadICCProfile()>  on PDICCBased]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: void fallbackToAlternateColorSpace(java.lang.Exception)>  on PDICCBased]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: float[] toRGB(float[])>  on PDICCBased (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: java.awt.image.BufferedImage toRGBImage(java.awt.image.WritableRaster)>  on PDICCBased (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: int getNumberOfComponents()>  on PDICCBased]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace getAlternateColorSpace()>  on PDICCBased]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: org.apache.pdfbox.pdmodel.common.PDRange getRangeForComponent(int)>  on PDICCBased]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: void <init>(org.apache.pdfbox.cos.COSArray,org.apache.pdfbox.pdmodel.PDResources)>  on PDIndexed]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: java.lang.String getName()>  on PDIndexed (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: void initRgbColorTable()>  on PDIndexed (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: int getHival()>  on PDIndexed]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: void readLookupData()>  on PDIndexed]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: void readColorTable()>  on PDIndexed]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: void <init>(org.apache.pdfbox.cos.COSArray)>  on PDLab]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: java.lang.String getName()>  on PDLab (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: java.awt.image.BufferedImage toRGBImage(java.awt.image.WritableRaster)>  on PDLab]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: org.apache.pdfbox.pdmodel.graphics.color.PDColor getInitialColor()>  on PDLab]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: org.apache.pdfbox.cos.COSArray getDefaultRangeArray()>  on PDLab (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: org.apache.pdfbox.pdmodel.common.PDRange getARange()>  on PDLab]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: org.apache.pdfbox.pdmodel.common.PDRange getBRange()>  on PDLab]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDPattern: void <init>(org.apache.pdfbox.pdmodel.PDResources)>  on PDPattern]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDPattern: void <init>(org.apache.pdfbox.pdmodel.PDResources,org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace)>  on PDPattern]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDPattern: java.lang.String getName()>  on PDPattern (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDPattern: org.apache.pdfbox.pdmodel.graphics.color.PDColor getInitialColor()>  on PDPattern (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: void <init>(org.apache.pdfbox.cos.COSArray,org.apache.pdfbox.pdmodel.PDResources)>  on PDSeparation]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: java.lang.String getName()>  on PDSeparation (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: float[] toRGB(float[])>  on PDSeparation (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: java.awt.image.BufferedImage toRGBImage(java.awt.image.WritableRaster)>  on PDSeparation]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: java.awt.image.BufferedImage toRGBImage2(java.awt.image.WritableRaster)>  on PDSeparation (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: void tintTransform(float[],int[])>  on PDSeparation (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: java.lang.String getColorantName()>  on PDSeparation]
+  Traversal[<org.apache.pdfbox.pdmodel.interactive.form.PDField: org.apache.pdfbox.cos.COSBase getInheritableAttribute(org.apache.pdfbox.cos.COSName)>  on PDField]
+  Traversal[<org.apache.pdfbox.pdmodel.interactive.form.PDField: java.lang.String getPartialName()>  on PDField]
+  Traversal[<org.apache.pdfbox.pdmodel.interactive.form.PDField: java.lang.String getFullyQualifiedName()>  on PDField]
+  Traversal[<org.apache.pdfbox.util.SmallMap: void putAll(java.util.Map)>  on Map]
+  Traversal[<org.apache.pdfbox.io.RandomAccessRead: int read(byte[])>  on RandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessRead: int peek()>  on RandomAccessRead]
+  Traversal[<org.apache.pdfbox.io.RandomAccessRead: void rewind(int)>  on RandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessRead: void skip(int)>  on RandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessRead: void readFully(byte[])>  on RandomAccessRead]
+  Traversal[<org.apache.pdfbox.io.RandomAccessRead: void readFully(byte[],int,int)>  on RandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>()>  on RandomAccessReadBuffer]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(int)>  on RandomAccessReadBuffer (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(byte[])>  on RandomAccessReadBuffer]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(java.nio.ByteBuffer)>  on RandomAccessReadBuffer (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(java.io.InputStream)>  on RandomAccessReadBuffer]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(org.apache.pdfbox.io.RandomAccessReadBuffer)>  on RandomAccessReadBuffer (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void close()>  on RandomAccessReadBuffer (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void expandBuffer()>  on RandomAccessReadBuffer (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: org.apache.pdfbox.io.RandomAccessReadView createView(long,long)>  on RandomAccessReadBuffer]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void resetBuffers()>  on RandomAccessReadBuffer (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: void <init>(java.nio.file.Path)>  on RandomAccessReadBufferedFile]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: void seek(long)>  on RandomAccessReadBufferedFile (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: int read()>  on RandomAccessReadBufferedFile]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: int read(byte[],int,int)>  on RandomAccessReadBufferedFile]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: void close()>  on RandomAccessReadBufferedFile (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: boolean isEOF()>  on RandomAccessReadBufferedFile]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: org.apache.pdfbox.io.RandomAccessReadView createView(long,long)>  on RandomAccessReadBufferedFile]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadMemoryMappedFile: void lambda$close$0(java.util.function.Consumer)>  on RandomAccessReadMemoryMappedFile (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadView: void seek(long)>  on RandomAccessReadView (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadView: int read()>  on RandomAccessReadView]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadView: int read(byte[],int,int)>  on RandomAccessReadView]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadView: void close()>  on RandomAccessReadView (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadView: boolean isClosed()>  on RandomAccessReadView (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadView: void rewind(int)>  on RandomAccessReadView]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadView: void restorePosition()>  on RandomAccessReadView (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.ScratchFile: int getNewPage()>  on ScratchFile]
+  Traversal[<org.apache.pdfbox.io.ScratchFile: void enlarge()>  on ScratchFile (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.ScratchFile: org.apache.pdfbox.io.RandomAccess createBuffer()>  on ScratchFile]
+  Traversal[<org.apache.pdfbox.io.ScratchFile: void close()>  on ScratchFile (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.ScratchFileBuffer: void <init>(org.apache.pdfbox.io.ScratchFile)>  on ScratchFileBuffer]
+  Traversal[<org.apache.pdfbox.io.ScratchFileBuffer: void addPage()>  on ScratchFileBuffer]
+  Traversal[<org.apache.pdfbox.io.ScratchFileBuffer: boolean ensureAvailableBytesInPage(boolean)>  on ScratchFileBuffer]
+  Traversal[<org.apache.pdfbox.io.ScratchFileBuffer: void write(int)>  on ScratchFileBuffer]
+  Traversal[<org.apache.pdfbox.io.ScratchFileBuffer: void write(byte[])>  on ScratchFileBuffer]
+  Traversal[<org.apache.pdfbox.io.ScratchFileBuffer: void write(byte[],int,int)>  on ScratchFileBuffer]
+  Traversal[<org.apache.pdfbox.io.ScratchFileBuffer: int read()>  on ScratchFileBuffer]
+  Traversal[<org.apache.pdfbox.io.ScratchFileBuffer: int read(byte[],int,int)>  on ScratchFileBuffer]
+  Traversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: void close()>  on SequenceRandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: org.apache.pdfbox.io.RandomAccessRead getCurrentReader()>  on SequenceRandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: int read()>  on SequenceRandomAccessRead]
+  Traversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: int read(byte[],int,int)>  on SequenceRandomAccessRead]
+  Traversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: void seek(long)>  on SequenceRandomAccessRead (flow unconfirmed)]
+  Traversal[<org.apache.pdfbox.io.RandomAccessReadMemoryMappedFile$lambda_close_0__40: void accept(java.lang.Object)>  on RandomAccessReadMemoryMappedFile$lambda_close_0__40]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isEnabledForLevel(org.slf4j.event.Level)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isTraceEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled(org.slf4j.Marker)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String,java.lang.Throwable)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isInfoEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void info(org.slf4j.Marker,java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isWarnEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void warn(org.slf4j.Marker,java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void warn(org.slf4j.Marker,java.lang.String,java.lang.Throwable)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isErrorEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void error(org.slf4j.Marker,java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [393]
+  TriggeredTraversal[<org.apache.commons.logging.impl.WeakHashtable$1: boolean hasMoreElements()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> hasMoreElements
+  TriggeredTraversal[<org.apache.commons.logging.impl.WeakHashtable$1: java.lang.Object nextElement()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> nextElement
+  TriggeredTraversal[<org.apache.commons.logging.impl.WeakHashtable: void putAll(java.util.Map)>  reachable from <init>  (depth 18)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> addAll -> putAll
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFParser$DictData: java.util.List getArray(java.lang.String,java.util.List)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> getArray
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFParser$DictData: java.util.List getDelta(java.lang.String,java.util.List)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseCIDFontDicts -> readPrivateDict -> getDelta
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFParser: void concatenateMatrix(java.util.List,java.util.List)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> concatenateMatrix
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFParser: void parseCIDFontDicts(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFParser$DictData,org.apache.fontbox.cff.CFFCIDFont,int)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseCIDFontDicts
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFParser: void parseType1Dicts(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFParser$DictData,org.apache.fontbox.cff.CFFType1Font,org.apache.fontbox.cff.CFFCharset)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseType1Dicts
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFParser: org.apache.fontbox.cff.CFFEncoding readEncoding(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFCharset)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseType1Dicts -> readEncoding
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFParser: org.apache.fontbox.cff.CFFParser$Format0Encoding readFormat0Encoding(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFCharset,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseType1Dicts -> readEncoding -> readFormat0Encoding
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFParser: org.apache.fontbox.cff.CFFParser$Format1Encoding readFormat1Encoding(org.apache.fontbox.cff.DataInput,org.apache.fontbox.cff.CFFCharset,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseType1Dicts -> readEncoding -> readFormat1Encoding
+  TriggeredTraversal[<org.apache.fontbox.cff.CFFType1Font: void addToPrivateDict(java.lang.String,java.lang.Object)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseType1Dicts -> addToPrivateDict
+  TriggeredTraversal[<org.apache.fontbox.cff.EmbeddedCharset: void addSID(int,int,java.lang.String)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> readCharset -> readFormat0Charset -> addSID
+  TriggeredTraversal[<org.apache.fontbox.cff.EmbeddedCharset: void addCID(int,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> readCharset -> readFormat0Charset -> addCID
+  TriggeredTraversal[<org.apache.fontbox.cff.EmbeddedCharset: int getSIDForGID(int)>  reachable from <init>  (depth 18)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseType1Dicts -> readEncoding -> readFormat0Encoding -> getSIDForGID
+  TriggeredTraversal[<org.apache.fontbox.ttf.CFFTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void initData(org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initData
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void initSubtable(org.apache.fontbox.ttf.CmapTable,int,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype8(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype8
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype10(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype10
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype12(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype12
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype13(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype13
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype14(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype14
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype6(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype6
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype4(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype4
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype2(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype2
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapSubtable: void processSubtype0(org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype0
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: java.util.Map readScriptList(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readScriptList
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.ScriptTable readScriptTable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readScriptList -> readScriptTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LangSysTable readLangSysTable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readScriptList -> readScriptTable -> readLangSysTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.FeatureListTable readFeatureList(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readFeatureList
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.FeatureTable readFeatureTable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readFeatureList -> readFeatureTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupListTable readLookupList(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readLookupSubtable(org.apache.fontbox.ttf.TTFDataStream,long,int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupTable readLookupTable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readSingleLookupSubTable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable -> readSingleLookupSubTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readMultipleSubstitutionSubtable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable -> readMultipleSubstitutionSubtable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readAlternateSubstitutionSubtable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable -> readAlternateSubstitutionSubtable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.LookupSubTable readLigatureSubstitutionSubtable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable -> readLigatureSubstitutionSubtable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.gsub.LigatureSetTable readLigatureSetTable(org.apache.fontbox.ttf.TTFDataStream,long,int)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable -> readLigatureSubstitutionSubtable -> readLigatureSetTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.gsub.LigatureTable readLigatureTable(org.apache.fontbox.ttf.TTFDataStream,long,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable -> readLigatureSubstitutionSubtable -> readLigatureSetTable -> readLigatureTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.CoverageTable readCoverageTable(org.apache.fontbox.ttf.TTFDataStream,long)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable -> readSingleLookupSubTable -> readCoverageTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphSubstitutionTable: org.apache.fontbox.ttf.table.common.RangeRecord readRangeRecord(org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readLookupList -> readLookupTable -> readLookupSubtable -> readSingleLookupSubTable -> readCoverageTable -> readRangeRecord
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.HeaderTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.HorizontalHeaderTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.HorizontalMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.IndexToLocationTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.KerningSubtable$PairData0Format0: void read(org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> readSubtable0 -> readSubtable0Format0 -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.KerningSubtable: void read(org.apache.fontbox.ttf.TTFDataStream,int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.KerningSubtable: void readSubtable0(org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> readSubtable0
+  TriggeredTraversal[<org.apache.fontbox.ttf.KerningSubtable: void readSubtable0Format0(org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> readSubtable0 -> readSubtable0Format0
+  TriggeredTraversal[<org.apache.fontbox.ttf.KerningSubtable: void readSubtable0Format2(org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> readSubtable0 -> readSubtable0Format2
+  TriggeredTraversal[<org.apache.fontbox.ttf.KerningSubtable: void readSubtable1(org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> readSubtable1
+  TriggeredTraversal[<org.apache.fontbox.ttf.KerningTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.MaximumProfileTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.NameRecord: void initData(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> initData
+  TriggeredTraversal[<org.apache.fontbox.ttf.NamingTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.NamingTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream,boolean)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.OS2WindowsMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.PostScriptTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.RandomAccessReadDataStream: void <init>(org.apache.pdfbox.io.RandomAccessRead)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> <init>
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: int read()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readUnsignedShort -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: long readLong()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readInternationalDate -> readLong
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: void seek(long)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> seek
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: int read(byte[],int,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: long getCurrentPosition()>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> getCurrentPosition
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: long getOriginalDataSize()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getOriginalDataSize
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: float read32Fixed()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read32Fixed
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: java.lang.String readString(int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readString
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: java.lang.String readString(int,java.nio.charset.Charset)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> readString
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: int readSignedByte()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readSignedByte
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: int readUnsignedByte()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readUnsignedByte
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: long readUnsignedInt()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readUnsignedInt
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: int readUnsignedShort()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readUnsignedShort
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: int[] readUnsignedByteArray(int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype8 -> readUnsignedByteArray
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: int[] readUnsignedShortArray(int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> initSubtable -> processSubtype6 -> readUnsignedShortArray
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: short readSignedShort()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readSignedShort
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: java.util.Calendar readInternationalDate()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readInternationalDate
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTFDataStream: byte[] read(int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.VerticalHeaderTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.VerticalMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.VerticalOriginTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: org.apache.fontbox.ttf.model.GsubData getGsubData(java.util.Map,org.apache.fontbox.ttf.table.common.FeatureListTable,org.apache.fontbox.ttf.table.common.LookupListTable)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor$ScriptTableDetails getSupportedLanguage(java.util.Map)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> getSupportedLanguage
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void populateGsubData(java.util.Map,org.apache.fontbox.ttf.table.common.LangSysTable,org.apache.fontbox.ttf.table.common.FeatureListTable,org.apache.fontbox.ttf.table.common.LookupListTable)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void populateGsubData(java.util.Map,org.apache.fontbox.ttf.table.common.FeatureRecord,org.apache.fontbox.ttf.table.common.LookupListTable)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractData(java.util.Map,org.apache.fontbox.ttf.table.common.LookupTable)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData -> extractData
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromSingleSubstTableFormat1Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeSingleSubstFormat1)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData -> extractData -> extractDataFromSingleSubstTableFormat1Table
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromSingleSubstTableFormat2Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeSingleSubstFormat2)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData -> extractData -> extractDataFromSingleSubstTableFormat2Table
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromMultipleSubstitutionFormat1Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeMultipleSubstitutionFormat1)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData -> extractData -> extractDataFromMultipleSubstitutionFormat1Table
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromLigatureSubstitutionSubstFormat1Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeLigatureSubstitutionSubstFormat1)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData -> extractData -> extractDataFromLigatureSubstitutionSubstFormat1Table
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromAlternateSubstitutionSubstFormat1Table(java.util.Map,org.apache.fontbox.ttf.table.gsub.LookupTypeAlternateSubstitutionFormat1)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData -> extractData -> extractDataFromAlternateSubstitutionSubstFormat1Table
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void extractDataFromLigatureTable(java.util.Map,org.apache.fontbox.ttf.table.gsub.LigatureTable)>  reachable from <init>  (depth 18)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData -> extractData -> extractDataFromLigatureSubstitutionSubstFormat1Table -> extractDataFromLigatureTable
+  TriggeredTraversal[<org.apache.fontbox.ttf.gsub.GlyphSubstitutionDataExtractor: void putNewSubstitutionEntry(java.util.Map,int,java.util.List)>  reachable from <init>  (depth 18)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> buildMapBackedGsubData -> populateGsubData -> populateGsubData -> extractData -> extractDataFromAlternateSubstitutionSubstFormat1Table -> putNewSubstitutionEntry
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: void add(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> log -> addSuppressed -> add -> add
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: void add(org.apache.pdfbox.pdmodel.common.COSObjectable)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> add
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: void clear()>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> log -> addSuppressed -> add -> getCOSObject -> setFloatArray -> clear
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: void set(int,org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> concatenateMatrix -> set -> set
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: org.apache.pdfbox.cos.COSBase getObject(int)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getMax -> getObject
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: org.apache.pdfbox.cos.COSBase remove(int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> close -> removeBuffer -> remove -> remove
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: float[] toFloatArray()>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getBBox -> <init> -> toFloatArray
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: void setFloatArray(float[])>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> log -> addSuppressed -> add -> getCOSObject -> setFloatArray
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: java.util.List toCOSNameStringList()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorantNames -> toCOSNameStringList
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: org.apache.pdfbox.cos.COSBase maybeWrap(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> log -> addSuppressed -> add -> add -> maybeWrap
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: void lambda$ofCOSStrings$5(org.apache.pdfbox.cos.COSArray,java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> lambda$ofCOSStrings$5
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSArray: void lambda$new$0(org.apache.pdfbox.pdmodel.common.COSObjectable)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> lambda$new$0
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> size -> size
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: void clear()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> clear -> clear
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSBase getDictionaryObject(java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> isSpecified -> getDictionaryObject
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSBase getDictionaryObject(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> next -> getStart -> getInt -> getInt -> getDictionaryObject
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSBase getDictionaryObject(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getValue -> getDictionaryObject
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: void setItem(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> setItem
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: void setInt(org.apache.pdfbox.cos.COSName,int)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> setInt
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: void setLong(org.apache.pdfbox.cos.COSName,long)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream -> setLong
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSName getCOSName(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> next -> access$400 -> sanitizeType -> getCOSName
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSDictionary getCOSDictionary(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> getCOSDictionary
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSStream getCOSStream(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> getCOSStream
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSArray getCOSArray(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getComponents -> getCOSArray
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getNameAsString(java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getRole -> getName -> getNameAsString
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getNameAsString(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNameAsString
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getNameAsString(java.lang.String,java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getCheckedState -> getName -> getNameAsString
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getNameAsString(org.apache.pdfbox.cos.COSName,java.lang.String)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getCheckedState -> getName -> getNameAsString -> getNameAsString
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getString(java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getAlternateName -> getString -> getString
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getString(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> next -> getPrefix -> getString
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: boolean getBoolean(org.apache.pdfbox.cos.COSName,boolean)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> isHidden -> getBoolean
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: boolean getBoolean(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName,boolean)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> isHidden -> getBoolean -> getBoolean
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: int getInt(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getSupplement -> getInt
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: int getInt(java.lang.String,int)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColumnCount -> getInteger -> getInt
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: int getInt(org.apache.pdfbox.cos.COSName,int)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> next -> getStart -> getInt
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: int getInt(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName,int)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> next -> getStart -> getInt -> getInt
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: long getLong(org.apache.pdfbox.cos.COSName,long)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> getLong
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: float getFloat(java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getTextDecorationThickness -> getNumber -> getFloat
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: float getFloat(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> create -> <init> -> getFloat
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: float getFloat(java.lang.String,float)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getBaselineShift -> getNumber -> getFloat
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: float getFloat(org.apache.pdfbox.cos.COSName,float)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getTextDecorationThickness -> getNumber -> getFloat -> getFloat
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: void removeItem(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> setItem -> removeItem
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSBase getItem(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> getItem
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.util.Set keySet()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> keySet
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.util.Set entrySet()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> entrySet
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: void addAll(org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> addAll
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: boolean containsKey(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getInheritableAttribute -> containsKey
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: org.apache.pdfbox.cos.COSDictionary asUnmodifiableDictionary()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> asUnmodifiableDictionary
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDictionary: java.lang.String getDictionaryString(org.apache.pdfbox.cos.COSBase,java.util.List)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDocument: void <init>(org.apache.pdfbox.io.RandomAccessStreamCache$StreamCacheCreateFunction,org.apache.pdfbox.cos.ICOSParser)>  reachable from <init>  (depth 5)]
+      path: <init> -> <init> -> <init> -> init -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDocument: org.apache.pdfbox.io.RandomAccessStreamCache getStreamCache(org.apache.pdfbox.io.RandomAccessStreamCache$StreamCacheCreateFunction)>  reachable from <init>  (depth 6)]
+      path: <init> -> <init> -> <init> -> init -> <init> -> getStreamCache
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDocument: org.apache.pdfbox.cos.COSStream createCOSStream(org.apache.pdfbox.cos.COSDictionary,long,long)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream -> createCOSStream
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDocument: void close()>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDocument: org.apache.pdfbox.cos.COSObject getObjectFromPool(org.apache.pdfbox.cos.COSObjectKey)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> getObjectFromPool
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSDocument: org.apache.pdfbox.cos.COSObject lambda$getObjectFromPool$1(org.apache.pdfbox.cos.COSObjectKey)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> lambda$getObjectFromPool$1
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSInputStream: org.apache.pdfbox.cos.COSInputStream create(java.util.List,org.apache.pdfbox.cos.COSDictionary,java.io.InputStream,org.apache.pdfbox.filter.DecodeOptions)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create -> <init> -> loadICCProfile -> createInputStream -> createInputStream -> createInputStream -> create
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSObject: org.apache.pdfbox.cos.COSBase getObject()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSStream: void <init>(org.apache.pdfbox.io.RandomAccessStreamCache,org.apache.pdfbox.io.RandomAccessReadView)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream -> createCOSStream -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSUpdateState: void setOriginDocumentState(org.apache.pdfbox.cos.COSDocumentState)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> setItem -> update -> setOriginDocumentState
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSUpdateState: void setOriginDocumentState(org.apache.pdfbox.cos.COSDocumentState,boolean)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceChild -> setOriginDocumentState
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSUpdateState: void update(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> setItem -> update
+  TriggeredTraversal[<org.apache.pdfbox.cos.COSUpdateState: void dereferenceChild(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceChild
+  TriggeredTraversal[<org.apache.pdfbox.filter.ASCII85Filter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.ASCII85Filter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> encode
+  TriggeredTraversal[<org.apache.pdfbox.filter.ASCIIHexFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.ASCIIHexFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> encode
+  TriggeredTraversal[<org.apache.pdfbox.filter.CCITTFaxFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.CCITTFaxFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> encode
+  TriggeredTraversal[<org.apache.pdfbox.filter.CryptFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.CryptFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> encode
+  TriggeredTraversal[<org.apache.pdfbox.filter.DCTFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int,org.apache.pdfbox.filter.DecodeOptions)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.DCTFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.Filter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int,org.apache.pdfbox.filter.DecodeOptions)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.Filter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode
+  TriggeredTraversal[<org.apache.pdfbox.filter.Filter: org.apache.pdfbox.cos.COSDictionary getDecodeParams(org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> getDecodeParams
+  TriggeredTraversal[<org.apache.pdfbox.filter.Filter: org.apache.pdfbox.io.RandomAccessRead decode(java.io.InputStream,java.util.List,org.apache.pdfbox.cos.COSDictionary,org.apache.pdfbox.filter.DecodeOptions,java.util.List)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.FlateFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.FlateFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> encode
+  TriggeredTraversal[<org.apache.pdfbox.filter.IdentityFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.IdentityFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> encode
+  TriggeredTraversal[<org.apache.pdfbox.filter.JBIG2Filter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int,org.apache.pdfbox.filter.DecodeOptions)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.JBIG2Filter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.JPXFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int,org.apache.pdfbox.filter.DecodeOptions)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.JPXFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.LZWFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.LZWFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> encode
+  TriggeredTraversal[<org.apache.pdfbox.filter.Predictor: java.io.OutputStream wrapPredictor(java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 18)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode -> wrapPredictor
+  TriggeredTraversal[<org.apache.pdfbox.filter.RunLengthDecodeFilter: org.apache.pdfbox.filter.DecodeResult decode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> decode
+  TriggeredTraversal[<org.apache.pdfbox.filter.RunLengthDecodeFilter: void encode(java.io.InputStream,java.io.OutputStream,org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> encode -> encode
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.BaseParser: boolean parseCOSDictionaryNameValuePair(org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseDirObject -> parseCOSDictionary -> parseCOSDictionaryNameValuePair
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.BruteForceParser: void <init>(org.apache.pdfbox.io.RandomAccessRead,org.apache.pdfbox.cos.COSDocument)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> getObjectOffset -> getBruteForceParser -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.BruteForceParser: boolean lambda$bfSearchForObjStreams$3(java.util.Map,java.util.Map$Entry)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getAttributeNames -> test -> lambda$bfSearchForObjStreams$3
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.BruteForceParser: boolean lambda$bfSearchForObjStreams$2(java.util.Map,java.util.Map$Entry)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getAttributeNames -> test -> lambda$bfSearchForObjStreams$2
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.BruteForceParser: boolean lambda$bfSearchForObjStreams$0(java.util.Map,java.util.Map$Entry)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getAttributeNames -> test -> lambda$bfSearchForObjStreams$0
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.COSParser: void <init>(org.apache.pdfbox.io.RandomAccessRead)>  reachable from <init>  (depth 1)]
+      path: <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.COSParser: void <init>(org.apache.pdfbox.io.RandomAccessRead,java.lang.String,java.io.InputStream,java.lang.String)>  reachable from <init>  (depth 2)]
+      path: <init> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.COSParser: void <init>(org.apache.pdfbox.io.RandomAccessRead,java.lang.String,java.io.InputStream,java.lang.String,org.apache.pdfbox.io.RandomAccessStreamCache$StreamCacheCreateFunction)>  reachable from <init>  (depth 3)]
+      path: <init> -> <init> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.COSParser: org.apache.pdfbox.cos.COSBase dereferenceCOSObject(org.apache.pdfbox.cos.COSObject)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.COSParser: org.apache.pdfbox.cos.COSNumber getLength(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream -> getLength
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.COSParser: org.apache.pdfbox.cos.COSStream parseCOSStream(org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.COSParser: int checkPagesDictionary(org.apache.pdfbox.cos.COSDictionary,java.util.Set)>  reachable from loadPDF  (depth 9)]
+      path: loadPDF -> loadPDF -> loadPDF -> loadPDF -> parse -> parse -> initialParse -> checkPages -> checkPagesDictionary
+  TriggeredTraversal[<org.apache.pdfbox.pdfparser.PDFObjectStreamParser: void <init>(org.apache.pdfbox.cos.COSStream,org.apache.pdfbox.cos.COSDocument)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.DefaultResourceCache: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace getColorSpace(org.apache.pdfbox.cos.COSObject)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> getColorSpace -> getColorSpace
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.DefaultResourceCache: void put(org.apache.pdfbox.cos.COSObject,org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> getColorSpace -> put
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.PDDocument: void close()>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.PDPageTree: void sanitizeType(org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> next -> access$400 -> sanitizeType
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.PDPageTree: void access$400(org.apache.pdfbox.cos.COSDictionary)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> next -> access$400
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.PDResources: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace getColorSpace(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> getColorSpace
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.PDResources: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace getColorSpace(org.apache.pdfbox.cos.COSName,boolean)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> getColorSpace
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.PDResources: boolean hasColorSpace(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> hasColorSpace
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.PDResources: org.apache.pdfbox.cos.COSObject getIndirect(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> getColorSpace -> getIndirect
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.PDResources: org.apache.pdfbox.cos.COSBase get(org.apache.pdfbox.cos.COSName,org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> hasColorSpace -> get
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: int size()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> size
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: boolean isEmpty()>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> isEmpty
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: boolean contains(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> contains
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.util.Iterator iterator()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> iterator
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.lang.Object[] toArray(java.lang.Object[])>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> log -> printStackTrace -> printStackTrace -> lockedPrintStackTrace -> getSuppressed -> toArray
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: boolean add(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> log -> addSuppressed -> add
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: void clear()>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> clear
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.lang.Object get(int)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> get
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.lang.Object set(int,java.lang.Object)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> concatenateMatrix -> set
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: java.lang.Object remove(int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> close -> removeBuffer -> remove -> remove
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSArrayList: int indexOf(java.lang.Object)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initColorConversionCache -> indexOf
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: int size()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> size
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: boolean containsKey(java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getFactory -> hasNext -> contains -> containsKey -> containsKey
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.lang.Object get(java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> apply -> get
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> setItem -> put
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.lang.Object remove(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: void clear()>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> clear
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.util.Set keySet()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> filterKeySet -> keySet
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.util.Collection values()>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> values
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.COSDictionaryMap: java.util.Set entrySet()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.PDRectangle: void <init>(org.apache.pdfbox.cos.COSArray)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getBBox -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: void <init>(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> create -> <init> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.pdmodel.common.function.PDFunction create(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> create
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: int getNumberOfOutputParameters()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> getNumberOfOutputParameters
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.pdmodel.common.PDRange getRangeForOutput(int)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> getRangeForOutput
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: int getNumberOfInputParameters()>  reachable from <init>  (depth 18)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> rinterpolate -> rinterpol -> getSamples -> getNumberOfInputParameters
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.pdmodel.common.PDRange getDomainForInput(int)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> getDomainForInput
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.cos.COSArray getRangeValues()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> getNumberOfOutputParameters -> getRangeValues
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: org.apache.pdfbox.cos.COSArray getDomainValues()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> getDomainForInput -> getDomainValues
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunction: float[] clipToRange(float[])>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> clipToRange
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType0: void <init>(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType2: void <init>(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: void <init>(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: float[] eval(float[])>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: org.apache.pdfbox.cos.COSArray getFunctions()>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> getFunctions
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: org.apache.pdfbox.cos.COSArray getBounds()>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> getBounds
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: org.apache.pdfbox.cos.COSArray getEncode()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> getEncodeForParameter -> getEncode
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType3: org.apache.pdfbox.pdmodel.common.PDRange getEncodeForParameter(int)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> eval -> getEncodeForParameter
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionType4: void <init>(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.common.function.PDFunctionTypeIdentity: void <init>(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.documentinterchange.logicalstructure.PDParentTreeValue: org.apache.pdfbox.cos.COSBase getCOSObject()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> log -> addSuppressed -> add -> getCOSObject
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.documentinterchange.taggedpdf.PDFourColours: void <init>(org.apache.pdfbox.cos.COSArray)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getBorderColors -> getColorOrFourColors -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.encryption.SecurityHandler: void decrypt(org.apache.pdfbox.cos.COSBase,long,long)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> decrypt
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.encryption.SecurityHandler: void decryptDictionary(org.apache.pdfbox.cos.COSDictionary,long,long)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> decrypt -> decryptDictionary
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.encryption.SecurityHandler: void decryptArray(org.apache.pdfbox.cos.COSArray,long,long)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> decrypt -> decryptArray
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.font.PDType0Font: java.lang.String getBaseFont()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getBaseFont
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.font.PDType0Font: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.font.PDType3Font: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCIEDictionaryBasedColorSpace: void <init>(org.apache.pdfbox.cos.COSArray)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalGray: void <init>(org.apache.pdfbox.cos.COSArray)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalGray: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalGray: float[] toRGB(float[])>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalGray: float getGamma()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> getGamma
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: void <init>(org.apache.pdfbox.cos.COSArray)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: float[] toRGB(float[])>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: org.apache.pdfbox.pdmodel.graphics.color.PDGamma getGamma()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> getGamma
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDCalRGB: float[] getMatrix()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> getMatrix
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColor: void <init>(float[],org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <clinit> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColor: int toRGB()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace create(org.apache.pdfbox.cos.COSBase)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorSpace -> create
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace create(org.apache.pdfbox.cos.COSBase,org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace create(org.apache.pdfbox.cos.COSBase,org.apache.pdfbox.pdmodel.PDResources,boolean)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace createFromCOSObject(org.apache.pdfbox.cos.COSObject,org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> createFromCOSObject
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceCMYK: void <init>()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <clinit> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceCMYK: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceGray: void <init>()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <clinit> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceGray: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: void <init>(org.apache.pdfbox.cos.COSArray,org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: void initColorConversionCache(org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initColorConversionCache
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.awt.image.BufferedImage toRGBImage(java.awt.image.WritableRaster)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.awt.image.BufferedImage toRGBWithAttributes(java.awt.image.WritableRaster)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage -> toRGBWithAttributes
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.awt.image.BufferedImage toRGBWithTintTransform(java.awt.image.WritableRaster)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage -> toRGBWithTintTransform
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: float[] toRGB(float[])>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: float[] toRGBWithAttributes(float[])>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> toRGBWithAttributes
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: float[] toRGBWithTintTransform(float[])>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB -> toRGBWithTintTransform
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: boolean isNChannel()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initColorConversionCache -> isNChannel
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: int getNumberOfComponents()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> getNumberOfComponents
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceN: java.util.List getColorantNames()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorantNames
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceNAttributes: java.util.Map getColorants(org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceRGB: void <init>()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <clinit> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDDeviceRGB: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: void <init>(org.apache.pdfbox.cos.COSArray)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: org.apache.pdfbox.pdmodel.graphics.color.PDICCBased create(org.apache.pdfbox.cos.COSArray,org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: void checkArray(org.apache.pdfbox.cos.COSArray)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create -> checkArray
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: void loadICCProfile()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create -> <init> -> loadICCProfile
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: void fallbackToAlternateColorSpace(java.lang.Exception)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create -> <init> -> loadICCProfile -> fallbackToAlternateColorSpace
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: float[] toRGB(float[])>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: java.awt.image.BufferedImage toRGBImage(java.awt.image.WritableRaster)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: int getNumberOfComponents()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNumberOfComponents
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace getAlternateColorSpace()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage -> getAlternateColorSpace
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDICCBased: org.apache.pdfbox.pdmodel.common.PDRange getRangeForComponent(int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create -> <init> -> loadICCProfile -> getRangeForComponent
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: void <init>(org.apache.pdfbox.cos.COSArray,org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: void initRgbColorTable()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: int getHival()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getHival
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: void readLookupData()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> readColorTable -> readLookupData
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDIndexed: void readColorTable()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> readColorTable
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: void <init>(org.apache.pdfbox.cos.COSArray)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: java.awt.image.BufferedImage toRGBImage(java.awt.image.WritableRaster)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: org.apache.pdfbox.pdmodel.graphics.color.PDColor getInitialColor()>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create -> <init> -> loadICCProfile -> fallbackToAlternateColorSpace -> getInitialColor
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: org.apache.pdfbox.cos.COSArray getDefaultRangeArray()>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage -> getBRange -> getDefaultRangeArray
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: org.apache.pdfbox.pdmodel.common.PDRange getARange()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage -> getARange
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDLab: org.apache.pdfbox.pdmodel.common.PDRange getBRange()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage -> getBRange
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDPattern: void <init>(org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDPattern: void <init>(org.apache.pdfbox.pdmodel.PDResources,org.apache.pdfbox.pdmodel.graphics.color.PDColorSpace)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDPattern: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDPattern: org.apache.pdfbox.pdmodel.graphics.color.PDColor getInitialColor()>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> create -> <init> -> loadICCProfile -> fallbackToAlternateColorSpace -> getInitialColor
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: void <init>(org.apache.pdfbox.cos.COSArray,org.apache.pdfbox.pdmodel.PDResources)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: java.lang.String getName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: float[] toRGB(float[])>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> removeStaleReferences -> remove -> findKey -> equals -> toRGB -> toRGB
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: java.awt.image.BufferedImage toRGBImage(java.awt.image.WritableRaster)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: java.awt.image.BufferedImage toRGBImage2(java.awt.image.WritableRaster)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage -> toRGBImage2
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: void tintTransform(float[],int[])>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorants -> create -> create -> <init> -> initRgbColorTable -> toRGBImage -> tintTransform
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.graphics.color.PDSeparation: java.lang.String getColorantName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getColorantName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.interactive.form.PDField: org.apache.pdfbox.cos.COSBase getInheritableAttribute(org.apache.pdfbox.cos.COSName)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getInheritableAttribute
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.interactive.form.PDField: java.lang.String getPartialName()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getFullyQualifiedName -> getPartialName
+  TriggeredTraversal[<org.apache.pdfbox.pdmodel.interactive.form.PDField: java.lang.String getFullyQualifiedName()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getFullyQualifiedName
+  TriggeredTraversal[<org.apache.pdfbox.util.SmallMap: void putAll(java.util.Map)>  reachable from <init>  (depth 18)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> decode -> decode -> addAll -> putAll
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessRead: int read(byte[])>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> toByteArray -> copy -> read -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessRead: int peek()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> isEOF -> peek
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessRead: void rewind(int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> rewind
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessRead: void skip(int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> parseAllObjects -> skip
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessRead: void readFully(byte[])>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> readStringIndexData -> readBytes -> readFully
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessRead: void readFully(byte[],int,int)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> readStringIndexData -> readBytes -> readFully -> readFully
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> createBuffer -> <init> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(int)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> createBuffer -> <init> -> <init> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(byte[])>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(java.nio.ByteBuffer)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> <init> -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(java.io.InputStream)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseObjectStreamObject -> <init> -> createView -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void <init>(org.apache.pdfbox.io.RandomAccessReadBuffer)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream -> createCOSStream -> createRandomAccessReadView -> createView -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void close()>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void expandBuffer()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> toByteArray -> copy -> write -> write -> expandBuffer
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: org.apache.pdfbox.io.RandomAccessReadView createView(long,long)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream -> createCOSStream -> createRandomAccessReadView -> createView
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBuffer: void resetBuffers()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> decryptStream -> createRawOutputStream -> clear -> resetBuffers
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: void <init>(java.nio.file.Path)>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream -> createCOSStream -> createRandomAccessReadView -> createView -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: void seek(long)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> seek
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: int read()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> isEOF -> peek -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: int read(byte[],int,int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: void close()>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: boolean isEOF()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> isEOF
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadBufferedFile: org.apache.pdfbox.io.RandomAccessReadView createView(long,long)>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> parseCOSStream -> createCOSStream -> createRandomAccessReadView -> createView
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadMemoryMappedFile: void lambda$close$0(java.util.function.Consumer)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> lambda$close$0
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadView: void seek(long)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> createRawInputStream -> seek
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadView: int read()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> isEOF -> peek -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadView: int read(byte[],int,int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadView: void close()>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadView: boolean isClosed()>  reachable from <init>  (depth 6)]
+      path: <init> -> <init> -> <init> -> length -> checkClosed -> isClosed
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadView: void rewind(int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> parseObjectDynamically -> parseFileObject -> rewind
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadView: void restorePosition()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> read -> restorePosition
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFile: int getNewPage()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> createBuffer -> <init> -> addPage -> getNewPage
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFile: void enlarge()>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> createBuffer -> <init> -> addPage -> getNewPage -> enlarge
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFile: org.apache.pdfbox.io.RandomAccess createBuffer()>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> createBuffer
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFile: void close()>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFileBuffer: void <init>(org.apache.pdfbox.io.ScratchFile)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> createBuffer -> <init>
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFileBuffer: void addPage()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> createBuffer -> <init> -> addPage
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFileBuffer: boolean ensureAvailableBytesInPage(boolean)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> read -> ensureAvailableBytesInPage
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFileBuffer: void write(int)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close -> flush -> write -> write
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFileBuffer: void write(byte[])>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> toByteArray -> copy -> write -> decodeAndWriteRow -> write -> write
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFileBuffer: void write(byte[],int,int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> toByteArray -> copy -> write -> write
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFileBuffer: int read()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> isEOF -> peek -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.ScratchFileBuffer: int read(byte[],int,int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: void close()>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: org.apache.pdfbox.io.RandomAccessRead getCurrentReader()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> read -> getCurrentReader
+  TriggeredTraversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: int read()>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> isEOF -> peek -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: int read(byte[],int,int)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> read
+  TriggeredTraversal[<org.apache.pdfbox.io.SequenceRandomAccessRead: void seek(long)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getDictionaryString -> getObject -> dereferenceCOSObject -> seek
+  TriggeredTraversal[<org.apache.pdfbox.io.RandomAccessReadMemoryMappedFile$lambda_close_0__40: void accept(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> accept
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isEnabledForLevel(org.slf4j.event.Level)>  reachable from <init>  (depth 14)]
+      path: <init> -> <init> -> <init> -> init -> warn -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isTraceEnabled()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isTraceEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isDebugEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled(org.slf4j.Marker)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getGsubData -> getSupportedLanguage -> isDebugEnabled -> isDebugEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> debug -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String,java.lang.Throwable)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> debug -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isInfoEnabled()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isInfoEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void info(org.slf4j.Marker,java.lang.String)>  reachable from <init>  (depth 15)]
+      path: <init> -> <init> -> <init> -> init -> warn -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> readSubtable0 -> info -> info
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isWarnEnabled()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isWarnEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void warn(org.slf4j.Marker,java.lang.String)>  reachable from <init>  (depth 6)]
+      path: <init> -> <init> -> <init> -> init -> warn -> warn
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void warn(org.slf4j.Marker,java.lang.String,java.lang.Throwable)>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> init -> <clinit> -> warn -> warn
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isErrorEnabled()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> init -> warn -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isErrorEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(org.slf4j.Marker,java.lang.String)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> error -> error
+
+$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/commons-logging-1.3.5.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/fontbox-3.0.7.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/pdfbox-3.0.7.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/pdfbox-io-3.0.7.jar time= 17.0s  topology=78    methods(composite)=3034  traversals=394  triggered=393
+wrote findings JSON to $ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/results/findings.json

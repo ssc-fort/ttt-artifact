@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/GraphQL/npm/graphql/instances/03-directive-overload",
+  "note": "ported from the graphql (npm) instance. gqlparser HAS been analysed, but its 27 triggered traversals are all ast.Type/ast.Value String/Name/IsCompatible methods and formatter.Format* \u2014 printers and the formatter, not the recursive-descent parser this PoV drives through ParseQuery. So the instance is not traceable to a finding: kind stays ported."
+}

@@ -1,0 +1,182 @@
+{
+  "target": "dist",
+  "backend": "jelly",
+  "analysisMillis": 417,
+  "jelly": {
+    "functions": 84,
+    "funEdges": 139,
+    "files": 10
+  },
+  "composites": [
+    {
+      "container": "extractValue",
+      "component": "extractValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "parseInlineTable",
+      "component": "parseInlineTable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "parseArray",
+      "component": "parseArray",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyValue",
+      "component": "stringifyValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyInlineTable",
+      "component": "stringifyInlineTable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyArray",
+      "component": "stringifyArray",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyArrayTable",
+      "component": "stringifyArrayTable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "stringifyTable",
+      "component": "stringifyTable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "extractValue",
+      "componentType": "extractValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "extractValue",
+      "componentType": "extractValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseInlineTable",
+      "componentType": "parseInlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseArray",
+      "componentType": "parseArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyValue",
+      "componentType": "stringifyValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyInlineTable",
+      "componentType": "stringifyInlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyArray",
+      "componentType": "stringifyArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyArrayTable",
+      "componentType": "stringifyArrayTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyTable",
+      "componentType": "stringifyTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyValue",
+      "componentType": "stringifyValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyInlineTable",
+      "componentType": "stringifyInlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyArray",
+      "componentType": "stringifyArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyArrayTable",
+      "componentType": "stringifyArrayTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "stringifyTable",
+      "componentType": "stringifyTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseInlineTable",
+      "componentType": "parseInlineTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseArray",
+      "componentType": "parseArray",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "extractValue",
+      "entryPoint": "parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "extractValue",
+      "entryPoint": "parse",
+      "callPathLength": 2
+    },
+    {
+      "method": "parseInlineTable",
+      "entryPoint": "parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "parseArray",
+      "entryPoint": "parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "parseInlineTable",
+      "entryPoint": "parse",
+      "callPathLength": 3
+    },
+    {
+      "method": "parseArray",
+      "entryPoint": "parse",
+      "callPathLength": 3
+    }
+  ]
+}

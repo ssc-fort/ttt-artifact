@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/CBOR/npm/cbor-x/results/findings.json",
+  "match": "Decoder.decode / readObject (recursive CBOR value decode), reachable from decode",
+  "note": "Jelly-TTT-informed (Jelly call-graph backend): payload originally ported from the js-callgraph-backed npm instance for this library, which was removed when the Jelly backend replaced it (see git history); the Jelly call graph confirms this recursive traversal is reachable from the package's public entry point."
+}

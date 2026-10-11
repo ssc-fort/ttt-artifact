@@ -1,0 +1,1154 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/Templating/mvn/velocity/lib/velocity-engine-core-2.4.1.jar
+time: 17.7 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [35]
+  Composite[cont=InternalContextAdapterImpl, comp=Context, field=context, kind=FIELD]
+  Composite[cont=InternalContextAdapterImpl, comp=InternalHousekeepingContext, field=icb, kind=FIELD]
+  Composite[cont=InternalContextAdapterImpl, comp=InternalEventContext, field=iec, kind=FIELD]
+  Composite[cont=Scope, comp=Map, field=storage, kind=COLLECTION]
+  Composite[cont=Scope, comp=Scope, field=parent, kind=COLLECTION]
+  Composite[cont=Scope, comp=Scope, field=info via Scope$Info, kind=INDIRECT]
+  Composite[cont=SimpleNode, comp=Node, field=parent, kind=FIELD]
+  Composite[cont=SimpleNode, comp=Node, field=children, kind=ARRAY]
+  Composite[cont=ExtProperties, comp=ExtProperties, field=defaults, kind=COLLECTION]
+  Composite[cont=Token, comp=Token, field=next, kind=FIELD]
+  Composite[cont=Token, comp=Token, field=specialToken, kind=FIELD]
+  Composite[cont=Scope$Info, comp=Scope$Info, field=scope via Scope, kind=INDIRECT]
+  Composite[cont=AbstractContext, comp=Context, field=innerContext, kind=FIELD]
+  Composite[cont=RuntimeInstance, comp=RuntimeServices, field=vmFactory via VelocimacroFactory, kind=INDIRECT]
+  Composite[cont=RuntimeInstance, comp=RuntimeServices, field=runtimeDirectives via Directive, kind=INDIRECT]
+  Composite[cont=RuntimeInstance, comp=RuntimeServices, field=runtimeDirectivesShared via Directive, kind=INDIRECT]
+  Composite[cont=RuntimeInstance, comp=RuntimeServices, field=eventCartridge via EventCartridge, kind=INDIRECT]
+  Composite[cont=SubstituteLoggingEvent, comp=SubstituteLoggingEvent, field=logger via SubstituteLogger, kind=INDIRECT]
+  Composite[cont=SubstituteLogger, comp=Logger, field=_delegate, kind=FIELD]
+  Composite[cont=SubstituteLogger, comp=SubstituteLogger, field=eventRecodingLogger via EventRecodingLogger, kind=INDIRECT]
+  Composite[cont=SubstituteLogger, comp=SubstituteLogger, field=eventQueue via SubstituteLoggingEvent, kind=INDIRECT]
+  Composite[cont=ASTStringLiteral, comp=SimpleNode, field=nodeTree, kind=FIELD]
+  Composite[cont=ASTSetDirective, comp=Node, field=right, kind=FIELD]
+  Composite[cont=LinkingUberspector, comp=Uberspect, field=leftUberspect, kind=FIELD]
+  Composite[cont=LinkingUberspector, comp=Uberspect, field=rightUberspect, kind=FIELD]
+  Composite[cont=EventRecodingLogger, comp=Logger, field=logger via SubstituteLogger, kind=INDIRECT]
+  Composite[cont=AbstractChainableUberspector, comp=Uberspect, field=inner, kind=FIELD]
+  Composite[cont=ClassUtils$2, comp=Iterator, field=interfaces, kind=FIELD]
+  Composite[cont=ClassUtils$2, comp=Iterator, field=val$wrapped, kind=FIELD]
+  Composite[cont=UberspectImpl$1, comp=TypeConversionHandler, field=this$0 via UberspectImpl, kind=INDIRECT]
+  Composite[cont=AggregateTranslator, comp=CharSequenceTranslator, field=translators, kind=ARRAY]
+  Composite[cont=ChainedInternalContextAdapter, comp=InternalContextAdapter, field=wrappedContext, kind=FIELD]
+  Composite[cont=StandardParser, comp=StandardParser, field=token_source via StandardParserTokenManager, kind=INDIRECT]
+  Composite[cont=StandardParserTokenManager, comp=StandardParserTokenManager, field=parser via StandardParser, kind=INDIRECT]
+  Composite[cont=StandardParser$JJCalls, comp=StandardParser$JJCalls, field=next, kind=FIELD]
+
+METHODS with a composite-typed parameter  [1381]
+  <org.apache.velocity.context.InternalContextAdapterImpl: void <init>(org.apache.velocity.context.Context)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: void pushCurrentTemplateName(java.lang.String)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: void popCurrentTemplateName()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String getCurrentTemplateName()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String[] getTemplateNameStack()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: void pushCurrentMacroName(java.lang.String)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: void popCurrentMacroName()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String getCurrentMacroName()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: int getCurrentMacroCallDepth()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String[] getMacroNameStack()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.util.introspection.IntrospectionCacheData icacheGet(java.lang.Object)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: void icachePut(java.lang.Object,org.apache.velocity.util.introspection.IntrospectionCacheData)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: void setCurrentResource(org.apache.velocity.runtime.resource.Resource)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.runtime.resource.Resource getCurrentResource()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: void setMacroLibraries(java.util.List)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.util.List getMacroLibraries()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object put(java.lang.String,java.lang.Object)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object get(java.lang.String)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: boolean containsKey(java.lang.String)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String[] getKeys()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object remove(java.lang.String)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.context.Context getInternalUserContext()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.context.InternalContextAdapter getBaseContext()>
+  <org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.app.event.EventCartridge attachEventCartridge(org.apache.velocity.app.event.EventCartridge)>
+  <org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.app.event.EventCartridge getEventCartridge()>
+  <org.apache.velocity.context.Context: java.lang.Object put(java.lang.String,java.lang.Object)>
+  <org.apache.velocity.context.Context: java.lang.Object get(java.lang.String)>
+  <org.apache.velocity.context.Context: boolean containsKey(java.lang.String)>
+  <org.apache.velocity.context.Context: java.lang.String[] getKeys()>
+  <org.apache.velocity.context.Context: java.lang.Object remove(java.lang.String)>
+  <org.apache.velocity.context.InternalHousekeepingContext: void pushCurrentTemplateName(java.lang.String)>
+  <org.apache.velocity.context.InternalHousekeepingContext: void popCurrentTemplateName()>
+  <org.apache.velocity.context.InternalHousekeepingContext: java.lang.String getCurrentTemplateName()>
+  <org.apache.velocity.context.InternalHousekeepingContext: java.lang.String[] getTemplateNameStack()>
+  <org.apache.velocity.context.InternalHousekeepingContext: void pushCurrentMacroName(java.lang.String)>
+  <org.apache.velocity.context.InternalHousekeepingContext: void popCurrentMacroName()>
+  <org.apache.velocity.context.InternalHousekeepingContext: java.lang.String getCurrentMacroName()>
+  <org.apache.velocity.context.InternalHousekeepingContext: int getCurrentMacroCallDepth()>
+  <org.apache.velocity.context.InternalHousekeepingContext: java.lang.String[] getMacroNameStack()>
+  <org.apache.velocity.context.InternalHousekeepingContext: org.apache.velocity.util.introspection.IntrospectionCacheData icacheGet(java.lang.Object)>
+  <org.apache.velocity.context.InternalHousekeepingContext: void icachePut(java.lang.Object,org.apache.velocity.util.introspection.IntrospectionCacheData)>
+  <org.apache.velocity.context.InternalHousekeepingContext: org.apache.velocity.runtime.resource.Resource getCurrentResource()>
+  <org.apache.velocity.context.InternalHousekeepingContext: void setCurrentResource(org.apache.velocity.runtime.resource.Resource)>
+  <org.apache.velocity.context.InternalHousekeepingContext: void setMacroLibraries(java.util.List)>
+  <org.apache.velocity.context.InternalHousekeepingContext: java.util.List getMacroLibraries()>
+  <org.apache.velocity.context.InternalEventContext: org.apache.velocity.app.event.EventCartridge attachEventCartridge(org.apache.velocity.app.event.EventCartridge)>
+  <org.apache.velocity.context.InternalEventContext: org.apache.velocity.app.event.EventCartridge getEventCartridge()>
+  <org.apache.velocity.runtime.directive.Scope: void <init>(java.lang.Object,java.lang.Object)>
+  <org.apache.velocity.runtime.directive.Scope: java.util.Map getStorage()>
+  <org.apache.velocity.runtime.directive.Scope: java.util.Set entrySet()>
+  ... (1331 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [350]
+  Traversal[<org.apache.velocity.app.event.EventCartridge: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  on EventCartridge (flow unconfirmed)]
+  Traversal[<org.apache.velocity.app.event.EventCartridge: java.lang.Object referenceInsert(org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.Object)>  on EventCartridge (flow unconfirmed)]
+  Traversal[<org.apache.velocity.app.event.EventCartridge: java.lang.String includeEvent(org.apache.velocity.context.Context,java.lang.String,java.lang.String,java.lang.String)>  on EventCartridge (flow unconfirmed)]
+  Traversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.Object referenceInsert(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.Object)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.Object methodException(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.Class,java.lang.String,java.lang.Exception,org.apache.velocity.util.introspection.Info)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.String includeEvent(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.String,java.lang.String)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.Object invalidGetMethod(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.Object,java.lang.String,org.apache.velocity.util.introspection.Info)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.app.event.EventHandlerUtil: void invalidSetMethod(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.String,org.apache.velocity.util.introspection.Info)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.Object invalidMethod(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.Object,java.lang.String,org.apache.velocity.util.introspection.Info)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.app.event.implement.EscapeReference: java.lang.Object referenceInsert(org.apache.velocity.context.Context,java.lang.String,java.lang.Object)>  on Context (flow unconfirmed)]
+  Traversal[<org.apache.velocity.app.event.implement.EscapeReference: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  on RuntimeServices (flow unconfirmed)]
+  Traversal[<org.apache.velocity.app.event.implement.IncludeNotFound: java.lang.String includeEvent(org.apache.velocity.context.Context,java.lang.String,java.lang.String,java.lang.String)>  on Context (flow unconfirmed)]
+  Traversal[<org.apache.velocity.app.event.implement.IncludeNotFound: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  on RuntimeServices (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.AbstractContext: java.lang.Object get(java.lang.String)>  on AbstractContext (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.AbstractContext: boolean containsKey(java.lang.String)>  on AbstractContext (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.Object get(java.lang.String)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.Object put(java.lang.String,java.lang.Object)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: boolean containsKey(java.lang.String)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.Object remove(java.lang.String)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void pushCurrentTemplateName(java.lang.String)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void popCurrentTemplateName()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.String getCurrentTemplateName()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.String[] getTemplateNameStack()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void pushCurrentMacroName(java.lang.String)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void popCurrentMacroName()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: int getCurrentMacroCallDepth()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.String[] getMacroNameStack()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: org.apache.velocity.util.introspection.IntrospectionCacheData icacheGet(java.lang.Object)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void icachePut(java.lang.Object,org.apache.velocity.util.introspection.IntrospectionCacheData)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void setMacroLibraries(java.util.List)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.util.List getMacroLibraries()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: org.apache.velocity.app.event.EventCartridge getEventCartridge()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void setCurrentResource(org.apache.velocity.runtime.resource.Resource)>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.ChainedInternalContextAdapter: org.apache.velocity.runtime.resource.Resource getCurrentResource()>  on ChainedInternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: void pushCurrentTemplateName(java.lang.String)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: void popCurrentTemplateName()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String getCurrentTemplateName()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String[] getTemplateNameStack()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: void pushCurrentMacroName(java.lang.String)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: void popCurrentMacroName()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: int getCurrentMacroCallDepth()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String[] getMacroNameStack()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.util.introspection.IntrospectionCacheData icacheGet(java.lang.Object)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: void icachePut(java.lang.Object,org.apache.velocity.util.introspection.IntrospectionCacheData)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: void setCurrentResource(org.apache.velocity.runtime.resource.Resource)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.runtime.resource.Resource getCurrentResource()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: void setMacroLibraries(java.util.List)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.util.List getMacroLibraries()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object put(java.lang.String,java.lang.Object)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object get(java.lang.String)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: boolean containsKey(java.lang.String)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object remove(java.lang.String)>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.app.event.EventCartridge getEventCartridge()>  on InternalContextAdapterImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.ParserPoolImpl: void initialize(org.apache.velocity.runtime.RuntimeServices)>  on RuntimeServices (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void init()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void requireInitialization()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeSelfProperties()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeIntrospection()>  on RuntimeInstance (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void setDefaultProperties()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeProperties()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeResourceManager()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeEventHandlers()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.app.event.EventHandler initializeSpecificEventHandler(java.lang.String,java.lang.String,java.lang.Class)>  on RuntimeInstance (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeParserPool()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.runtime.parser.Parser createNewParser()>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.runtime.parser.node.SimpleNode parse(java.io.Reader,org.apache.velocity.Template)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.Template getTemplate(java.lang.String)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.Template getTemplate(java.lang.String,java.lang.String)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.runtime.resource.ContentResource getContent(java.lang.String,java.lang.String)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: java.lang.String getLoaderNameForResource(java.lang.String)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: org.slf4j.Logger getLog(java.lang.String)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: java.lang.String getString(java.lang.String,java.lang.String)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.runtime.directive.Directive getVelocimacro(java.lang.String,org.apache.velocity.Template,org.apache.velocity.Template)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: boolean addVelocimacro(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,org.apache.velocity.Template)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.RuntimeInstance: java.lang.String getString(java.lang.String)>  on RuntimeInstance]
+  Traversal[<org.apache.velocity.runtime.VelocimacroFactory: void initVelocimacro()>  on VelocimacroFactory (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.VelocimacroFactory: boolean addVelocimacro(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,org.apache.velocity.Template)>  on VelocimacroFactory]
+  Traversal[<org.apache.velocity.runtime.VelocimacroFactory: org.apache.velocity.runtime.directive.Directive getVelocimacro(java.lang.String,org.apache.velocity.Template,org.apache.velocity.Template)>  on VelocimacroFactory (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.VelocimacroManager$MacroEntry: void <init>(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,java.lang.String,org.apache.velocity.runtime.RuntimeServices)>  on Node]
+  Traversal[<org.apache.velocity.runtime.VelocimacroManager$MacroEntry: void <init>(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,java.lang.String,org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.runtime.VelocimacroManager$1)>  on Node]
+  Traversal[<org.apache.velocity.runtime.VelocimacroManager: boolean addVM(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,org.apache.velocity.Template,boolean)>  on Node]
+  Traversal[<org.apache.velocity.runtime.directive.Block$Reference: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.Block: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Block: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.BlockMacro: void init(org.apache.velocity.runtime.RuntimeServices,java.lang.String,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.BlockMacro: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.Break: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Break: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.Define: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Directive: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on Directive (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.Evaluate: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Evaluate: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.Foreach: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Foreach: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.Foreach: void renderBlock(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.Include: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Include: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.Include: boolean renderOutput(org.apache.velocity.runtime.parser.node.Node,org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on Node]
+  Traversal[<org.apache.velocity.runtime.directive.Macro: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Macro: java.util.List getArgArray(org.apache.velocity.runtime.parser.node.Node,org.apache.velocity.runtime.RuntimeServices)>  on Node (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.Parse: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Parse: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.RuntimeMacro: void init(org.apache.velocity.runtime.RuntimeServices,java.lang.String,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.RuntimeMacro: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.RuntimeMacro: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node,org.apache.velocity.runtime.Renderable)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.Scope: java.util.Set entrySet()>  on Scope (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.Scope: java.lang.Object get(java.lang.Object)>  on Scope]
+  Traversal[<org.apache.velocity.runtime.directive.Scope: java.lang.Object put(java.lang.Object,java.lang.Object)>  on Scope (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.Scope: int getDepth()>  on Scope]
+  Traversal[<org.apache.velocity.runtime.directive.Scope: java.lang.Object getReplaced()>  on Scope]
+  Traversal[<org.apache.velocity.runtime.directive.Stop: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.Stop: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.VelocimacroProxy: void init(org.apache.velocity.runtime.RuntimeServices)>  on RuntimeServices (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.VelocimacroProxy: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.VelocimacroProxy: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node,org.apache.velocity.runtime.Renderable)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.VelocimacroProxy: java.lang.Object[] handleArgValues(org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node,int)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.directive.contrib.For: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.directive.contrib.For: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.directive.contrib.For: void renderBlock(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean Statement(boolean)>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean Directive(boolean)>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void Map()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void ObjectArray()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void IntegerRange()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void IndexParameter()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void Parameter()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void Method()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void Index()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void Reference()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean IfStatement(boolean)>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: org.apache.velocity.runtime.parser.node.ASTBlock ElseStatement(org.apache.velocity.runtime.parser.node.ASTBlock,boolean)>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: org.apache.velocity.runtime.parser.node.ASTBlock ElseIfStatement(org.apache.velocity.runtime.parser.node.ASTBlock,boolean)>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void Expression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void ConditionalOrExpression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void ConditionalAndExpression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void EqualityExpression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void RelationalExpression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void AdditiveExpression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void MultiplicativeExpression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void UnaryExpression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: void PrimaryExpression()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2178_71_126()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2172_71_125()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2177_47_111()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2171_45_100()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3_17()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3_15()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Method_2155_43_137()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2179_12_112()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3_16()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Map_2083_103_127()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3_14()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Method_2155_28_99()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2175_7_71()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2170_7_70()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2166_7_47()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Index_2161_4_110()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Method_2155_4_64()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2142_11_95()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2139_11_92()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2138_11_91()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2137_11_90()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2519_7_172()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2516_7_169()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2515_7_168()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2133_5_58()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2513_7_166()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2511_7_164()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2508_5_158()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_UnaryExpression_2502_11_154()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_UnaryExpression_2501_10_153()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_UnaryExpression_2500_11_152()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ObjectArray_2094_32_129()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_IndexParameter_2118_5_131()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2492_13_161()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2491_13_160()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2490_13_159()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2490_13_155()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_UnaryExpression_2498_5_145()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_IntegerRange_2108_6_118()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_IntegerRange_2106_7_114()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ObjectArray_2094_18_123()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_IntegerRange_2105_5_103()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2488_5_141()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_AdditiveExpression_2482_9_157()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_AdditiveExpression_2481_9_156()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_AdditiveExpression_2481_9_146()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_AdditiveExpression_2479_5_139()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ObjectArray_2094_5_106()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2473_9_150()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2472_9_149()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2471_9_148()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2470_9_142()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2470_9_147()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Map_2083_7_121()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2468_5_136()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_EqualityExpression_2462_8_144()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Map_2081_5_105()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_EqualityExpression_2461_8_140()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_EqualityExpression_2461_8_143()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_EqualityExpression_2459_5_132()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ConditionalAndExpression_2454_5_138()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ConditionalAndExpression_2453_3_130()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ConditionalOrExpression_2447_6_135()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ConditionalOrExpression_2446_3_124()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Expression_2434_1_109()>  on StandardParser]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTAddNode: java.lang.Object handleSpecial(java.lang.Object,java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTAddNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTAndNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTAndNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTAssignment: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTBinaryOperator: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTBlock: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTBlock: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTComparisonNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTComparisonNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTDirective: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTDirective: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTDirectiveAssign: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTDivNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTElseIfStatement: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTElseIfStatement: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTElseIfStatement: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTElseStatement: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTEscapedDirective: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTExpression: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTExpression: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTExpression: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTFalse: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTFloatingPointLiteral: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIdentifier: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIdentifier: java.lang.Object execute(java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIfStatement: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIfStatement: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIncludeStatement: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIndex: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIndex: java.lang.Object execute(java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIntegerLiteral: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIntegerRange: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTIntegerRange: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTLogicalOperator: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMap: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMap: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMathNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMathNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMethod: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMethod: java.lang.Object execute(java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMethod: java.lang.Object handleInvocationException(java.lang.Object,org.apache.velocity.context.InternalContextAdapter,java.lang.Throwable)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTModNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTModNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMulNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTMulNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTNENode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTNegateNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTNegateNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTNegateNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTNotNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTNotNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTNotNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTObjectArray: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTObjectArray: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTOrNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTOrNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTReference: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTReference: java.lang.Object execute(java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTReference: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTReference: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTReference: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTReference: boolean setValue(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTSetDirective: java.lang.Object jjtAccept(org.apache.velocity.runtime.parser.node.StandardParserVisitor,java.lang.Object)>  on ASTSetDirective (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTSetDirective: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on ASTSetDirective]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTSetDirective: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on ASTSetDirective]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTStringLiteral: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on ASTStringLiteral]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTStringLiteral: java.lang.Object jjtAccept(org.apache.velocity.runtime.parser.node.StandardParserVisitor,java.lang.Object)>  on ASTStringLiteral (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTStringLiteral: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  on ASTStringLiteral]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTStringLiteral: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  on ASTStringLiteral]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTSubtractNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  on InternalContextAdapter (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTTrue: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTVariable: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTWord: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.ASTprocess: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on InternalContextAdapter]
+  Traversal[<org.apache.velocity.runtime.parser.node.SimpleNode: java.lang.Object jjtAccept(org.apache.velocity.runtime.parser.node.StandardParserVisitor,java.lang.Object)>  on SimpleNode (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.SimpleNode: java.lang.Object childrenAccept(org.apache.velocity.runtime.parser.node.StandardParserVisitor,java.lang.Object)>  on SimpleNode (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.SimpleNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  on SimpleNode (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.SimpleNode: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  on SimpleNode (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.parser.node.StandardParserDefaultVisitor: java.lang.Object defaultVisit(org.apache.velocity.runtime.parser.node.SimpleNode,java.lang.Object)>  on SimpleNode]
+  Traversal[<org.apache.velocity.runtime.parser.node.StandardParserDefaultVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.SimpleNode,java.lang.Object)>  on SimpleNode]
+  Traversal[<org.apache.velocity.runtime.parser.node.StandardParserDefaultVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTStringLiteral,java.lang.Object)>  on ASTStringLiteral]
+  Traversal[<org.apache.velocity.runtime.parser.node.StandardParserDefaultVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTSetDirective,java.lang.Object)>  on ASTSetDirective]
+  Traversal[<org.apache.velocity.runtime.resource.Resource: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  on RuntimeServices (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.resource.ResourceManagerImpl: void initialize(org.apache.velocity.runtime.RuntimeServices)>  on RuntimeServices (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.resource.loader.DataSourceResourceLoader: void init(org.apache.velocity.util.ExtProperties)>  on ExtProperties]
+  Traversal[<org.apache.velocity.runtime.resource.loader.ResourceLoader: void commonInit(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.util.ExtProperties)>  on RuntimeServices]
+  Traversal[<org.apache.velocity.runtime.resource.loader.StringResourceLoader: void init(org.apache.velocity.util.ExtProperties)>  on ExtProperties]
+  Traversal[<org.apache.velocity.runtime.visitor.BaseVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.SimpleNode,java.lang.Object)>  on SimpleNode]
+  Traversal[<org.apache.velocity.runtime.visitor.BaseVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTStringLiteral,java.lang.Object)>  on ASTStringLiteral]
+  Traversal[<org.apache.velocity.runtime.visitor.BaseVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTSetDirective,java.lang.Object)>  on ASTSetDirective]
+  Traversal[<org.apache.velocity.runtime.visitor.NodeViewMode: java.lang.Object showNode(org.apache.velocity.runtime.parser.node.Node,java.lang.Object)>  on Node (flow unconfirmed)]
+  Traversal[<org.apache.velocity.runtime.visitor.NodeViewMode: java.lang.Object visit(org.apache.velocity.runtime.parser.node.SimpleNode,java.lang.Object)>  on SimpleNode]
+  Traversal[<org.apache.velocity.runtime.visitor.NodeViewMode: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTStringLiteral,java.lang.Object)>  on ASTStringLiteral]
+  Traversal[<org.apache.velocity.runtime.visitor.NodeViewMode: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTSetDirective,java.lang.Object)>  on ASTSetDirective]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.lang.String interpolate(java.lang.String)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.lang.String interpolateHelper(java.lang.String,java.util.List)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: void <init>(java.lang.String)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: void <init>(java.lang.String,java.lang.String)>  on ExtProperties (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.ExtProperties: void load(java.io.InputStream)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: void load(java.io.InputStream,java.lang.String)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.lang.String getString(java.lang.String)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.lang.String getString(java.lang.String,java.lang.String)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.lang.String[] getStringArray(java.lang.String)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.util.Vector getVector(java.lang.String,java.util.Vector)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.util.List getList(java.lang.String,java.util.List)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.lang.Boolean getBoolean(java.lang.String,java.lang.Boolean)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.lang.Integer getInteger(java.lang.String,java.lang.Integer)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.ExtProperties: java.lang.Long getLong(java.lang.String,java.lang.Long)>  on ExtProperties]
+  Traversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: void init()>  on AbstractChainableUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: java.util.Iterator getIterator(java.lang.Object,org.apache.velocity.util.introspection.Info)>  on AbstractChainableUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: org.apache.velocity.util.introspection.VelMethod getMethod(java.lang.Object,java.lang.String,java.lang.Object[],org.apache.velocity.util.introspection.Info)>  on AbstractChainableUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: org.apache.velocity.util.introspection.VelPropertyGet getPropertyGet(java.lang.Object,java.lang.String,org.apache.velocity.util.introspection.Info)>  on AbstractChainableUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: org.apache.velocity.util.introspection.VelPropertySet getPropertySet(java.lang.Object,java.lang.String,java.lang.Object,org.apache.velocity.util.introspection.Info)>  on AbstractChainableUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.ClassFieldMap: void populateFieldCacheWithInterface(java.util.Map,java.lang.Class)>  on Map]
+  Traversal[<org.apache.velocity.util.introspection.LinkingUberspector: void init()>  on LinkingUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.LinkingUberspector: java.util.Iterator getIterator(java.lang.Object,org.apache.velocity.util.introspection.Info)>  on LinkingUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.LinkingUberspector: org.apache.velocity.util.introspection.VelMethod getMethod(java.lang.Object,java.lang.String,java.lang.Object[],org.apache.velocity.util.introspection.Info)>  on LinkingUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.LinkingUberspector: org.apache.velocity.util.introspection.VelPropertyGet getPropertyGet(java.lang.Object,java.lang.String,org.apache.velocity.util.introspection.Info)>  on LinkingUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.LinkingUberspector: org.apache.velocity.util.introspection.VelPropertySet getPropertySet(java.lang.Object,java.lang.String,java.lang.Object,org.apache.velocity.util.introspection.Info)>  on LinkingUberspector (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.UberspectImpl: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  on UberspectImpl (flow unconfirmed)]
+  Traversal[<org.apache.velocity.util.introspection.UberspectPublicFields: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  on RuntimeServices (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object[])>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Throwable)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void info(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String,java.lang.Object,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String,java.lang.Object[])>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String,java.lang.Object,java.lang.Object)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String,java.lang.Object[])>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String,java.lang.Throwable)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.apache.commons.lang3.ClassUtils$2: boolean hasNext()>  on ClassUtils$2 (flow unconfirmed)]
+  Traversal[<org.apache.commons.lang3.ClassUtils$2: java.lang.Class next()>  on ClassUtils$2 (flow unconfirmed)]
+  Traversal[<org.apache.commons.lang3.ClassUtils$2: void walkInterfaces(java.util.Set,java.lang.Class)>  on ClassUtils$2]
+  Traversal[<org.apache.commons.lang3.text.translate.AggregateTranslator: int translate(java.lang.CharSequence,int,java.io.Writer)>  on AggregateTranslator (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [350]
+  TriggeredTraversal[<org.apache.velocity.app.event.EventCartridge: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> setRuntimeServices
+  TriggeredTraversal[<org.apache.velocity.app.event.EventCartridge: java.lang.Object referenceInsert(org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> referenceInsert
+  TriggeredTraversal[<org.apache.velocity.app.event.EventCartridge: java.lang.String includeEvent(org.apache.velocity.context.Context,java.lang.String,java.lang.String,java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> includeEvent -> includeEvent
+  TriggeredTraversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.Object referenceInsert(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert
+  TriggeredTraversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.Object methodException(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.Class,java.lang.String,java.lang.Exception,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute -> methodException
+  TriggeredTraversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.String includeEvent(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.String,java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> includeEvent
+  TriggeredTraversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.Object invalidGetMethod(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.Object,java.lang.String,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> invalidGetMethod
+  TriggeredTraversal[<org.apache.velocity.app.event.EventHandlerUtil: void invalidSetMethod(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.String,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> invalidSetMethod
+  TriggeredTraversal[<org.apache.velocity.app.event.EventHandlerUtil: java.lang.Object invalidMethod(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,java.lang.String,java.lang.Object,java.lang.String,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> invalidMethod
+  TriggeredTraversal[<org.apache.velocity.app.event.implement.EscapeReference: java.lang.Object referenceInsert(org.apache.velocity.context.Context,java.lang.String,java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> referenceInsert -> referenceInsert
+  TriggeredTraversal[<org.apache.velocity.app.event.implement.EscapeReference: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> setRuntimeServices -> setRuntimeServices
+  TriggeredTraversal[<org.apache.velocity.app.event.implement.IncludeNotFound: java.lang.String includeEvent(org.apache.velocity.context.Context,java.lang.String,java.lang.String,java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> includeEvent -> includeEvent -> includeEvent
+  TriggeredTraversal[<org.apache.velocity.app.event.implement.IncludeNotFound: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> setRuntimeServices -> setRuntimeServices
+  TriggeredTraversal[<org.apache.velocity.context.AbstractContext: java.lang.Object get(java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> postRender -> get -> get
+  TriggeredTraversal[<org.apache.velocity.context.AbstractContext: boolean containsKey(java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> containsKey -> containsKey
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.Object get(java.lang.String)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> postRender -> get
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.Object put(java.lang.String,java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> postRender -> put
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: boolean containsKey(java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> containsKey
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.Object remove(java.lang.String)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> postRender -> remove
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void pushCurrentTemplateName(java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> pushCurrentTemplateName
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void popCurrentTemplateName()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> popCurrentTemplateName
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.String getCurrentTemplateName()>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> id -> getCurrentTemplateName
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.String[] getTemplateNameStack()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getTemplateNameStack
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void pushCurrentMacroName(java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> pushCurrentMacroName
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void popCurrentMacroName()>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> popCurrentMacroName
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: int getCurrentMacroCallDepth()>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> getCurrentMacroCallDepth
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.lang.String[] getMacroNameStack()>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> checkDepth -> getMacroNameStack
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: org.apache.velocity.util.introspection.IntrospectionCacheData icacheGet(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> icacheGet
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void icachePut(java.lang.Object,org.apache.velocity.util.introspection.IntrospectionCacheData)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute -> icachePut
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void setMacroLibraries(java.util.List)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> setMacroLibraries
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: java.util.List getMacroLibraries()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getMacroLibraries
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: org.apache.velocity.app.event.EventCartridge getEventCartridge()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> getEventCartridge
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: void setCurrentResource(org.apache.velocity.runtime.resource.Resource)>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getTemplate -> getTemplate -> getResource -> loadResource -> process -> initDocument -> setCurrentResource -> setCurrentResource
+  TriggeredTraversal[<org.apache.velocity.context.ChainedInternalContextAdapter: org.apache.velocity.runtime.resource.Resource getCurrentResource()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getCurrentResource
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: void pushCurrentTemplateName(java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> pushCurrentTemplateName
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: void popCurrentTemplateName()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> popCurrentTemplateName
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String getCurrentTemplateName()>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> id -> getCurrentTemplateName
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String[] getTemplateNameStack()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getTemplateNameStack
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: void pushCurrentMacroName(java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> pushCurrentMacroName
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: void popCurrentMacroName()>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> popCurrentMacroName
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: int getCurrentMacroCallDepth()>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> getCurrentMacroCallDepth
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.String[] getMacroNameStack()>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> checkDepth -> getMacroNameStack
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.util.introspection.IntrospectionCacheData icacheGet(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> icacheGet
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: void icachePut(java.lang.Object,org.apache.velocity.util.introspection.IntrospectionCacheData)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute -> icachePut
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: void setCurrentResource(org.apache.velocity.runtime.resource.Resource)>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getTemplate -> getTemplate -> getResource -> loadResource -> process -> initDocument -> setCurrentResource
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.runtime.resource.Resource getCurrentResource()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getCurrentResource
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: void setMacroLibraries(java.util.List)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> setMacroLibraries
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.util.List getMacroLibraries()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getMacroLibraries
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object put(java.lang.String,java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> postRender -> put
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object get(java.lang.String)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> postRender -> get
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: boolean containsKey(java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> containsKey
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: java.lang.Object remove(java.lang.String)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> postRender -> remove
+  TriggeredTraversal[<org.apache.velocity.context.InternalContextAdapterImpl: org.apache.velocity.app.event.EventCartridge getEventCartridge()>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> getEventCartridge
+  TriggeredTraversal[<org.apache.velocity.runtime.ParserPoolImpl: void initialize(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeParserPool -> initialize
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void init()>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void requireInitialization()>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeSelfProperties()>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeSelfProperties
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeIntrospection()>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeIntrospection
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void setDefaultProperties()>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeProperties -> setDefaultProperties
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeProperties()>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeProperties
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeResourceManager()>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeEventHandlers()>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeEventHandlers
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.app.event.EventHandler initializeSpecificEventHandler(java.lang.String,java.lang.String,java.lang.Class)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeEventHandlers -> initializeSpecificEventHandler
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: void initializeParserPool()>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeParserPool
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.runtime.parser.Parser createNewParser()>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> createNewParser
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.runtime.parser.node.SimpleNode parse(java.io.Reader,org.apache.velocity.Template)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.Template getTemplate(java.lang.String)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> getVelocimacro -> getVelocimacro -> getTemplate
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.Template getTemplate(java.lang.String,java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getTemplate -> getTemplate
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.runtime.resource.ContentResource getContent(java.lang.String,java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> renderOutput -> getResource -> getContent
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: java.lang.String getLoaderNameForResource(java.lang.String)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> includeEvent -> includeEvent -> includeEvent -> getLoaderNameForResource
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: org.slf4j.Logger getLog(java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> getLog
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: java.lang.String getString(java.lang.String,java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> getLog -> getString
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: org.apache.velocity.runtime.directive.Directive getVelocimacro(java.lang.String,org.apache.velocity.Template,org.apache.velocity.Template)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> getVelocimacro
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: boolean addVelocimacro(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,org.apache.velocity.Template)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> addVelocimacro
+  TriggeredTraversal[<org.apache.velocity.runtime.RuntimeInstance: java.lang.String getString(java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> getString
+  TriggeredTraversal[<org.apache.velocity.runtime.VelocimacroFactory: void initVelocimacro()>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initVelocimacro
+  TriggeredTraversal[<org.apache.velocity.runtime.VelocimacroFactory: boolean addVelocimacro(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,org.apache.velocity.Template)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> addVelocimacro -> addVelocimacro
+  TriggeredTraversal[<org.apache.velocity.runtime.VelocimacroFactory: org.apache.velocity.runtime.directive.Directive getVelocimacro(java.lang.String,org.apache.velocity.Template,org.apache.velocity.Template)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> getVelocimacro -> getVelocimacro
+  TriggeredTraversal[<org.apache.velocity.runtime.VelocimacroManager$MacroEntry: void <init>(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,java.lang.String,org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> addVelocimacro -> addVelocimacro -> addVM -> <init> -> <init>
+  TriggeredTraversal[<org.apache.velocity.runtime.VelocimacroManager$MacroEntry: void <init>(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,java.lang.String,org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.runtime.VelocimacroManager$1)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> addVelocimacro -> addVelocimacro -> addVM -> <init>
+  TriggeredTraversal[<org.apache.velocity.runtime.VelocimacroManager: boolean addVM(java.lang.String,org.apache.velocity.runtime.parser.node.Node,java.util.List,org.apache.velocity.Template,boolean)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> addVelocimacro -> addVelocimacro -> addVM
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Block$Reference: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 4)]
+      path: <init> -> setProperties -> toString -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Block: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Block: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 5)]
+      path: <init> -> setProperties -> toString -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.BlockMacro: void init(org.apache.velocity.runtime.RuntimeServices,java.lang.String,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.BlockMacro: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Break: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Break: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Define: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Directive: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Evaluate: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Evaluate: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Foreach: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Foreach: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Foreach: void renderBlock(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> renderBlock
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Include: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Include: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Include: boolean renderOutput(org.apache.velocity.runtime.parser.node.Node,org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> renderOutput
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Macro: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Macro: java.util.List getArgArray(org.apache.velocity.runtime.parser.node.Node,org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> getArgArray
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Parse: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Parse: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.RuntimeMacro: void init(org.apache.velocity.runtime.RuntimeServices,java.lang.String,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.RuntimeMacro: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.RuntimeMacro: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node,org.apache.velocity.runtime.Renderable)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Scope: java.util.Set entrySet()>  reachable from <init>  (depth 17)]
+      path: <init> -> <init> -> getLogger -> getILoggerFactory -> performInitialization -> bind -> reportMultipleBindingAmbiguity -> iterator -> keySet -> filterKeySet -> test -> lambda$containsAny$2 -> contains -> indexOf -> indexOf -> equals -> entrySet
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Scope: java.lang.Object get(java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <init> -> getLogger -> getLogger -> get
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Scope: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 4)]
+      path: <init> -> <init> -> <clinit> -> put
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Scope: int getDepth()>  reachable from <init>  (depth 5)]
+      path: <init> -> setProperties -> toString -> getDepth -> getDepth
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Scope: java.lang.Object getReplaced()>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> postRender -> getReplaced
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Stop: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.Stop: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.VelocimacroProxy: void init(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> addVelocimacro -> addVelocimacro -> addVM -> <init> -> <init> -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.VelocimacroProxy: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.VelocimacroProxy: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node,org.apache.velocity.runtime.Renderable)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.VelocimacroProxy: java.lang.Object[] handleArgValues(org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node,int)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> handleArgValues
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.contrib.For: void init(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.context.InternalContextAdapter,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.contrib.For: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.directive.contrib.For: void renderBlock(org.apache.velocity.context.InternalContextAdapter,java.io.Writer,org.apache.velocity.runtime.parser.node.Node)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> renderBlock
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean Statement(boolean)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean Directive(boolean)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void Map()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> DirectiveArg -> Map
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void ObjectArray()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> DirectiveArg -> ObjectArray
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void IntegerRange()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> DirectiveArg -> IntegerRange
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void IndexParameter()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> Index -> IndexParameter
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void Parameter()>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> DirectiveArg -> ObjectArray -> Parameter
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void Method()>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> Method
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void Index()>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> Index
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void Reference()>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean IfStatement(boolean)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> IfStatement
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: org.apache.velocity.runtime.parser.node.ASTBlock ElseStatement(org.apache.velocity.runtime.parser.node.ASTBlock,boolean)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> IfStatement -> ElseStatement
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: org.apache.velocity.runtime.parser.node.ASTBlock ElseIfStatement(org.apache.velocity.runtime.parser.node.ASTBlock,boolean)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> IfStatement -> ElseIfStatement
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void Expression()>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void ConditionalOrExpression()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression -> ConditionalOrExpression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void ConditionalAndExpression()>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression -> ConditionalOrExpression -> ConditionalAndExpression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void EqualityExpression()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression -> ConditionalOrExpression -> ConditionalAndExpression -> EqualityExpression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void RelationalExpression()>  reachable from <init>  (depth 17)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression -> ConditionalOrExpression -> ConditionalAndExpression -> EqualityExpression -> RelationalExpression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void AdditiveExpression()>  reachable from <init>  (depth 18)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression -> ConditionalOrExpression -> ConditionalAndExpression -> EqualityExpression -> RelationalExpression -> AdditiveExpression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void MultiplicativeExpression()>  reachable from <init>  (depth 19)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression -> ConditionalOrExpression -> ConditionalAndExpression -> EqualityExpression -> RelationalExpression -> AdditiveExpression -> MultiplicativeExpression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void UnaryExpression()>  reachable from <init>  (depth 20)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression -> ConditionalOrExpression -> ConditionalAndExpression -> EqualityExpression -> RelationalExpression -> AdditiveExpression -> MultiplicativeExpression -> UnaryExpression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: void PrimaryExpression()>  reachable from <init>  (depth 21)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> SetDirective -> Expression -> ConditionalOrExpression -> ConditionalAndExpression -> EqualityExpression -> RelationalExpression -> AdditiveExpression -> MultiplicativeExpression -> UnaryExpression -> PrimaryExpression
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2178_71_126()>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_16 -> jj_3_16 -> jj_3R_Reference_2178_71_126
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2172_71_125()>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_14 -> jj_3_14 -> jj_3R_Reference_2172_71_125
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2177_47_111()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> jj_2_1 -> jj_3_1 -> jj_3R_Reference_2166_7_47 -> jj_3R_Reference_2175_7_71 -> jj_3R_Reference_2177_47_111
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2171_45_100()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> jj_2_1 -> jj_3_1 -> jj_3R_Reference_2166_7_47 -> jj_3R_Reference_2170_7_70 -> jj_3R_Reference_2171_45_100
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3_17()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_17 -> jj_3_17
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3_15()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Method_2155_43_137()>  reachable from <init>  (depth 17)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Method_2155_43_137
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2179_12_112()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> jj_2_1 -> jj_3_1 -> jj_3R_Reference_2166_7_47 -> jj_3R_Reference_2175_7_71 -> jj_3R_Reference_2179_12_112
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3_16()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_16 -> jj_3_16
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Map_2083_103_127()>  reachable from <init>  (depth 19)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1750_5_83 -> jj_3R_Map_2081_5_105 -> jj_3R_Map_2083_7_121 -> jj_3R_Map_2083_103_127
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3_14()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_14 -> jj_3_14
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Method_2155_28_99()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2175_7_71()>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> jj_2_1 -> jj_3_1 -> jj_3R_Reference_2166_7_47 -> jj_3R_Reference_2175_7_71
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2170_7_70()>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> jj_2_1 -> jj_3_1 -> jj_3R_Reference_2166_7_47 -> jj_3R_Reference_2170_7_70
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Reference_2166_7_47()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> jj_2_1 -> jj_3_1 -> jj_3R_Reference_2166_7_47
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Index_2161_4_110()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_14 -> jj_3_14 -> jj_3R_Reference_2172_71_125 -> jj_3R_Index_2161_4_110
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Method_2155_4_64()>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2142_11_95()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> jj_consume_token -> generateParseException -> jj_rescan_token -> jj_3_12 -> jj_3R_Parameter_2133_5_58 -> jj_3R_Parameter_2142_11_95
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2139_11_92()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> jj_consume_token -> generateParseException -> jj_rescan_token -> jj_3_12 -> jj_3R_Parameter_2133_5_58 -> jj_3R_Parameter_2139_11_92
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2138_11_91()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> jj_consume_token -> generateParseException -> jj_rescan_token -> jj_3_12 -> jj_3R_Parameter_2133_5_58 -> jj_3R_Parameter_2138_11_91
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2137_11_90()>  reachable from <init>  (depth 16)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> jj_consume_token -> generateParseException -> jj_rescan_token -> jj_3_12 -> jj_3R_Parameter_2133_5_58 -> jj_3R_Parameter_2137_11_90
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2519_7_172()>  reachable from <init>  (depth 27)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2501_10_153 -> jj_3R_PrimaryExpression_2508_5_158 -> jj_3R_PrimaryExpression_2519_7_172
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2516_7_169()>  reachable from <init>  (depth 27)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2501_10_153 -> jj_3R_PrimaryExpression_2508_5_158 -> jj_3R_PrimaryExpression_2516_7_169
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2515_7_168()>  reachable from <init>  (depth 27)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2501_10_153 -> jj_3R_PrimaryExpression_2508_5_158 -> jj_3R_PrimaryExpression_2515_7_168
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Parameter_2133_5_58()>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> jj_consume_token -> generateParseException -> jj_rescan_token -> jj_3_12 -> jj_3R_Parameter_2133_5_58
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2513_7_166()>  reachable from <init>  (depth 27)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2501_10_153 -> jj_3R_PrimaryExpression_2508_5_158 -> jj_3R_PrimaryExpression_2513_7_166
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2511_7_164()>  reachable from <init>  (depth 27)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2501_10_153 -> jj_3R_PrimaryExpression_2508_5_158 -> jj_3R_PrimaryExpression_2511_7_164
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_PrimaryExpression_2508_5_158()>  reachable from <init>  (depth 26)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2501_10_153 -> jj_3R_PrimaryExpression_2508_5_158
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_UnaryExpression_2502_11_154()>  reachable from <init>  (depth 25)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2502_11_154
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_UnaryExpression_2501_10_153()>  reachable from <init>  (depth 25)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2501_10_153
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_UnaryExpression_2500_11_152()>  reachable from <init>  (depth 25)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145 -> jj_3R_UnaryExpression_2500_11_152
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ObjectArray_2094_32_129()>  reachable from <init>  (depth 19)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1754_5_84 -> jj_3R_ObjectArray_2094_5_106 -> jj_3R_ObjectArray_2094_18_123 -> jj_3R_ObjectArray_2094_32_129
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_IndexParameter_2118_5_131()>  reachable from <init>  (depth 17)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_14 -> jj_3_14 -> jj_3R_Reference_2172_71_125 -> jj_3R_Index_2161_4_110 -> jj_3R_IndexParameter_2118_5_131
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2492_13_161()>  reachable from <init>  (depth 25)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_MultiplicativeExpression_2490_13_155 -> jj_3R_MultiplicativeExpression_2492_13_161
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2491_13_160()>  reachable from <init>  (depth 25)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_MultiplicativeExpression_2490_13_155 -> jj_3R_MultiplicativeExpression_2491_13_160
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2490_13_159()>  reachable from <init>  (depth 25)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_MultiplicativeExpression_2490_13_155 -> jj_3R_MultiplicativeExpression_2490_13_159
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2490_13_155()>  reachable from <init>  (depth 24)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_MultiplicativeExpression_2490_13_155
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_UnaryExpression_2498_5_145()>  reachable from <init>  (depth 24)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141 -> jj_3R_UnaryExpression_2498_5_145
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_IntegerRange_2108_6_118()>  reachable from <init>  (depth 18)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1742_5_81 -> jj_3R_IntegerRange_2105_5_103 -> jj_3R_IntegerRange_2108_6_118
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_IntegerRange_2106_7_114()>  reachable from <init>  (depth 18)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1742_5_81 -> jj_3R_IntegerRange_2105_5_103 -> jj_3R_IntegerRange_2106_7_114
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ObjectArray_2094_18_123()>  reachable from <init>  (depth 18)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1754_5_84 -> jj_3R_ObjectArray_2094_5_106 -> jj_3R_ObjectArray_2094_18_123
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_IntegerRange_2105_5_103()>  reachable from <init>  (depth 17)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1742_5_81 -> jj_3R_IntegerRange_2105_5_103
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_MultiplicativeExpression_2488_5_141()>  reachable from <init>  (depth 23)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_MultiplicativeExpression_2488_5_141
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_AdditiveExpression_2482_9_157()>  reachable from <init>  (depth 24)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_AdditiveExpression_2481_9_146 -> jj_3R_AdditiveExpression_2482_9_157
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_AdditiveExpression_2481_9_156()>  reachable from <init>  (depth 24)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_AdditiveExpression_2481_9_146 -> jj_3R_AdditiveExpression_2481_9_156
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_AdditiveExpression_2481_9_146()>  reachable from <init>  (depth 23)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139 -> jj_3R_AdditiveExpression_2481_9_146
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_AdditiveExpression_2479_5_139()>  reachable from <init>  (depth 22)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_AdditiveExpression_2479_5_139
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ObjectArray_2094_5_106()>  reachable from <init>  (depth 17)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1754_5_84 -> jj_3R_ObjectArray_2094_5_106
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2473_9_150()>  reachable from <init>  (depth 23)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_RelationalExpression_2470_9_142 -> jj_3R_RelationalExpression_2473_9_150
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2472_9_149()>  reachable from <init>  (depth 23)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_RelationalExpression_2470_9_142 -> jj_3R_RelationalExpression_2472_9_149
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2471_9_148()>  reachable from <init>  (depth 23)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_RelationalExpression_2470_9_142 -> jj_3R_RelationalExpression_2471_9_148
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2470_9_142()>  reachable from <init>  (depth 22)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_RelationalExpression_2470_9_142
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2470_9_147()>  reachable from <init>  (depth 23)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136 -> jj_3R_RelationalExpression_2470_9_142 -> jj_3R_RelationalExpression_2470_9_147
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Map_2083_7_121()>  reachable from <init>  (depth 18)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1750_5_83 -> jj_3R_Map_2081_5_105 -> jj_3R_Map_2083_7_121
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_RelationalExpression_2468_5_136()>  reachable from <init>  (depth 21)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_RelationalExpression_2468_5_136
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_EqualityExpression_2462_8_144()>  reachable from <init>  (depth 22)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_EqualityExpression_2461_8_140 -> jj_3R_EqualityExpression_2462_8_144
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Map_2081_5_105()>  reachable from <init>  (depth 17)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Directive -> jj_2_6 -> jj_3_6 -> jj_3R_DirectiveArg_1722_5_56 -> jj_3R_DirectiveArg_1750_5_83 -> jj_3R_Map_2081_5_105
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_EqualityExpression_2461_8_140()>  reachable from <init>  (depth 21)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_EqualityExpression_2461_8_140
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_EqualityExpression_2461_8_143()>  reachable from <init>  (depth 22)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132 -> jj_3R_EqualityExpression_2461_8_140 -> jj_3R_EqualityExpression_2461_8_143
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_EqualityExpression_2459_5_132()>  reachable from <init>  (depth 20)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_EqualityExpression_2459_5_132
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ConditionalAndExpression_2454_5_138()>  reachable from <init>  (depth 20)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130 -> jj_3R_ConditionalAndExpression_2454_5_138
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ConditionalAndExpression_2453_3_130()>  reachable from <init>  (depth 19)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalAndExpression_2453_3_130
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ConditionalOrExpression_2447_6_135()>  reachable from <init>  (depth 19)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124 -> jj_3R_ConditionalOrExpression_2447_6_135
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_ConditionalOrExpression_2446_3_124()>  reachable from <init>  (depth 18)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109 -> jj_3R_ConditionalOrExpression_2446_3_124
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.StandardParser: boolean jj_3R_Expression_2434_1_109()>  reachable from <init>  (depth 17)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> process -> Statement -> Reference -> jj_2_15 -> jj_3_15 -> jj_3R_Method_2155_4_64 -> jj_3R_Method_2155_28_99 -> jj_3R_Expression_2434_1_109
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTAddNode: java.lang.Object handleSpecial(java.lang.Object,java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value -> handleSpecial
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTAddNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value -> perform
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTAndNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTAndNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTAssignment: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTBinaryOperator: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTBlock: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTBlock: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTComparisonNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTComparisonNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTDirective: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTDirective: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTDirectiveAssign: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTDivNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value -> perform
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTElseIfStatement: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTElseIfStatement: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTElseIfStatement: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTElseStatement: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTEscapedDirective: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTExpression: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTExpression: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTExpression: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTFalse: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTFloatingPointLiteral: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIdentifier: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIdentifier: java.lang.Object execute(java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIfStatement: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIfStatement: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIncludeStatement: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIndex: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIndex: java.lang.Object execute(java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIntegerLiteral: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIntegerRange: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTIntegerRange: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTLogicalOperator: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMap: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMap: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMathNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMathNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMethod: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMethod: java.lang.Object execute(java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMethod: java.lang.Object handleInvocationException(java.lang.Object,org.apache.velocity.context.InternalContextAdapter,java.lang.Throwable)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute -> handleInvocationException
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTModNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value -> perform
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTModNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMulNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value -> perform
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTMulNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTNENode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTNegateNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTNegateNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTNegateNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTNotNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTNotNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTNotNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTObjectArray: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTObjectArray: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTOrNode: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTOrNode: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTReference: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTReference: java.lang.Object execute(java.lang.Object,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTReference: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTReference: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTReference: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTReference: boolean setValue(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> setValue
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTSetDirective: java.lang.Object jjtAccept(org.apache.velocity.runtime.parser.node.StandardParserVisitor,java.lang.Object)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTSetDirective: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTSetDirective: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTStringLiteral: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTStringLiteral: java.lang.Object jjtAccept(org.apache.velocity.runtime.parser.node.StandardParserVisitor,java.lang.Object)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTStringLiteral: java.lang.Object value(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTStringLiteral: boolean evaluate(org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTSubtractNode: java.lang.Number perform(java.lang.Number,java.lang.Number,org.apache.velocity.context.InternalContextAdapter)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value -> perform
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTTrue: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTVariable: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTWord: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.ASTprocess: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.SimpleNode: java.lang.Object jjtAccept(org.apache.velocity.runtime.parser.node.StandardParserVisitor,java.lang.Object)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.SimpleNode: java.lang.Object childrenAccept(org.apache.velocity.runtime.parser.node.StandardParserVisitor,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.SimpleNode: java.lang.Object init(org.apache.velocity.context.InternalContextAdapter,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.SimpleNode: boolean render(org.apache.velocity.context.InternalContextAdapter,java.io.Writer)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> render -> render
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.StandardParserDefaultVisitor: java.lang.Object defaultVisit(org.apache.velocity.runtime.parser.node.SimpleNode,java.lang.Object)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit -> defaultVisit
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.StandardParserDefaultVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.SimpleNode,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.StandardParserDefaultVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTStringLiteral,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.runtime.parser.node.StandardParserDefaultVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTSetDirective,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.runtime.resource.Resource: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getTemplate -> getTemplate -> getResource -> loadResource -> setRuntimeServices
+  TriggeredTraversal[<org.apache.velocity.runtime.resource.ResourceManagerImpl: void initialize(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize
+  TriggeredTraversal[<org.apache.velocity.runtime.resource.loader.DataSourceResourceLoader: void init(org.apache.velocity.util.ExtProperties)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.resource.loader.ResourceLoader: void commonInit(org.apache.velocity.runtime.RuntimeServices,org.apache.velocity.util.ExtProperties)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize -> commonInit
+  TriggeredTraversal[<org.apache.velocity.runtime.resource.loader.StringResourceLoader: void init(org.apache.velocity.util.ExtProperties)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize -> init
+  TriggeredTraversal[<org.apache.velocity.runtime.visitor.BaseVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.SimpleNode,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.runtime.visitor.BaseVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTStringLiteral,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.runtime.visitor.BaseVisitor: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTSetDirective,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.runtime.visitor.NodeViewMode: java.lang.Object showNode(org.apache.velocity.runtime.parser.node.Node,java.lang.Object)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit -> showNode
+  TriggeredTraversal[<org.apache.velocity.runtime.visitor.NodeViewMode: java.lang.Object visit(org.apache.velocity.runtime.parser.node.SimpleNode,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.runtime.visitor.NodeViewMode: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTStringLiteral,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.runtime.visitor.NodeViewMode: java.lang.Object visit(org.apache.velocity.runtime.parser.node.ASTSetDirective,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> fixIndentation -> childrenAccept -> jjtAccept -> visit
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.lang.String interpolate(java.lang.String)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> getLog -> getString -> getString -> interpolate
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.lang.String interpolateHelper(java.lang.String,java.util.List)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> getLog -> getString -> getString -> interpolate -> interpolateHelper
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: void <init>(java.lang.String)>  reachable from <init>  (depth 3)]
+      path: <init> -> setProperties -> <init>
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: void <init>(java.lang.String,java.lang.String)>  reachable from <init>  (depth 4)]
+      path: <init> -> setProperties -> <init> -> <init>
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: void load(java.io.InputStream)>  reachable from <init>  (depth 5)]
+      path: <init> -> setProperties -> <init> -> <init> -> load
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: void load(java.io.InputStream,java.lang.String)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> <init> -> <init> -> load -> load
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.lang.String getString(java.lang.String)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> getString -> getString
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.lang.String getString(java.lang.String,java.lang.String)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> getLog -> getString -> getString
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.lang.String[] getStringArray(java.lang.String)>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeDirectives -> getStringArray
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.util.Vector getVector(java.lang.String,java.util.Vector)>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize -> init -> getVector -> getVector
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.util.List getList(java.lang.String,java.util.List)>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize -> init -> getList -> getList
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.lang.Boolean getBoolean(java.lang.String,java.lang.Boolean)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> evaluate -> getBoolean -> getBoolean -> getBoolean
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.lang.Integer getInteger(java.lang.String,java.lang.Integer)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> init -> init -> getInt -> getInt -> getInteger -> getInteger
+  TriggeredTraversal[<org.apache.velocity.util.ExtProperties: java.lang.Long getLong(java.lang.String,java.lang.Long)>  reachable from <init>  (depth 15)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize -> commonInit -> getLong -> getLong
+  TriggeredTraversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: void init()>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeIntrospection -> init
+  TriggeredTraversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: java.util.Iterator getIterator(java.lang.Object,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getIterator -> getIterator
+  TriggeredTraversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: org.apache.velocity.util.introspection.VelMethod getMethod(java.lang.Object,java.lang.String,java.lang.Object[],org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> setValue -> getMethod -> getMethod
+  TriggeredTraversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: org.apache.velocity.util.introspection.VelPropertyGet getPropertyGet(java.lang.Object,java.lang.String,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute -> getPropertyGet
+  TriggeredTraversal[<org.apache.velocity.util.introspection.AbstractChainableUberspector: org.apache.velocity.util.introspection.VelPropertySet getPropertySet(java.lang.Object,java.lang.String,java.lang.Object,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> setValue -> getPropertySet
+  TriggeredTraversal[<org.apache.velocity.util.introspection.ClassFieldMap: void populateFieldCacheWithInterface(java.util.Map,java.lang.Class)>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> setValue -> getPropertySet -> getMethod -> getMethod -> put -> <init> -> createFieldCache -> populateFieldCacheWithInterface
+  TriggeredTraversal[<org.apache.velocity.util.introspection.LinkingUberspector: void init()>  reachable from <init>  (depth 12)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeIntrospection -> init
+  TriggeredTraversal[<org.apache.velocity.util.introspection.LinkingUberspector: java.util.Iterator getIterator(java.lang.Object,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getIterator -> getIterator
+  TriggeredTraversal[<org.apache.velocity.util.introspection.LinkingUberspector: org.apache.velocity.util.introspection.VelMethod getMethod(java.lang.Object,java.lang.String,java.lang.Object[],org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> setValue -> getMethod -> getMethod
+  TriggeredTraversal[<org.apache.velocity.util.introspection.LinkingUberspector: org.apache.velocity.util.introspection.VelPropertyGet getPropertyGet(java.lang.Object,java.lang.String,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> execute -> execute -> getPropertyGet
+  TriggeredTraversal[<org.apache.velocity.util.introspection.LinkingUberspector: org.apache.velocity.util.introspection.VelPropertySet getPropertySet(java.lang.Object,java.lang.String,java.lang.Object,org.apache.velocity.util.introspection.Info)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> setValue -> getPropertySet
+  TriggeredTraversal[<org.apache.velocity.util.introspection.UberspectImpl: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> setRuntimeServices -> setRuntimeServices
+  TriggeredTraversal[<org.apache.velocity.util.introspection.UberspectPublicFields: void setRuntimeServices(org.apache.velocity.runtime.RuntimeServices)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> setRuntimeServices -> setRuntimeServices
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> trace
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void trace(java.lang.String,java.lang.Object)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize -> trace
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>  reachable from <init>  (depth 14)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> requireInitialization -> init -> initializeResourceManager -> initialize -> init -> isDebugEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> value -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> setProperties -> toString -> render -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Object[])>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(java.lang.String,java.lang.Throwable)>  reachable from <init>  (depth 13)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> render -> getVelocimacro -> getVelocimacro -> getLastModified -> readLastModified -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void info(java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> info
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> referenceInsert -> setRuntimeServices -> setRuntimeServices -> warn
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> getIterator -> getIterator -> warn
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String,java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <clinit> -> put -> put -> translateKey -> warnDeprecated -> warn
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void warn(java.lang.String,java.lang.Object[])>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> setValue -> getPropertySet -> logWarning -> warn
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> error
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String,java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> error
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String,java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> error
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String,java.lang.Object[])>  reachable from <init>  (depth 10)]
+      path: <init> -> setProperties -> toString -> render -> render -> render -> render -> parse -> parse -> error
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(java.lang.String,java.lang.Throwable)>  reachable from <init>  (depth 6)]
+      path: <init> -> setProperties -> toString -> render -> render -> error
+  TriggeredTraversal[<org.apache.commons.lang3.ClassUtils$2: boolean hasNext()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> getLogger -> getILoggerFactory -> performInitialization -> bind -> reportMultipleBindingAmbiguity -> hasNext
+  TriggeredTraversal[<org.apache.commons.lang3.ClassUtils$2: java.lang.Class next()>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> getLogger -> getILoggerFactory -> performInitialization -> bind -> reportMultipleBindingAmbiguity -> next
+  TriggeredTraversal[<org.apache.commons.lang3.ClassUtils$2: void walkInterfaces(java.util.Set,java.lang.Class)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> getLogger -> getILoggerFactory -> performInitialization -> bind -> reportMultipleBindingAmbiguity -> next -> walkInterfaces
+  TriggeredTraversal[<org.apache.commons.lang3.text.translate.AggregateTranslator: int translate(java.lang.CharSequence,int,java.io.Writer)>  reachable from <init>  (depth 11)]
+      path: <init> -> setProperties -> toString -> appendFieldsIn -> append -> append -> appendFieldStart -> escapeJson -> translate -> translate -> translate
+
+$ARTIFACT_ROOT/experiments/Templating/mvn/velocity/lib/velocity-engine-core-2.4.1.jar time= 17.7s  topology=35    methods(composite)=1381  traversals=350  triggered=350
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Templating/mvn/velocity/results/findings.json

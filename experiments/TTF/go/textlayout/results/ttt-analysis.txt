@@ -1,0 +1,25 @@
+go-ttt — github.com/benoitkugler/textlayout/fonts/truetype  (183 entry points, 277 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                                     ON             HEAP-FLOW  TRIGGERED
+  (*github.com/benoitkugler/textlayout/fonts/truetype.Font).getPointsForGlyph  truetype.Font  yes        yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                                                     VIA                  TRIGGERED  SITE
+  (*github.com/benoitkugler/textlayout/fonts/truetype.Font).getPointsForGlyph  input-derived index  yes        $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/metrics.go:238:23
+  (*github.com/benoitkugler/textlayout/fonts/truetype.bitmapStrike).getGlyph   input-derived index  yes        $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/bitmaps_sbix.go:115:20
+  github.com/benoitkugler/textlayout/fonts/truetype.parseExtensionSub          input buffer         yes        $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_gsub.go:402:26
+  github.com/benoitkugler/textlayout/fonts/truetype.parseGPOSExtension         input buffer         yes        $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_gpos.go:672:26
+  github.com/benoitkugler/textlayout/fonts/truetype.parseGPOSSubtable          input buffer         yes        $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_gpos.go:182:32
+  github.com/benoitkugler/textlayout/fonts/truetype.parseGSUBSubtable          input buffer         yes        $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_gsub.go:119:31
+    resolves via (*github.com/benoitkugler/textlayout/fonts/truetype.Font).getPointsForGlyph (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/metrics.go:204:13
+    resolves via (github.com/benoitkugler/textlayout/fonts/truetype.simpleGlyphData).getContourPoints (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_glyf.go:147:9
+    resolves via (github.com/benoitkugler/textlayout/fonts/truetype.TableHVmtx).getSideBearing (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_htmx.go:25:10
+    resolves via (*github.com/benoitkugler/textlayout/fonts/truetype.Font).getBaseAdvance (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/metrics.go:184:14
+    resolves via (*github.com/benoitkugler/textlayout/fonts/truetype.bitmapStrike).getGlyph (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/bitmaps_sbix.go:109:17

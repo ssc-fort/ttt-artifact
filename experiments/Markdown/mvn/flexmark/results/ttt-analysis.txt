@@ -1,0 +1,550 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/Markdown/mvn/flexmark/lib/flexmark-0.64.8.jar
+time: 11.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [54]
+  Composite[cont=ReplacedTextMapper, comp=ReplacedTextMapper, field=parent, kind=FIELD]
+  Composite[cont=CharSubSequence, comp=CharSubSequence, field=base, kind=FIELD]
+  Composite[cont=SubSequence, comp=SubSequence, field=baseSeq, kind=FIELD]
+  Composite[cont=PrefixedSubSequence, comp=BasedSequence, field=base, kind=FIELD]
+  Composite[cont=MappedBasedSequence, comp=BasedSequence, field=baseSeq, kind=FIELD]
+  Composite[cont=SegmentedSequence, comp=BasedSequence, field=baseSeq, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=parent, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=firstChild, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=lastChild, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=prev, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=next, kind=FIELD]
+  Composite[cont=BlankLine, comp=Block, field=claimedBlankLine, kind=FIELD]
+  Composite[cont=DescendantNodeIterable, comp=ReversiblePeekingIterable, field=iterable, kind=FIELD]
+  Composite[cont=MappedRichSequence, comp=RichSequence, field=base, kind=FIELD]
+  Composite[cont=DescendantNodeIterator, comp=ReversiblePeekingIterator, field=iterator, kind=FIELD]
+  Composite[cont=ParserEmulationProfile, comp=ParserEmulationProfile, field=family, kind=FIELD]
+  Composite[cont=NodeRepository, comp=Map, field=nodeMap, kind=COLLECTION]
+  Composite[cont=Delimiter, comp=Delimiter, field=previous, kind=FIELD]
+  Composite[cont=Delimiter, comp=Delimiter, field=next, kind=FIELD]
+  Composite[cont=Bracket, comp=Bracket, field=previous, kind=FIELD]
+  Composite[cont=NodeClassifierVisitor, comp=NodeTracker, field=classifyingNodeTracker via ClassifyingNodeTracker, kind=INDIRECT]
+  Composite[cont=ClassifyingNodeTracker, comp=NodeTracker, field=host, kind=FIELD]
+  Composite[cont=DelegatingNodeRendererFactoryWrapper, comp=NodeRendererFactory, field=nodeRendererFactory, kind=FIELD]
+  Composite[cont=DelegatingNodeRendererFactoryWrapper, comp=DelegatingNodeRendererFactoryWrapper, field=nodeRenderers, kind=COLLECTION]
+  Composite[cont=IndexedIterator, comp=ReversibleIterator, field=iterator, kind=FIELD]
+  Composite[cont=OrderedSet$IndexedProxy, comp=Indexed, field=this$0 via OrderedSet, kind=INDIRECT]
+  Composite[cont=IndexedIterable, comp=ReversibleIterable, field=iterable, kind=FIELD]
+  Composite[cont=ClassificationBag$1, comp=CollectionHost, field=this$0 via ClassificationBag, kind=INDIRECT]
+  Composite[cont=NodeRendererSubContext, comp=NodeRendererContext, field=htmlWriter via HtmlWriter, kind=INDIRECT]
+  Composite[cont=NodeRenderingHandlerWrapper, comp=NodeRenderingHandlerWrapper, field=myPreviousRenderingHandler, kind=FIELD]
+  Composite[cont=ScopedDataSet, comp=DataHolder, field=parent, kind=FIELD]
+  Composite[cont=TrackedOffsetList, comp=List, field=myTrackedOffsets, kind=COLLECTION]
+  Composite[cont=TrackedOffset, comp=TrackedOffset, field=original, kind=FIELD]
+  Composite[cont=HtmlAppendableBase, comp=LineAppendable, field=appendable, kind=FIELD]
+  Composite[cont=OrderedMap$2, comp=Indexed, field=this$0 via OrderedMap, kind=INDIRECT]
+  Composite[cont=OrderedMap$1, comp=CollectionHost, field=this$0 via OrderedMap, kind=INDIRECT]
+  Composite[cont=OrderedMap$3, comp=Indexed, field=this$0 via OrderedMap, kind=INDIRECT]
+  Composite[cont=OrderedMap$EntryCollectionHost, comp=CollectionHost, field=this$0 via OrderedMap, kind=INDIRECT]
+  Composite[cont=OrderedMultiMap$1, comp=CollectionHost, field=this$0 via OrderedMultiMap, kind=INDIRECT]
+  Composite[cont=OrderedMultiMap$3, comp=Indexed, field=this$0 via OrderedMultiMap, kind=INDIRECT]
+  Composite[cont=OrderedMultiMap$2, comp=CollectionHost, field=this$0 via OrderedMultiMap, kind=INDIRECT]
+  Composite[cont=OrderedMultiMap$4, comp=CollectionHost, field=this$0 via OrderedMultiMap, kind=INDIRECT]
+  Composite[cont=MutableScopedDataSet, comp=DataHolder, field=parent, kind=FIELD]
+  Composite[cont=TextCollectingVisitor$1, comp=NodeVisitor, field=this$0 via TextCollectingVisitor, kind=INDIRECT]
+  Composite[cont=TextCollectingVisitor$1, comp=NodeVisitor, field=this$0 via TextCollectingVisitor, kind=INDIRECT]
+  Composite[cont=Formatter$MainNodeFormatter$SubNodeFormatter, comp=ExplicitAttributeIdProvider, field=myMainNodeRenderer via Formatter$MainNodeFormatter, kind=INDIRECT]
+  Composite[cont=Formatter$MainNodeFormatter$SubNodeFormatter, comp=ExplicitAttributeIdProvider, field=this$1 via Formatter$MainNodeFormatter, kind=INDIRECT]
+  Composite[cont=Formatter$MainNodeFormatter, comp=ExplicitAttributeIdProvider, field=explicitAttributeIdProvider, kind=FIELD]
+  Composite[cont=DataKeyBase$getDefaultValue__61, comp=DataValueFactory, field=cap0 via DataKeyBase, kind=INDIRECT]
+  Composite[cont=CharPredicate$lambda_or_31__65, comp=CharPredicate, field=cap0, kind=FIELD]
+  Composite[cont=CharPredicate$lambda_or_31__65, comp=CharPredicate, field=cap1, kind=FIELD]
+  Composite[cont=CharPredicate$lambda_negate_30__77, comp=CharPredicate, field=cap0, kind=FIELD]
+  Composite[cont=CharMapper$lambda_andThen_2__83, comp=CharMapper, field=cap0, kind=FIELD]
+  Composite[cont=CharMapper$lambda_andThen_2__83, comp=CharMapper, field=cap1, kind=FIELD]
+
+METHODS with a composite-typed parameter  [1912]
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: void <init>(com.vladsch.flexmark.util.sequence.BasedSequence)>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: void <init>(com.vladsch.flexmark.util.sequence.ReplacedTextMapper)>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: void startNestedReplacement(com.vladsch.flexmark.util.sequence.BasedSequence)>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: boolean isModified()>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: boolean isFinalized()>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: void finalizeMods()>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: com.vladsch.flexmark.util.sequence.ReplacedTextMapper getParent()>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: void addReplacedText(int,int,com.vladsch.flexmark.util.sequence.BasedSequence)>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: void addOriginalText(int,int)>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: java.util.ArrayList getRegions()>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: java.util.ArrayList getReplacedSegments()>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: com.vladsch.flexmark.util.sequence.BasedSequence getReplacedSequence()>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: int getReplacedLength()>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: int parentOriginalOffset(int)>
+  <com.vladsch.flexmark.util.sequence.ReplacedTextMapper: int originalOffset(int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: void <init>(char[],int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: void <init>(com.vladsch.flexmark.util.sequence.CharSubSequence,int,int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: int getOptionFlags()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: boolean allOptions(int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: boolean anyOptions(int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.data.DataHolder getOptions()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.CharSubSequence getBaseSequence()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: char[] getBase()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: int getStartOffset()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: int getEndOffset()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: int length()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.Range getSourceRange()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: int getIndexOffset(int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: char charAt(int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.CharSubSequence subSequence(int,int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.CharSubSequence baseSubSequence(int,int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence baseSubSequence(int,int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence subSequence(int,int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence getBaseSequence()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: java.lang.Object getBase()>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.IRichSequence subSequence(int,int)>
+  <com.vladsch.flexmark.util.sequence.CharSubSequence: java.lang.CharSequence subSequence(int,int)>
+  <com.vladsch.flexmark.util.sequence.SubSequence: com.vladsch.flexmark.util.sequence.SubSequence getBaseSequence()>
+  <com.vladsch.flexmark.util.sequence.SubSequence: int getOptionFlags()>
+  <com.vladsch.flexmark.util.sequence.SubSequence: boolean allOptions(int)>
+  <com.vladsch.flexmark.util.sequence.SubSequence: boolean anyOptions(int)>
+  <com.vladsch.flexmark.util.sequence.SubSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>
+  <com.vladsch.flexmark.util.sequence.SubSequence: com.vladsch.flexmark.util.data.DataHolder getOptions()>
+  <com.vladsch.flexmark.util.sequence.SubSequence: java.lang.CharSequence getBase()>
+  <com.vladsch.flexmark.util.sequence.SubSequence: int getStartOffset()>
+  <com.vladsch.flexmark.util.sequence.SubSequence: int getEndOffset()>
+  <com.vladsch.flexmark.util.sequence.SubSequence: void <init>(java.lang.CharSequence)>
+  <com.vladsch.flexmark.util.sequence.SubSequence: void <init>(com.vladsch.flexmark.util.sequence.SubSequence,int,int)>
+  <com.vladsch.flexmark.util.sequence.SubSequence: void addSegments(com.vladsch.flexmark.util.sequence.builder.IBasedSegmentBuilder)>
+  ... (1862 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [143]
+  Traversal[<com.vladsch.flexmark.ast.util.Parsing: void <init>(com.vladsch.flexmark.util.data.DataHolder)>  on DataHolder (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.ast.util.ReferenceRepository: void <init>(com.vladsch.flexmark.util.data.DataHolder)>  on DataHolder (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.html.DelegatingNodeRendererFactoryWrapper: com.vladsch.flexmark.html.renderer.NodeRenderer apply(com.vladsch.flexmark.util.data.DataHolder)>  on DelegatingNodeRendererFactoryWrapper (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.html.DelegatingNodeRendererFactoryWrapper: java.util.Set getDelegates()>  on DelegatingNodeRendererFactoryWrapper (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.parser.core.HeadingParser$BlockFactory: void <init>(com.vladsch.flexmark.util.data.DataHolder)>  on DataHolder]
+  Traversal[<com.vladsch.flexmark.parser.core.HeadingParser$Factory: com.vladsch.flexmark.parser.block.BlockParserFactory apply(com.vladsch.flexmark.util.data.DataHolder)>  on DataHolder]
+  Traversal[<com.vladsch.flexmark.parser.core.HeadingParser$HeadingParsing: void <init>(com.vladsch.flexmark.util.data.DataHolder)>  on DataHolder]
+  Traversal[<com.vladsch.flexmark.parser.internal.InlineParserImpl: void collapseLinkRefChildren(com.vladsch.flexmark.util.ast.Node,java.util.function.Function,boolean)>  on Node]
+  Traversal[<com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.CharSubSequence baseSubSequence(int,int)>  on CharSubSequence]
+  Traversal[<com.vladsch.flexmark.util.sequence.SubSequence: boolean anyOptions(int)>  on SubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.SubSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>  on SubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.SubSequence: char charAt(int)>  on SubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.SubSequence: com.vladsch.flexmark.util.sequence.SubSequence baseSubSequence(int,int)>  on SubSequence]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: void <init>(java.lang.CharSequence,com.vladsch.flexmark.util.sequence.BasedSequence,int,int)>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: java.lang.Object getBase()>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence getBaseSequence()>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: int getStartOffset()>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: int getEndOffset()>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: com.vladsch.flexmark.util.sequence.Range getSourceRange()>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence baseSubSequence(int,int)>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: boolean anyOptions(int)>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: int length()>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: int getIndexOffset(int)>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: void addSegments(com.vladsch.flexmark.util.sequence.builder.IBasedSegmentBuilder)>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: char charAt(int)>  on PrefixedSubSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence subSequence(int,int)>  on PrefixedSubSequence]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: char charAt(int)>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: int length()>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: boolean anyOptions(int)>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: com.vladsch.flexmark.util.sequence.BasedSequence subSequence(int,int)>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: java.lang.Object getBase()>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: com.vladsch.flexmark.util.sequence.BasedSequence getBaseSequence()>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: int getStartOffset()>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: int getEndOffset()>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: int getIndexOffset(int)>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: com.vladsch.flexmark.util.sequence.Range getSourceRange()>  on MappedBasedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.SegmentedSequence: java.lang.Object getBase()>  on SegmentedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.SegmentedSequence: boolean anyOptions(int)>  on SegmentedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.SegmentedSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>  on SegmentedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.SegmentedSequence: com.vladsch.flexmark.util.sequence.BasedSequence baseSubSequence(int,int)>  on SegmentedSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.DescendantNodeIterable: com.vladsch.flexmark.util.collection.iteration.ReversiblePeekingIterator iterator()>  on DescendantNodeIterable (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedRichSequence: char charAt(int)>  on MappedRichSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedRichSequence: int length()>  on MappedRichSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedRichSequence: com.vladsch.flexmark.util.sequence.RichSequence nullSequence()>  on MappedRichSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.sequence.MappedRichSequence: com.vladsch.flexmark.util.sequence.RichSequence subSequence(int,int)>  on MappedRichSequence (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.DescendantNodeIterator: boolean hasNext()>  on DescendantNodeIterator (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.DescendantNodeIterator: com.vladsch.flexmark.util.ast.Node next()>  on DescendantNodeIterator (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.lang.Object put(java.lang.String,java.lang.Object)>  on NodeRepository (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.lang.Object remove(java.lang.Object)>  on NodeRepository (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: int size()>  on NodeRepository (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: boolean isEmpty()>  on NodeRepository (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: boolean containsKey(java.lang.Object)>  on NodeRepository (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.lang.Object get(java.lang.Object)>  on NodeRepository (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.util.Set keySet()>  on NodeRepository (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.util.Set entrySet()>  on NodeRepository (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.lang.Object put(java.lang.Object,java.lang.Object)>  on NodeRepository]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeClassifierVisitor: void visit(com.vladsch.flexmark.util.ast.Node)>  on NodeClassifierVisitor]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeClassifierVisitor: void nodeAdded(com.vladsch.flexmark.util.ast.Node)>  on NodeClassifierVisitor]
+  Traversal[<com.vladsch.flexmark.util.ast.NodeClassifierVisitor: void visitChildren(com.vladsch.flexmark.util.ast.Node)>  on NodeClassifierVisitor]
+  Traversal[<com.vladsch.flexmark.util.ast.ClassifyingNodeTracker: void nodeAdded(com.vladsch.flexmark.util.ast.Node)>  on ClassifyingNodeTracker (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.iteration.IndexedIterator: boolean hasNext()>  on IndexedIterator (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.iteration.IndexedIterator: java.lang.Object next()>  on IndexedIterator (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean setValueAt(int,java.lang.Object,java.lang.Object)>  on OrderedSet]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: void addNull()>  on OrderedSet]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: void addNulls(int)>  on OrderedSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean add(java.lang.Object)>  on OrderedSet]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean add(java.lang.Object,java.lang.Object)>  on OrderedSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean removeIndex(int)>  on OrderedSet]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: java.lang.Object removeIndexHosted(int)>  on OrderedSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean remove(java.lang.Object)>  on OrderedSet]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: java.lang.Object removeHosted(java.lang.Object)>  on OrderedSet]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedSet: void clear()>  on OrderedSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.iteration.IndexedIterable: com.vladsch.flexmark.util.collection.iteration.ReversibleIndexedIterator iterator()>  on IndexedIterable (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.ClassificationBag$1: void adding(int,java.lang.Object,java.lang.Object)>  on ClassificationBag$1 (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.ClassificationBag$1: java.lang.Object removing(int,java.lang.Object)>  on ClassificationBag$1 (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.ClassificationBag$1: void clearing()>  on ClassificationBag$1 (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.ClassificationBag$1: void addingNulls(int)>  on ClassificationBag$1 (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.ClassificationBag: boolean add(java.lang.Object)>  on ClassificationBag]
+  Traversal[<com.vladsch.flexmark.util.collection.ClassificationBag: boolean remove(java.lang.Object)>  on ClassificationBag]
+  Traversal[<com.vladsch.flexmark.util.collection.ClassificationBag: void clear()>  on ClassificationBag]
+  Traversal[<com.vladsch.flexmark.util.data.ScopedDataSet: java.util.Map getAll()>  on ScopedDataSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.data.ScopedDataSet: java.util.Collection getKeys()>  on ScopedDataSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.data.ScopedDataSet: boolean contains(com.vladsch.flexmark.util.data.DataKeyBase)>  on ScopedDataSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.data.ScopedDataSet: java.lang.Object getOrCompute(com.vladsch.flexmark.util.data.DataKeyBase,com.vladsch.flexmark.util.data.DataValueFactory)>  on ScopedDataSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: int size()>  on TrackedOffsetList (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: boolean isEmpty()>  on TrackedOffsetList (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: java.util.Iterator iterator()>  on TrackedOffsetList (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: java.lang.Object[] toArray(java.lang.Object[])>  on TrackedOffsetList (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: com.vladsch.flexmark.util.format.TrackedOffset get(int)>  on TrackedOffsetList (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: java.util.List subList(int,int)>  on TrackedOffsetList (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.html.HtmlAppendableBase: java.util.Iterator iterator()>  on HtmlAppendableBase (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.html.HtmlAppendableBase: com.vladsch.flexmark.util.html.HtmlAppendableBase append(char)>  on HtmlAppendableBase (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.html.HtmlAppendableBase: com.vladsch.flexmark.util.html.HtmlAppendableBase append(java.lang.CharSequence)>  on HtmlAppendableBase (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap: void adding(int,java.lang.Object,java.lang.Object)>  on OrderedMap (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap: void addingNull(int)>  on OrderedMap (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap: java.lang.Object removing(int,java.lang.Object)>  on OrderedMap (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap: void clearing()>  on OrderedMap (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$1: void adding(int,java.lang.Object,java.lang.Object)>  on OrderedMap$1]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$1: java.lang.Object removing(int,java.lang.Object)>  on OrderedMap$1]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$1: void clearing()>  on OrderedMap$1]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$1: void addingNulls(int)>  on OrderedMap$1]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: void adding(int,java.util.Map$Entry,java.lang.Object)>  on OrderedMap$EntryCollectionHost]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: java.lang.Object removing(int,java.util.Map$Entry)>  on OrderedMap$EntryCollectionHost]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: void clearing()>  on OrderedMap$EntryCollectionHost]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: void addingNulls(int)>  on OrderedMap$EntryCollectionHost]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: java.lang.Object removing(int,java.lang.Object)>  on OrderedMap$EntryCollectionHost]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: void adding(int,java.lang.Object,java.lang.Object)>  on OrderedMap$EntryCollectionHost]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$1: void adding(int,java.lang.Object,java.lang.Object)>  on OrderedMultiMap$1]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$1: java.lang.Object removing(int,java.lang.Object)>  on OrderedMultiMap$1]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$1: void clearing()>  on OrderedMultiMap$1]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$1: void addingNulls(int)>  on OrderedMultiMap$1]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addingKey(int,java.lang.Object,java.lang.Object)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addingNullKey(int)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: java.lang.Object removingKey(int,java.lang.Object)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addingValue(int,java.lang.Object,java.lang.Object)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addingNullValue(int)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: java.lang.Object removingValue(int,java.lang.Object)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addNullEntry(int)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: java.lang.Object putKeyValue(java.lang.Object,java.lang.Object)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: boolean addKeyValue(java.lang.Object,java.lang.Object)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: boolean removeEntryIndex(int,java.lang.Object,java.lang.Object)>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void clear()>  on OrderedMultiMap]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$2: void adding(int,java.lang.Object,java.lang.Object)>  on OrderedMultiMap$2]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$2: java.lang.Object removing(int,java.lang.Object)>  on OrderedMultiMap$2]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$2: void clearing()>  on OrderedMultiMap$2]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$2: void addingNulls(int)>  on OrderedMultiMap$2]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: void adding(int,java.util.Map$Entry,java.lang.Object)>  on OrderedMultiMap$4]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: java.lang.Object removing(int,java.util.Map$Entry)>  on OrderedMultiMap$4]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: void clearing()>  on OrderedMultiMap$4]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: void addingNulls(int)>  on OrderedMultiMap$4]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: java.lang.Object removing(int,java.lang.Object)>  on OrderedMultiMap$4]
+  Traversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: void adding(int,java.lang.Object,java.lang.Object)>  on OrderedMultiMap$4]
+  Traversal[<com.vladsch.flexmark.util.data.MutableScopedDataSet: java.util.Collection getKeys()>  on MutableScopedDataSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.data.MutableScopedDataSet: boolean contains(com.vladsch.flexmark.util.data.DataKeyBase)>  on MutableScopedDataSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.data.MutableScopedDataSet: java.lang.Object getOrCompute(com.vladsch.flexmark.util.data.DataKeyBase,com.vladsch.flexmark.util.data.DataValueFactory)>  on MutableScopedDataSet (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.data.DataKeyBase$getDefaultValue__61: java.lang.Object apply(com.vladsch.flexmark.util.data.DataHolder)>  on DataKeyBase$getDefaultValue__61]
+  Traversal[<com.vladsch.flexmark.util.data.DataKeyBase: java.lang.Object getDefaultValue(com.vladsch.flexmark.util.data.DataHolder)>  on DataKeyBase (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.misc.CharPredicate$lambda_or_31__65: boolean test(int)>  on CharPredicate$lambda_or_31__65]
+  Traversal[<com.vladsch.flexmark.util.misc.CharPredicate: boolean lambda$or$31(com.vladsch.flexmark.util.misc.CharPredicate,int)>  on CharPredicate (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.misc.CharPredicate: boolean lambda$negate$30(int)>  on CharPredicate (flow unconfirmed)]
+  Traversal[<com.vladsch.flexmark.util.misc.CharPredicate$lambda_negate_30__77: boolean test(int)>  on CharPredicate$lambda_negate_30__77]
+
+TRIGGER   — traversals reachable from the entry point  [142]
+  TriggeredTraversal[<com.vladsch.flexmark.ast.util.Parsing: void <init>(com.vladsch.flexmark.util.data.DataHolder)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> <init> -> <init> -> <init>
+  TriggeredTraversal[<com.vladsch.flexmark.ast.util.ReferenceRepository: void <init>(com.vladsch.flexmark.util.data.DataHolder)>  reachable from builder  (depth 11)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> get -> getOrCompute -> apply -> <init>
+  TriggeredTraversal[<com.vladsch.flexmark.html.DelegatingNodeRendererFactoryWrapper: com.vladsch.flexmark.html.renderer.NodeRenderer apply(com.vladsch.flexmark.util.data.DataHolder)>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply
+  TriggeredTraversal[<com.vladsch.flexmark.html.DelegatingNodeRendererFactoryWrapper: java.util.Set getDelegates()>  reachable from parse  (depth 8)]
+      path: parse -> parse -> initializeDocument -> calculateInlineParserExtensions -> resolveFlatDependencies -> resolveDependencies -> getBeforeDependents -> getDelegates
+  TriggeredTraversal[<com.vladsch.flexmark.parser.core.HeadingParser$BlockFactory: void <init>(com.vladsch.flexmark.util.data.DataHolder)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> <init>
+  TriggeredTraversal[<com.vladsch.flexmark.parser.core.HeadingParser$Factory: com.vladsch.flexmark.parser.block.BlockParserFactory apply(com.vladsch.flexmark.util.data.DataHolder)>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply
+  TriggeredTraversal[<com.vladsch.flexmark.parser.core.HeadingParser$HeadingParsing: void <init>(com.vladsch.flexmark.util.data.DataHolder)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> <init> -> <init>
+  TriggeredTraversal[<com.vladsch.flexmark.parser.internal.InlineParserImpl: void collapseLinkRefChildren(com.vladsch.flexmark.util.ast.Node,java.util.function.Function,boolean)>  reachable from parse  (depth 9)]
+      path: parse -> parse -> finalizeAndProcess -> processInlines -> parseInlines -> parse -> parseInline -> parseCloseBracket -> collapseLinkRefChildren
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.CharSubSequence: com.vladsch.flexmark.util.sequence.CharSubSequence baseSubSequence(int,int)>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getText -> subSequence -> baseSubSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.SubSequence: boolean anyOptions(int)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> anyOptions
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.SubSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> create -> getOption
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.SubSequence: char charAt(int)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> charAt
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.SubSequence: com.vladsch.flexmark.util.sequence.SubSequence baseSubSequence(int,int)>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getText -> subSequence -> baseSubSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: void <init>(java.lang.CharSequence,com.vladsch.flexmark.util.sequence.BasedSequence,int,int)>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getText -> subSequence -> <init>
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: java.lang.Object getBase()>  reachable from parse  (depth 8)]
+      path: parse -> parse -> incorporateLine -> findBlockStart -> tryStart -> <init> -> setMarkerSuffix -> getBase
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence getBaseSequence()>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> getBuilder -> <init> -> getBaseSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: int getStartOffset()>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> addSegments -> getStartOffset
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: int getEndOffset()>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getText -> subSequence -> subSequence -> getEndOffset
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: com.vladsch.flexmark.util.sequence.Range getSourceRange()>  reachable from parse  (depth 22)]
+      path: parse -> postProcess -> processDocument -> postProcess -> classify -> visit -> visitChildren -> visitChildren -> visit -> visit -> getAnchorRefText -> collectAndGetText -> collect -> visit -> processNode -> processNode -> collectText -> unescape -> replaceAll -> replaceAll -> addOriginalText -> getSourceRange
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence baseSubSequence(int,int)>  reachable from parse  (depth 6)]
+      path: parse -> parse -> incorporateLine -> finalize -> closeBlock -> baseSubSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: boolean anyOptions(int)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> anyOptions
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> create -> getOption
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: int length()>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> length
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: int getIndexOffset(int)>  reachable from builder  (depth 16)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> addSegments -> generateSegments -> getIndexOffset
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: void addSegments(com.vladsch.flexmark.util.sequence.builder.IBasedSegmentBuilder)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> addSegments
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: char charAt(int)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> charAt
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.PrefixedSubSequence: com.vladsch.flexmark.util.sequence.BasedSequence subSequence(int,int)>  reachable from builder  (depth 11)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getText -> subSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: char charAt(int)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> charAt
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: int length()>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> length
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: boolean anyOptions(int)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> anyOptions
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> create -> getOption
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: com.vladsch.flexmark.util.sequence.BasedSequence subSequence(int,int)>  reachable from builder  (depth 11)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getText -> subSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: java.lang.Object getBase()>  reachable from parse  (depth 8)]
+      path: parse -> parse -> incorporateLine -> findBlockStart -> tryStart -> <init> -> setMarkerSuffix -> getBase
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: com.vladsch.flexmark.util.sequence.BasedSequence getBaseSequence()>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> getBuilder -> <init> -> getBaseSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: int getStartOffset()>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> addSegments -> getStartOffset
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: int getEndOffset()>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getText -> subSequence -> subSequence -> getEndOffset
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: int getIndexOffset(int)>  reachable from builder  (depth 16)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> addSegments -> generateSegments -> getIndexOffset
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedBasedSequence: com.vladsch.flexmark.util.sequence.Range getSourceRange()>  reachable from parse  (depth 22)]
+      path: parse -> postProcess -> processDocument -> postProcess -> classify -> visit -> visitChildren -> visitChildren -> visit -> visit -> getAnchorRefText -> collectAndGetText -> collect -> visit -> processNode -> processNode -> collectText -> unescape -> replaceAll -> replaceAll -> addOriginalText -> getSourceRange
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.SegmentedSequence: java.lang.Object getBase()>  reachable from parse  (depth 8)]
+      path: parse -> parse -> incorporateLine -> findBlockStart -> tryStart -> <init> -> setMarkerSuffix -> getBase
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.SegmentedSequence: boolean anyOptions(int)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> anyOptions
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.SegmentedSequence: java.lang.Object getOption(com.vladsch.flexmark.util.data.DataKeyBase)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> create -> getOption
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.SegmentedSequence: com.vladsch.flexmark.util.sequence.BasedSequence baseSubSequence(int,int)>  reachable from parse  (depth 6)]
+      path: parse -> parse -> incorporateLine -> finalize -> closeBlock -> baseSubSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.DescendantNodeIterable: com.vladsch.flexmark.util.collection.iteration.ReversiblePeekingIterator iterator()>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> create -> build -> buildTreeData -> iterator
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedRichSequence: char charAt(int)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> charAt
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedRichSequence: int length()>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> length
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedRichSequence: com.vladsch.flexmark.util.sequence.RichSequence nullSequence()>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> isNotNull -> nullSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.sequence.MappedRichSequence: com.vladsch.flexmark.util.sequence.RichSequence subSequence(int,int)>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> subSequence
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.DescendantNodeIterator: boolean hasNext()>  reachable from builder  (depth 8)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> hasNext
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.DescendantNodeIterator: com.vladsch.flexmark.util.ast.Node next()>  reachable from builder  (depth 8)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.lang.Object put(java.lang.String,java.lang.Object)>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> put -> put
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.lang.Object remove(java.lang.Object)>  reachable from builder  (depth 11)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeRepository: int size()>  reachable from builder  (depth 7)]
+      path: builder -> <init> -> loadExtensions -> extensions -> size -> size -> size
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeRepository: boolean containsKey(java.lang.Object)>  reachable from parse  (depth 8)]
+      path: parse -> parse -> incorporateLine -> addLine -> addLine -> parseHtmlChunk -> openTag -> containsKey
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.lang.Object get(java.lang.Object)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> get
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.util.Set keySet()>  reachable from builder  (depth 11)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> keySet
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.util.Set entrySet()>  reachable from builder  (depth 16)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> <clinit> -> <init> -> <init> -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeRepository: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from builder  (depth 16)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> put
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeClassifierVisitor: void visit(com.vladsch.flexmark.util.ast.Node)>  reachable from parse  (depth 6)]
+      path: parse -> postProcess -> processDocument -> postProcess -> classify -> visit
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeClassifierVisitor: void nodeAdded(com.vladsch.flexmark.util.ast.Node)>  reachable from parse  (depth 9)]
+      path: parse -> postProcess -> processDocument -> postProcess -> classify -> visit -> visitChildren -> nodeAdded -> nodeAdded
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.NodeClassifierVisitor: void visitChildren(com.vladsch.flexmark.util.ast.Node)>  reachable from parse  (depth 7)]
+      path: parse -> postProcess -> processDocument -> postProcess -> classify -> visit -> visitChildren
+  TriggeredTraversal[<com.vladsch.flexmark.util.ast.ClassifyingNodeTracker: void nodeAdded(com.vladsch.flexmark.util.ast.Node)>  reachable from parse  (depth 8)]
+      path: parse -> postProcess -> processDocument -> postProcess -> classify -> visit -> visitChildren -> nodeAdded
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.iteration.IndexedIterator: boolean hasNext()>  reachable from builder  (depth 8)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> hasNext
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.iteration.IndexedIterator: java.lang.Object next()>  reachable from builder  (depth 8)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean setValueAt(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 19)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> put -> putKeyValue -> addKeyValue -> setValueAt
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: void addNull()>  reachable from builder  (depth 19)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> put -> putKeyValue -> addKeyValue -> addNull
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: void addNulls(int)>  reachable from builder  (depth 20)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean add(java.lang.Object)>  reachable from builder  (depth 16)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean add(java.lang.Object,java.lang.Object)>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean removeIndex(int)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removing -> removeIndex
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: java.lang.Object removeIndexHosted(int)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: boolean remove(java.lang.Object)>  reachable from builder  (depth 16)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removing -> remove -> remove
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: java.lang.Object removeHosted(java.lang.Object)>  reachable from builder  (depth 12)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedSet: void clear()>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing -> clear
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.iteration.IndexedIterable: com.vladsch.flexmark.util.collection.iteration.ReversibleIndexedIterator iterator()>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> create -> build -> buildTreeData -> iterator
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.ClassificationBag$1: void adding(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 18)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.ClassificationBag$1: java.lang.Object removing(int,java.lang.Object)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.ClassificationBag$1: void clearing()>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.ClassificationBag$1: void addingNulls(int)>  reachable from builder  (depth 21)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.ClassificationBag: boolean add(java.lang.Object)>  reachable from builder  (depth 20)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> adding -> add
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.ClassificationBag: boolean remove(java.lang.Object)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removing -> remove
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.ClassificationBag: void clear()>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing -> clear
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.ScopedDataSet: java.util.Map getAll()>  reachable from builder  (depth 7)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.ScopedDataSet: java.util.Collection getKeys()>  reachable from builder  (depth 8)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> getKeys
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.ScopedDataSet: boolean contains(com.vladsch.flexmark.util.data.DataKeyBase)>  reachable from builder  (depth 9)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> contains -> contains
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.ScopedDataSet: java.lang.Object getOrCompute(com.vladsch.flexmark.util.data.DataKeyBase,com.vladsch.flexmark.util.data.DataValueFactory)>  reachable from builder  (depth 9)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> get -> getOrCompute
+  TriggeredTraversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: int size()>  reachable from builder  (depth 9)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> size
+  TriggeredTraversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: boolean isEmpty()>  reachable from parse  (depth 4)]
+      path: parse -> postProcess -> processDocument -> isEmpty
+  TriggeredTraversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: java.util.Iterator iterator()>  reachable from builder  (depth 8)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator
+  TriggeredTraversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: java.lang.Object[] toArray(java.lang.Object[])>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> <init> -> split -> split -> split -> toArray
+  TriggeredTraversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: com.vladsch.flexmark.util.format.TrackedOffset get(int)>  reachable from builder  (depth 9)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get
+  TriggeredTraversal[<com.vladsch.flexmark.util.format.TrackedOffsetList: java.util.List subList(int,int)>  reachable from parse  (depth 4)]
+      path: parse -> parse -> incorporateLine -> subList
+  TriggeredTraversal[<com.vladsch.flexmark.util.html.HtmlAppendableBase: java.util.Iterator iterator()>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> toSequence -> create -> create -> build -> buildTreeData -> iterator
+  TriggeredTraversal[<com.vladsch.flexmark.util.html.HtmlAppendableBase: com.vladsch.flexmark.util.html.HtmlAppendableBase append(char)>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> <clinit> -> <init> -> <init> -> valueOf -> toString -> appendToNoLine -> append
+  TriggeredTraversal[<com.vladsch.flexmark.util.html.HtmlAppendableBase: com.vladsch.flexmark.util.html.HtmlAppendableBase append(java.lang.CharSequence)>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> <clinit> -> <init> -> <init> -> valueOf -> toString -> appendToNoLine -> append
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap: void adding(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 19)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap: void addingNull(int)>  reachable from builder  (depth 22)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls -> addingNull
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap: java.lang.Object removing(int,java.lang.Object)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap: void clearing()>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing -> clearing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$1: void adding(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 18)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$1: java.lang.Object removing(int,java.lang.Object)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$1: void clearing()>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$1: void addingNulls(int)>  reachable from builder  (depth 21)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: void adding(int,java.util.Map$Entry,java.lang.Object)>  reachable from builder  (depth 19)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: java.lang.Object removing(int,java.util.Map$Entry)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: void clearing()>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: void addingNulls(int)>  reachable from builder  (depth 21)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: java.lang.Object removing(int,java.lang.Object)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMap$EntryCollectionHost: void adding(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 18)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$1: void adding(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 18)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$1: java.lang.Object removing(int,java.lang.Object)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$1: void clearing()>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$1: void addingNulls(int)>  reachable from builder  (depth 21)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addingKey(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 19)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingKey
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addingNullKey(int)>  reachable from builder  (depth 22)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls -> addingNullKey
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: java.lang.Object removingKey(int,java.lang.Object)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removingKey
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addingValue(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 19)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addingNullValue(int)>  reachable from builder  (depth 22)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls -> addingNullValue
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: java.lang.Object removingValue(int,java.lang.Object)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removingValue
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void addNullEntry(int)>  reachable from builder  (depth 22)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls -> addNullEntry
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: java.lang.Object putKeyValue(java.lang.Object,java.lang.Object)>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> put -> putKeyValue
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: boolean addKeyValue(java.lang.Object,java.lang.Object)>  reachable from builder  (depth 18)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> put -> putKeyValue -> addKeyValue
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: boolean removeEntryIndex(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removing -> removeEntryIndex
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap: void clear()>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing -> clear
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$2: void adding(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 18)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$2: java.lang.Object removing(int,java.lang.Object)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$2: void clearing()>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$2: void addingNulls(int)>  reachable from builder  (depth 21)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: void adding(int,java.util.Map$Entry,java.lang.Object)>  reachable from builder  (depth 19)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: java.lang.Object removing(int,java.util.Map$Entry)>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: void clearing()>  reachable from builder  (depth 14)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeHosted -> removeIndexHosted -> clearing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: void addingNulls(int)>  reachable from builder  (depth 21)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding -> addingValue -> addNulls -> addingNulls
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: java.lang.Object removing(int,java.lang.Object)>  reachable from builder  (depth 13)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> removeStaleReferences -> remove -> removeKey -> removing
+  TriggeredTraversal[<com.vladsch.flexmark.util.collection.OrderedMultiMap$4: void adding(int,java.lang.Object,java.lang.Object)>  reachable from builder  (depth 18)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> iterator -> keySet -> filterKeySet -> apply -> apply -> open -> open -> open -> add -> add -> adding
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.MutableScopedDataSet: java.util.Collection getKeys()>  reachable from builder  (depth 8)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> getKeys
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.MutableScopedDataSet: boolean contains(com.vladsch.flexmark.util.data.DataKeyBase)>  reachable from builder  (depth 8)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> contains
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.MutableScopedDataSet: java.lang.Object getOrCompute(com.vladsch.flexmark.util.data.DataKeyBase,com.vladsch.flexmark.util.data.DataValueFactory)>  reachable from builder  (depth 9)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> get -> getOrCompute
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.DataKeyBase$getDefaultValue__61: java.lang.Object apply(com.vladsch.flexmark.util.data.DataHolder)>  reachable from builder  (depth 10)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> get -> getOrCompute -> apply
+  TriggeredTraversal[<com.vladsch.flexmark.util.data.DataKeyBase: java.lang.Object getDefaultValue(com.vladsch.flexmark.util.data.DataHolder)>  reachable from builder  (depth 11)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> get -> getOrCompute -> apply -> getDefaultValue
+  TriggeredTraversal[<com.vladsch.flexmark.util.misc.CharPredicate$lambda_or_31__65: boolean test(int)>  reachable from builder  (depth 15)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> test -> test
+  TriggeredTraversal[<com.vladsch.flexmark.util.misc.CharPredicate: boolean lambda$or$31(com.vladsch.flexmark.util.misc.CharPredicate,int)>  reachable from builder  (depth 16)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> test -> test -> lambda$or$31
+  TriggeredTraversal[<com.vladsch.flexmark.util.misc.CharPredicate: boolean lambda$negate$30(int)>  reachable from builder  (depth 18)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> test -> test -> lambda$or$31 -> test -> lambda$negate$30
+  TriggeredTraversal[<com.vladsch.flexmark.util.misc.CharPredicate$lambda_negate_30__77: boolean test(int)>  reachable from builder  (depth 17)]
+      path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> test -> test -> lambda$or$31 -> test
+
+$ARTIFACT_ROOT/experiments/Markdown/mvn/flexmark/lib/flexmark-0.64.8.jar time= 11.2s  topology=54    methods(composite)=1912  traversals=143  triggered=142
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Markdown/mvn/flexmark/results/findings.json

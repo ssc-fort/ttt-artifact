@@ -1,0 +1,593 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/EL/mvn/ognl/lib/ognl-3.4.7.jar
+time: 15.6 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [56]
+  Composite[cont=SimpleNode, comp=Node, field=parent, kind=FIELD]
+  Composite[cont=SimpleNode, comp=Node, field=children, kind=ARRAY]
+  Composite[cont=OgnlContext, comp=Map, field=internalContext, kind=COLLECTION]
+  Composite[cont=OgnlContext, comp=Map, field=localReferenceMap, kind=COLLECTION]
+  Composite[cont=Evaluation, comp=Evaluation, field=parent, kind=FIELD]
+  Composite[cont=Evaluation, comp=Evaluation, field=next, kind=FIELD]
+  Composite[cont=Evaluation, comp=Evaluation, field=previous, kind=FIELD]
+  Composite[cont=Evaluation, comp=Evaluation, field=firstChild, kind=FIELD]
+  Composite[cont=Evaluation, comp=Evaluation, field=lastChild, kind=FIELD]
+  Composite[cont=Token, comp=Token, field=next, kind=FIELD]
+  Composite[cont=Token, comp=Token, field=specialToken, kind=FIELD]
+  Composite[cont=OgnlParser$JJCalls, comp=OgnlParser$JJCalls, field=next, kind=FIELD]
+  Composite[cont=ClassPool, comp=ClassPool, field=parent, kind=FIELD]
+  Composite[cont=ClassMap, comp=ClassMap, field=parent, kind=COLLECTION]
+  Composite[cont=CodeAttribute, comp=AttributeInfo, field=attributes, kind=COLLECTION]
+  Composite[cont=CtMember, comp=CtMember, field=next, kind=FIELD]
+  Composite[cont=CtClassType, comp=CtClass, field=accessors via AccessorMaker, kind=INDIRECT]
+  Composite[cont=CtArray, comp=CtClass, field=interfaces, kind=ARRAY]
+  Composite[cont=CodeAttribute$LdcEntry, comp=CodeAttribute$LdcEntry, field=next, kind=FIELD]
+  Composite[cont=CtMember$Cache, comp=CtMember, field=methodTail, kind=FIELD]
+  Composite[cont=CtMember$Cache, comp=CtMember, field=consTail, kind=FIELD]
+  Composite[cont=CtMember$Cache, comp=CtMember, field=fieldTail, kind=FIELD]
+  Composite[cont=Transformer, comp=Transformer, field=next, kind=FIELD]
+  Composite[cont=ExprEditor$NewOp, comp=ExprEditor$NewOp, field=next, kind=FIELD]
+  Composite[cont=SymbolTable, comp=SymbolTable, field=parent, kind=COLLECTION]
+  Composite[cont=ASTList, comp=ASTree, field=left, kind=FIELD]
+  Composite[cont=ASTList, comp=ASTList, field=right, kind=FIELD]
+  Composite[cont=FieldInitLink, comp=FieldInitLink, field=next, kind=FIELD]
+  Composite[cont=SignatureAttribute$ClassType, comp=SignatureAttribute$ObjectType, field=arguments via SignatureAttribute$TypeArgument, kind=INDIRECT]
+  Composite[cont=SignatureAttribute$ArrayType, comp=SignatureAttribute$Type, field=componentType, kind=FIELD]
+  Composite[cont=SignatureAttribute$NestedClassType, comp=SignatureAttribute$ClassType, field=parent, kind=FIELD]
+  Composite[cont=ClassPathList, comp=ClassPathList, field=next, kind=FIELD]
+  Composite[cont=DefineClassHelper$Java9, comp=DefineClassHelper$Java9, field=sunMiscUnsafe via DefineClassHelper$Java9$ReferencedUnsafe, kind=INDIRECT]
+  Composite[cont=BasicBlock$Catch, comp=BasicBlock$Catch, field=next, kind=FIELD]
+  Composite[cont=BasicBlock$Catch, comp=BasicBlock$Catch, field=body via BasicBlock, kind=INDIRECT]
+  Composite[cont=BasicBlock, comp=BasicBlock, field=exit, kind=ARRAY]
+  Composite[cont=BasicBlock, comp=BasicBlock, field=toCatch via BasicBlock$Catch, kind=INDIRECT]
+  Composite[cont=Token, comp=Token, field=next, kind=FIELD]
+  Composite[cont=Pair, comp=ASTree, field=left, kind=FIELD]
+  Composite[cont=Pair, comp=ASTree, field=right, kind=FIELD]
+  Composite[cont=ArrayMemberValue, comp=MemberValue, field=type, kind=FIELD]
+  Composite[cont=ArrayMemberValue, comp=MemberValue, field=values, kind=ARRAY]
+  Composite[cont=DefineClassHelper$Java9$ReferencedUnsafe, comp=DefineClassHelper$Java9$ReferencedUnsafe, field=this$0 via DefineClassHelper$Java9, kind=INDIRECT]
+  Composite[cont=MemberCodeGen$JsrHook, comp=CodeGen$ReturnHook, field=cgen via CodeGen, kind=INDIRECT]
+  Composite[cont=CodeGen$ReturnHook, comp=CodeGen$ReturnHook, field=next, kind=FIELD]
+  Composite[cont=TypeData$UninitTypeVar, comp=TypeData, field=type, kind=FIELD]
+  Composite[cont=TypeData$ArrayElement, comp=TypeData$AbsTypeVar, field=array, kind=FIELD]
+  Composite[cont=TypeData$TypeVar, comp=TypeData, field=lowers, kind=COLLECTION]
+  Composite[cont=TypeData$TypeVar, comp=TypeData, field=usedBy, kind=COLLECTION]
+  Composite[cont=TypeData$ArrayType, comp=TypeData$AbsTypeVar, field=element, kind=FIELD]
+  Composite[cont=MultiType, comp=Type, field=resolved, kind=FIELD]
+  Composite[cont=MultiType, comp=Type, field=potentialClass, kind=FIELD]
+  Composite[cont=MultiType, comp=MultiType, field=mergeSource, kind=FIELD]
+  Composite[cont=MultiArrayType, comp=Type, field=component via MultiType, kind=INDIRECT]
+  Composite[cont=CodeGen$1, comp=CodeGen$ReturnHook, field=this$0 via CodeGen, kind=INDIRECT]
+  Composite[cont=IntQueue$Entry, comp=IntQueue$Entry, field=next, kind=FIELD]
+
+METHODS with a composite-typed parameter  [1172]
+  <ognl.SimpleNode: void <init>(int)>
+  <ognl.SimpleNode: void <init>(ognl.OgnlParser,int)>
+  <ognl.SimpleNode: void jjtOpen()>
+  <ognl.SimpleNode: void jjtClose()>
+  <ognl.SimpleNode: void jjtSetParent(ognl.Node)>
+  <ognl.SimpleNode: ognl.Node jjtGetParent()>
+  <ognl.SimpleNode: void jjtAddChild(ognl.Node,int)>
+  <ognl.SimpleNode: ognl.Node jjtGetChild(int)>
+  <ognl.SimpleNode: int jjtGetNumChildren()>
+  <ognl.SimpleNode: java.lang.String toString()>
+  <ognl.SimpleNode: java.lang.String toString(java.lang.String)>
+  <ognl.SimpleNode: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>
+  <ognl.SimpleNode: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>
+  <ognl.SimpleNode: void dump(java.io.PrintWriter,java.lang.String)>
+  <ognl.SimpleNode: int getIndexInParent()>
+  <ognl.SimpleNode: ognl.Node getNextSibling()>
+  <ognl.SimpleNode: java.lang.Object evaluateGetValueBody(ognl.OgnlContext,java.lang.Object)>
+  <ognl.SimpleNode: void evaluateSetValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>
+  <ognl.SimpleNode: java.lang.Object getValue(ognl.OgnlContext,java.lang.Object)>
+  <ognl.SimpleNode: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>
+  <ognl.SimpleNode: void setValue(ognl.OgnlContext,java.lang.Object,java.lang.Object)>
+  <ognl.SimpleNode: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>
+  <ognl.SimpleNode: boolean isNodeConstant(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isConstant(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isNodeSimpleProperty(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isSimpleProperty(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isSimpleNavigationChain(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isEvalChain(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isSequence(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isOperation(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isChain(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean isSimpleMethod(ognl.OgnlContext)>
+  <ognl.SimpleNode: boolean lastChild(ognl.OgnlContext)>
+  <ognl.SimpleNode: void flattenTree()>
+  <ognl.SimpleNode: ognl.enhance.ExpressionAccessor getAccessor()>
+  <ognl.SimpleNode: void setAccessor(ognl.enhance.ExpressionAccessor)>
+  <ognl.Node: void jjtOpen()>
+  <ognl.Node: void jjtClose()>
+  <ognl.Node: void jjtSetParent(ognl.Node)>
+  <ognl.Node: ognl.Node jjtGetParent()>
+  <ognl.Node: void jjtAddChild(ognl.Node,int)>
+  <ognl.Node: ognl.Node jjtGetChild(int)>
+  <ognl.Node: int jjtGetNumChildren()>
+  <ognl.Node: java.lang.Object getValue(ognl.OgnlContext,java.lang.Object)>
+  <ognl.Node: void setValue(ognl.OgnlContext,java.lang.Object,java.lang.Object)>
+  <ognl.Node: ognl.enhance.ExpressionAccessor getAccessor()>
+  <ognl.Node: void setAccessor(ognl.enhance.ExpressionAccessor)>
+  <ognl.OgnlContext: void <init>(ognl.ClassResolver,ognl.TypeConverter,ognl.MemberAccess)>
+  <ognl.OgnlContext: void <init>(ognl.MemberAccess,ognl.ClassResolver,ognl.TypeConverter,ognl.OgnlContext)>
+  <ognl.OgnlContext: void setValues(java.util.Map)>
+  ... (1122 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [156]
+  Traversal[<ognl.ASTSelectLast: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTIn: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTIn: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTNegate: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTNegate: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlRuntime: java.lang.reflect.Method getMethod(ognl.OgnlContext,java.lang.Class,java.lang.String,ognl.Node[],boolean)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlRuntime: java.lang.String getChildSource(ognl.OgnlContext,java.lang.Object,ognl.Node)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTEval: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTEval: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTProject: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTAdd: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTAdd: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTOr: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTOr: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTOr: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTOr: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTEq: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTSubtract: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTCtor: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTCtor: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTTest: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTTest: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTTest: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTRemainder: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTSelect: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTMethod: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTMethod: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTMethod: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTMethod: java.lang.Class getClassMatchingAllChildren(ognl.OgnlContext,ognl.Node[])>  on OgnlContext]
+  Traversal[<ognl.ASTMethod: java.lang.Class[] getChildrenClasses(ognl.OgnlContext,ognl.Node[])>  on OgnlContext]
+  Traversal[<ognl.ASTGreater: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.internal.entry.PropertyDescriptorCacheEntryFactory: void findObjectIndexedPropertyDescriptors(java.lang.Class,java.util.Map)>  on Map (flow unconfirmed)]
+  Traversal[<ognl.internal.entry.MethodCacheEntryFactory: void collectMethods(ognl.internal.entry.MethodCacheEntry,java.lang.Class,java.util.Map)>  on Map]
+  Traversal[<ognl.ASTUnsignedShiftRight: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTUnsignedShiftRight: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTLess: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTAnd: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTAnd: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTAnd: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTAnd: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTBitOr: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTMap: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTInstanceof: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTInstanceof: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTInstanceof: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTDivide: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTGreaterEq: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTNotIn: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTNotIn: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTLessEq: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTNotEq: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.BooleanExpression: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTXor: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTMultiply: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTShiftRight: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTSequence: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTSequence: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTSequence: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.SimpleNode: java.lang.Object evaluateGetValueBody(ognl.OgnlContext,java.lang.Object)>  on SimpleNode (flow unconfirmed)]
+  Traversal[<ognl.SimpleNode: void evaluateSetValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on SimpleNode (flow unconfirmed)]
+  Traversal[<ognl.SimpleNode: java.lang.Object getValue(ognl.OgnlContext,java.lang.Object)>  on SimpleNode]
+  Traversal[<ognl.SimpleNode: void setValue(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on SimpleNode]
+  Traversal[<ognl.ASTAssign: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTAssign: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTAssign: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTShiftLeft: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ComparisonExpression: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.OgnlContext: int size()>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: boolean isEmpty()>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: boolean containsKey(java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: java.lang.Object get(java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: java.lang.Object put(java.lang.String,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: java.lang.Object remove(java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: java.util.Set keySet()>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: java.util.Collection values()>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: java.util.Set entrySet()>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.OgnlContext: java.lang.Object put(java.lang.Object,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTNot: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTNot: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTBitAnd: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.NumericExpression: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTList: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTList: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTChain: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTChain: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTChain: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTChain: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTBitNegate: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTBitNegate: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ExpressionNode: boolean isConstant(ognl.OgnlContext)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ExpressionNode: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ExpressionNode: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTStaticMethod: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTStaticMethod: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTStaticMethod: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTProperty: int getIndexedPropertyType(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTProperty: java.lang.Object getProperty(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTProperty: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTProperty: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  on OgnlContext]
+  Traversal[<ognl.ASTProperty: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTProperty: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<ognl.ASTSelectFirst: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  on OgnlContext (flow unconfirmed)]
+  Traversal[<javassist.ClassPool: javassist.CtClass get0(java.lang.String,boolean)>  on ClassPool]
+  Traversal[<javassist.ClassMap: java.lang.String get(java.lang.Object)>  on ClassMap]
+  Traversal[<javassist.bytecode.CodeAttribute: void <init>(javassist.bytecode.ConstPool,javassist.bytecode.CodeAttribute,java.util.Map)>  on CodeAttribute (flow unconfirmed)]
+  Traversal[<javassist.bytecode.CodeAttribute: void <init>(javassist.bytecode.ConstPool,int,java.io.DataInputStream)>  on CodeAttribute (flow unconfirmed)]
+  Traversal[<javassist.bytecode.CodeAttribute: javassist.bytecode.AttributeInfo copy(javassist.bytecode.ConstPool,java.util.Map)>  on CodeAttribute]
+  Traversal[<javassist.bytecode.CodeAttribute: int length()>  on CodeAttribute]
+  Traversal[<javassist.bytecode.CodeAttribute: void write(java.io.DataOutputStream)>  on CodeAttribute]
+  Traversal[<javassist.CtClassType: boolean subtypeOf(javassist.CtClass)>  on CtClassType (flow unconfirmed)]
+  Traversal[<javassist.CtClassType: void updateInnerEntry(int,java.lang.String,javassist.CtClass,boolean)>  on CtClass]
+  Traversal[<javassist.CtClassType: javassist.CtField getField2(java.lang.String,java.lang.String)>  on CtClassType (flow unconfirmed)]
+  Traversal[<javassist.CtArray: int getModifiers()>  on CtArray (flow unconfirmed)]
+  Traversal[<javassist.CtArray: boolean subtypeOf(javassist.CtClass)>  on CtArray (flow unconfirmed)]
+  Traversal[<javassist.compiler.SymbolTable: javassist.compiler.ast.Declarator lookup(java.lang.String)>  on SymbolTable]
+  Traversal[<javassist.bytecode.SignatureAttribute$ClassType: java.lang.String toString2(java.lang.StringBuilder)>  on SignatureAttribute$ClassType]
+  Traversal[<javassist.bytecode.SignatureAttribute$ClassType: java.lang.String jvmTypeName()>  on SignatureAttribute$ClassType]
+  Traversal[<javassist.bytecode.'annotation'.ArrayMemberValue: java.lang.Object getValue(java.lang.ClassLoader,javassist.ClassPool,java.lang.reflect.Method)>  on ArrayMemberValue (flow unconfirmed)]
+  Traversal[<javassist.bytecode.'annotation'.ArrayMemberValue: java.lang.Class getType(java.lang.ClassLoader)>  on ArrayMemberValue (flow unconfirmed)]
+  Traversal[<javassist.compiler.CodeGen: boolean booleanExpr(boolean,javassist.compiler.ast.ASTree)>  on CodeGen]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: int getTypeTag()>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: int getTypeData(javassist.bytecode.ConstPool)>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: javassist.bytecode.stackmap.TypeData$BasicType isBasicType()>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: boolean is2WordType()>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: boolean isUninit()>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: boolean eq(javassist.bytecode.stackmap.TypeData)>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: java.lang.String getName()>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: javassist.bytecode.stackmap.TypeData join()>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: void setType(java.lang.String,javassist.ClassPool)>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: void constructorCalled(int)>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: javassist.bytecode.stackmap.TypeData getArrayType(int)>  on TypeData$UninitTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData: javassist.CtClass commonSuperClassEx(javassist.CtClass,javassist.CtClass)>  on CtClass]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: void merge(javassist.bytecode.stackmap.TypeData)>  on TypeData$ArrayElement (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: java.lang.String getName()>  on TypeData$ArrayElement (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: void setType(java.lang.String,javassist.ClassPool)>  on TypeData$ArrayElement (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: javassist.bytecode.stackmap.TypeData$TypeVar toTypeVar(int)>  on TypeData$ArrayElement (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: javassist.bytecode.stackmap.TypeData getArrayType(int)>  on TypeData$ArrayElement (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: int dfs(java.util.List,int,javassist.ClassPool)>  on TypeData$ArrayElement (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: java.lang.String toString2(java.util.Set)>  on TypeData$ArrayElement (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$AbsTypeVar: boolean eq(javassist.bytecode.stackmap.TypeData)>  on TypeData$AbsTypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: java.lang.String getName()>  on TypeData$TypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: javassist.bytecode.stackmap.TypeData$BasicType isBasicType()>  on TypeData$TypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: boolean isNullType()>  on TypeData$TypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: boolean isUninit()>  on TypeData$TypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: int getTypeTag()>  on TypeData$TypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: int getTypeData(javassist.bytecode.ConstPool)>  on TypeData$TypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: int dfs(java.util.List,int,javassist.ClassPool)>  on TypeData$TypeVar]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: javassist.CtClass fixByUppers(java.util.List,javassist.ClassPool,java.util.Set,javassist.CtClass)>  on TypeData$TypeVar]
+  Traversal[<javassist.bytecode.stackmap.TypeData$TypeVar: java.lang.String toString2(java.util.Set)>  on TypeData$TypeVar (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayType: void merge(javassist.bytecode.stackmap.TypeData)>  on TypeData$ArrayType (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayType: java.lang.String getName()>  on TypeData$ArrayType (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayType: void setType(java.lang.String,javassist.ClassPool)>  on TypeData$ArrayType (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayType: javassist.bytecode.stackmap.TypeData$TypeVar toTypeVar(int)>  on TypeData$ArrayType (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayType: javassist.bytecode.stackmap.TypeData getArrayType(int)>  on TypeData$ArrayType (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayType: int dfs(java.util.List,int,javassist.ClassPool)>  on TypeData$ArrayType (flow unconfirmed)]
+  Traversal[<javassist.bytecode.stackmap.TypeData$ArrayType: java.lang.String toString2(java.util.Set)>  on TypeData$ArrayType (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [156]
+  TriggeredTraversal[<ognl.ASTSelectLast: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTIn: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTIn: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTNegate: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTNegate: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.OgnlRuntime: java.lang.reflect.Method getMethod(ognl.OgnlContext,java.lang.Class,java.lang.String,ognl.Node[],boolean)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getMethod
+  TriggeredTraversal[<ognl.OgnlRuntime: java.lang.String getChildSource(ognl.OgnlContext,java.lang.Object,ognl.Node)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getChildSource
+  TriggeredTraversal[<ognl.ASTEval: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTEval: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue -> evaluateSetValueBody -> setValueBody
+  TriggeredTraversal[<ognl.ASTProject: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTAdd: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTAdd: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTOr: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTOr: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue -> evaluateSetValueBody -> setValueBody
+  TriggeredTraversal[<ognl.ASTOr: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTOr: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTEq: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTSubtract: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTCtor: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTCtor: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTTest: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTTest: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue -> evaluateSetValueBody -> setValueBody
+  TriggeredTraversal[<ognl.ASTTest: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTRemainder: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTSelect: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTMethod: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTMethod: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTMethod: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTMethod: java.lang.Class getClassMatchingAllChildren(ognl.OgnlContext,ognl.Node[])>  reachable from compileExpression  (depth 7)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getChildrenClasses -> getClassMatchingAllChildren
+  TriggeredTraversal[<ognl.ASTMethod: java.lang.Class[] getChildrenClasses(ognl.OgnlContext,ognl.Node[])>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getChildrenClasses
+  TriggeredTraversal[<ognl.ASTGreater: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.internal.entry.PropertyDescriptorCacheEntryFactory: void findObjectIndexedPropertyDescriptors(java.lang.Class,java.util.Map)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getConstructors -> getConstructor -> get -> create -> create -> findObjectIndexedPropertyDescriptors
+  TriggeredTraversal[<ognl.internal.entry.MethodCacheEntryFactory: void collectMethods(ognl.internal.entry.MethodCacheEntry,java.lang.Class,java.util.Map)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getConstructors -> getConstructor -> get -> create -> create -> collectMethods
+  TriggeredTraversal[<ognl.ASTUnsignedShiftRight: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTUnsignedShiftRight: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTLess: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTAnd: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTAnd: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue -> evaluateSetValueBody -> setValueBody
+  TriggeredTraversal[<ognl.ASTAnd: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTAnd: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTBitOr: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTMap: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTInstanceof: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTInstanceof: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTInstanceof: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTDivide: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTGreaterEq: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTNotIn: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTNotIn: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTLessEq: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTNotEq: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.BooleanExpression: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTXor: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTMultiply: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTShiftRight: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTSequence: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTSequence: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue -> evaluateSetValueBody -> setValueBody
+  TriggeredTraversal[<ognl.ASTSequence: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.SimpleNode: java.lang.Object evaluateGetValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 7)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody
+  TriggeredTraversal[<ognl.SimpleNode: void evaluateSetValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 10)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue -> evaluateSetValueBody
+  TriggeredTraversal[<ognl.SimpleNode: java.lang.Object getValue(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue
+  TriggeredTraversal[<ognl.SimpleNode: void setValue(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 9)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue
+  TriggeredTraversal[<ognl.ASTAssign: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTAssign: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTAssign: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTShiftLeft: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ComparisonExpression: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.OgnlContext: int size()>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> createLocalReferences -> size
+  TriggeredTraversal[<ognl.OgnlContext: boolean isEmpty()>  reachable from compileExpression  (depth 7)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getProperty -> isEmpty
+  TriggeredTraversal[<ognl.OgnlContext: boolean containsKey(java.lang.Object)>  reachable from parseExpression  (depth 17)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> GetImage -> <init> -> rangeCheck -> checkBoundsOffCount -> checkFromIndexSize -> outOfBoundsCheckFromIndexSize -> outOfBounds -> apply -> apply -> apply -> apply -> get -> containsKey
+  TriggeredTraversal[<ognl.OgnlContext: java.lang.Object get(java.lang.Object)>  reachable from parseExpression  (depth 16)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> GetImage -> <init> -> rangeCheck -> checkBoundsOffCount -> checkFromIndexSize -> outOfBoundsCheckFromIndexSize -> outOfBounds -> apply -> apply -> apply -> apply -> get
+  TriggeredTraversal[<ognl.OgnlContext: java.lang.Object put(java.lang.String,java.lang.Object)>  reachable from parseExpression  (depth 17)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> <clinit> -> put -> put
+  TriggeredTraversal[<ognl.OgnlContext: java.lang.Object remove(java.lang.Object)>  reachable from parseExpression  (depth 16)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> removeStaleReferences -> remove
+  TriggeredTraversal[<ognl.OgnlContext: java.util.Set keySet()>  reachable from parseExpression  (depth 15)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> keySet
+  TriggeredTraversal[<ognl.OgnlContext: java.util.Collection values()>  reachable from parseExpression  (depth 25)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> <clinit> -> lookupType -> get -> get0 -> createCtClass -> find -> find -> find -> getResource -> findResource -> values
+  TriggeredTraversal[<ognl.OgnlContext: java.util.Set entrySet()>  reachable from parseExpression  (depth 15)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<ognl.OgnlContext: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from parseExpression  (depth 16)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> <clinit> -> put
+  TriggeredTraversal[<ognl.ASTNot: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTNot: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTBitAnd: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.NumericExpression: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTList: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTList: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTChain: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTChain: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue -> evaluateSetValueBody -> setValueBody
+  TriggeredTraversal[<ognl.ASTChain: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTChain: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTBitNegate: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTBitNegate: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ExpressionNode: boolean isConstant(ognl.OgnlContext)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> isConstant
+  TriggeredTraversal[<ognl.ExpressionNode: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ExpressionNode: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTStaticMethod: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString -> getValueBody
+  TriggeredTraversal[<ognl.ASTStaticMethod: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTStaticMethod: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTProperty: int getIndexedPropertyType(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getIndexedPropertyType
+  TriggeredTraversal[<ognl.ASTProperty: java.lang.Object getProperty(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 7)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getIndexedPropertyType -> getProperty
+  TriggeredTraversal[<ognl.ASTProperty: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<ognl.ASTProperty: void setValueBody(ognl.OgnlContext,java.lang.Object,java.lang.Object)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody -> setValue -> evaluateSetValueBody -> setValueBody
+  TriggeredTraversal[<ognl.ASTProperty: java.lang.String toGetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateGetter -> toGetSourceString
+  TriggeredTraversal[<ognl.ASTProperty: java.lang.String toSetSourceString(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 5)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString
+  TriggeredTraversal[<ognl.ASTSelectFirst: java.lang.Object getValueBody(ognl.OgnlContext,java.lang.Object)>  reachable from compileExpression  (depth 8)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateSetter -> toSetSourceString -> getValue -> evaluateGetValueBody -> getValueBody
+  TriggeredTraversal[<javassist.ClassPool: javassist.CtClass get0(java.lang.String,boolean)>  reachable from parseExpression  (depth 18)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> <clinit> -> lookupType -> get -> get0
+  TriggeredTraversal[<javassist.ClassMap: java.lang.String get(java.lang.Object)>  reachable from parseExpression  (depth 12)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> generateParseException -> jj_add_error_token -> next -> nextElement -> next -> getLoader -> put -> put -> get
+  TriggeredTraversal[<javassist.bytecode.CodeAttribute: void <init>(javassist.bytecode.ConstPool,javassist.bytecode.CodeAttribute,java.util.Map)>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> instantiateClass -> toClass -> toClass -> toClass -> toBytecode -> toBytecode -> prune -> copy -> <init>
+  TriggeredTraversal[<javassist.bytecode.CodeAttribute: void <init>(javassist.bytecode.ConstPool,int,java.io.DataInputStream)>  reachable from parseExpression  (depth 22)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> extendToString -> getMembers -> makeFieldCache -> getClassFile3 -> <init> -> read -> read -> <init>
+  TriggeredTraversal[<javassist.bytecode.CodeAttribute: javassist.bytecode.AttributeInfo copy(javassist.bytecode.ConstPool,java.util.Map)>  reachable from compileExpression  (depth 11)]
+      path: compileExpression -> compileExpression -> compileExpression -> instantiateClass -> toClass -> toClass -> toClass -> toBytecode -> toBytecode -> prune -> copy
+  TriggeredTraversal[<javassist.bytecode.CodeAttribute: int length()>  reachable from parseExpression  (depth 25)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> extendToString -> getMembers -> makeFieldCache -> getClassFile3 -> compress -> compress -> saveClassFile -> write -> writeAll -> write -> length
+  TriggeredTraversal[<javassist.bytecode.CodeAttribute: void write(java.io.DataOutputStream)>  reachable from parseExpression  (depth 24)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> extendToString -> getMembers -> makeFieldCache -> getClassFile3 -> compress -> compress -> saveClassFile -> write -> writeAll -> write
+  TriggeredTraversal[<javassist.CtClassType: boolean subtypeOf(javassist.CtClass)>  reachable from compileExpression  (depth 16)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> fixTypes2 -> fixByUppers -> subtypeOf
+  TriggeredTraversal[<javassist.CtClassType: void updateInnerEntry(int,java.lang.String,javassist.CtClass,boolean)>  reachable from compileExpression  (depth 6)]
+      path: compileExpression -> compileExpression -> compileExpression -> addMethod -> setModifiers -> updateInnerEntry
+  TriggeredTraversal[<javassist.CtClassType: javassist.CtField getField2(java.lang.String,java.lang.String)>  reachable from compileExpression  (depth 16)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> compileBody -> atMethodBody -> accept -> atStmnt -> atAssignExpr -> atFieldAssign -> fieldAccess -> getField -> getField -> getField2
+  TriggeredTraversal[<javassist.CtArray: int getModifiers()>  reachable from compileExpression  (depth 15)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> compileBody -> atMethodBody -> accept -> atStmnt -> accept -> atCallExpr -> atMethodCallCore -> atMethodCallCore2 -> getModifiers
+  TriggeredTraversal[<javassist.CtArray: boolean subtypeOf(javassist.CtClass)>  reachable from compileExpression  (depth 16)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> fixTypes2 -> fixByUppers -> subtypeOf
+  TriggeredTraversal[<javassist.compiler.SymbolTable: javassist.compiler.ast.Declarator lookup(java.lang.String)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> addField -> addField -> getConstantValue -> parseExpr -> parseExpression -> parseConditionalExpr -> parseBinaryExpr -> parseUnaryExpr -> parsePostfix -> parsePrimaryExpr -> lookup
+  TriggeredTraversal[<javassist.bytecode.SignatureAttribute$ClassType: java.lang.String toString2(java.lang.StringBuilder)>  reachable from parseExpression  (depth 15)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> toString2
+  TriggeredTraversal[<javassist.bytecode.SignatureAttribute$ClassType: java.lang.String jvmTypeName()>  reachable from parseExpression  (depth 16)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> getValue -> jvmTypeName
+  TriggeredTraversal[<javassist.bytecode.'annotation'.ArrayMemberValue: java.lang.Object getValue(java.lang.ClassLoader,javassist.ClassPool,java.lang.reflect.Method)>  reachable from parseExpression  (depth 16)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> hashCode -> getValue
+  TriggeredTraversal[<javassist.bytecode.'annotation'.ArrayMemberValue: java.lang.Class getType(java.lang.ClassLoader)>  reachable from parseExpression  (depth 17)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> hashCode -> getValue -> getType
+  TriggeredTraversal[<javassist.compiler.CodeGen: boolean booleanExpr(boolean,javassist.compiler.ast.ASTree)>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> compileBody -> atMethodBody -> accept -> atStmnt -> accept -> atCondExpr -> booleanExpr
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: int getTypeTag()>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> toStackMapBody -> getTypeTag
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: int getTypeData(javassist.bytecode.ConstPool)>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> toStackMapBody -> getTypeData
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: javassist.bytecode.stackmap.TypeData$BasicType isBasicType()>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> toStackMap2 -> resetNumLocals -> isBasicType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: boolean is2WordType()>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> toStackMap2 -> resetNumLocals -> is2WordType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: boolean isUninit()>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> isUninit
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: boolean eq(javassist.bytecode.stackmap.TypeData)>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> stackMapDiff -> stackMapEq -> eq
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: java.lang.String getName()>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> toStackMapBody -> getTypeData -> getName
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: javassist.bytecode.stackmap.TypeData join()>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> make -> recordStackMap -> recordTypeData -> join
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: void setType(java.lang.String,javassist.ClassPool)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> make -> doOpcode -> doOpcode148_201 -> setType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: void constructorCalled(int)>  reachable from compileExpression  (depth 16)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> make -> doOpcode -> doOpcode148_201 -> doInvokeMethod -> constructorCalled -> constructorCalled
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$UninitTypeVar: javassist.bytecode.stackmap.TypeData getArrayType(int)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> getArrayType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData: javassist.CtClass commonSuperClassEx(javassist.CtClass,javassist.CtClass)>  reachable from compileExpression  (depth 15)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> fixTypes2 -> commonSuperClassEx
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: void merge(javassist.bytecode.stackmap.TypeData)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> make -> traceException -> merge -> merge
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: java.lang.String getName()>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> toStackMapBody -> getTypeData -> getName
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: void setType(java.lang.String,javassist.ClassPool)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> make -> doOpcode -> doOpcode148_201 -> setType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: javassist.bytecode.stackmap.TypeData$TypeVar toTypeVar(int)>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> toTypeVar
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: javassist.bytecode.stackmap.TypeData getArrayType(int)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> getArrayType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: int dfs(java.util.List,int,javassist.ClassPool)>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayElement: java.lang.String toString2(java.util.Set)>  reachable from parseExpression  (depth 15)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> toString2
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$AbsTypeVar: boolean eq(javassist.bytecode.stackmap.TypeData)>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> stackMapDiff -> stackMapEq -> eq
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: java.lang.String getName()>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> toStackMapBody -> getTypeData -> getName
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: javassist.bytecode.stackmap.TypeData$BasicType isBasicType()>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> toStackMap2 -> resetNumLocals -> isBasicType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: boolean isNullType()>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> isNullType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: boolean isUninit()>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> isUninit
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: int getTypeTag()>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> toStackMapBody -> getTypeTag
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: int getTypeData(javassist.bytecode.ConstPool)>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> toStackMapBody -> getTypeData
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: int dfs(java.util.List,int,javassist.ClassPool)>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: javassist.CtClass fixByUppers(java.util.List,javassist.ClassPool,java.util.Set,javassist.CtClass)>  reachable from compileExpression  (depth 15)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> fixTypes2 -> fixByUppers
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$TypeVar: java.lang.String toString2(java.util.Set)>  reachable from parseExpression  (depth 15)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> toString2
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayType: void merge(javassist.bytecode.stackmap.TypeData)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> make -> traceException -> merge -> merge
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayType: java.lang.String getName()>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMap -> make -> toStackMap -> toStackMapBody -> getTypeData -> getName
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayType: void setType(java.lang.String,javassist.ClassPool)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> make -> doOpcode -> doOpcode148_201 -> setType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayType: javassist.bytecode.stackmap.TypeData$TypeVar toTypeVar(int)>  reachable from compileExpression  (depth 13)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> toTypeVar
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayType: javassist.bytecode.stackmap.TypeData getArrayType(int)>  reachable from compileExpression  (depth 14)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs -> fixTypes -> getArrayType
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayType: int dfs(java.util.List,int,javassist.ClassPool)>  reachable from compileExpression  (depth 12)]
+      path: compileExpression -> compileExpression -> compileExpression -> generateOgnlSetter -> setBody -> setBody -> rebuildStackMapIf6 -> rebuildStackMapForME -> make2 -> make -> fixTypes -> dfs
+  TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayType: java.lang.String toString2(java.util.Set)>  reachable from parseExpression  (depth 15)]
+      path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> toString2
+
+$ARTIFACT_ROOT/experiments/EL/mvn/ognl/lib/ognl-3.4.7.jar time= 15.6s  topology=56    methods(composite)=1172  traversals=156  triggered=156
+wrote findings JSON to $ARTIFACT_ROOT/experiments/EL/mvn/ognl/results/findings.json

@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/Markdown/npm/marked/results/findings.json",
+  "match": "blockquote / list / emStrong / link / reflink (recursive block & inline lexing), reachable from lex",
+  "note": "Jelly-TTT-informed (Jelly call-graph backend): payload originally ported from the js-callgraph-backed npm instance for this library, which was removed when the Jelly backend replaced it (see git history); the Jelly call graph confirms this recursive traversal is reachable from the package's public entry point."
+}

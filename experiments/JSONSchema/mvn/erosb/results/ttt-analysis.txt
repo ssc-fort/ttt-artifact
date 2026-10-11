@@ -1,0 +1,775 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/JSONSchema/mvn/erosb/lib/everit-json-schema-1.14.6.jar
+time: 11.4 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [55]
+  Composite[cont=ArraySchema, comp=Schema, field=allItemSchema, kind=FIELD]
+  Composite[cont=ArraySchema, comp=Schema, field=itemSchemas, kind=COLLECTION]
+  Composite[cont=ArraySchema, comp=Schema, field=schemaOfAdditionalItems, kind=FIELD]
+  Composite[cont=ArraySchema, comp=Schema, field=containedItemSchema, kind=FIELD]
+  Composite[cont=ValidationException, comp=ValidationException, field=causingExceptions, kind=COLLECTION]
+  Composite[cont=NotSchema, comp=Schema, field=mustNotMatch, kind=FIELD]
+  Composite[cont=ReferenceSchema, comp=Schema, field=referredSchema, kind=FIELD]
+  Composite[cont=ObjectSchema, comp=Schema, field=propertySchemas, kind=COLLECTION]
+  Composite[cont=ObjectSchema, comp=Schema, field=schemaOfAdditionalProperties, kind=FIELD]
+  Composite[cont=ObjectSchema, comp=Schema, field=propertyNameSchema, kind=FIELD]
+  Composite[cont=ObjectSchema, comp=Schema, field=schemaDependencies, kind=COLLECTION]
+  Composite[cont=ObjectSchema, comp=Schema, field=patternProperties, kind=COLLECTION]
+  Composite[cont=CombinedSchema, comp=Schema, field=subschemas, kind=COLLECTION]
+  Composite[cont=CombinedSchema, comp=Schema, field=sortedSubschemas, kind=COLLECTION]
+  Composite[cont=ConditionalSchema, comp=Schema, field=ifSchema, kind=FIELD]
+  Composite[cont=ConditionalSchema, comp=Schema, field=thenSchema, kind=FIELD]
+  Composite[cont=ConditionalSchema, comp=Schema, field=elseSchema, kind=FIELD]
+  Composite[cont=InternalPrinterDateTimePrinter, comp=InternalPrinter, field=underlying, kind=FIELD]
+  Composite[cont=InternalParserDateTimeParser, comp=InternalParser, field=underlying, kind=FIELD]
+  Composite[cont=DateTimeFormatterBuilder$MatchingParser, comp=InternalParser, field=iParsers, kind=ARRAY]
+  Composite[cont=DateTimeFormatterBuilder$Composite, comp=InternalPrinter, field=iPrinters, kind=ARRAY]
+  Composite[cont=DateTimeFormatterBuilder$Composite, comp=InternalParser, field=iParsers, kind=ARRAY]
+  Composite[cont=AssembledChronology, comp=Chronology, field=iBase, kind=FIELD]
+  Composite[cont=ZonedChronology$ZonedDateTimeField, comp=DateTimeField, field=iField, kind=FIELD]
+  Composite[cont=ZonedChronology$ZonedDurationField, comp=DurationField, field=iField, kind=FIELD]
+  Composite[cont=DecoratedDateTimeField, comp=DateTimeField, field=iField, kind=FIELD]
+  Composite[cont=CachedDateTimeZone, comp=DateTimeZone, field=iZone, kind=FIELD]
+  Composite[cont=CachedDateTimeZone, comp=DateTimeZone, field=iInfoCache via CachedDateTimeZone$Info, kind=INDIRECT]
+  Composite[cont=DecoratedDurationField, comp=DurationField, field=iField, kind=FIELD]
+  Composite[cont=CachedDateTimeZone$Info, comp=CachedDateTimeZone$Info, field=iNextInfo, kind=FIELD]
+  Composite[cont=GJChronology$CutoverField, comp=DateTimeField, field=iJulianField, kind=FIELD]
+  Composite[cont=GJChronology$CutoverField, comp=DateTimeField, field=iGregorianField, kind=FIELD]
+  Composite[cont=LimitChronology, comp=LimitChronology, field=iWithUTC, kind=FIELD]
+  Composite[cont=DelegatedDateTimeField, comp=DateTimeField, field=iField, kind=FIELD]
+  Composite[cont=PeriodFormatterBuilder$FieldFormatter, comp=PeriodFormatterBuilder$FieldFormatter, field=iFieldFormatters, kind=ARRAY]
+  Composite[cont=PeriodFormatterBuilder$Composite, comp=PeriodPrinter, field=iPrinters, kind=ARRAY]
+  Composite[cont=PeriodFormatterBuilder$Composite, comp=PeriodParser, field=iParsers, kind=ARRAY]
+  Composite[cont=PeriodFormatterBuilder$CompositeAffix, comp=PeriodFormatterBuilder$PeriodFieldAffix, field=iLeft, kind=FIELD]
+  Composite[cont=PeriodFormatterBuilder$CompositeAffix, comp=PeriodFormatterBuilder$PeriodFieldAffix, field=iRight, kind=FIELD]
+  Composite[cont=PeriodFormatterBuilder$Separator, comp=PeriodPrinter, field=iBeforePrinter, kind=FIELD]
+  Composite[cont=PeriodFormatterBuilder$Separator, comp=PeriodPrinter, field=iAfterPrinter, kind=FIELD]
+  Composite[cont=PeriodFormatterBuilder$Separator, comp=PeriodParser, field=iBeforeParser, kind=FIELD]
+  Composite[cont=PeriodFormatterBuilder$Separator, comp=PeriodParser, field=iAfterParser, kind=FIELD]
+  Composite[cont=ImpreciseDateTimeField$LinkedDurationField, comp=DurationField, field=this$0 via ImpreciseDateTimeField, kind=INDIRECT]
+  Composite[cont=JsonValue, comp=JsonValue, field=ls via LoadingState, kind=INDIRECT]
+  Composite[cont=LoadingState, comp=LoadingState, field=rootSchemaJson via JsonValue, kind=INDIRECT]
+  Composite[cont=LoadingState, comp=LoadingState, field=schemaJson via JsonValue, kind=INDIRECT]
+  Composite[cont=LoadingState, comp=LoadingState, field=subschemaRegistries via JsonValue, kind=INDIRECT]
+  Composite[cont=WrappingFormatValidator, comp=FormatValidator, field=formatValidator, kind=FIELD]
+  Composite[cont=ClassPathAwareSchemaClient, comp=SchemaClient, field=fallbackClient, kind=FIELD]
+  Composite[cont=ProjectedJsonObject, comp=JsonObject, field=original, kind=FIELD]
+  Composite[cont=RE2, comp=RE2, field=pooled via Machine, kind=INDIRECT]
+  Composite[cont=Machine, comp=Machine, field=re2 via RE2, kind=INDIRECT]
+  Composite[cont=Machine, comp=Machine, field=next, kind=FIELD]
+  Composite[cont=Regexp, comp=Regexp, field=subs, kind=ARRAY]
+
+METHODS with a composite-typed parameter  [1021]
+  <org.everit.json.schema.ArraySchema: void <init>(org.everit.json.schema.ArraySchema$Builder)>
+  <org.everit.json.schema.ArraySchema: org.everit.json.schema.Schema getAllItemSchema()>
+  <org.everit.json.schema.ArraySchema: java.util.List getItemSchemas()>
+  <org.everit.json.schema.ArraySchema: java.lang.Integer getMaxItems()>
+  <org.everit.json.schema.ArraySchema: java.lang.Integer getMinItems()>
+  <org.everit.json.schema.ArraySchema: org.everit.json.schema.Schema getSchemaOfAdditionalItems()>
+  <org.everit.json.schema.ArraySchema: org.everit.json.schema.Schema getContainedItemSchema()>
+  <org.everit.json.schema.ArraySchema: boolean needsUniqueItems()>
+  <org.everit.json.schema.ArraySchema: boolean permitsAdditionalItems()>
+  <org.everit.json.schema.ArraySchema: boolean requiresArray()>
+  <org.everit.json.schema.ArraySchema: boolean equals(java.lang.Object)>
+  <org.everit.json.schema.ArraySchema: void accept(org.everit.json.schema.Visitor)>
+  <org.everit.json.schema.ArraySchema: boolean definesProperty(java.lang.String)>
+  <org.everit.json.schema.ArraySchema: boolean tryPropertyDefinitionByMetaIndex(java.lang.String,java.lang.String,boolean)>
+  <org.everit.json.schema.ArraySchema: boolean tryPropertyDefinitionByNumericIndex(java.lang.String,java.lang.String,boolean)>
+  <org.everit.json.schema.ArraySchema: boolean canEqual(java.lang.Object)>
+  <org.everit.json.schema.ArraySchema: int hashCode()>
+  <org.everit.json.schema.ArraySchema: java.lang.Boolean lambda$tryPropertyDefinitionByMetaIndex$1(java.lang.String,org.everit.json.schema.Schema)>
+  <org.everit.json.schema.ArraySchema: java.lang.Boolean lambda$tryPropertyDefinitionByMetaIndex$0(java.lang.String,org.everit.json.schema.Schema)>
+  <org.everit.json.schema.Schema: void <init>(org.everit.json.schema.Schema$Builder)>
+  <org.everit.json.schema.Schema: void validate(java.lang.Object)>
+  <org.everit.json.schema.Schema: boolean definesProperty(java.lang.String)>
+  <org.everit.json.schema.Schema: java.lang.String[] headAndTailOfJsonPointerFragment(java.lang.String)>
+  <org.everit.json.schema.Schema: boolean equals(java.lang.Object)>
+  <org.everit.json.schema.Schema: int hashCode()>
+  <org.everit.json.schema.Schema: java.lang.String getTitle()>
+  <org.everit.json.schema.Schema: java.lang.String getDescription()>
+  <org.everit.json.schema.Schema: java.lang.String getId()>
+  <org.everit.json.schema.Schema: java.lang.String getSchemaLocation()>
+  <org.everit.json.schema.Schema: org.everit.json.schema.SchemaLocation getLocation()>
+  <org.everit.json.schema.Schema: java.lang.Object getDefaultValue()>
+  <org.everit.json.schema.Schema: boolean hasDefaultValue()>
+  <org.everit.json.schema.Schema: java.lang.Boolean isNullable()>
+  <org.everit.json.schema.Schema: java.lang.Boolean isReadOnly()>
+  <org.everit.json.schema.Schema: java.lang.Boolean isWriteOnly()>
+  <org.everit.json.schema.Schema: java.util.Map getUnprocessedProperties()>
+  <org.everit.json.schema.Schema: void describeTo(org.everit.json.schema.internal.JSONPrinter)>
+  <org.everit.json.schema.Schema: void describePropertiesTo(org.everit.json.schema.internal.JSONPrinter)>
+  <org.everit.json.schema.Schema: void accept(org.everit.json.schema.Visitor)>
+  <org.everit.json.schema.Schema: java.lang.String toString()>
+  <org.everit.json.schema.Schema: org.everit.json.schema.ValidationException failure(java.lang.String,java.lang.String)>
+  <org.everit.json.schema.Schema: org.everit.json.schema.ValidationException failure(java.lang.Class,java.lang.Object)>
+  <org.everit.json.schema.Schema: boolean canEqual(java.lang.Object)>
+  <org.everit.json.schema.ValidationException: void throwFor(org.everit.json.schema.Schema,java.util.List)>
+  <org.everit.json.schema.ValidationException: org.everit.json.schema.ValidationException createWrappingException(org.everit.json.schema.Schema,java.util.List)>
+  <org.everit.json.schema.ValidationException: void <init>(java.lang.Class,java.lang.Object)>
+  <org.everit.json.schema.ValidationException: void <init>(org.everit.json.schema.Schema,java.lang.Class,java.lang.Object)>
+  <org.everit.json.schema.ValidationException: void <init>(org.everit.json.schema.Schema,java.lang.Class,java.lang.Object,java.lang.String)>
+  <org.everit.json.schema.ValidationException: void <init>(org.everit.json.schema.Schema,java.lang.Class,java.lang.Object,java.lang.String,java.lang.String)>
+  <org.everit.json.schema.ValidationException: void <init>(org.everit.json.schema.Schema,java.lang.String)>
+  ... (971 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [217]
+  Traversal[<org.everit.json.schema.ArraySchema: void accept(org.everit.json.schema.Visitor)>  on ArraySchema]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitArraySchema(org.everit.json.schema.ArraySchema)>  on ArraySchema]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitAllItemSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitItemSchema(int,org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitSchemaOfAdditionalItems(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void validateItemsAgainstSchema(java.util.stream.IntStream,org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: java.util.Optional ifFails(org.everit.json.schema.Schema,java.lang.Object)>  on Schema]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitContainedItemSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: org.everit.json.schema.ValidationException lambda$validateItemsAgainstSchema$3(java.lang.String,org.everit.json.schema.ValidationException)>  on ValidationException]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: org.everit.json.schema.ValidationException lambda$visitItemSchema$1(java.lang.String,org.everit.json.schema.ValidationException)>  on ValidationException]
+  Traversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void lambda$visitArraySchema$0(org.everit.json.schema.ArraySchema,org.json.JSONArray)>  on ArraySchema]
+  Traversal[<org.everit.json.schema.CollectingFailureReporter: org.everit.json.schema.ValidationException inContextOfSchema(org.everit.json.schema.Schema,java.lang.Runnable)>  on Schema]
+  Traversal[<org.everit.json.schema.CombinedSchema: void accept(org.everit.json.schema.Visitor)>  on CombinedSchema]
+  Traversal[<org.everit.json.schema.ConditionalSchema: void accept(org.everit.json.schema.Visitor)>  on ConditionalSchema]
+  Traversal[<org.everit.json.schema.ConditionalSchemaValidatingVisitor: void visitConditionalSchema(org.everit.json.schema.ConditionalSchema)>  on ConditionalSchema]
+  Traversal[<org.everit.json.schema.ConditionalSchemaValidatingVisitor: void visitIfSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ConditionalSchemaValidatingVisitor: void visitThenSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ConditionalSchemaValidatingVisitor: void visitElseSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.EarlyFailingFailureReporter: org.everit.json.schema.ValidationException inContextOfSchema(org.everit.json.schema.Schema,java.lang.Runnable)>  on Schema]
+  Traversal[<org.everit.json.schema.NotSchema: void accept(org.everit.json.schema.Visitor)>  on NotSchema]
+  Traversal[<org.everit.json.schema.ObjectSchema: void accept(org.everit.json.schema.Visitor)>  on ObjectSchema]
+  Traversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitObjectSchema(org.everit.json.schema.ObjectSchema)>  on ObjectSchema]
+  Traversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitPropertyNameSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitSchemaOfAdditionalProperties(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitPatternPropertySchema(org.everit.json.schema.regexp.Regexp,org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitSchemaDependency(java.lang.String,org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitPropertySchema(java.lang.String,org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void lambda$visitObjectSchema$0(org.everit.json.schema.ObjectSchema,org.json.JSONObject)>  on ObjectSchema]
+  Traversal[<org.everit.json.schema.ReferenceSchema: void accept(org.everit.json.schema.Visitor)>  on ReferenceSchema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitArraySchema(org.everit.json.schema.ArraySchema)>  on ArraySchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visit(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitAllItemSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitItemSchema(int,org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitSchemaOfAdditionalItems(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitContainedItemSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitConditionalSchema(org.everit.json.schema.ConditionalSchema)>  on ConditionalSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitNotSchema(org.everit.json.schema.NotSchema)>  on NotSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitObjectSchema(org.everit.json.schema.ObjectSchema)>  on ObjectSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitSchemaOfAdditionalProperties(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitPropertyNameSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitCombinedSchema(org.everit.json.schema.CombinedSchema)>  on CombinedSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitIfSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitThenSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitElseSchema(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void visitReferenceSchema(org.everit.json.schema.ReferenceSchema)>  on ReferenceSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitReferenceSchema$17(org.everit.json.schema.ReferenceSchema)>  on ReferenceSchema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitCombinedSchema$13(org.everit.json.schema.CombinedSchema)>  on CombinedSchema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitCombinedSchema$12(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitCombinedSchema$11(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitObjectSchema$8(org.everit.json.schema.ObjectSchema)>  on ObjectSchema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitNotSchema$5(org.everit.json.schema.NotSchema)>  on NotSchema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitConditionalSchema$4(org.everit.json.schema.ConditionalSchema)>  on ConditionalSchema]
+  Traversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitArraySchema$2(org.everit.json.schema.ArraySchema)>  on ArraySchema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: void visit(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: void visitArraySchema(org.everit.json.schema.ArraySchema)>  on ArraySchema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: void visitNotSchema(org.everit.json.schema.NotSchema)>  on NotSchema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: void visitReferenceSchema(org.everit.json.schema.ReferenceSchema)>  on ReferenceSchema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: void visitObjectSchema(org.everit.json.schema.ObjectSchema)>  on ObjectSchema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: void visitCombinedSchema(org.everit.json.schema.CombinedSchema)>  on CombinedSchema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: void visitConditionalSchema(org.everit.json.schema.ConditionalSchema)>  on ConditionalSchema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: org.everit.json.schema.ValidationException getFailureOfSchema(org.everit.json.schema.Schema,java.lang.Object)>  on Schema]
+  Traversal[<org.everit.json.schema.ValidatingVisitor: void lambda$getFailureOfSchema$2(org.everit.json.schema.Schema)>  on Schema]
+  Traversal[<org.everit.json.schema.ValidationException: org.everit.json.schema.ValidationException prepend(java.lang.String)>  on ValidationException]
+  Traversal[<org.everit.json.schema.ValidationException: org.everit.json.schema.ValidationException prepend(java.lang.String,org.everit.json.schema.Schema)>  on ValidationException (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ValidationException: int getViolationCount()>  on ValidationException]
+  Traversal[<org.everit.json.schema.ValidationException: org.json.JSONObject toJSON()>  on ValidationException (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.ValidationException: org.everit.json.schema.ValidationException lambda$prepend$3(java.lang.String,org.everit.json.schema.ValidationException)>  on ValidationException]
+  Traversal[<org.everit.json.schema.ValidationFailureReporter: org.everit.json.schema.ValidationException inContextOfSchema(org.everit.json.schema.Schema,java.lang.Runnable)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visit(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitArraySchema(org.everit.json.schema.ArraySchema)>  on ArraySchema]
+  Traversal[<org.everit.json.schema.Visitor: void visitAllItemSchema(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitItemSchema(int,org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitSchemaOfAdditionalItems(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitContainedItemSchema(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitNotSchema(org.everit.json.schema.NotSchema)>  on NotSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitReferenceSchema(org.everit.json.schema.ReferenceSchema)>  on ReferenceSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitObjectSchema(org.everit.json.schema.ObjectSchema)>  on ObjectSchema]
+  Traversal[<org.everit.json.schema.Visitor: void visitPropertySchema(java.lang.String,org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitSchemaDependency(java.lang.String,org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitPatternPropertySchema(org.everit.json.schema.regexp.Regexp,org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitSchemaOfAdditionalProperties(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitPropertyNameSchema(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitCombinedSchema(org.everit.json.schema.CombinedSchema)>  on CombinedSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitConditionalSchema(org.everit.json.schema.ConditionalSchema)>  on ConditionalSchema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitIfSchema(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitThenSchema(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.Visitor: void visitElseSchema(org.everit.json.schema.Schema)>  on Schema (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.loader.ClassPathAwareSchemaClient: java.io.InputStream get(java.lang.String)>  on ClassPathAwareSchemaClient]
+  Traversal[<org.everit.json.schema.loader.ClassPathAwareSchemaClient: java.util.Optional handleProtocol(java.lang.String)>  on ClassPathAwareSchemaClient (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.loader.SchemaClient: java.io.InputStream apply(java.lang.String)>  on SchemaClient (flow unconfirmed)]
+  Traversal[<org.everit.json.schema.loader.SchemaClient: java.lang.Object apply(java.lang.Object)>  on SchemaClient]
+  Traversal[<org.everit.json.schema.loader.internal.WrappingFormatValidator: java.util.Optional validate(java.lang.String)>  on WrappingFormatValidator (flow unconfirmed)]
+  Traversal[<org.joda.time.format.InternalPrinterDateTimePrinter: int estimatePrintedLength()>  on InternalPrinterDateTimePrinter (flow unconfirmed)]
+  Traversal[<org.joda.time.format.InternalPrinterDateTimePrinter: void printTo(java.lang.Appendable,long,org.joda.time.Chronology,int,org.joda.time.DateTimeZone,java.util.Locale)>  on InternalPrinterDateTimePrinter (flow unconfirmed)]
+  Traversal[<org.joda.time.format.InternalPrinterDateTimePrinter: void printTo(java.lang.Appendable,org.joda.time.ReadablePartial,java.util.Locale)>  on InternalPrinterDateTimePrinter (flow unconfirmed)]
+  Traversal[<org.joda.time.format.InternalParserDateTimeParser: int estimateParsedLength()>  on InternalParserDateTimeParser (flow unconfirmed)]
+  Traversal[<org.joda.time.format.InternalParserDateTimeParser: int parseInto(org.joda.time.format.DateTimeParserBucket,java.lang.CharSequence,int)>  on InternalParserDateTimeParser (flow unconfirmed)]
+  Traversal[<org.joda.time.format.DateTimeFormatterBuilder$MatchingParser: int parseInto(org.joda.time.format.DateTimeParserBucket,java.lang.CharSequence,int)>  on DateTimeFormatterBuilder$MatchingParser (flow unconfirmed)]
+  Traversal[<org.joda.time.format.DateTimeFormatterBuilder$Composite: void printTo(java.lang.Appendable,long,org.joda.time.Chronology,int,org.joda.time.DateTimeZone,java.util.Locale)>  on DateTimeFormatterBuilder$Composite (flow unconfirmed)]
+  Traversal[<org.joda.time.format.DateTimeFormatterBuilder$Composite: void printTo(java.lang.Appendable,org.joda.time.ReadablePartial,java.util.Locale)>  on DateTimeFormatterBuilder$Composite (flow unconfirmed)]
+  Traversal[<org.joda.time.format.DateTimeFormatterBuilder$Composite: int parseInto(org.joda.time.format.DateTimeParserBucket,java.lang.CharSequence,int)>  on DateTimeFormatterBuilder$Composite (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.AssembledChronology: org.joda.time.DateTimeZone getZone()>  on AssembledChronology (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.AssembledChronology: long getDateTimeMillis(int,int,int,int)>  on AssembledChronology (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.AssembledChronology: long getDateTimeMillis(int,int,int,int,int,int,int)>  on AssembledChronology (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.AssembledChronology: long getDateTimeMillis(long,int,int,int,int)>  on AssembledChronology (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: boolean isLenient()>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int get(long)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: java.lang.String getAsText(long,java.util.Locale)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: java.lang.String getAsShortText(long,java.util.Locale)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: java.lang.String getAsText(int,java.util.Locale)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: java.lang.String getAsShortText(int,java.util.Locale)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long add(long,int)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long add(long,long)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long set(long,int)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long set(long,java.lang.String,java.util.Locale)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: boolean isLeap(long)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long roundFloor(long)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long roundCeiling(long)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long remainder(long)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMinimumValue()>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMinimumValue(org.joda.time.ReadablePartial)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMinimumValue(org.joda.time.ReadablePartial,int[])>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumValue()>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumValue(long)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumValue(org.joda.time.ReadablePartial)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumValue(org.joda.time.ReadablePartial,int[])>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumTextLength(java.util.Locale)>  on ZonedChronology$ZonedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDurationField: boolean isPrecise()>  on ZonedChronology$ZonedDurationField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDurationField: long getUnitMillis()>  on ZonedChronology$ZonedDurationField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDurationField: long add(long,int)>  on ZonedChronology$ZonedDurationField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.ZonedChronology$ZonedDurationField: long add(long,long)>  on ZonedChronology$ZonedDurationField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDateTimeField: boolean isLenient()>  on DecoratedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDateTimeField: int get(long)>  on DecoratedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDateTimeField: long set(long,int)>  on DecoratedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDateTimeField: org.joda.time.DurationField getDurationField()>  on DecoratedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDateTimeField: org.joda.time.DurationField getRangeDurationField()>  on DecoratedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDateTimeField: int getMinimumValue()>  on DecoratedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDateTimeField: int getMaximumValue()>  on DecoratedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDateTimeField: long roundFloor(long)>  on DecoratedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone: java.lang.String getNameKey(long)>  on CachedDateTimeZone]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone: int getOffset(long)>  on CachedDateTimeZone]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone: int getStandardOffset(long)>  on CachedDateTimeZone]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone: boolean isFixed()>  on CachedDateTimeZone (flow unconfirmed)]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone: long nextTransition(long)>  on CachedDateTimeZone (flow unconfirmed)]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone: long previousTransition(long)>  on CachedDateTimeZone (flow unconfirmed)]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone$Info: java.lang.String getNameKey(long)>  on CachedDateTimeZone$Info]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone$Info: int getOffset(long)>  on CachedDateTimeZone$Info]
+  Traversal[<org.joda.time.tz.CachedDateTimeZone$Info: int getStandardOffset(long)>  on CachedDateTimeZone$Info]
+  Traversal[<org.joda.time.field.DecoratedDurationField: boolean isPrecise()>  on DecoratedDurationField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDurationField: long add(long,int)>  on DecoratedDurationField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDurationField: long add(long,long)>  on DecoratedDurationField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DecoratedDurationField: long getUnitMillis()>  on DecoratedDurationField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: int get(long)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: java.lang.String getAsText(long,java.util.Locale)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: java.lang.String getAsText(int,java.util.Locale)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: java.lang.String getAsShortText(long,java.util.Locale)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: java.lang.String getAsShortText(int,java.util.Locale)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: long add(long,int)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: long add(long,long)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: long set(long,int)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: long set(long,java.lang.String,java.util.Locale)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: boolean isLeap(long)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: org.joda.time.DurationField getLeapDurationField()>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMinimumValue()>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMinimumValue(org.joda.time.ReadablePartial)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMinimumValue(org.joda.time.ReadablePartial,int[])>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMaximumValue()>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMaximumValue(long)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: long roundFloor(long)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: long roundCeiling(long)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMaximumTextLength(java.util.Locale)>  on GJChronology$CutoverField (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.LimitChronology: org.joda.time.Chronology withZone(org.joda.time.DateTimeZone)>  on LimitChronology (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.LimitChronology: long getDateTimeMillis(int,int,int,int)>  on LimitChronology (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.LimitChronology: long getDateTimeMillis(int,int,int,int,int,int,int)>  on LimitChronology (flow unconfirmed)]
+  Traversal[<org.joda.time.chrono.LimitChronology: long getDateTimeMillis(long,int,int,int,int)>  on LimitChronology (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: boolean isSupported()>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: boolean isLenient()>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int get(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsText(long,java.util.Locale)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsText(org.joda.time.ReadablePartial,java.util.Locale)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsText(int,java.util.Locale)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsShortText(long,java.util.Locale)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsShortText(org.joda.time.ReadablePartial,java.util.Locale)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsShortText(int,java.util.Locale)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long add(long,int)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long add(long,long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long set(long,int)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long set(long,java.lang.String,java.util.Locale)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: org.joda.time.DurationField getDurationField()>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: org.joda.time.DurationField getRangeDurationField()>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: boolean isLeap(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: org.joda.time.DurationField getLeapDurationField()>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int getMinimumValue()>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int getMinimumValue(org.joda.time.ReadablePartial)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int getMinimumValue(org.joda.time.ReadablePartial,int[])>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumValue()>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumValue(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumValue(org.joda.time.ReadablePartial)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumValue(org.joda.time.ReadablePartial,int[])>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumTextLength(java.util.Locale)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long roundFloor(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long roundCeiling(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long roundHalfFloor(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long roundHalfCeiling(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long roundHalfEven(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.field.DelegatedDateTimeField: long remainder(long)>  on DelegatedDateTimeField (flow unconfirmed)]
+  Traversal[<org.joda.time.format.PeriodFormatterBuilder$Composite: int countFieldsToPrint(org.joda.time.ReadablePeriod,int,java.util.Locale)>  on PeriodFormatterBuilder$Composite (flow unconfirmed)]
+  Traversal[<org.joda.time.format.PeriodFormatterBuilder$Composite: int calculatePrintedLength(org.joda.time.ReadablePeriod,java.util.Locale)>  on PeriodFormatterBuilder$Composite (flow unconfirmed)]
+  Traversal[<org.joda.time.format.PeriodFormatterBuilder$Composite: void printTo(java.lang.StringBuffer,org.joda.time.ReadablePeriod,java.util.Locale)>  on PeriodFormatterBuilder$Composite (flow unconfirmed)]
+  Traversal[<org.joda.time.format.PeriodFormatterBuilder$CompositeAffix: int calculatePrintedLength(int)>  on PeriodFormatterBuilder$CompositeAffix (flow unconfirmed)]
+  Traversal[<org.joda.time.format.PeriodFormatterBuilder$CompositeAffix: void printTo(java.lang.StringBuffer,int)>  on PeriodFormatterBuilder$CompositeAffix (flow unconfirmed)]
+  Traversal[<org.joda.time.format.PeriodFormatterBuilder$Separator: int countFieldsToPrint(org.joda.time.ReadablePeriod,int,java.util.Locale)>  on PeriodFormatterBuilder$Separator (flow unconfirmed)]
+  Traversal[<org.joda.time.format.PeriodFormatterBuilder$Separator: int calculatePrintedLength(org.joda.time.ReadablePeriod,java.util.Locale)>  on PeriodFormatterBuilder$Separator (flow unconfirmed)]
+  Traversal[<org.joda.time.format.PeriodFormatterBuilder$Separator: void printTo(java.lang.StringBuffer,org.joda.time.ReadablePeriod,java.util.Locale)>  on PeriodFormatterBuilder$Separator (flow unconfirmed)]
+  Traversal[<com.google.re2j.Machine: com.google.re2j.Machine$Thread add(com.google.re2j.Machine$Queue,int,int,int[],int,com.google.re2j.Machine$Thread)>  on Machine]
+  Traversal[<com.google.re2j.Regexp: void appendTo(java.lang.StringBuilder)>  on Regexp]
+
+TRIGGER   — traversals reachable from the entry point  [217]
+  TriggeredTraversal[<org.everit.json.schema.ArraySchema: void accept(org.everit.json.schema.Visitor)>  reachable from validate  (depth 5)]
+      path: validate -> performValidation -> visit -> visit -> accept
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitArraySchema(org.everit.json.schema.ArraySchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitAllItemSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitAllItemSchema
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitItemSchema(int,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitItemSchemas -> visitItemSchema
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitSchemaOfAdditionalItems(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitSchemaOfAdditionalItems
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void validateItemsAgainstSchema(java.util.stream.IntStream,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitSchemaOfAdditionalItems -> validateItemsAgainstSchema
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: java.util.Optional ifFails(org.everit.json.schema.Schema,java.lang.Object)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitContainedItemSchema -> ifFails
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void visitContainedItemSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitContainedItemSchema
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: org.everit.json.schema.ValidationException lambda$validateItemsAgainstSchema$3(java.lang.String,org.everit.json.schema.ValidationException)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> entrySet -> apply -> lambda$validateItemsAgainstSchema$3
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: org.everit.json.schema.ValidationException lambda$visitItemSchema$1(java.lang.String,org.everit.json.schema.ValidationException)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> entrySet -> apply -> lambda$visitItemSchema$1
+  TriggeredTraversal[<org.everit.json.schema.ArraySchemaValidatingVisitor: void lambda$visitArraySchema$0(org.everit.json.schema.ArraySchema,org.json.JSONArray)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> lambda$visitArraySchema$0
+  TriggeredTraversal[<org.everit.json.schema.CollectingFailureReporter: org.everit.json.schema.ValidationException inContextOfSchema(org.everit.json.schema.Schema,java.lang.Runnable)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNotSchema -> getFailureOfSchema -> inContextOfSchema
+  TriggeredTraversal[<org.everit.json.schema.CombinedSchema: void accept(org.everit.json.schema.Visitor)>  reachable from validate  (depth 5)]
+      path: validate -> performValidation -> visit -> visit -> accept
+  TriggeredTraversal[<org.everit.json.schema.ConditionalSchema: void accept(org.everit.json.schema.Visitor)>  reachable from validate  (depth 5)]
+      path: validate -> performValidation -> visit -> visit -> accept
+  TriggeredTraversal[<org.everit.json.schema.ConditionalSchemaValidatingVisitor: void visitConditionalSchema(org.everit.json.schema.ConditionalSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitConditionalSchema
+  TriggeredTraversal[<org.everit.json.schema.ConditionalSchemaValidatingVisitor: void visitIfSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitIfSchema
+  TriggeredTraversal[<org.everit.json.schema.ConditionalSchemaValidatingVisitor: void visitThenSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitThenSchema
+  TriggeredTraversal[<org.everit.json.schema.ConditionalSchemaValidatingVisitor: void visitElseSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitElseSchema
+  TriggeredTraversal[<org.everit.json.schema.EarlyFailingFailureReporter: org.everit.json.schema.ValidationException inContextOfSchema(org.everit.json.schema.Schema,java.lang.Runnable)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNotSchema -> getFailureOfSchema -> inContextOfSchema
+  TriggeredTraversal[<org.everit.json.schema.NotSchema: void accept(org.everit.json.schema.Visitor)>  reachable from validate  (depth 5)]
+      path: validate -> performValidation -> visit -> visit -> accept
+  TriggeredTraversal[<org.everit.json.schema.ObjectSchema: void accept(org.everit.json.schema.Visitor)>  reachable from validate  (depth 5)]
+      path: validate -> performValidation -> visit -> visit -> accept
+  TriggeredTraversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitObjectSchema(org.everit.json.schema.ObjectSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema
+  TriggeredTraversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitPropertyNameSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitPropertyNameSchema
+  TriggeredTraversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitSchemaOfAdditionalProperties(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitSchemaOfAdditionalProperties
+  TriggeredTraversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitPatternPropertySchema(org.everit.json.schema.regexp.Regexp,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitPatternProperties -> visitPatternPropertySchema
+  TriggeredTraversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitSchemaDependency(java.lang.String,org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitSchemaDependency
+  TriggeredTraversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void visitPropertySchema(java.lang.String,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitPropertySchemas -> visitPropertySchema
+  TriggeredTraversal[<org.everit.json.schema.ObjectSchemaValidatingVisitor: void lambda$visitObjectSchema$0(org.everit.json.schema.ObjectSchema,org.json.JSONObject)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> lambda$visitObjectSchema$0
+  TriggeredTraversal[<org.everit.json.schema.ReferenceSchema: void accept(org.everit.json.schema.Visitor)>  reachable from validate  (depth 5)]
+      path: validate -> performValidation -> visit -> visit -> accept
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> visitSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitArraySchema(org.everit.json.schema.ArraySchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visit(org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitSchemaOfAdditionalProperties -> visit
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitAllItemSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitAllItemSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitItemSchema(int,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitItemSchemas -> visitItemSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitSchemaOfAdditionalItems(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitSchemaOfAdditionalItems
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitContainedItemSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitContainedItemSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitConditionalSchema(org.everit.json.schema.ConditionalSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitConditionalSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitNotSchema(org.everit.json.schema.NotSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNotSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitObjectSchema(org.everit.json.schema.ObjectSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitSchemaOfAdditionalProperties(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitSchemaOfAdditionalProperties
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitPropertyNameSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitPropertyNameSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitCombinedSchema(org.everit.json.schema.CombinedSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitCombinedSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitIfSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitIfSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitThenSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitThenSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitElseSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitElseSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void visitReferenceSchema(org.everit.json.schema.ReferenceSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitReferenceSchema
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitReferenceSchema$17(org.everit.json.schema.ReferenceSchema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> printInJsonObject -> run -> lambda$visitReferenceSchema$17
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitCombinedSchema$13(org.everit.json.schema.CombinedSchema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> printInJsonObject -> run -> lambda$visitCombinedSchema$13
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitCombinedSchema$12(org.everit.json.schema.Schema)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> accept -> lambda$visitCombinedSchema$12
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitCombinedSchema$11(org.everit.json.schema.Schema)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> accept -> lambda$visitCombinedSchema$11
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitObjectSchema$8(org.everit.json.schema.ObjectSchema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> printInJsonObject -> run -> lambda$visitObjectSchema$8
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitNotSchema$5(org.everit.json.schema.NotSchema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> printInJsonObject -> run -> lambda$visitNotSchema$5
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitConditionalSchema$4(org.everit.json.schema.ConditionalSchema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> printInJsonObject -> run -> lambda$visitConditionalSchema$4
+  TriggeredTraversal[<org.everit.json.schema.ToStringVisitor: void lambda$visitArraySchema$2(org.everit.json.schema.ArraySchema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> printInJsonObject -> run -> lambda$visitArraySchema$2
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: void visit(org.everit.json.schema.Schema)>  reachable from validate  (depth 3)]
+      path: validate -> performValidation -> visit
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: void visitArraySchema(org.everit.json.schema.ArraySchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: void visitNotSchema(org.everit.json.schema.NotSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNotSchema
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: void visitReferenceSchema(org.everit.json.schema.ReferenceSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitReferenceSchema
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: void visitObjectSchema(org.everit.json.schema.ObjectSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: void visitCombinedSchema(org.everit.json.schema.CombinedSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitCombinedSchema
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: void visitConditionalSchema(org.everit.json.schema.ConditionalSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitConditionalSchema
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: org.everit.json.schema.ValidationException getFailureOfSchema(org.everit.json.schema.Schema,java.lang.Object)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNotSchema -> getFailureOfSchema
+  TriggeredTraversal[<org.everit.json.schema.ValidatingVisitor: void lambda$getFailureOfSchema$2(org.everit.json.schema.Schema)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNotSchema -> getFailureOfSchema -> inContextOfSchema -> run -> lambda$getFailureOfSchema$2
+  TriggeredTraversal[<org.everit.json.schema.ValidationException: org.everit.json.schema.ValidationException prepend(java.lang.String)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitPropertyNameSchema -> prepend
+  TriggeredTraversal[<org.everit.json.schema.ValidationException: org.everit.json.schema.ValidationException prepend(java.lang.String,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitSchemaOfAdditionalProperties -> prepend
+  TriggeredTraversal[<org.everit.json.schema.ValidationException: int getViolationCount()>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> failIfErrorFound -> validationFinished -> throwFor -> createWrappingException -> getViolationCount -> applyAsInt -> getViolationCount
+  TriggeredTraversal[<org.everit.json.schema.ValidationException: org.json.JSONObject toJSON()>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> toJSON -> describeTo -> toJSON
+  TriggeredTraversal[<org.everit.json.schema.ValidationException: org.everit.json.schema.ValidationException lambda$prepend$3(java.lang.String,org.everit.json.schema.ValidationException)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> entrySet -> apply -> lambda$prepend$3
+  TriggeredTraversal[<org.everit.json.schema.ValidationFailureReporter: org.everit.json.schema.ValidationException inContextOfSchema(org.everit.json.schema.Schema,java.lang.Runnable)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNotSchema -> getFailureOfSchema -> inContextOfSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visit(org.everit.json.schema.Schema)>  reachable from validate  (depth 4)]
+      path: validate -> performValidation -> visit -> visit
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitArraySchema(org.everit.json.schema.ArraySchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitAllItemSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitAllItemSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitItemSchema(int,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitItemSchemas -> visitItemSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitSchemaOfAdditionalItems(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitSchemaOfAdditionalItems
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitContainedItemSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitArraySchema -> visitContainedItemSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitNotSchema(org.everit.json.schema.NotSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNotSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitReferenceSchema(org.everit.json.schema.ReferenceSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitReferenceSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitObjectSchema(org.everit.json.schema.ObjectSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitPropertySchema(java.lang.String,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitPropertySchemas -> visitPropertySchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitSchemaDependency(java.lang.String,org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitSchemaDependency
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitPatternPropertySchema(org.everit.json.schema.regexp.Regexp,org.everit.json.schema.Schema)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitPatternProperties -> visitPatternPropertySchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitSchemaOfAdditionalProperties(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitSchemaOfAdditionalProperties
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitPropertyNameSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitObjectSchema -> visitPropertyNameSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitCombinedSchema(org.everit.json.schema.CombinedSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitCombinedSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitConditionalSchema(org.everit.json.schema.ConditionalSchema)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitConditionalSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitIfSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitIfSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitThenSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitThenSchema
+  TriggeredTraversal[<org.everit.json.schema.Visitor: void visitElseSchema(org.everit.json.schema.Schema)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> accept -> visitElseSchema
+  TriggeredTraversal[<org.everit.json.schema.loader.ClassPathAwareSchemaClient: java.io.InputStream get(java.lang.String)>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> <clinit> -> apply -> apply -> get
+  TriggeredTraversal[<org.everit.json.schema.loader.ClassPathAwareSchemaClient: java.util.Optional handleProtocol(java.lang.String)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> <clinit> -> apply -> apply -> get -> handleProtocol
+  TriggeredTraversal[<org.everit.json.schema.loader.SchemaClient: java.io.InputStream apply(java.lang.String)>  reachable from validate  (depth 5)]
+      path: validate -> performValidation -> <clinit> -> apply -> apply
+  TriggeredTraversal[<org.everit.json.schema.loader.SchemaClient: java.lang.Object apply(java.lang.Object)>  reachable from validate  (depth 4)]
+      path: validate -> performValidation -> <clinit> -> apply
+  TriggeredTraversal[<org.everit.json.schema.loader.internal.WrappingFormatValidator: java.util.Optional validate(java.lang.String)>  reachable from validate  (depth 8)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitStringSchema -> visitFormat -> validate
+  TriggeredTraversal[<org.joda.time.format.InternalPrinterDateTimePrinter: int estimatePrintedLength()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> estimatePrintedLength
+  TriggeredTraversal[<org.joda.time.format.InternalPrinterDateTimePrinter: void printTo(java.lang.Appendable,long,org.joda.time.Chronology,int,org.joda.time.DateTimeZone,java.util.Locale)>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo
+  TriggeredTraversal[<org.joda.time.format.InternalPrinterDateTimePrinter: void printTo(java.lang.Appendable,org.joda.time.ReadablePartial,java.util.Locale)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> printTo
+  TriggeredTraversal[<org.joda.time.format.InternalParserDateTimeParser: int estimateParsedLength()>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> dateTime -> <clinit> -> dateElementParser -> appendOptional -> <init> -> estimateParsedLength
+  TriggeredTraversal[<org.joda.time.format.InternalParserDateTimeParser: int parseInto(org.joda.time.format.DateTimeParserBucket,java.lang.CharSequence,int)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> parseInto
+  TriggeredTraversal[<org.joda.time.format.DateTimeFormatterBuilder$MatchingParser: int parseInto(org.joda.time.format.DateTimeParserBucket,java.lang.CharSequence,int)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> parseInto
+  TriggeredTraversal[<org.joda.time.format.DateTimeFormatterBuilder$Composite: void printTo(java.lang.Appendable,long,org.joda.time.Chronology,int,org.joda.time.DateTimeZone,java.util.Locale)>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo
+  TriggeredTraversal[<org.joda.time.format.DateTimeFormatterBuilder$Composite: void printTo(java.lang.Appendable,org.joda.time.ReadablePartial,java.util.Locale)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> printTo
+  TriggeredTraversal[<org.joda.time.format.DateTimeFormatterBuilder$Composite: int parseInto(org.joda.time.format.DateTimeParserBucket,java.lang.CharSequence,int)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> parseInto
+  TriggeredTraversal[<org.joda.time.chrono.AssembledChronology: org.joda.time.DateTimeZone getZone()>  reachable from validate  (depth 6)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getZone
+  TriggeredTraversal[<org.joda.time.chrono.AssembledChronology: long getDateTimeMillis(int,int,int,int)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> julianToGregorianByYear -> convertByYear -> getDateTimeMillis
+  TriggeredTraversal[<org.joda.time.chrono.AssembledChronology: long getDateTimeMillis(int,int,int,int,int,int,int)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> <clinit> -> getInstance -> <init> -> <init> -> getDateTimeMillis
+  TriggeredTraversal[<org.joda.time.chrono.AssembledChronology: long getDateTimeMillis(long,int,int,int,int)>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> printTo -> isSupported -> isSupported -> <clinit> -> <init> -> <init> -> getDateTimeMillis
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: boolean isLenient()>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> computeMillis -> isLenient
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int get(long)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: java.lang.String getAsText(long,java.util.Locale)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsText
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: java.lang.String getAsShortText(long,java.util.Locale)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsShortText
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: java.lang.String getAsText(int,java.util.Locale)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsText -> getAsText
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: java.lang.String getAsShortText(int,java.util.Locale)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsShortText -> getAsShortText
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long add(long,int)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long add(long,long)>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add -> add -> add -> add -> add
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long set(long,int)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder -> set -> set
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long set(long,java.lang.String,java.util.Locale)>  reachable from validate  (depth 18)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> computeMillis -> set -> set
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: boolean isLeap(long)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> convertUTCToLocal -> getOffset -> findMatchingRecurrence -> next -> next -> setDayOfMonthNext -> isLeap
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long roundFloor(long)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder -> roundFloor
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long roundCeiling(long)>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: long remainder(long)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMinimumValue()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMinimumValue(org.joda.time.ReadablePartial)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMinimumValue -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMinimumValue(org.joda.time.ReadablePartial,int[])>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumValue()>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumValue(long)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumValue(org.joda.time.ReadablePartial)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumValue(org.joda.time.ReadablePartial,int[])>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDateTimeField: int getMaximumTextLength(java.util.Locale)>  reachable from validate  (depth 18)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> parseInto -> getMaximumTextLength -> getMaximumTextLength
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDurationField: boolean isPrecise()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> isPrecise
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDurationField: long getUnitMillis()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> getUnitMillis
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDurationField: long add(long,int)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add -> add
+  TriggeredTraversal[<org.joda.time.chrono.ZonedChronology$ZonedDurationField: long add(long,long)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add -> add -> add
+  TriggeredTraversal[<org.joda.time.field.DecoratedDateTimeField: boolean isLenient()>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> computeMillis -> isLenient
+  TriggeredTraversal[<org.joda.time.field.DecoratedDateTimeField: int get(long)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get
+  TriggeredTraversal[<org.joda.time.field.DecoratedDateTimeField: long set(long,int)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder -> set -> set
+  TriggeredTraversal[<org.joda.time.field.DecoratedDateTimeField: org.joda.time.DurationField getDurationField()>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> getDurationField
+  TriggeredTraversal[<org.joda.time.field.DecoratedDateTimeField: org.joda.time.DurationField getRangeDurationField()>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> convertField -> getRangeDurationField
+  TriggeredTraversal[<org.joda.time.field.DecoratedDateTimeField: int getMinimumValue()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.field.DecoratedDateTimeField: int getMaximumValue()>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.field.DecoratedDateTimeField: long roundFloor(long)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder -> roundFloor
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone: java.lang.String getNameKey(long)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getName -> getNameKey
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone: int getOffset(long)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> convertUTCToLocal -> getOffset
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone: int getStandardOffset(long)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getName -> isStandardOffset -> getStandardOffset
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone: boolean isFixed()>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> isPrecise -> isFixed
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone: long nextTransition(long)>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> convertUTCToLocal -> getOffset -> getInfo -> createInfo -> nextTransition
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone: long previousTransition(long)>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add -> add -> getOffsetFromLocalToSubtract -> getOffsetFromLocal -> previousTransition
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone$Info: java.lang.String getNameKey(long)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getName -> getNameKey -> getNameKey
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone$Info: int getOffset(long)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> convertUTCToLocal -> getOffset -> getOffset
+  TriggeredTraversal[<org.joda.time.tz.CachedDateTimeZone$Info: int getStandardOffset(long)>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getName -> isStandardOffset -> getStandardOffset -> getStandardOffset
+  TriggeredTraversal[<org.joda.time.field.DecoratedDurationField: boolean isPrecise()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> isPrecise
+  TriggeredTraversal[<org.joda.time.field.DecoratedDurationField: long add(long,int)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add -> add
+  TriggeredTraversal[<org.joda.time.field.DecoratedDurationField: long add(long,long)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add -> add -> add
+  TriggeredTraversal[<org.joda.time.field.DecoratedDurationField: long getUnitMillis()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> getUnitMillis
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: int get(long)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: java.lang.String getAsText(long,java.util.Locale)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsText
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: java.lang.String getAsText(int,java.util.Locale)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsText -> getAsText
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: java.lang.String getAsShortText(long,java.util.Locale)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsShortText
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: java.lang.String getAsShortText(int,java.util.Locale)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsShortText -> getAsShortText
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: long add(long,int)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: long add(long,long)>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add -> add -> add -> add -> add
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: long set(long,int)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder -> set -> set
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: long set(long,java.lang.String,java.util.Locale)>  reachable from validate  (depth 18)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> computeMillis -> set -> set
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: boolean isLeap(long)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> convertUTCToLocal -> getOffset -> findMatchingRecurrence -> next -> next -> setDayOfMonthNext -> isLeap
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: org.joda.time.DurationField getLeapDurationField()>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> convertField -> getLeapDurationField
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMinimumValue()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMinimumValue(org.joda.time.ReadablePartial)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMinimumValue -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMinimumValue(org.joda.time.ReadablePartial,int[])>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMaximumValue()>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMaximumValue(long)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: long roundFloor(long)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder -> roundFloor
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: long roundCeiling(long)>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling
+  TriggeredTraversal[<org.joda.time.chrono.GJChronology$CutoverField: int getMaximumTextLength(java.util.Locale)>  reachable from validate  (depth 18)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> parseInto -> getMaximumTextLength -> getMaximumTextLength
+  TriggeredTraversal[<org.joda.time.chrono.LimitChronology: org.joda.time.Chronology withZone(org.joda.time.DateTimeZone)>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> withUTC -> withZone
+  TriggeredTraversal[<org.joda.time.chrono.LimitChronology: long getDateTimeMillis(int,int,int,int)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> julianToGregorianByYear -> convertByYear -> getDateTimeMillis
+  TriggeredTraversal[<org.joda.time.chrono.LimitChronology: long getDateTimeMillis(int,int,int,int,int,int,int)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> <clinit> -> getInstance -> <init> -> <init> -> getDateTimeMillis
+  TriggeredTraversal[<org.joda.time.chrono.LimitChronology: long getDateTimeMillis(long,int,int,int,int)>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> printTo -> isSupported -> isSupported -> <clinit> -> <init> -> <init> -> getDateTimeMillis
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: boolean isSupported()>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> <init> -> isSupported
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: boolean isLenient()>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> computeMillis -> isLenient
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int get(long)>  reachable from validate  (depth 7)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsText(long,java.util.Locale)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsText
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsText(org.joda.time.ReadablePartial,java.util.Locale)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> printTo -> print -> getAsText
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsText(int,java.util.Locale)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsText -> getAsText -> getAsText
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsShortText(long,java.util.Locale)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsShortText
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsShortText(org.joda.time.ReadablePartial,java.util.Locale)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> printTo -> print -> getAsShortText
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: java.lang.String getAsShortText(int,java.util.Locale)>  reachable from validate  (depth 16)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> toString -> getLocalizedMessage -> getMessage -> printTo -> printTo -> printTo -> printTo -> print -> getAsShortText -> getAsShortText -> getAsShortText
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long add(long,int)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> convertUTCToLocal -> getOffset -> findMatchingRecurrence -> next -> next -> add
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long add(long,long)>  reachable from validate  (depth 17)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling -> add -> add -> add -> add -> add
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long set(long,int)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder -> set -> set
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long set(long,java.lang.String,java.util.Locale)>  reachable from validate  (depth 18)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> computeMillis -> set -> set
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: org.joda.time.DurationField getDurationField()>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> getDurationField
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: org.joda.time.DurationField getRangeDurationField()>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> convertField -> getRangeDurationField
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: boolean isLeap(long)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> convertUTCToLocal -> getOffset -> findMatchingRecurrence -> next -> next -> setDayOfMonthNext -> isLeap
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: org.joda.time.DurationField getLeapDurationField()>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> convertField -> getLeapDurationField
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int getMinimumValue()>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> <init> -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int getMinimumValue(org.joda.time.ReadablePartial)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMinimumValue -> getMinimumValue -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int getMinimumValue(org.joda.time.ReadablePartial,int[])>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMinimumValue
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumValue()>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> get -> get -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumValue(long)>  reachable from validate  (depth 13)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumValue(org.joda.time.ReadablePartial)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMaximumValue -> getMaximumValue -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumValue(org.joda.time.ReadablePartial,int[])>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> validate -> getMaximumValue
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: int getMaximumTextLength(java.util.Locale)>  reachable from validate  (depth 18)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <clinit> -> getInstance -> getInstance -> getDefault -> forID -> parseOffset -> parseMillis -> doParseMillis -> parseInto -> getMaximumTextLength -> getMaximumTextLength
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long roundFloor(long)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder -> roundFloor -> roundFloor
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long roundCeiling(long)>  reachable from validate  (depth 12)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getChronology -> <clinit> -> <init> -> <init> -> setFields -> assemble -> roundCeiling
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long roundHalfFloor(long)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> withUTC -> withZone -> setZoneRetainFields -> setMillis -> roundHalfFloor
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long roundHalfCeiling(long)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> withUTC -> withZone -> setZoneRetainFields -> setMillis -> roundHalfCeiling
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long roundHalfEven(long)>  reachable from validate  (depth 15)]
+      path: validate -> performValidation -> visit -> isNull -> equals -> getFieldType -> <clinit> -> <init> -> <init> -> <init> -> withUTC -> withZone -> setZoneRetainFields -> setMillis -> roundHalfEven
+  TriggeredTraversal[<org.joda.time.field.DelegatedDateTimeField: long remainder(long)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> remainder
+  TriggeredTraversal[<org.joda.time.format.PeriodFormatterBuilder$Composite: int countFieldsToPrint(org.joda.time.ReadablePeriod,int,java.util.Locale)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> countFieldsToPrint
+  TriggeredTraversal[<org.joda.time.format.PeriodFormatterBuilder$Composite: int calculatePrintedLength(org.joda.time.ReadablePeriod,java.util.Locale)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> calculatePrintedLength
+  TriggeredTraversal[<org.joda.time.format.PeriodFormatterBuilder$Composite: void printTo(java.lang.StringBuffer,org.joda.time.ReadablePeriod,java.util.Locale)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo
+  TriggeredTraversal[<org.joda.time.format.PeriodFormatterBuilder$CompositeAffix: int calculatePrintedLength(int)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> calculatePrintedLength -> calculatePrintedLength
+  TriggeredTraversal[<org.joda.time.format.PeriodFormatterBuilder$CompositeAffix: void printTo(java.lang.StringBuffer,int)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> printTo
+  TriggeredTraversal[<org.joda.time.format.PeriodFormatterBuilder$Separator: int countFieldsToPrint(org.joda.time.ReadablePeriod,int,java.util.Locale)>  reachable from validate  (depth 11)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo -> countFieldsToPrint
+  TriggeredTraversal[<org.joda.time.format.PeriodFormatterBuilder$Separator: int calculatePrintedLength(org.joda.time.ReadablePeriod,java.util.Locale)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> calculatePrintedLength
+  TriggeredTraversal[<org.joda.time.format.PeriodFormatterBuilder$Separator: void printTo(java.lang.StringBuffer,org.joda.time.ReadablePeriod,java.util.Locale)>  reachable from validate  (depth 10)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> print -> printTo
+  TriggeredTraversal[<com.google.re2j.Machine: com.google.re2j.Machine$Thread add(com.google.re2j.Machine$Queue,int,int,int[],int,com.google.re2j.Machine$Thread)>  reachable from validate  (depth 14)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitStringSchema -> visitPattern -> patternMatchingFailure -> find -> genMatch -> match -> doExecute -> match -> add
+  TriggeredTraversal[<com.google.re2j.Regexp: void appendTo(java.lang.StringBuilder)>  reachable from validate  (depth 9)]
+      path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> appendTo
+
+$ARTIFACT_ROOT/experiments/JSONSchema/mvn/erosb/lib/everit-json-schema-1.14.6.jar time= 11.4s  topology=55    methods(composite)=1021  traversals=217  triggered=217
+wrote findings JSON to $ARTIFACT_ROOT/experiments/JSONSchema/mvn/erosb/results/findings.json

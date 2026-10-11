@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/YAML/go/yaml.v3/results/ttt-analysis.txt",
+  "note": "traceable to the triggered traversal (*yaml.v3.decoder).alias on yaml.v3.Node (heap flow yes), decode.go:540, which is the alias-expansion recursion this payload drives; (*decoder).merge is reported alongside it."
+}

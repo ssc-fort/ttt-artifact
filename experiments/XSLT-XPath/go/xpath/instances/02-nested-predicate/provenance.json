@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/XSLT-XPath/pypi/elementpath/instances/02-nested-predicate",
+  "note": "ported from the elementpath instance. antchfx/xpath HAS been analysed and reports 108 triggered traversals, but they are all <kind>Query.Evaluate/Clone \u2014 the query-EVALUATION walk, which runs under Select against a document, not under Compile which is all this PoV calls. A Select-based PoV (needing a NodeNavigator from antchfx/xmlquery) would be traceable to those findings and is the obvious follow-up. Go has no XSLT processor, so this covers only the XPath half of the format."
+}

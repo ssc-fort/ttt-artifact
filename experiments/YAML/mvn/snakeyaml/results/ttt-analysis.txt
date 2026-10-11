@@ -1,0 +1,461 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/YAML/mvn/snakeyaml/lib/snakeyaml-2.6.jar
+time: 11.9 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [53]
+  Composite[cont=PropertySubstitute, comp=Property, field=delegate, kind=FIELD]
+  Composite[cont=SequenceNode, comp=Node, field=value, kind=COLLECTION]
+  Composite[cont=MappingNode, comp=Node, field=value via NodeTuple, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockMappingKey, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockSequenceEntryValue, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowMappingValue, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowMappingFirstKey, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowMappingEmptyValue, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockSequenceFirstEntry, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockMappingValueCommentList, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseImplicitDocumentStart, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowSequenceEntryMappingKey, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowSequenceEntryMappingEnd, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowEndComment, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseIndentlessSequenceEntryKey, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseStreamStart, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockNode, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowMappingKey, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseDocumentStart, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockMappingValueComment, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockMappingFirstKey, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowSequenceEntryMappingValue, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseDocumentEnd, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseDocumentContent, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseIndentlessSequenceEntryValue, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowSequenceFirstEntry, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockMappingValue, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseFlowSequenceEntry, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=ParserImpl$ParseBlockSequenceEntryKey, comp=Production, field=this$0 via ParserImpl, kind=INDIRECT]
+  Composite[cont=Composer$1, comp=MergeUtils, field=this$0 via Composer, kind=INDIRECT]
+  Composite[cont=AnchorNode, comp=Node, field=realNode, kind=FIELD]
+  Composite[cont=Serializer$1, comp=MergeUtils, field=this$0 via Serializer, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFirstFlowSequenceItem, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFirstBlockMappingKey, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectBlockMappingKey, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectNothing, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectDocumentRoot, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectDocumentStart, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFlowMappingValue, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectBlockMappingValue, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectBlockSequenceItem, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFirstFlowMappingKey, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFlowMappingSimpleValue, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFlowSequenceItem, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFirstBlockSequenceItem, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectStreamStart, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFirstDocumentStart, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectDocumentEnd, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectFlowMappingKey, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=Emitter$ExpectBlockMappingSimpleValue, comp=EmitterState, field=this$0 via Emitter, kind=INDIRECT]
+  Composite[cont=CommentEventsCollector$1, comp=Queue, field=this$0 via CommentEventsCollector, kind=INDIRECT]
+  Composite[cont=BaseRepresenter$1, comp=Map, field=this$0 via BaseRepresenter, kind=INDIRECT]
+  Composite[cont=CompactConstructor$ConstructCompactObject, comp=Construct, field=this$0 via CompactConstructor, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [457]
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: void <init>(java.lang.String,java.lang.Class,java.lang.String,java.lang.String,java.lang.Class[])>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: void <init>(java.lang.String,java.lang.Class,java.lang.Class[])>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Class[] getActualTypeArguments()>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: void setActualTypeArguments(java.lang.Class[])>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: void set(java.lang.Object,java.lang.Object)>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Object get(java.lang.Object)>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: java.util.List getAnnotations()>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.'annotation'.Annotation getAnnotation(java.lang.Class)>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: void setTargetType(java.lang.Class)>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.reflect.Method discoverMethod(java.lang.Class,java.lang.String,java.lang.Class[])>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.String getName()>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Class getType()>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: boolean isReadable()>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: boolean isWritable()>
+  <org.yaml.snakeyaml.introspector.PropertySubstitute: void setDelegate(org.yaml.snakeyaml.introspector.Property)>
+  <org.yaml.snakeyaml.introspector.Property: void <init>(java.lang.String,java.lang.Class)>
+  <org.yaml.snakeyaml.introspector.Property: java.lang.Class getType()>
+  <org.yaml.snakeyaml.introspector.Property: java.lang.Class[] getActualTypeArguments()>
+  <org.yaml.snakeyaml.introspector.Property: java.lang.String getName()>
+  <org.yaml.snakeyaml.introspector.Property: java.lang.String toString()>
+  <org.yaml.snakeyaml.introspector.Property: int compareTo(org.yaml.snakeyaml.introspector.Property)>
+  <org.yaml.snakeyaml.introspector.Property: boolean isWritable()>
+  <org.yaml.snakeyaml.introspector.Property: boolean isReadable()>
+  <org.yaml.snakeyaml.introspector.Property: void set(java.lang.Object,java.lang.Object)>
+  <org.yaml.snakeyaml.introspector.Property: java.lang.Object get(java.lang.Object)>
+  <org.yaml.snakeyaml.introspector.Property: java.util.List getAnnotations()>
+  <org.yaml.snakeyaml.introspector.Property: java.lang.'annotation'.Annotation getAnnotation(java.lang.Class)>
+  <org.yaml.snakeyaml.introspector.Property: int hashCode()>
+  <org.yaml.snakeyaml.introspector.Property: boolean equals(java.lang.Object)>
+  <org.yaml.snakeyaml.introspector.Property: int compareTo(java.lang.Object)>
+  <org.yaml.snakeyaml.nodes.SequenceNode: void <init>(org.yaml.snakeyaml.nodes.Tag,boolean,java.util.List,org.yaml.snakeyaml.error.Mark,org.yaml.snakeyaml.error.Mark,org.yaml.snakeyaml.DumperOptions$FlowStyle)>
+  <org.yaml.snakeyaml.nodes.SequenceNode: void <init>(org.yaml.snakeyaml.nodes.Tag,java.util.List,org.yaml.snakeyaml.DumperOptions$FlowStyle)>
+  <org.yaml.snakeyaml.nodes.SequenceNode: org.yaml.snakeyaml.nodes.NodeId getNodeId()>
+  <org.yaml.snakeyaml.nodes.SequenceNode: java.util.List getValue()>
+  <org.yaml.snakeyaml.nodes.SequenceNode: void setListType(java.lang.Class)>
+  <org.yaml.snakeyaml.nodes.SequenceNode: java.lang.String toString()>
+  <org.yaml.snakeyaml.nodes.Node: void <init>(org.yaml.snakeyaml.nodes.Tag,org.yaml.snakeyaml.error.Mark,org.yaml.snakeyaml.error.Mark)>
+  <org.yaml.snakeyaml.nodes.Node: org.yaml.snakeyaml.nodes.Tag getTag()>
+  <org.yaml.snakeyaml.nodes.Node: org.yaml.snakeyaml.error.Mark getEndMark()>
+  <org.yaml.snakeyaml.nodes.Node: org.yaml.snakeyaml.nodes.NodeId getNodeId()>
+  <org.yaml.snakeyaml.nodes.Node: org.yaml.snakeyaml.error.Mark getStartMark()>
+  <org.yaml.snakeyaml.nodes.Node: void setTag(org.yaml.snakeyaml.nodes.Tag)>
+  <org.yaml.snakeyaml.nodes.Node: boolean equals(java.lang.Object)>
+  <org.yaml.snakeyaml.nodes.Node: java.lang.Class getType()>
+  <org.yaml.snakeyaml.nodes.Node: void setType(java.lang.Class)>
+  <org.yaml.snakeyaml.nodes.Node: void setTwoStepsConstruction(boolean)>
+  <org.yaml.snakeyaml.nodes.Node: boolean isTwoStepsConstruction()>
+  <org.yaml.snakeyaml.nodes.Node: int hashCode()>
+  <org.yaml.snakeyaml.nodes.Node: boolean useClassConstructor()>
+  <org.yaml.snakeyaml.nodes.Node: void setUseClassConstructor(java.lang.Boolean)>
+  ... (407 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [113]
+  Traversal[<org.yaml.snakeyaml.comments.CommentEventsCollector$1: org.yaml.snakeyaml.events.Event poll()>  on CommentEventsCollector$1 (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.comments.CommentEventsCollector$1: org.yaml.snakeyaml.events.Event peek()>  on CommentEventsCollector$1 (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.comments.CommentEventsCollector: org.yaml.snakeyaml.comments.CommentEventsCollector collectEvents()>  on CommentEventsCollector]
+  Traversal[<org.yaml.snakeyaml.comments.CommentEventsCollector: org.yaml.snakeyaml.events.Event collectEvents(org.yaml.snakeyaml.events.Event)>  on CommentEventsCollector (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.composer.Composer$1: org.yaml.snakeyaml.nodes.MappingNode asMappingNode(org.yaml.snakeyaml.nodes.Node)>  on Composer$1]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: boolean checkNode()>  on Composer (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node getNode()>  on Composer]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeNode(org.yaml.snakeyaml.nodes.Node)>  on Composer]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeScalarNode(java.lang.String,java.util.List)>  on Composer]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeSequenceNode(java.lang.String)>  on Composer]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeMappingNode(java.lang.String)>  on Composer]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: void composeMappingChildren(java.util.List,org.yaml.snakeyaml.nodes.MappingNode)>  on Composer]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.MappingNode asMappingNode(org.yaml.snakeyaml.nodes.Node)>  on Composer (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeKeyNode(org.yaml.snakeyaml.nodes.MappingNode)>  on Composer]
+  Traversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeValueNode(org.yaml.snakeyaml.nodes.MappingNode)>  on Composer]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructDocument(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructObject(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructObjectNoCheck(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: org.yaml.snakeyaml.constructor.Construct getConstructor(org.yaml.snakeyaml.nodes.Node)>  on Node (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.util.List constructSequence(org.yaml.snakeyaml.nodes.SequenceNode)>  on SequenceNode]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.util.Set constructSet(org.yaml.snakeyaml.nodes.SequenceNode)>  on SequenceNode]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructArray(org.yaml.snakeyaml.nodes.SequenceNode)>  on SequenceNode]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: void constructSequenceStep2(org.yaml.snakeyaml.nodes.SequenceNode,java.util.Collection)>  on SequenceNode]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructArrayStep2(org.yaml.snakeyaml.nodes.SequenceNode,java.lang.Object)>  on SequenceNode]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.util.Set constructSet(org.yaml.snakeyaml.nodes.MappingNode)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.util.Map constructMapping(org.yaml.snakeyaml.nodes.MappingNode)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: void constructMapping2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.util.Map)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.BaseConstructor: void constructSet2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.util.Set)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructMapping: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructMapping: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructMapping: java.lang.Object constructJavaBean2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.lang.Object)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructMapping: java.lang.Object newInstance(org.yaml.snakeyaml.TypeDescription,java.lang.String,org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructScalar: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructSequence: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructSequence: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructYamlObject: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructYamlObject: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  on Node (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlMap: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlMap: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlOmap: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlPairs: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSeq: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSeq: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSet: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSet: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  on Node]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void flattenMapping(org.yaml.snakeyaml.nodes.MappingNode)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void flattenMapping(org.yaml.snakeyaml.nodes.MappingNode,boolean)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void processDuplicateKeys(org.yaml.snakeyaml.nodes.MappingNode,boolean)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor: java.util.List mergeNode(org.yaml.snakeyaml.nodes.MappingNode,boolean,java.util.Map,java.util.List,boolean)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void constructMapping2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.util.Map)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void constructSet2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.util.Set)>  on MappingNode]
+  Traversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor$ConstructCompactObject: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  on CompactConstructor$ConstructCompactObject]
+  Traversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor$ConstructCompactObject: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  on CompactConstructor$ConstructCompactObject]
+  Traversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: java.lang.Object constructCompactFormat(org.yaml.snakeyaml.nodes.ScalarNode,org.yaml.snakeyaml.extensions.compactnotation.CompactData)>  on CompactConstructor]
+  Traversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: void setProperties(java.lang.Object,java.util.Map)>  on CompactConstructor (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: org.yaml.snakeyaml.constructor.Construct getConstructor(org.yaml.snakeyaml.nodes.Node)>  on CompactConstructor]
+  Traversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: void applySequence(java.lang.Object,java.util.List)>  on CompactConstructor]
+  Traversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: java.lang.String getSequencePropertyName(java.lang.Class)>  on CompactConstructor]
+  Traversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: java.util.List access$000(org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor,org.yaml.snakeyaml.nodes.SequenceNode)>  on CompactConstructor]
+  Traversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Class[] getActualTypeArguments()>  on PropertySubstitute (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: void set(java.lang.Object,java.lang.Object)>  on PropertySubstitute (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Object get(java.lang.Object)>  on PropertySubstitute (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.String getName()>  on PropertySubstitute (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Class getType()>  on PropertySubstitute (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: boolean isReadable()>  on PropertySubstitute (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: boolean isWritable()>  on PropertySubstitute (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.nodes.MappingNode: void setOnlyKeyType(java.lang.Class)>  on MappingNode (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.nodes.MappingNode: void setTypes(java.lang.Class,java.lang.Class)>  on MappingNode (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.nodes.SequenceNode: void setListType(java.lang.Class)>  on SequenceNode (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingFirstKey: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockMappingFirstKey (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingKey: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockMappingKey]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingValue: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockMappingValue]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingValueComment: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockMappingValueComment]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingValueCommentList: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockMappingValueCommentList (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockNode: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockNode]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockSequenceEntryKey: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockSequenceEntryKey (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockSequenceEntryValue: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockSequenceEntryValue (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockSequenceFirstEntry: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseBlockSequenceFirstEntry (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseDocumentContent: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseDocumentContent (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseDocumentEnd: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseDocumentEnd (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseDocumentStart: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseDocumentStart]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowEndComment: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowEndComment (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowMappingEmptyValue: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowMappingEmptyValue (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowMappingFirstKey: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowMappingFirstKey (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowMappingKey: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowMappingKey]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowMappingValue: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowMappingValue]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceEntry: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowSequenceEntry]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceEntryMappingEnd: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowSequenceEntryMappingEnd (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceEntryMappingKey: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowSequenceEntryMappingKey]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceEntryMappingValue: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowSequenceEntryMappingValue]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceFirstEntry: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseFlowSequenceFirstEntry (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseImplicitDocumentStart: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseImplicitDocumentStart (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseIndentlessSequenceEntryKey: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseIndentlessSequenceEntryKey (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseIndentlessSequenceEntryValue: org.yaml.snakeyaml.events.Event produce()>  on ParserImpl$ParseIndentlessSequenceEntryValue (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: boolean checkEvent(org.yaml.snakeyaml.events.Event$ID)>  on ParserImpl]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event peekEvent()>  on ParserImpl (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event getEvent()>  on ParserImpl]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.parser.VersionTagsTuple processDirectives()>  on ParserImpl (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event parseFlowNode()>  on ParserImpl]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event parseBlockNodeOrIndentlessSequence()>  on ParserImpl]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event parseNode(boolean,boolean)>  on ParserImpl (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.parser.VersionTagsTuple access$800(org.yaml.snakeyaml.parser.ParserImpl)>  on ParserImpl]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event access$1200(org.yaml.snakeyaml.parser.ParserImpl,boolean,boolean)>  on ParserImpl]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event access$2100(org.yaml.snakeyaml.parser.ParserImpl)>  on ParserImpl]
+  Traversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event access$2400(org.yaml.snakeyaml.parser.ParserImpl)>  on ParserImpl]
+  Traversal[<org.yaml.snakeyaml.representer.BaseRepresenter: org.yaml.snakeyaml.nodes.Node representData(java.lang.Object)>  on BaseRepresenter (flow unconfirmed)]
+  Traversal[<org.yaml.snakeyaml.representer.BaseRepresenter: org.yaml.snakeyaml.nodes.Node representSequence(org.yaml.snakeyaml.nodes.Tag,java.lang.Iterable,org.yaml.snakeyaml.DumperOptions$FlowStyle)>  on BaseRepresenter]
+  Traversal[<org.yaml.snakeyaml.representer.BaseRepresenter: org.yaml.snakeyaml.nodes.Node representMapping(org.yaml.snakeyaml.nodes.Tag,java.util.Map,org.yaml.snakeyaml.DumperOptions$FlowStyle)>  on BaseRepresenter]
+  Traversal[<org.yaml.snakeyaml.representer.Representer: org.yaml.snakeyaml.nodes.NodeTuple representJavaBeanProperty(java.lang.Object,org.yaml.snakeyaml.introspector.Property,java.lang.Object,org.yaml.snakeyaml.nodes.Tag)>  on Property]
+  Traversal[<org.yaml.snakeyaml.serializer.Serializer: void anchorNode(org.yaml.snakeyaml.nodes.Node)>  on Serializer]
+  Traversal[<org.yaml.snakeyaml.serializer.Serializer: void serializeNode(org.yaml.snakeyaml.nodes.Node,org.yaml.snakeyaml.nodes.Node)>  on Serializer]
+  Traversal[<org.yaml.snakeyaml.util.MergeUtils: java.util.List flatten(org.yaml.snakeyaml.nodes.MappingNode)>  on MergeUtils]
+  Traversal[<org.yaml.snakeyaml.util.MergeUtils: org.yaml.snakeyaml.util.Tuple filter(java.util.List,java.util.Set)>  on MergeUtils (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [113]
+  TriggeredTraversal[<org.yaml.snakeyaml.comments.CommentEventsCollector$1: org.yaml.snakeyaml.events.Event poll()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> collectEvents -> collectEvents -> poll
+  TriggeredTraversal[<org.yaml.snakeyaml.comments.CommentEventsCollector$1: org.yaml.snakeyaml.events.Event peek()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> collectEvents -> collectEvents -> peek
+  TriggeredTraversal[<org.yaml.snakeyaml.comments.CommentEventsCollector: org.yaml.snakeyaml.comments.CommentEventsCollector collectEvents()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> collectEvents
+  TriggeredTraversal[<org.yaml.snakeyaml.comments.CommentEventsCollector: org.yaml.snakeyaml.events.Event collectEvents(org.yaml.snakeyaml.events.Event)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> collectEvents -> collectEvents
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer$1: org.yaml.snakeyaml.nodes.MappingNode asMappingNode(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode -> flatten -> asMappingNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: boolean checkNode()>  reachable from <init>  (depth 6)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> checkNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node getNode()>  reachable from <init>  (depth 6)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeNode(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeScalarNode(java.lang.String,java.util.List)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeScalarNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeSequenceNode(java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeSequenceNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeMappingNode(java.lang.String)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: void composeMappingChildren(java.util.List,org.yaml.snakeyaml.nodes.MappingNode)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode -> composeMappingChildren
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.MappingNode asMappingNode(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode -> flatten -> asMappingNode -> asMappingNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeKeyNode(org.yaml.snakeyaml.nodes.MappingNode)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode -> composeMappingChildren -> composeKeyNode
+  TriggeredTraversal[<org.yaml.snakeyaml.composer.Composer: org.yaml.snakeyaml.nodes.Node composeValueNode(org.yaml.snakeyaml.nodes.MappingNode)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode -> composeMappingChildren -> composeValueNode
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructDocument(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructObject(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructObjectNoCheck(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: org.yaml.snakeyaml.constructor.Construct getConstructor(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> getConstructor
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.util.List constructSequence(org.yaml.snakeyaml.nodes.SequenceNode)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct -> constructSequence
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.util.Set constructSet(org.yaml.snakeyaml.nodes.SequenceNode)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct -> constructSet
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructArray(org.yaml.snakeyaml.nodes.SequenceNode)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct -> constructArray
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: void constructSequenceStep2(org.yaml.snakeyaml.nodes.SequenceNode,java.util.Collection)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructSequenceStep2
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.lang.Object constructArrayStep2(org.yaml.snakeyaml.nodes.SequenceNode,java.lang.Object)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructArrayStep2
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.util.Set constructSet(org.yaml.snakeyaml.nodes.MappingNode)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct -> constructSet
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: java.util.Map constructMapping(org.yaml.snakeyaml.nodes.MappingNode)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct -> constructMapping
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: void constructMapping2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.util.Map)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructMapping2ndStep -> constructMapping2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.BaseConstructor: void constructSet2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.util.Set)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructSet2ndStep -> constructSet2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructMapping: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructMapping: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructMapping: java.lang.Object constructJavaBean2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.lang.Object)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructMapping: java.lang.Object newInstance(org.yaml.snakeyaml.TypeDescription,java.lang.String,org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> newInstance
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructScalar: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructSequence: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructSequence: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructYamlObject: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.Constructor$ConstructYamlObject: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlMap: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlMap: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlOmap: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlPairs: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSeq: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSeq: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSet: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor$ConstructYamlSet: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void flattenMapping(org.yaml.snakeyaml.nodes.MappingNode)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructMapping2ndStep -> flattenMapping
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void flattenMapping(org.yaml.snakeyaml.nodes.MappingNode,boolean)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> flattenMapping
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void processDuplicateKeys(org.yaml.snakeyaml.nodes.MappingNode,boolean)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> flattenMapping -> processDuplicateKeys
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor: java.util.List mergeNode(org.yaml.snakeyaml.nodes.MappingNode,boolean,java.util.Map,java.util.List,boolean)>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> flattenMapping -> mergeNode
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void constructMapping2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.util.Map)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructMapping2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.constructor.SafeConstructor: void constructSet2ndStep(org.yaml.snakeyaml.nodes.MappingNode,java.util.Set)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructSet2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor$ConstructCompactObject: void construct2ndStep(org.yaml.snakeyaml.nodes.Node,java.lang.Object)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep
+  TriggeredTraversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor$ConstructCompactObject: java.lang.Object construct(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct
+  TriggeredTraversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: java.lang.Object constructCompactFormat(org.yaml.snakeyaml.nodes.ScalarNode,org.yaml.snakeyaml.extensions.compactnotation.CompactData)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct -> constructCompactFormat
+  TriggeredTraversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: void setProperties(java.lang.Object,java.util.Map)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct -> constructCompactFormat -> setProperties
+  TriggeredTraversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: org.yaml.snakeyaml.constructor.Construct getConstructor(org.yaml.snakeyaml.nodes.Node)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> getConstructor
+  TriggeredTraversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: void applySequence(java.lang.Object,java.util.List)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> applySequence
+  TriggeredTraversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: java.lang.String getSequencePropertyName(java.lang.Class)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> applySequence -> getSequencePropertyName
+  TriggeredTraversal[<org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor: java.util.List access$000(org.yaml.snakeyaml.extensions.compactnotation.CompactConstructor,org.yaml.snakeyaml.nodes.SequenceNode)>  reachable from <init>  (depth 11)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> access$000
+  TriggeredTraversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Class[] getActualTypeArguments()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> getActualTypeArguments
+  TriggeredTraversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: void set(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> set
+  TriggeredTraversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Object get(java.lang.Object)>  reachable from dump  (depth 8)]
+      path: dump -> dumpAll -> dumpAll -> represent -> representData -> representData -> representJavaBean -> get
+  TriggeredTraversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.String getName()>  reachable from <init>  (depth 13)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> set -> getName
+  TriggeredTraversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: java.lang.Class getType()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> getType
+  TriggeredTraversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: boolean isReadable()>  reachable from <init>  (depth 16)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> applySequence -> getSequencePropertyName -> getProperties -> getProperties -> createPropertySet -> isReadable
+  TriggeredTraversal[<org.yaml.snakeyaml.introspector.PropertySubstitute: boolean isWritable()>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> isWritable
+  TriggeredTraversal[<org.yaml.snakeyaml.nodes.MappingNode: void setOnlyKeyType(java.lang.Class)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> setOnlyKeyType
+  TriggeredTraversal[<org.yaml.snakeyaml.nodes.MappingNode: void setTypes(java.lang.Class,java.lang.Class)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> setTypes
+  TriggeredTraversal[<org.yaml.snakeyaml.nodes.SequenceNode: void setListType(java.lang.Class)>  reachable from <init>  (depth 12)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getData -> constructDocument -> constructObject -> constructObjectNoCheck -> construct2ndStep -> constructJavaBean2ndStep -> setListType
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingFirstKey: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingKey: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingValue: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingValueComment: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockMappingValueCommentList: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockNode: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockSequenceEntryKey: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockSequenceEntryValue: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseBlockSequenceFirstEntry: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseDocumentContent: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseDocumentEnd: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseDocumentStart: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowEndComment: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowMappingEmptyValue: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowMappingFirstKey: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowMappingKey: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowMappingValue: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceEntry: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceEntryMappingEnd: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceEntryMappingKey: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceEntryMappingValue: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseFlowSequenceFirstEntry: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseImplicitDocumentStart: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseIndentlessSequenceEntryKey: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl$ParseIndentlessSequenceEntryValue: org.yaml.snakeyaml.events.Event produce()>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: boolean checkEvent(org.yaml.snakeyaml.events.Event$ID)>  reachable from <init>  (depth 7)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> checkEvent
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event peekEvent()>  reachable from <init>  (depth 6)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event getEvent()>  reachable from <init>  (depth 6)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getEvent
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.parser.VersionTagsTuple processDirectives()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce -> access$800 -> processDirectives
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event parseFlowNode()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce -> access$2400 -> parseFlowNode
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event parseBlockNodeOrIndentlessSequence()>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce -> access$2100 -> parseBlockNodeOrIndentlessSequence
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event parseNode(boolean,boolean)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce -> access$1200 -> parseNode
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.parser.VersionTagsTuple access$800(org.yaml.snakeyaml.parser.ParserImpl)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce -> access$800
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event access$1200(org.yaml.snakeyaml.parser.ParserImpl,boolean,boolean)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce -> access$1200
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event access$2100(org.yaml.snakeyaml.parser.ParserImpl)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce -> access$2100
+  TriggeredTraversal[<org.yaml.snakeyaml.parser.ParserImpl: org.yaml.snakeyaml.events.Event access$2400(org.yaml.snakeyaml.parser.ParserImpl)>  reachable from <init>  (depth 8)]
+      path: <init> -> <init> -> <init> -> <init> -> hasNext -> peekEvent -> produce -> access$2400
+  TriggeredTraversal[<org.yaml.snakeyaml.representer.BaseRepresenter: org.yaml.snakeyaml.nodes.Node representData(java.lang.Object)>  reachable from dump  (depth 5)]
+      path: dump -> dumpAll -> dumpAll -> represent -> representData
+  TriggeredTraversal[<org.yaml.snakeyaml.representer.BaseRepresenter: org.yaml.snakeyaml.nodes.Node representSequence(org.yaml.snakeyaml.nodes.Tag,java.lang.Iterable,org.yaml.snakeyaml.DumperOptions$FlowStyle)>  reachable from dump  (depth 7)]
+      path: dump -> dumpAll -> dumpAll -> represent -> representData -> representData -> representSequence
+  TriggeredTraversal[<org.yaml.snakeyaml.representer.BaseRepresenter: org.yaml.snakeyaml.nodes.Node representMapping(org.yaml.snakeyaml.nodes.Tag,java.util.Map,org.yaml.snakeyaml.DumperOptions$FlowStyle)>  reachable from dump  (depth 7)]
+      path: dump -> dumpAll -> dumpAll -> represent -> representData -> representData -> representMapping
+  TriggeredTraversal[<org.yaml.snakeyaml.representer.Representer: org.yaml.snakeyaml.nodes.NodeTuple representJavaBeanProperty(java.lang.Object,org.yaml.snakeyaml.introspector.Property,java.lang.Object,org.yaml.snakeyaml.nodes.Tag)>  reachable from dump  (depth 8)]
+      path: dump -> dumpAll -> dumpAll -> represent -> representData -> representData -> representJavaBean -> representJavaBeanProperty
+  TriggeredTraversal[<org.yaml.snakeyaml.serializer.Serializer: void anchorNode(org.yaml.snakeyaml.nodes.Node)>  reachable from dump  (depth 5)]
+      path: dump -> dumpAll -> dumpAll -> serialize -> anchorNode
+  TriggeredTraversal[<org.yaml.snakeyaml.serializer.Serializer: void serializeNode(org.yaml.snakeyaml.nodes.Node,org.yaml.snakeyaml.nodes.Node)>  reachable from dump  (depth 5)]
+      path: dump -> dumpAll -> dumpAll -> serialize -> serializeNode
+  TriggeredTraversal[<org.yaml.snakeyaml.util.MergeUtils: java.util.List flatten(org.yaml.snakeyaml.nodes.MappingNode)>  reachable from <init>  (depth 9)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode -> flatten
+  TriggeredTraversal[<org.yaml.snakeyaml.util.MergeUtils: org.yaml.snakeyaml.util.Tuple filter(java.util.List,java.util.Set)>  reachable from <init>  (depth 10)]
+      path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode -> flatten -> filter
+
+$ARTIFACT_ROOT/experiments/YAML/mvn/snakeyaml/lib/snakeyaml-2.6.jar time= 11.9s  topology=53    methods(composite)=457   traversals=113  triggered=113
+wrote findings JSON to $ARTIFACT_ROOT/experiments/YAML/mvn/snakeyaml/results/findings.json

@@ -1,0 +1,81 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/json-ld/mvn/titanium-json-ld/lib/titanium-json-ld-1.7.0.jar
+time: 9.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [5]
+  Composite[cont=SchemeRouter, comp=DocumentLoader, field=loaders, kind=COLLECTION]
+  Composite[cont=ActiveContext, comp=ActiveContext, field=previousContext, kind=FIELD]
+  Composite[cont=LruCache$1, comp=Map, field=this$0 via LruCache, kind=INDIRECT]
+  Composite[cont=RefJsonObject, comp=JsonObject, field=jsonObject, kind=COLLECTION]
+  Composite[cont=LRUDocumentCache, comp=DocumentLoader, field=documentLoader, kind=FIELD]
+
+METHODS with a composite-typed parameter  [165]
+  <com.apicatalog.jsonld.loader.SchemeRouter: void <init>()>
+  <com.apicatalog.jsonld.loader.SchemeRouter: com.apicatalog.jsonld.loader.SchemeRouter set(java.lang.String,com.apicatalog.jsonld.loader.DocumentLoader)>
+  <com.apicatalog.jsonld.loader.SchemeRouter: com.apicatalog.jsonld.document.Document loadDocument(java.net.URI,com.apicatalog.jsonld.loader.DocumentLoaderOptions)>
+  <com.apicatalog.jsonld.loader.DocumentLoader: com.apicatalog.jsonld.document.Document loadDocument(java.net.URI,com.apicatalog.jsonld.loader.DocumentLoaderOptions)>
+  <com.apicatalog.jsonld.context.ActiveContext: void <init>(com.apicatalog.jsonld.processor.ProcessingRuntime)>
+  <com.apicatalog.jsonld.context.ActiveContext: void <init>(java.net.URI,java.net.URI,com.apicatalog.jsonld.processor.ProcessingRuntime)>
+  <com.apicatalog.jsonld.context.ActiveContext: void <init>(java.net.URI,java.net.URI,com.apicatalog.jsonld.context.ActiveContext,com.apicatalog.jsonld.processor.ProcessingRuntime)>
+  <com.apicatalog.jsonld.context.ActiveContext: void <init>(com.apicatalog.jsonld.context.ActiveContext)>
+  <com.apicatalog.jsonld.context.ActiveContext: void createInverseContext()>
+  <com.apicatalog.jsonld.context.ActiveContext: boolean containsTerm(java.lang.String)>
+  <com.apicatalog.jsonld.context.ActiveContext: boolean containsProtectedTerm()>
+  <com.apicatalog.jsonld.context.ActiveContext: java.util.Optional removeTerm(java.lang.String)>
+  <com.apicatalog.jsonld.context.ActiveContext: java.util.Optional getTerm(java.lang.String)>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.lang.DirectionType getDefaultBaseDirection()>
+  <com.apicatalog.jsonld.context.ActiveContext: java.lang.String getDefaultLanguage()>
+  <com.apicatalog.jsonld.context.ActiveContext: java.net.URI getBaseUri()>
+  <com.apicatalog.jsonld.context.ActiveContext: java.lang.String getVocabularyMapping()>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.context.ActiveContext getPreviousContext()>
+  <com.apicatalog.jsonld.context.ActiveContext: java.net.URI getBaseUrl()>
+  <com.apicatalog.jsonld.context.ActiveContext: void setBaseUri(java.net.URI)>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.context.InverseContext getInverseContext()>
+  <com.apicatalog.jsonld.context.ActiveContext: java.util.Map getTermsMapping()>
+  <com.apicatalog.jsonld.context.ActiveContext: java.util.Collection getTerms()>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.context.ActiveContextBuilder newContext()>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.expansion.UriExpansion uriExpansion()>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.expansion.ValueExpansion valueExpansion()>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.compaction.UriCompaction uriCompaction()>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.compaction.ValueCompaction valueCompaction()>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.context.TermDefinitionBuilder newTerm(jakarta.json.JsonObject,java.util.Map)>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.context.TermSelector termSelector(java.lang.String,java.util.Collection,java.lang.String)>
+  <com.apicatalog.jsonld.context.ActiveContext: void setDefaultBaseDirection(com.apicatalog.jsonld.lang.DirectionType)>
+  <com.apicatalog.jsonld.context.ActiveContext: void setDefaultLanguage(java.lang.String)>
+  <com.apicatalog.jsonld.context.ActiveContext: void setVocabularyMapping(java.lang.String)>
+  <com.apicatalog.jsonld.context.ActiveContext: void setBaseUrl(java.net.URI)>
+  <com.apicatalog.jsonld.context.ActiveContext: void setPreviousContext(com.apicatalog.jsonld.context.ActiveContext)>
+  <com.apicatalog.jsonld.context.ActiveContext: void setInverseContext(com.apicatalog.jsonld.context.InverseContext)>
+  <com.apicatalog.jsonld.context.ActiveContext: void setTerm(java.lang.String,com.apicatalog.jsonld.context.TermDefinition)>
+  <com.apicatalog.jsonld.context.ActiveContext: java.lang.String toString()>
+  <com.apicatalog.jsonld.context.ActiveContext: com.apicatalog.jsonld.processor.ProcessingRuntime runtime()>
+  <com.apicatalog.jsonld.context.cache.LruCache$1: void <init>(com.apicatalog.jsonld.context.cache.LruCache,int,float,boolean,int)>
+  <com.apicatalog.jsonld.context.cache.LruCache$1: boolean removeEldestEntry(java.util.Map$Entry)>
+  <com.apicatalog.jsonld.context.cache.LruCache: void <init>(int)>
+  <com.apicatalog.jsonld.context.cache.LruCache: boolean containsKey(java.lang.Object)>
+  <com.apicatalog.jsonld.context.cache.LruCache: java.lang.Object get(java.lang.Object)>
+  <com.apicatalog.jsonld.context.cache.LruCache: void put(java.lang.Object,java.lang.Object)>
+  <com.apicatalog.jsonld.context.cache.LruCache: long size()>
+  <com.apicatalog.jsonld.serialization.RefJsonObject: void <init>(jakarta.json.JsonObject)>
+  <com.apicatalog.jsonld.serialization.RefJsonObject: jakarta.json.JsonArray getJsonArray(java.lang.String)>
+  <com.apicatalog.jsonld.serialization.RefJsonObject: jakarta.json.JsonObject getJsonObject(java.lang.String)>
+  <com.apicatalog.jsonld.serialization.RefJsonObject: jakarta.json.JsonNumber getJsonNumber(java.lang.String)>
+  ... (115 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [3]
+  Traversal[<com.apicatalog.jsonld.serialization.RefJsonObject: java.util.Set entrySet()>  on RefJsonObject (flow unconfirmed)]
+  Traversal[<com.apicatalog.jsonld.serialization.RefJsonObject: jakarta.json.JsonValue get(java.lang.Object)>  on RefJsonObject (flow unconfirmed)]
+  Traversal[<com.apicatalog.jsonld.serialization.RefJsonObject: boolean containsKey(java.lang.Object)>  on RefJsonObject (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [2]
+  TriggeredTraversal[<com.apicatalog.jsonld.serialization.RefJsonObject: java.util.Set entrySet()>  reachable from expand  (depth 10)]
+      path: expand -> <init> -> <init> -> <clinit> -> set -> put -> removeStaleReferences -> remove -> toString -> entrySet
+  TriggeredTraversal[<com.apicatalog.jsonld.serialization.RefJsonObject: jakarta.json.JsonValue get(java.lang.Object)>  reachable from expand  (depth 8)]
+      path: expand -> <init> -> <init> -> <clinit> -> set -> put -> put -> get
+
+$ARTIFACT_ROOT/experiments/json-ld/mvn/titanium-json-ld/lib/titanium-json-ld-1.7.0.jar time=  9.2s  topology=5     methods(composite)=165   traversals=3    triggered=2  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/json-ld/mvn/titanium-json-ld/results/findings.json

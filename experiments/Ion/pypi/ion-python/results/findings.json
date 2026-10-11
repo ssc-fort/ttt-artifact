@@ -1,0 +1,486 @@
+{
+  "target": "ion",
+  "analysisMillis": 25065,
+  "composites": [
+    {
+      "container": "core.Multimap",
+      "component": "core.Multimap",
+      "intermediate": null,
+      "field": "__store",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "simple_types.IonPyDict",
+      "component": "simple_types.IonPyDict",
+      "intermediate": null,
+      "field": "__store",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "symbols.SymbolTable",
+      "component": "symbols.SymbolTable",
+      "intermediate": null,
+      "field": "__symbols",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "symbols.SymbolTable",
+      "component": "symbols.SymbolTable",
+      "intermediate": null,
+      "field": "__mapping",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer_buffer.BufferTree",
+      "component": "writer_buffer.BufferTree",
+      "intermediate": null,
+      "field": "__container_lengths",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer_buffer.BufferTree",
+      "component": "writer_buffer.BufferTree",
+      "intermediate": null,
+      "field": "__container_nodes",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "core.MultimapValue",
+      "component": "core.MultimapValue",
+      "intermediate": null,
+      "field": "__store",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "core.Timestamp",
+      "component": "core.Timestamp",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "core.Multimap",
+      "component": "core.Multimap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "json_encoder.IonToJSONEncoder",
+      "component": "json_encoder.IonToJSONEncoder",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reader_managed._IonManagedThunkEvent",
+      "component": "reader_managed._IonManagedThunkEvent",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reader_text._CompositeTransition",
+      "component": "reader_text._CompositeTransition",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reader_text",
+      "component": "reader_text",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyDecimal",
+      "component": "simple_types.IonPyDecimal",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyBytes",
+      "component": "simple_types.IonPyBytes",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyInt",
+      "component": "simple_types.IonPyInt",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyBool",
+      "component": "simple_types.IonPyBool",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyFloat",
+      "component": "simple_types.IonPyFloat",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyText",
+      "component": "simple_types.IonPyText",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyTimestamp",
+      "component": "simple_types.IonPyTimestamp",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPySymbol",
+      "component": "simple_types.IonPySymbol",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyList",
+      "component": "simple_types.IonPyList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyStdDict",
+      "component": "simple_types.IonPyStdDict",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simple_types.IonPyDict",
+      "component": "simple_types.IonPyDict",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "simpleion",
+      "component": "simpleion",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "symbols.SymbolTable",
+      "component": "symbols.SymbolTable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "util._RecordMetaClass",
+      "component": "util._RecordMetaClass",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "util._EnumMetaClass",
+      "component": "util._EnumMetaClass",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "util.Enum",
+      "component": "util.Enum",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writer_binary_raw",
+      "component": "writer_binary_raw",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writer_buffer.BufferTree",
+      "component": "writer_buffer.BufferTree",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writer_text",
+      "component": "writer_text",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "core.MultimapValue",
+      "component": "core.MultimapValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "core.Timestamp.__new__",
+      "componentType": "core.Timestamp",
+      "flowConfirmed": true
+    },
+    {
+      "method": "core.Multimap.__init__",
+      "componentType": "core.Multimap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "json_encoder.IonToJSONEncoder.isinstance",
+      "componentType": "json_encoder.IonToJSONEncoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "json_encoder.IonToJSONEncoder.default",
+      "componentType": "json_encoder.IonToJSONEncoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader_managed._IonManagedThunkEvent.__new__",
+      "componentType": "reader_managed._IonManagedThunkEvent",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader_managed._IonManagedThunkEvent.derive_annotations",
+      "componentType": "reader_managed._IonManagedThunkEvent",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader_managed._IonManagedThunkEvent.derive_field_name",
+      "componentType": "reader_managed._IonManagedThunkEvent",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader_text._CompositeTransition.__new__",
+      "componentType": "reader_text._CompositeTransition",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader_text._container_handler",
+      "componentType": "reader_text",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyDecimal.__new__",
+      "componentType": "simple_types.IonPyDecimal",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyBytes.__new__",
+      "componentType": "simple_types.IonPyBytes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyInt.__new__",
+      "componentType": "simple_types.IonPyInt",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyBool.__new__",
+      "componentType": "simple_types.IonPyBool",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyFloat.__new__",
+      "componentType": "simple_types.IonPyFloat",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyText.__new__",
+      "componentType": "simple_types.IonPyText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyTimestamp.__new__",
+      "componentType": "simple_types.IonPyTimestamp",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPySymbol.__new__",
+      "componentType": "simple_types.IonPySymbol",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyList.__init__",
+      "componentType": "simple_types.IonPyList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyStdDict.__init__",
+      "componentType": "simple_types.IonPyStdDict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simple_types.IonPyDict.__init__",
+      "componentType": "simple_types.IonPyDict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simpleion._dump",
+      "componentType": "simpleion",
+      "flowConfirmed": true
+    },
+    {
+      "method": "simpleion._load",
+      "componentType": "simpleion",
+      "flowConfirmed": true
+    },
+    {
+      "method": "symbols.SymbolTable.get",
+      "componentType": "symbols.SymbolTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "util._RecordMetaClass.__new__",
+      "componentType": "util._RecordMetaClass",
+      "flowConfirmed": true
+    },
+    {
+      "method": "util._EnumMetaClass.__init__",
+      "componentType": "util._EnumMetaClass",
+      "flowConfirmed": true
+    },
+    {
+      "method": "util.Enum.__new__",
+      "componentType": "util.Enum",
+      "flowConfirmed": true
+    },
+    {
+      "method": "util.Enum.__init__",
+      "componentType": "util.Enum",
+      "flowConfirmed": true
+    },
+    {
+      "method": "util.Enum.__init_subclass__",
+      "componentType": "util.Enum",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writer_binary_raw._raw_writer_coroutine",
+      "componentType": "writer_binary_raw",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writer_buffer.BufferTree.__depth_traverse",
+      "componentType": "writer_buffer.BufferTree",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writer_text._raw_writer_coroutine",
+      "componentType": "writer_text",
+      "flowConfirmed": true
+    },
+    {
+      "method": "core.MultimapValue.__setitem__",
+      "componentType": "core.MultimapValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "core.MultimapValue.insert",
+      "componentType": "core.MultimapValue",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "simpleion._load",
+      "entryPoint": "simpleion._load",
+      "callPathLength": 0
+    },
+    {
+      "method": "json_encoder.IonToJSONEncoder.isinstance",
+      "entryPoint": "simpleion.loads",
+      "callPathLength": 1
+    },
+    {
+      "method": "reader_managed._IonManagedThunkEvent.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 4
+    },
+    {
+      "method": "simple_types.IonPyInt.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "simple_types.IonPyDecimal.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "util.Enum.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "simple_types.IonPyBool.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "util._RecordMetaClass.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "simple_types.IonPyBytes.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "simple_types.IonPyTimestamp.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "simple_types.IonPySymbol.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "simple_types.IonPyFloat.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "symbols.SymbolTable.get",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 4
+    },
+    {
+      "method": "reader_text._CompositeTransition.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "core.Timestamp.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    },
+    {
+      "method": "simple_types.IonPyText.__new__",
+      "entryPoint": "simpleion.load",
+      "callPathLength": 5
+    }
+  ]
+}

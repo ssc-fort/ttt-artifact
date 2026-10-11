@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Freemarker experiment bench. Depends on the target library + the ttt-analysis artifact (harness).
+  Prerequisite: mvn -q -DskipTests install   (from the repo root)
+  Run:          mvn -f experiments/Templating/mvn/freemarker/bench/pom.xml -q compile exec:java \
+                    -Dexec.args="20 8000 3 experiments/Templating/mvn/freemarker"
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>anon.experiments</groupId>
+    <artifactId>freemarker-experiment</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <properties>
+        <maven.compiler.release>11</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.freemarker</groupId>
+            <artifactId>freemarker</artifactId>
+            <version>2.3.34</version>
+        </dependency>
+        <dependency>
+            <groupId>anon</groupId>
+            <artifactId>ttt-analysis</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.2.0</version>
+                <configuration>
+                    <mainClass>anon.experiments.freemarker.Bench</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

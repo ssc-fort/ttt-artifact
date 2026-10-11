@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/JSONSchema/go/jsonschema/results/ttt-analysis.txt",
+  "note": "traceable to the triggered traversals (*v6.validator).validateRef (heap flow yes) and (*v6.Schema).validate; the $ref doubling drives exactly the Schema->Schema edge the composites report."
+}

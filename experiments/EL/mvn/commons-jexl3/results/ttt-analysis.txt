@@ -1,0 +1,375 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/EL/mvn/commons-jexl3/lib/commons-jexl3-3.6.2.jar
+time: 14.9 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [18]
+  Composite[cont=JexlArithmetic, comp=JexlArithmetic, field=ctor, kind=FIELD]
+  Composite[cont=JexlOperator, comp=JexlOperator, field=base, kind=FIELD]
+  Composite[cont=FqcnResolver, comp=FqcnResolver, field=parent, kind=FIELD]
+  Composite[cont=Scope, comp=Scope, field=parent, kind=FIELD]
+  Composite[cont=SandboxUberspect, comp=JexlUberspect, field=uberspect, kind=FIELD]
+  Composite[cont=LexicalFrame, comp=LexicalFrame, field=previous, kind=FIELD]
+  Composite[cont=TemplateEngine$TemplateExpression, comp=TemplateEngine$TemplateExpression, field=source, kind=FIELD]
+  Composite[cont=TemplateEngine$CompositeExpression, comp=TemplateEngine$TemplateExpression, field=exprs, kind=ARRAY]
+  Composite[cont=JexlPermissions$Delegate, comp=JexlPermissions, field=base, kind=FIELD]
+  Composite[cont=Operator, comp=JexlArithmetic$Uberspect, field=delegate, kind=FIELD]
+  Composite[cont=Token, comp=Token, field=next, kind=FIELD]
+  Composite[cont=Token, comp=Token, field=specialToken, kind=FIELD]
+  Composite[cont=JexlParser, comp=JexlParser, field=parent, kind=FIELD]
+  Composite[cont=JexlParser$SwitchSet, comp=Set, field=this$0 via JexlParser, kind=INDIRECT]
+  Composite[cont=Operator$CompareMethod, comp=JexlMethod, field=compare, kind=FIELD]
+  Composite[cont=ClassMap$1, comp=Map, field=this$0 via ClassMap, kind=INDIRECT]
+  Composite[cont=JexlScriptEngine, comp=JexlScriptEngine, field=jexlObject via JexlScriptEngine$JexlScriptObject, kind=INDIRECT]
+  Composite[cont=JexlScriptEngine$JexlScriptObject, comp=JexlScriptEngine$JexlScriptObject, field=this$0 via JexlScriptEngine, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [476]
+  <org.apache.commons.jexl3.JexlArithmetic: boolean computeCompare321(org.apache.commons.jexl3.JexlArithmetic)>
+  <org.apache.commons.jexl3.JexlArithmetic: void <init>(boolean)>
+  <org.apache.commons.jexl3.JexlArithmetic: void <init>(boolean,java.math.MathContext,int)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object add(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object and(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: org.apache.commons.jexl3.JexlArithmetic$ArrayBuilder arrayBuilder(int)>
+  <org.apache.commons.jexl3.JexlArithmetic: org.apache.commons.jexl3.JexlArithmetic$ArrayBuilder arrayBuilder(int,boolean)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Number asLongNumber(boolean,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Number asLongNumber(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object bitwiseAnd(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object bitwiseOr(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object bitwiseXor(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean collectionContains(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: int compare(java.lang.Object,java.lang.Object,org.apache.commons.jexl3.JexlOperator)>
+  <org.apache.commons.jexl3.JexlArithmetic: int compare(java.lang.Object,java.lang.Object,java.lang.String)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object complement(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean contains(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object controlNullNullOperands()>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object controlNullNullOperands(org.apache.commons.jexl3.JexlOperator)>
+  <org.apache.commons.jexl3.JexlArithmetic: void controlNullOperand()>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object controlNullOperand(boolean,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object controlReturn(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Iterable createRange(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: org.apache.commons.jexl3.JexlArithmetic createWithOptions(boolean,java.math.MathContext,int)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object decrement(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object divide(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: int doCompare(java.lang.Object,java.lang.Object,org.apache.commons.jexl3.JexlOperator)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean empty(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean endsWith(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean equals(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.math.MathContext getMathContext()>
+  <org.apache.commons.jexl3.JexlArithmetic: int getMathScale()>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean greaterThan(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean greaterThanOrEqual(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object increment(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object increment(java.lang.Object,int)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean isEmpty(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean isEmpty(java.lang.Object,java.lang.Boolean)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean isFloatingPoint(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean isFloatingPointNumber(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean isNegateStable()>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean isNullOperand(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean isNumberable(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean isPositivizeStable()>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean isStrict()>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean isStrict(org.apache.commons.jexl3.JexlOperator)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean lessThan(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: boolean lessThanOrEqual(java.lang.Object,java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: java.lang.Object logicalNot(java.lang.Object)>
+  <org.apache.commons.jexl3.JexlArithmetic: org.apache.commons.jexl3.JexlArithmetic$MapBuilder mapBuilder(int)>
+  ... (426 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [96]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object add(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: int compare(java.lang.Object,java.lang.Object,org.apache.commons.jexl3.JexlOperator)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: int compare(java.lang.Object,java.lang.Object,java.lang.String)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean contains(java.lang.Object,java.lang.Object)>  on JexlArithmetic (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object divide(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: int doCompare(java.lang.Object,java.lang.Object,org.apache.commons.jexl3.JexlOperator)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean endsWith(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: boolean greaterThan(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: boolean greaterThanOrEqual(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: boolean lessThan(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: boolean lessThanOrEqual(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object mod(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object multiply(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object not(java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean startsWith(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object subtract(java.lang.Object,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: boolean testPredicate(java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.math.BigDecimal toBigDecimal(boolean,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: java.math.BigDecimal toBigDecimal(java.lang.Object)>  on JexlArithmetic (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: boolean toBoolean(boolean,java.lang.Object)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.JexlArithmetic: boolean toBoolean(java.lang.Object)>  on JexlArithmetic (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Debugger: void writePragmas(java.lang.StringBuilder,java.util.Map)>  on Map]
+  Traversal[<org.apache.commons.jexl3.internal.Engine: org.apache.commons.jexl3.parser.ASTJexlScript parse(org.apache.commons.jexl3.JexlInfo,org.apache.commons.jexl3.JexlFeatures,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on Scope (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Engine: org.apache.commons.jexl3.parser.ASTJexlScript jxltParse(org.apache.commons.jexl3.JexlInfo,boolean,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on Scope (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Engine: void processPragmaModule(java.util.Map,java.lang.String,java.lang.Object,org.apache.commons.jexl3.JexlInfo,org.apache.commons.jexl3.JexlContext)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Engine: void processPragmaNamespace(java.util.Map,java.lang.String,java.lang.Object)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Engine: void lambda$processPragmas$0(java.util.Set,java.lang.Object)>  on Set (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Engine: void lambda$processPragmaModule$0(java.lang.String,java.lang.Object,org.apache.commons.jexl3.JexlContext,org.apache.commons.jexl3.JexlInfo,java.util.Map,java.lang.Object)>  on Map (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.FqcnResolver: java.lang.String getQualifiedName(java.lang.String)>  on FqcnResolver]
+  Traversal[<org.apache.commons.jexl3.internal.FqcnResolver: org.apache.commons.jexl3.internal.FqcnResolver importPackages(java.lang.Iterable)>  on FqcnResolver (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.FqcnResolver: boolean isImporting(java.lang.String)>  on FqcnResolver]
+  Traversal[<org.apache.commons.jexl3.internal.FqcnResolver: java.lang.Object resolveConstant(java.lang.String)>  on FqcnResolver]
+  Traversal[<org.apache.commons.jexl3.internal.FqcnResolver: java.lang.Object getConstant(java.lang.String[])>  on FqcnResolver]
+  Traversal[<org.apache.commons.jexl3.internal.Interpreter: java.lang.Object executeAssign(org.apache.commons.jexl3.parser.JexlNode,org.apache.commons.jexl3.JexlOperator,java.lang.Object)>  on JexlOperator (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.InterpreterBase: java.lang.Object lambda$resolveNamespace$0(boolean,org.apache.commons.jexl3.introspection.JexlMethod,java.lang.Object,org.apache.commons.jexl3.JexlContext)>  on JexlMethod (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Operator$CompareMethod: java.lang.Object invoke(java.lang.Object,java.lang.Object[])>  on Operator$CompareMethod (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Operator$CompareMethod: java.lang.Object tryInvoke(java.lang.String,java.lang.Object,java.lang.Object[])>  on Operator$CompareMethod (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: org.apache.commons.jexl3.introspection.JexlMethod getOperator(org.apache.commons.jexl3.JexlOperator,java.lang.Object[])>  on Operator (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: boolean overloads(org.apache.commons.jexl3.JexlOperator)>  on Operator (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Boolean booleanDuckCall(java.lang.String,java.lang.Object,java.lang.Object)>  on Operator (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object operatorError(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Throwable,java.lang.Object)>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object empty(org.apache.commons.jexl3.JexlCache$Reference,java.lang.Object)>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object size(org.apache.commons.jexl3.JexlCache$Reference,java.lang.Object)>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: boolean contains(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object,java.lang.Object)>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: boolean startsWith(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object,java.lang.Object)>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: boolean endsWith(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object,java.lang.Object)>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object tryAssignOverload(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.util.function.Consumer,java.lang.Object[])>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object performBaseOperation(org.apache.commons.jexl3.JexlOperator,java.lang.Object[])>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object tryOverload(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object[])>  on Operator]
+  Traversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object tryEval(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object[])>  on Operator (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.Scope: java.lang.Integer getSymbol(java.lang.String,boolean)>  on Scope]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateDebugger: java.lang.Object visit(org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression,java.lang.Object)>  on TemplateEngine$CompositeExpression]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateDebugger: java.lang.Object visit(org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression,java.lang.Object)>  on TemplateEngine$TemplateExpression]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression: java.lang.StringBuilder asString(java.lang.StringBuilder)>  on TemplateEngine$CompositeExpression (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression: java.lang.Object evaluate(org.apache.commons.jexl3.internal.Interpreter)>  on TemplateEngine$CompositeExpression (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression: org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression prepare(org.apache.commons.jexl3.internal.Interpreter)>  on TemplateEngine$CompositeExpression (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression: java.lang.Object evaluate(org.apache.commons.jexl3.JexlContext,org.apache.commons.jexl3.internal.Frame,org.apache.commons.jexl3.JexlOptions)>  on TemplateEngine$TemplateExpression]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression: org.apache.commons.jexl3.JexlOptions options(org.apache.commons.jexl3.JexlContext)>  on TemplateEngine$TemplateExpression]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression: org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression prepare(org.apache.commons.jexl3.JexlContext,org.apache.commons.jexl3.internal.Frame,org.apache.commons.jexl3.JexlOptions)>  on TemplateEngine$TemplateExpression]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateEngine: org.apache.commons.jexl3.JxltEngine$Expression createExpression(org.apache.commons.jexl3.JexlInfo,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on Scope]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateEngine: org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression parseExpression(org.apache.commons.jexl3.JexlInfo,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on Scope]
+  Traversal[<org.apache.commons.jexl3.internal.TemplateInterpreter: void printComposite(org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression)>  on TemplateEngine$CompositeExpression]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.ClassMap: void populateWithInterface(org.apache.commons.jexl3.internal.introspection.ClassMap,org.apache.commons.jexl3.introspection.JexlPermissions,java.lang.Class,org.apache.commons.logging.Log)>  on ClassMap]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.ClassMisc: void addSuperInterfaces(java.util.Set,java.lang.Class)>  on Set]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.JexlArithmetic$Uberspect getArithmetic(org.apache.commons.jexl3.JexlArithmetic)>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: java.lang.Class getClassByName(java.lang.String)>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: java.lang.ClassLoader getClassLoader()>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlMethod getConstructor(java.lang.Object,java.lang.Object[])>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: java.util.Iterator getIterator(java.lang.Object)>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlMethod getMethod(java.lang.Object,java.lang.String,java.lang.Object[])>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlPropertyGet getPropertyGet(java.util.List,java.lang.Object,java.lang.Object)>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlPropertyGet getPropertyGet(java.lang.Object,java.lang.Object)>  on SandboxUberspect]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlPropertySet getPropertySet(java.util.List,java.lang.Object,java.lang.Object,java.lang.Object)>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlPropertySet getPropertySet(java.lang.Object,java.lang.Object,java.lang.Object)>  on SandboxUberspect]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: java.util.List getResolvers(org.apache.commons.jexl3.JexlOperator,java.lang.Object)>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: int getVersion()>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: void setClassLoader(java.lang.ClassLoader)>  on SandboxUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.introspection.JexlPermissions$Delegate: boolean allow(java.lang.Class)>  on JexlPermissions$Delegate (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.introspection.JexlPermissions$Delegate: boolean allow(java.lang.reflect.Constructor)>  on JexlPermissions$Delegate (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.introspection.JexlPermissions$Delegate: boolean allow(java.lang.reflect.Field)>  on JexlPermissions$Delegate (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.introspection.JexlPermissions$Delegate: boolean allow(java.lang.reflect.Method)>  on JexlPermissions$Delegate (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.introspection.JexlUberspect$JexlResolver: org.apache.commons.jexl3.introspection.JexlPropertyGet getPropertyGet(org.apache.commons.jexl3.introspection.JexlUberspect,java.lang.Object,java.lang.Object)>  on JexlUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.introspection.JexlUberspect$JexlResolver: org.apache.commons.jexl3.introspection.JexlPropertySet getPropertySet(org.apache.commons.jexl3.introspection.JexlUberspect,java.lang.Object,java.lang.Object,java.lang.Object)>  on JexlUberspect (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.parser.ASTIdentifierAccessJxlt: void setIdentifier(java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on Scope]
+  Traversal[<org.apache.commons.jexl3.parser.ASTJxltLiteral: void setLiteral(java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on Scope]
+  Traversal[<org.apache.commons.jexl3.parser.JexlNode: boolean isStrictOperator(org.apache.commons.jexl3.JexlArithmetic)>  on JexlArithmetic]
+  Traversal[<org.apache.commons.jexl3.parser.JexlParser: java.lang.Object resolveConstant(java.lang.String)>  on JexlParser (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.parser.JexlParser: void jjtreeCloseNodeScope(org.apache.commons.jexl3.parser.JexlNode)>  on JexlParser]
+  Traversal[<org.apache.commons.jexl3.parser.JexlParser: org.apache.commons.jexl3.parser.ASTJexlScript jxltParse(org.apache.commons.jexl3.JexlInfo,org.apache.commons.jexl3.JexlFeatures,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on JexlParser]
+  Traversal[<org.apache.commons.jexl3.parser.JexlParser: org.apache.commons.jexl3.JxltEngine$Expression parseInterpolation(org.apache.commons.jexl3.JexlInfo,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on Scope]
+  Traversal[<org.apache.commons.jexl3.parser.OperatorController: boolean isStrict(org.apache.commons.jexl3.JexlArithmetic,org.apache.commons.jexl3.parser.JexlNode)>  on JexlArithmetic (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.parser.Parser: org.apache.commons.jexl3.parser.ASTJexlScript parse(org.apache.commons.jexl3.JexlInfo,org.apache.commons.jexl3.JexlFeatures,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  on Scope]
+  Traversal[<org.apache.commons.jexl3.parser.Parser: org.apache.commons.jexl3.parser.ASTJexlScript JexlScript(org.apache.commons.jexl3.internal.Scope,org.apache.commons.jexl3.JexlFeatures)>  on Scope (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.parser.Parser: org.apache.commons.jexl3.parser.ASTJexlScript JexlExpression(org.apache.commons.jexl3.internal.Scope,org.apache.commons.jexl3.JexlFeatures)>  on Scope (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.parser.Parser: void SwitchStatementCase(org.apache.commons.jexl3.parser.JexlParser$SwitchSet)>  on JexlParser$SwitchSet (flow unconfirmed)]
+  Traversal[<org.apache.commons.jexl3.parser.Parser: void SwitchExpressionCase(org.apache.commons.jexl3.parser.JexlParser$SwitchSet)>  on JexlParser$SwitchSet (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [96]
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object add(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> add
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: int compare(java.lang.Object,java.lang.Object,org.apache.commons.jexl3.JexlOperator)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> greaterThanOrEqual -> compare
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: int compare(java.lang.Object,java.lang.Object,java.lang.String)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> greaterThanOrEqual -> compare -> compare
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean contains(java.lang.Object,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> contains -> contains
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object divide(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> divide
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: int doCompare(java.lang.Object,java.lang.Object,org.apache.commons.jexl3.JexlOperator)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> greaterThanOrEqual -> compare -> doCompare
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean endsWith(java.lang.Object,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> endsWith -> endsWith
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: boolean greaterThan(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> greaterThan
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: boolean greaterThanOrEqual(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> greaterThanOrEqual
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: boolean lessThan(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> lessThan
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: boolean lessThanOrEqual(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> lessThanOrEqual
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object mod(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> mod
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object multiply(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> multiply
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object not(java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> not
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Boolean startsWith(java.lang.Object,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> startsWith -> startsWith
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.lang.Object subtract(java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> subtract
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: boolean testPredicate(java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> testPredicate
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.math.BigDecimal toBigDecimal(boolean,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> mod -> toBigDecimal
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: java.math.BigDecimal toBigDecimal(java.lang.Object)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> mod -> toBigDecimal -> toBigDecimal
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: boolean toBoolean(boolean,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> equals -> toBoolean
+  TriggeredTraversal[<org.apache.commons.jexl3.JexlArithmetic: boolean toBoolean(java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> toBoolean
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Debugger: void writePragmas(java.lang.StringBuilder,java.util.Map)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> writePragmas
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Engine: org.apache.commons.jexl3.parser.ASTJexlScript parse(org.apache.commons.jexl3.JexlInfo,org.apache.commons.jexl3.JexlFeatures,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 26)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> include -> evaluate -> evalOptions -> processPragmas -> withValueSet -> accept -> lambda$processPragmaModule$0 -> createExpression -> createScript -> parse
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Engine: org.apache.commons.jexl3.parser.ASTJexlScript jxltParse(org.apache.commons.jexl3.JexlInfo,boolean,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 20)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Engine: void processPragmaModule(java.util.Map,java.lang.String,java.lang.Object,org.apache.commons.jexl3.JexlInfo,org.apache.commons.jexl3.JexlContext)>  reachable from create  (depth 21)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> include -> evaluate -> evalOptions -> processPragmas -> processPragmaModule
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Engine: void processPragmaNamespace(java.util.Map,java.lang.String,java.lang.Object)>  reachable from create  (depth 21)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> include -> evaluate -> evalOptions -> processPragmas -> processPragmaNamespace
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Engine: void lambda$processPragmas$0(java.util.Set,java.lang.Object)>  reachable from create  (depth 23)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> include -> evaluate -> evalOptions -> processPragmas -> withValueSet -> accept -> lambda$processPragmas$0
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Engine: void lambda$processPragmaModule$0(java.lang.String,java.lang.Object,org.apache.commons.jexl3.JexlContext,org.apache.commons.jexl3.JexlInfo,java.util.Map,java.lang.Object)>  reachable from create  (depth 23)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> include -> evaluate -> evalOptions -> processPragmas -> withValueSet -> accept -> lambda$processPragmaModule$0
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.FqcnResolver: java.lang.String getQualifiedName(java.lang.String)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> resolveClassName -> resolveClassName -> getQualifiedName
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.FqcnResolver: org.apache.commons.jexl3.internal.FqcnResolver importPackages(java.lang.Iterable)>  reachable from create  (depth 24)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> evalJxltHandle -> evaluate -> createTemplateInterpreter -> <init> -> <init> -> <init> -> createConstantResolver -> importPackages
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.FqcnResolver: boolean isImporting(java.lang.String)>  reachable from create  (depth 24)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> include -> evaluate -> evalOptions -> processPragmas -> withValueSet -> accept -> lambda$importPackages$0 -> isImporting
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.FqcnResolver: java.lang.Object resolveConstant(java.lang.String)>  reachable from create  (depth 30)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlScript -> Statement -> StatementSink -> SwitchStatement -> SwitchStatementCase -> constLiteral -> resolveConstant -> resolveConstant
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.FqcnResolver: java.lang.Object getConstant(java.lang.String[])>  reachable from create  (depth 31)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlScript -> Statement -> StatementSink -> SwitchStatement -> SwitchStatementCase -> constLiteral -> resolveConstant -> resolveConstant -> getConstant
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Interpreter: java.lang.Object executeAssign(org.apache.commons.jexl3.parser.JexlNode,org.apache.commons.jexl3.JexlOperator,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> executeAssign
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.InterpreterBase: java.lang.Object lambda$resolveNamespace$0(boolean,org.apache.commons.jexl3.introspection.JexlMethod,java.lang.Object,org.apache.commons.jexl3.JexlContext)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> resolveNamespace -> createFunctor -> lambda$resolveNamespace$0
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator$CompareMethod: java.lang.Object invoke(java.lang.Object,java.lang.Object[])>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> invoke
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator$CompareMethod: java.lang.Object tryInvoke(java.lang.String,java.lang.Object,java.lang.Object[])>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> tryInvoke -> tryInvoke
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: org.apache.commons.jexl3.introspection.JexlMethod getOperator(org.apache.commons.jexl3.JexlOperator,java.lang.Object[])>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> tryOverload -> tryEval -> getOperator
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: boolean overloads(org.apache.commons.jexl3.JexlOperator)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> contains -> overloads
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Boolean booleanDuckCall(java.lang.String,java.lang.Object,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> contains -> booleanDuckCall
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object operatorError(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Throwable,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> contains -> operatorError
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object empty(org.apache.commons.jexl3.JexlCache$Reference,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> empty
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object size(org.apache.commons.jexl3.JexlCache$Reference,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> size
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: boolean contains(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> contains
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: boolean startsWith(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> startsWith
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: boolean endsWith(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object,java.lang.Object)>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> endsWith
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object tryAssignOverload(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.util.function.Consumer,java.lang.Object[])>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> executeAssign -> tryAssignOverload
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object performBaseOperation(org.apache.commons.jexl3.JexlOperator,java.lang.Object[])>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> executeAssign -> tryAssignOverload -> performBaseOperation
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object tryOverload(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object[])>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> tryOverload
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Operator: java.lang.Object tryEval(org.apache.commons.jexl3.JexlCache$Reference,org.apache.commons.jexl3.JexlOperator,java.lang.Object[])>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> tryOverload -> tryEval
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.Scope: java.lang.Integer getSymbol(java.lang.String,boolean)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getSymbol -> getSymbol
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateDebugger: java.lang.Object visit(org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression,java.lang.Object)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> acceptStatement -> visit -> visit
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateDebugger: java.lang.Object visit(org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> acceptStatement -> visit
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression: java.lang.StringBuilder asString(java.lang.StringBuilder)>  reachable from create  (depth 13)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> asString
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression: java.lang.Object evaluate(org.apache.commons.jexl3.internal.Interpreter)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression: org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression prepare(org.apache.commons.jexl3.internal.Interpreter)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> prepare -> prepare
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression: java.lang.Object evaluate(org.apache.commons.jexl3.JexlContext,org.apache.commons.jexl3.internal.Frame,org.apache.commons.jexl3.JexlOptions)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> evalJxltHandle -> evaluate
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression: org.apache.commons.jexl3.JexlOptions options(org.apache.commons.jexl3.JexlContext)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> evalJxltHandle -> evaluate -> options
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression: org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression prepare(org.apache.commons.jexl3.JexlContext,org.apache.commons.jexl3.internal.Frame,org.apache.commons.jexl3.JexlOptions)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> prepare
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateEngine: org.apache.commons.jexl3.JxltEngine$Expression createExpression(org.apache.commons.jexl3.JexlInfo,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 45)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlExpression -> Expression -> AssignmentExpression -> ConditionalExpression -> ConditionalOrExpression -> ConditionalAndExpression -> InclusiveOrExpression -> ExclusiveOrExpression -> AndExpression -> EqualityExpression -> RelationalExpression -> ShiftExpression -> AdditiveExpression -> MultiplicativeExpression -> UnaryExpression -> PostfixExpression -> ValueExpression -> MemberExpression -> MemberAccess -> IdentifierAccess -> setIdentifier -> parseInterpolation -> createExpression
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateEngine: org.apache.commons.jexl3.internal.TemplateEngine$TemplateExpression parseExpression(org.apache.commons.jexl3.JexlInfo,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 46)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlExpression -> Expression -> AssignmentExpression -> ConditionalExpression -> ConditionalOrExpression -> ConditionalAndExpression -> InclusiveOrExpression -> ExclusiveOrExpression -> AndExpression -> EqualityExpression -> RelationalExpression -> ShiftExpression -> AdditiveExpression -> MultiplicativeExpression -> UnaryExpression -> PostfixExpression -> ValueExpression -> MemberExpression -> MemberAccess -> IdentifierAccess -> setIdentifier -> parseInterpolation -> createExpression -> parseExpression
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.TemplateInterpreter: void printComposite(org.apache.commons.jexl3.internal.TemplateEngine$CompositeExpression)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> printComposite
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.ClassMap: void populateWithInterface(org.apache.commons.jexl3.internal.introspection.ClassMap,org.apache.commons.jexl3.introspection.JexlPermissions,java.lang.Class,org.apache.commons.logging.Log)>  reachable from create  (depth 24)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getAttribute -> getPropertyGet -> discover -> getField -> getMap -> <init> -> create -> populateWithInterface
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.ClassMisc: void addSuperInterfaces(java.util.Set,java.lang.Class)>  reachable from create  (depth 21)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> add -> getCommonSuperClass -> getCommonSuperClass -> addSuperClasses -> addSuperInterfaces
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.JexlArithmetic$Uberspect getArithmetic(org.apache.commons.jexl3.JexlArithmetic)>  reachable from create  (depth 24)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> evalJxltHandle -> evaluate -> createTemplateInterpreter -> <init> -> <init> -> <init> -> <init> -> getArithmetic
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: java.lang.Class getClassByName(java.lang.String)>  reachable from setDefaultPermissions  (depth 29)]
+      path: setDefaultPermissions -> <clinit> -> parse -> parse -> parse -> readPackages -> apply -> apply -> apply -> apply -> open -> get -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> lambda$getResources$17 -> getResources -> findResourcesAsList -> findResource -> run -> find -> containsImageLocation -> <clinit> -> getImageReader -> get -> apply -> solveClassName -> getClassByName
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: java.lang.ClassLoader getClassLoader()>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> resolveNamespace -> getClassLoader
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlMethod getConstructor(java.lang.Object,java.lang.Object[])>  reachable from create  (depth 17)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getConstructor
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: java.util.Iterator getIterator(java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> forIterator -> getIterator
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlMethod getMethod(java.lang.Object,java.lang.String,java.lang.Object[])>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> empty -> getMethod
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlPropertyGet getPropertyGet(java.util.List,java.lang.Object,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getAttribute -> getPropertyGet
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlPropertyGet getPropertyGet(java.lang.Object,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> get -> getPropertyGet
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlPropertySet getPropertySet(java.util.List,java.lang.Object,java.lang.Object,java.lang.Object)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> executeAssign -> setAttribute -> getPropertySet
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: org.apache.commons.jexl3.introspection.JexlPropertySet getPropertySet(java.lang.Object,java.lang.Object,java.lang.Object)>  reachable from create  (depth 20)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> executeAssign -> setContextVariable -> set -> getPropertySet
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: java.util.List getResolvers(org.apache.commons.jexl3.JexlOperator,java.lang.Object)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getAttribute -> getResolvers
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: int getVersion()>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> <init> -> <init> -> getVersion
+  TriggeredTraversal[<org.apache.commons.jexl3.internal.introspection.SandboxUberspect: void setClassLoader(java.lang.ClassLoader)>  reachable from create  (depth 3)]
+      path: create -> <init> -> setClassLoader
+  TriggeredTraversal[<org.apache.commons.jexl3.introspection.JexlPermissions$Delegate: boolean allow(java.lang.Class)>  reachable from setDefaultPermissions  (depth 31)]
+      path: setDefaultPermissions -> <clinit> -> parse -> parse -> parse -> readPackages -> apply -> apply -> apply -> apply -> open -> get -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> lambda$getResources$17 -> getResources -> findResourcesAsList -> findResource -> run -> find -> containsImageLocation -> <clinit> -> getImageReader -> get -> apply -> solveClassName -> getClassByName -> getClassByName -> allow
+  TriggeredTraversal[<org.apache.commons.jexl3.introspection.JexlPermissions$Delegate: boolean allow(java.lang.reflect.Constructor)>  reachable from create  (depth 20)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getConstructor -> discover -> getConstructor -> allow
+  TriggeredTraversal[<org.apache.commons.jexl3.introspection.JexlPermissions$Delegate: boolean allow(java.lang.reflect.Field)>  reachable from create  (depth 23)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getAttribute -> getPropertyGet -> discover -> getField -> getMap -> <init> -> allow
+  TriggeredTraversal[<org.apache.commons.jexl3.introspection.JexlPermissions$Delegate: boolean allow(java.lang.reflect.Method)>  reachable from create  (depth 25)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getAttribute -> getPropertyGet -> discover -> getField -> getMap -> <init> -> create -> populateWithClass -> allow
+  TriggeredTraversal[<org.apache.commons.jexl3.introspection.JexlUberspect$JexlResolver: org.apache.commons.jexl3.introspection.JexlPropertyGet getPropertyGet(org.apache.commons.jexl3.introspection.JexlUberspect,java.lang.Object,java.lang.Object)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> getAttribute -> getPropertyGet -> getPropertyGet
+  TriggeredTraversal[<org.apache.commons.jexl3.introspection.JexlUberspect$JexlResolver: org.apache.commons.jexl3.introspection.JexlPropertySet getPropertySet(org.apache.commons.jexl3.introspection.JexlUberspect,java.lang.Object,java.lang.Object,java.lang.Object)>  reachable from create  (depth 20)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> executeAssign -> setAttribute -> getPropertySet -> getPropertySet
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.ASTIdentifierAccessJxlt: void setIdentifier(java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 43)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlExpression -> Expression -> AssignmentExpression -> ConditionalExpression -> ConditionalOrExpression -> ConditionalAndExpression -> InclusiveOrExpression -> ExclusiveOrExpression -> AndExpression -> EqualityExpression -> RelationalExpression -> ShiftExpression -> AdditiveExpression -> MultiplicativeExpression -> UnaryExpression -> PostfixExpression -> ValueExpression -> MemberExpression -> MemberAccess -> IdentifierAccess -> setIdentifier
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.ASTJxltLiteral: void setLiteral(java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 43)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlExpression -> Expression -> AssignmentExpression -> ConditionalExpression -> ConditionalOrExpression -> ConditionalAndExpression -> InclusiveOrExpression -> ExclusiveOrExpression -> AndExpression -> EqualityExpression -> RelationalExpression -> ShiftExpression -> AdditiveExpression -> MultiplicativeExpression -> UnaryExpression -> PostfixExpression -> ValueExpression -> PrimaryExpression -> Literal -> JxltLiteral -> setLiteral
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.JexlNode: boolean isStrictOperator(org.apache.commons.jexl3.JexlArithmetic)>  reachable from create  (depth 18)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> isStrictOperand -> isStrictOperator
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.JexlParser: java.lang.Object resolveConstant(java.lang.String)>  reachable from create  (depth 29)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlScript -> Statement -> StatementSink -> SwitchStatement -> SwitchStatementCase -> constLiteral -> resolveConstant
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.JexlParser: void jjtreeCloseNodeScope(org.apache.commons.jexl3.parser.JexlNode)>  reachable from create  (depth 24)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlExpression -> jjtreeCloseNodeScope
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.JexlParser: org.apache.commons.jexl3.parser.ASTJexlScript jxltParse(org.apache.commons.jexl3.JexlInfo,org.apache.commons.jexl3.JexlFeatures,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 21)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.JexlParser: org.apache.commons.jexl3.JxltEngine$Expression parseInterpolation(org.apache.commons.jexl3.JexlInfo,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 44)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlExpression -> Expression -> AssignmentExpression -> ConditionalExpression -> ConditionalOrExpression -> ConditionalAndExpression -> InclusiveOrExpression -> ExclusiveOrExpression -> AndExpression -> EqualityExpression -> RelationalExpression -> ShiftExpression -> AdditiveExpression -> MultiplicativeExpression -> UnaryExpression -> PostfixExpression -> ValueExpression -> MemberExpression -> MemberAccess -> IdentifierAccess -> setIdentifier -> parseInterpolation
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.OperatorController: boolean isStrict(org.apache.commons.jexl3.JexlArithmetic,org.apache.commons.jexl3.parser.JexlNode)>  reachable from create  (depth 19)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> isStrictOperand -> isStrictOperator -> isStrict
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.Parser: org.apache.commons.jexl3.parser.ASTJexlScript parse(org.apache.commons.jexl3.JexlInfo,org.apache.commons.jexl3.JexlFeatures,java.lang.String,org.apache.commons.jexl3.internal.Scope)>  reachable from create  (depth 22)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.Parser: org.apache.commons.jexl3.parser.ASTJexlScript JexlScript(org.apache.commons.jexl3.internal.Scope,org.apache.commons.jexl3.JexlFeatures)>  reachable from create  (depth 23)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlScript
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.Parser: org.apache.commons.jexl3.parser.ASTJexlScript JexlExpression(org.apache.commons.jexl3.internal.Scope,org.apache.commons.jexl3.JexlFeatures)>  reachable from create  (depth 23)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlExpression
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.Parser: void SwitchStatementCase(org.apache.commons.jexl3.parser.JexlParser$SwitchSet)>  reachable from create  (depth 27)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlScript -> Statement -> StatementSink -> SwitchStatement -> SwitchStatementCase
+  TriggeredTraversal[<org.apache.commons.jexl3.parser.Parser: void SwitchExpressionCase(org.apache.commons.jexl3.parser.JexlParser$SwitchSet)>  reachable from create  (depth 27)]
+      path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlScript -> Statement -> StatementSink -> SwitchStatement -> SwitchExpressionCase
+
+$ARTIFACT_ROOT/experiments/EL/mvn/commons-jexl3/lib/commons-jexl3-3.6.2.jar time= 14.9s  topology=18    methods(composite)=476   traversals=96   triggered=96 
+wrote findings JSON to $ARTIFACT_ROOT/experiments/EL/mvn/commons-jexl3/results/findings.json

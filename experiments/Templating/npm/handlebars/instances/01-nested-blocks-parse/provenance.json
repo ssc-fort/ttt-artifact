@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/Templating/npm/handlebars/results/findings.json",
+  "match": "validateAstNode (recursive AST validation, reachable from parse)",
+  "note": "Jelly-TTT-informed (Jelly call-graph backend): deeply nested block helpers build a deeply nested AST that drives the recursive AST-validation traversal validateAstNode, reached from Handlebars.parse."
+}

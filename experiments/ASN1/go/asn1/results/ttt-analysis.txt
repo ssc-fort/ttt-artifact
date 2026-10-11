@@ -1,0 +1,28 @@
+go-ttt — encoding/asn1  (29 entry points, 263 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                               ON                  HEAP-FLOW  TRIGGERED
+  (*encoding/asn1.taggedEncoder).Encode  asn1.taggedEncoder  yes        yes
+  (*encoding/asn1.taggedEncoder).Len     asn1.taggedEncoder  yes        yes
+  (encoding/asn1.multiEncoder).Encode    asn1.encoder        yes        yes
+  (encoding/asn1.multiEncoder).Len       asn1.encoder        yes        yes
+  (encoding/asn1.setEncoder).Encode      asn1.encoder        yes        yes
+  (encoding/asn1.setEncoder).Len         asn1.encoder        yes        yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                               VIA           TRIGGERED  SITE
+  (*encoding/asn1.taggedEncoder).Encode  input buffer  yes        /usr/local/go/src/encoding/asn1/marshal.go:137:15
+  (encoding/asn1.multiEncoder).Encode    input buffer  yes        /usr/local/go/src/encoding/asn1/marshal.go:78:11
+  encoding/asn1.parseField               input buffer  yes        /usr/local/go/src/encoding/asn1/asn1.go:980:33
+  encoding/asn1.parseSequenceOf          input buffer  yes        /usr/local/go/src/encoding/asn1/asn1.go:681:27
+    resolves via encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:562:12
+    resolves via encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:585:11
+    resolves via encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:603:13
+    resolves via encoding/asn1.parseBitString (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:205:8
+    resolves via encoding/asn1.parseBase128Int (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:311:13

@@ -1,0 +1,50 @@
+go-ttt — github.com/vektah/gqlparser/v2/...  (201 entry points, 669 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER              FIELD         COMPONENT                         KIND      EDGE   ALIASING
+  ast.Definition         Directives    ast.Definition via ast.Directive  INDIRECT  SLICE  ALIASABLE
+  ast.Field              SelectionSet  ast.Selection                     IFACE     SLICE  ALIASABLE
+  ast.InlineFragment     SelectionSet  ast.Selection                     IFACE     SLICE  ALIASABLE
+  rules.ConflictMessage  SubMessage    rules.ConflictMessage             SELF      SLICE  ALIASABLE
+
+  evidence for aliasable edges:
+    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeDefinition (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:364:6
+    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeExtension (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:529:6
+    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseInputObjectTypeDefinition (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:404:6
+    ast.Field.SelectionSet  ALIASED: (*github.com/vektah/gqlparser/v2/ast.Field).UnmarshalJSON (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:197:6
+    ast.InlineFragment.SelectionSet  ALIASED: (*github.com/vektah/gqlparser/v2/ast.InlineFragment).UnmarshalJSON (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:106:6
+    rules.ConflictMessage.SubMessage  ALIASED: (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflict (load) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:549:13
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                                                                                        ON                      HEAP-FLOW  TRIGGERED
+  (*github.com/vektah/gqlparser/v2/ast.Type).IsCompatible                                                                         ast.Type                yes        yes
+  (*github.com/vektah/gqlparser/v2/ast.Type).Name                                                                                 ast.Type                yes        yes
+  (*github.com/vektah/gqlparser/v2/ast.Type).String                                                                               ast.Type                yes        yes
+  (*github.com/vektah/gqlparser/v2/ast.Value).String                                                                              ast.Value               yes        yes
+  (*github.com/vektah/gqlparser/v2/ast.Value).Value                                                                               ast.Value               yes        yes
+  (*github.com/vektah/gqlparser/v2/formatter.formatter).FormatField                                                               ast.Field               yes        yes
+  (*github.com/vektah/gqlparser/v2/formatter.formatter).FormatInlineFragment                                                      ast.InlineFragment      yes        yes
+  (*github.com/vektah/gqlparser/v2/formatter.formatter).FormatSelection                                                           ast.Selection           yes        yes
+  (*github.com/vektah/gqlparser/v2/formatter.formatter).FormatSelectionSet                                                        ast.Selection           yes        yes
+  (*github.com/vektah/gqlparser/v2/validator.varValidator).validateVarType                                                        ast.Type                yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/core.Walker).walkSelection                                                           ast.Definition          yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/core.Walker).walkSelectionSet                                                        ast.Definition          yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/core.Walker).walkValue                                                               ast.Value               yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/rules.ConflictMessage).String                                                        rules.ConflictMessage   yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).collectConflictsBetweenFieldsAndFragment  ast.FragmentSpread      yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).collectConflictsBetweenFragments          ast.FragmentSpread      yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).collectConflictsBetweenFragments$1        ast.FragmentSpread      yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflict                              ast.Field               yes        yes
+  (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflictsBetweenSubSelectionSets      ast.Selection           yes        yes
+  github.com/vektah/gqlparser/v2/validator.isCovariant                                                                            ast.Type                yes        yes
+  github.com/vektah/gqlparser/v2/validator/rules.checkDepthField                                                                  ast.Field               yes        yes
+  github.com/vektah/gqlparser/v2/validator/rules.checkDepthFragmentSpread                                                         ast.FragmentSpread      yes        yes
+  github.com/vektah/gqlparser/v2/validator/rules.checkDepthSelectionSet                                                           ast.Selection           yes        yes
+  github.com/vektah/gqlparser/v2/validator/rules.doTypesConflict                                                                  ast.Type                yes        yes
+  github.com/vektah/gqlparser/v2/validator/rules.getFieldsAndFragmentNames$1                                                      ast.Selection           yes        yes
+  github.com/vektah/gqlparser/v2/validator/rules.init$13$1$1                                                                      ast.FragmentDefinition  yes        yes
+  github.com/vektah/gqlparser/v2/validator/rules.retrieveTopFieldNames$1                                                          ast.Selection           yes        yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION  VIA  TRIGGERED  SITE
+  (none)

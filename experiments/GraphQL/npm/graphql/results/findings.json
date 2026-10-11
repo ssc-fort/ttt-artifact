@@ -1,0 +1,1138 @@
+{
+  "target": "graphql",
+  "backend": "jelly",
+  "analysisMillis": 1425,
+  "jelly": {
+    "functions": 2772,
+    "funEdges": 5443,
+    "files": 262
+  },
+  "composites": [
+    {
+      "container": "collectFieldsImpl",
+      "component": "collectFieldsImpl",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "executeFields",
+      "component": "executeFields",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "executeField",
+      "component": "executeField",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "completeValue",
+      "component": "completeValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "completeAbstractValue",
+      "component": "completeAbstractValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "completeObjectValue",
+      "component": "completeObjectValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "getDirectiveValues",
+      "component": "getDirectiveValues",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "getArgumentValues",
+      "component": "getArgumentValues",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "formatValue",
+      "component": "formatValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "formatObjectValue",
+      "component": "formatObjectValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "formatArray",
+      "component": "formatArray",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Parser",
+      "component": "Parser",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "print",
+      "component": "print",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "isInputType",
+      "component": "isInputType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "isOutputType",
+      "component": "isOutputType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "defineFieldMap",
+      "component": "defineFieldMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "defineInputFieldMap",
+      "component": "defineInputFieldMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "argsToArgsConfig",
+      "component": "argsToArgsConfig",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "GraphQLEnumType",
+      "component": "GraphQLEnumType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "parseLiteral",
+      "component": "parseLiteral",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "collectReferencedTypes",
+      "component": "collectReferencedTypes",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "detectCycleRecursive",
+      "component": "detectCycleRecursive",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "astFromValue",
+      "component": "astFromValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "getType",
+      "component": "getType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "buildType",
+      "component": "buildType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "buildField",
+      "component": "buildField",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "buildInputValue",
+      "component": "buildInputValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "buildEnumDef",
+      "component": "buildEnumDef",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "buildFieldDefMap",
+      "component": "buildFieldDefMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "buildInputValueDefMap",
+      "component": "buildInputValueDefMap",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "coerceInputValueImpl",
+      "component": "coerceInputValueImpl",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "replaceType",
+      "component": "replaceType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "extendField",
+      "component": "extendField",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "getWrappedType",
+      "component": "getWrappedType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "getDeprecationReason",
+      "component": "getDeprecationReason",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "isChangeSafeForObjectOrInterfaceField",
+      "component": "isChangeSafeForObjectOrInterfaceField",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "isChangeSafeForInputObjectFieldOrFieldArg",
+      "component": "isChangeSafeForInputObjectFieldOrFieldArg",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "sortArgs",
+      "component": "sortArgs",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "collectTransitiveDependencies",
+      "component": "collectTransitiveDependencies",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "sortValueNode",
+      "component": "sortValueNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "isEqualType",
+      "component": "isEqualType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "isTypeSubTypeOf",
+      "component": "isTypeSubTypeOf",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "typeFromAST",
+      "component": "typeFromAST",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "getFieldDef",
+      "component": "getFieldDef",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "TypeInfo",
+      "component": "TypeInfo",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "valueFromAST",
+      "component": "valueFromAST",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "valueFromASTUntyped",
+      "component": "valueFromASTUntyped",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "checkDepth",
+      "component": "checkDepth",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "collectConflictsBetweenFieldsAndFragment",
+      "component": "collectConflictsBetweenFieldsAndFragment",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "collectConflictsBetweenFragments",
+      "component": "collectConflictsBetweenFragments",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "findConflictsBetweenSubSelectionSets",
+      "component": "findConflictsBetweenSubSelectionSets",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "collectConflictsBetween",
+      "component": "collectConflictsBetween",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "findConflict",
+      "component": "findConflict",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "doTypesConflict",
+      "component": "doTypesConflict",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_collectFieldsAndFragmentNames",
+      "component": "_collectFieldsAndFragmentNames",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "PairSet",
+      "component": "PairSet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "collectFieldsImpl",
+      "componentType": "collectFieldsImpl",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectFieldsImpl",
+      "componentType": "collectFieldsImpl",
+      "flowConfirmed": true
+    },
+    {
+      "method": "executeFields",
+      "componentType": "executeFields",
+      "flowConfirmed": true
+    },
+    {
+      "method": "executeField",
+      "componentType": "executeField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "completeValue",
+      "componentType": "completeValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "completeAbstractValue",
+      "componentType": "completeAbstractValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "completeObjectValue",
+      "componentType": "completeObjectValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "executeFields",
+      "componentType": "executeFields",
+      "flowConfirmed": true
+    },
+    {
+      "method": "executeField",
+      "componentType": "executeField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "completeValue",
+      "componentType": "completeValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "completeAbstractValue",
+      "componentType": "completeAbstractValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "completeObjectValue",
+      "componentType": "completeObjectValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getDirectiveValues",
+      "componentType": "getDirectiveValues",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getArgumentValues",
+      "componentType": "getArgumentValues",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getDirectiveValues",
+      "componentType": "getDirectiveValues",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formatValue",
+      "componentType": "formatValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formatObjectValue",
+      "componentType": "formatObjectValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formatArray",
+      "componentType": "formatArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formatValue",
+      "componentType": "formatValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formatObjectValue",
+      "componentType": "formatObjectValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formatArray",
+      "componentType": "formatArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseSelectionSet",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseValueLiteral",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseList",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseObject",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseObjectField",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseDirectives",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseDirective",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseSchemaDefinition",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseArgumentDefs",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseSelectionSet",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseValueLiteral",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseList",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseObject",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseObjectField",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseDirectives",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseDirective",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseSchemaDefinition",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Parser.parseArgumentDefs",
+      "componentType": "Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "print",
+      "componentType": "print",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isInputType",
+      "componentType": "isInputType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isOutputType",
+      "componentType": "isOutputType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "defineFieldMap",
+      "componentType": "defineFieldMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "defineInputFieldMap",
+      "componentType": "defineInputFieldMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isInputType",
+      "componentType": "isInputType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isOutputType",
+      "componentType": "isOutputType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "defineFieldMap",
+      "componentType": "defineFieldMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "argsToArgsConfig",
+      "componentType": "argsToArgsConfig",
+      "flowConfirmed": true
+    },
+    {
+      "method": "GraphQLEnumType.parseLiteral",
+      "componentType": "GraphQLEnumType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "defineInputFieldMap",
+      "componentType": "defineInputFieldMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseLiteral",
+      "componentType": "parseLiteral",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectReferencedTypes",
+      "componentType": "collectReferencedTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectReferencedTypes",
+      "componentType": "collectReferencedTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "detectCycleRecursive",
+      "componentType": "detectCycleRecursive",
+      "flowConfirmed": true
+    },
+    {
+      "method": "detectCycleRecursive",
+      "componentType": "detectCycleRecursive",
+      "flowConfirmed": true
+    },
+    {
+      "method": "astFromValue",
+      "componentType": "astFromValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "astFromValue",
+      "componentType": "astFromValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getType",
+      "componentType": "getType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildType",
+      "componentType": "buildType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildField",
+      "componentType": "buildField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildInputValue",
+      "componentType": "buildInputValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getType",
+      "componentType": "getType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildType",
+      "componentType": "buildType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildEnumDef",
+      "componentType": "buildEnumDef",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildFieldDefMap",
+      "componentType": "buildFieldDefMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildField",
+      "componentType": "buildField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildInputValueDefMap",
+      "componentType": "buildInputValueDefMap",
+      "flowConfirmed": true
+    },
+    {
+      "method": "buildInputValue",
+      "componentType": "buildInputValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "coerceInputValueImpl",
+      "componentType": "coerceInputValueImpl",
+      "flowConfirmed": true
+    },
+    {
+      "method": "coerceInputValueImpl",
+      "componentType": "coerceInputValueImpl",
+      "flowConfirmed": true
+    },
+    {
+      "method": "replaceType",
+      "componentType": "replaceType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "extendField",
+      "componentType": "extendField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getWrappedType",
+      "componentType": "getWrappedType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "replaceType",
+      "componentType": "replaceType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "extendField",
+      "componentType": "extendField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getWrappedType",
+      "componentType": "getWrappedType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getDeprecationReason",
+      "componentType": "getDeprecationReason",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isChangeSafeForObjectOrInterfaceField",
+      "componentType": "isChangeSafeForObjectOrInterfaceField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isChangeSafeForInputObjectFieldOrFieldArg",
+      "componentType": "isChangeSafeForInputObjectFieldOrFieldArg",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isChangeSafeForObjectOrInterfaceField",
+      "componentType": "isChangeSafeForObjectOrInterfaceField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isChangeSafeForInputObjectFieldOrFieldArg",
+      "componentType": "isChangeSafeForInputObjectFieldOrFieldArg",
+      "flowConfirmed": true
+    },
+    {
+      "method": "replaceType",
+      "componentType": "replaceType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "sortArgs",
+      "componentType": "sortArgs",
+      "flowConfirmed": true
+    },
+    {
+      "method": "replaceType",
+      "componentType": "replaceType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "sortArgs",
+      "componentType": "sortArgs",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectTransitiveDependencies",
+      "componentType": "collectTransitiveDependencies",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectTransitiveDependencies",
+      "componentType": "collectTransitiveDependencies",
+      "flowConfirmed": true
+    },
+    {
+      "method": "sortValueNode",
+      "componentType": "sortValueNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "sortValueNode",
+      "componentType": "sortValueNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isEqualType",
+      "componentType": "isEqualType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isTypeSubTypeOf",
+      "componentType": "isTypeSubTypeOf",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isEqualType",
+      "componentType": "isEqualType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isTypeSubTypeOf",
+      "componentType": "isTypeSubTypeOf",
+      "flowConfirmed": true
+    },
+    {
+      "method": "typeFromAST",
+      "componentType": "typeFromAST",
+      "flowConfirmed": true
+    },
+    {
+      "method": "typeFromAST",
+      "componentType": "typeFromAST",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getFieldDef",
+      "componentType": "getFieldDef",
+      "flowConfirmed": true
+    },
+    {
+      "method": "TypeInfo.enter",
+      "componentType": "TypeInfo",
+      "flowConfirmed": true
+    },
+    {
+      "method": "getFieldDef",
+      "componentType": "getFieldDef",
+      "flowConfirmed": true
+    },
+    {
+      "method": "valueFromAST",
+      "componentType": "valueFromAST",
+      "flowConfirmed": true
+    },
+    {
+      "method": "valueFromAST",
+      "componentType": "valueFromAST",
+      "flowConfirmed": true
+    },
+    {
+      "method": "valueFromASTUntyped",
+      "componentType": "valueFromASTUntyped",
+      "flowConfirmed": true
+    },
+    {
+      "method": "valueFromASTUntyped",
+      "componentType": "valueFromASTUntyped",
+      "flowConfirmed": true
+    },
+    {
+      "method": "checkDepth",
+      "componentType": "checkDepth",
+      "flowConfirmed": true
+    },
+    {
+      "method": "checkDepth",
+      "componentType": "checkDepth",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectConflictsBetweenFieldsAndFragment",
+      "componentType": "collectConflictsBetweenFieldsAndFragment",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectConflictsBetweenFragments",
+      "componentType": "collectConflictsBetweenFragments",
+      "flowConfirmed": true
+    },
+    {
+      "method": "findConflictsBetweenSubSelectionSets",
+      "componentType": "findConflictsBetweenSubSelectionSets",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectConflictsBetween",
+      "componentType": "collectConflictsBetween",
+      "flowConfirmed": true
+    },
+    {
+      "method": "findConflict",
+      "componentType": "findConflict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "doTypesConflict",
+      "componentType": "doTypesConflict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_collectFieldsAndFragmentNames",
+      "componentType": "_collectFieldsAndFragmentNames",
+      "flowConfirmed": true
+    },
+    {
+      "method": "PairSet.has",
+      "componentType": "PairSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "PairSet.add",
+      "componentType": "PairSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectConflictsBetweenFieldsAndFragment",
+      "componentType": "collectConflictsBetweenFieldsAndFragment",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectConflictsBetweenFragments",
+      "componentType": "collectConflictsBetweenFragments",
+      "flowConfirmed": true
+    },
+    {
+      "method": "findConflictsBetweenSubSelectionSets",
+      "componentType": "findConflictsBetweenSubSelectionSets",
+      "flowConfirmed": true
+    },
+    {
+      "method": "collectConflictsBetween",
+      "componentType": "collectConflictsBetween",
+      "flowConfirmed": true
+    },
+    {
+      "method": "findConflict",
+      "componentType": "findConflict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "doTypesConflict",
+      "componentType": "doTypesConflict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_collectFieldsAndFragmentNames",
+      "componentType": "_collectFieldsAndFragmentNames",
+      "flowConfirmed": true
+    },
+    {
+      "method": "PairSet.has",
+      "componentType": "PairSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "PairSet.add",
+      "componentType": "PairSet",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "formatValue",
+      "entryPoint": "parse",
+      "callPathLength": 5
+    },
+    {
+      "method": "formatObjectValue",
+      "entryPoint": "parse",
+      "callPathLength": 6
+    },
+    {
+      "method": "formatArray",
+      "entryPoint": "parse",
+      "callPathLength": 7
+    },
+    {
+      "method": "formatValue",
+      "entryPoint": "parse",
+      "callPathLength": 5
+    },
+    {
+      "method": "formatObjectValue",
+      "entryPoint": "parse",
+      "callPathLength": 6
+    },
+    {
+      "method": "formatArray",
+      "entryPoint": "parse",
+      "callPathLength": 7
+    },
+    {
+      "method": "Parser.parseSelectionSet",
+      "entryPoint": "parse",
+      "callPathLength": 5
+    },
+    {
+      "method": "Parser.parseValueLiteral",
+      "entryPoint": "parse",
+      "callPathLength": 8
+    },
+    {
+      "method": "Parser.parseList",
+      "entryPoint": "parse",
+      "callPathLength": 9
+    },
+    {
+      "method": "Parser.parseObject",
+      "entryPoint": "parse",
+      "callPathLength": 9
+    },
+    {
+      "method": "Parser.parseObjectField",
+      "entryPoint": "parse",
+      "callPathLength": 11
+    },
+    {
+      "method": "Parser.parseDirectives",
+      "entryPoint": "parse",
+      "callPathLength": 5
+    },
+    {
+      "method": "Parser.parseDirective",
+      "entryPoint": "parse",
+      "callPathLength": 6
+    },
+    {
+      "method": "Parser.parseSchemaDefinition",
+      "entryPoint": "parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "Parser.parseArgumentDefs",
+      "entryPoint": "parse",
+      "callPathLength": 5
+    },
+    {
+      "method": "Parser.parseSelectionSet",
+      "entryPoint": "parse",
+      "callPathLength": 5
+    },
+    {
+      "method": "Parser.parseValueLiteral",
+      "entryPoint": "parse",
+      "callPathLength": 8
+    },
+    {
+      "method": "Parser.parseList",
+      "entryPoint": "parse",
+      "callPathLength": 9
+    },
+    {
+      "method": "Parser.parseObject",
+      "entryPoint": "parse",
+      "callPathLength": 9
+    },
+    {
+      "method": "Parser.parseObjectField",
+      "entryPoint": "parse",
+      "callPathLength": 11
+    },
+    {
+      "method": "Parser.parseDirectives",
+      "entryPoint": "parse",
+      "callPathLength": 5
+    },
+    {
+      "method": "Parser.parseDirective",
+      "entryPoint": "parse",
+      "callPathLength": 6
+    },
+    {
+      "method": "Parser.parseSchemaDefinition",
+      "entryPoint": "parse",
+      "callPathLength": 4
+    },
+    {
+      "method": "Parser.parseArgumentDefs",
+      "entryPoint": "parse",
+      "callPathLength": 5
+    }
+  ]
+}

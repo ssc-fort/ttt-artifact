@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/ASN1/mvn/bouncycastle/results/ttt-analysis.txt",
+  "note": "TTT-informed on bcprov-jdk18on 1.84 (analysis reproducible after upgrading the analyzer's shaded ASM to 9.8 so it reads the jar's Java-25 multi-release classes; see notes.md). TOPOLOGY: Composite[cont=ASN1Sequence, comp=ASN1Encodable, field=elements, kind=ARRAY] — self-referential via ASN1Encodable. TRAVERSAL (flow-confirmed): ASN1Sequence.getInstance/<init> recurse over the nested elements. PoV: deeply nested DER SEQUENCE (0x30) parsed by ASN1Primitive.fromByteArray."
+}

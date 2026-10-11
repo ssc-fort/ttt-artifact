@@ -1,0 +1,132 @@
+==================================================================
+TTT analysis report (Jelly backend): lib
+time: 0.5 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [15]
+  xe -> xe [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  blockquote -> blockquote [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  list -> list [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  link -> link [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  reflink -> reflink [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  emStrong -> emStrong [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  del -> del [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  l -> l [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  listitem -> listitem [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  strong -> strong [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  em -> em [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  image -> image [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  text -> text [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  walkTokens -> walkTokens [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  be -> be [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [36]
+  xe   (component xe) [confirmed]
+  blockquote   (component blockquote) [confirmed]
+  list   (component list) [confirmed]
+  link   (component link) [confirmed]
+  reflink   (component reflink) [confirmed]
+  emStrong   (component emStrong) [confirmed]
+  del   (component del) [confirmed]
+  l.lex   (component l) [confirmed]
+  l.blockTokens   (component l) [confirmed]
+  l.inlineTokens   (component l) [confirmed]
+  listitem   (component listitem) [confirmed]
+  strong   (component strong) [confirmed]
+  em   (component em) [confirmed]
+  image   (component image) [confirmed]
+  text   (component text) [confirmed]
+  l.parse   (component l) [confirmed]
+  l.parseInline   (component l) [confirmed]
+  walkTokens   (component walkTokens) [confirmed]
+  be   (component be) [confirmed]
+  blockquote   (component blockquote) [confirmed]
+  list   (component list) [confirmed]
+  link   (component link) [confirmed]
+  reflink   (component reflink) [confirmed]
+  emStrong   (component emStrong) [confirmed]
+  del   (component del) [confirmed]
+  l.lex   (component l) [confirmed]
+  l.blockTokens   (component l) [confirmed]
+  l.inlineTokens   (component l) [confirmed]
+  listitem   (component listitem) [confirmed]
+  strong   (component strong) [confirmed]
+  em   (component em) [confirmed]
+  image   (component image) [confirmed]
+  text   (component text) [confirmed]
+  l.parse   (component l) [confirmed]
+  l.parseInline   (component l) [confirmed]
+  walkTokens   (component walkTokens) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [34]
+  xe   <- entry lex
+      path: lex -> inlineTokens -> reflink -> xe
+  blockquote   <- entry lex
+      path: lex -> blockTokens -> blockquote
+  list   <- entry lex
+      path: lex -> blockTokens -> list
+  link   <- entry lex
+      path: lex -> inlineTokens -> link
+  reflink   <- entry lex
+      path: lex -> inlineTokens -> reflink
+  emStrong   <- entry lex
+      path: lex -> inlineTokens -> emStrong
+  del   <- entry lex
+      path: lex -> inlineTokens -> del
+  l.lex   <- entry lex
+      path: lex
+  l.blockTokens   <- entry lex
+      path: lex -> blockTokens
+  l.inlineTokens   <- entry lex
+      path: lex -> inlineTokens
+  listitem   <- entry lex
+      path: lex -> blockTokens -> list -> listitem
+  strong   <- entry lex
+      path: lex -> blockTokens -> text -> parseInline -> strong
+  em   <- entry lex
+      path: lex -> blockTokens -> text -> parseInline -> em
+  image   <- entry lex
+      path: lex -> blockTokens -> text -> parseInline -> image
+  text   <- entry lex
+      path: lex -> blockTokens -> text
+  l.parse   <- entry lex
+      path: lex -> blockTokens -> blockquote -> parse
+  l.parseInline   <- entry lex
+      path: lex -> blockTokens -> text -> parseInline
+  be   <- entry lex
+      path: lex -> inlineTokens -> reflink -> be
+  blockquote   <- entry lex
+      path: lex -> blockTokens -> blockquote
+  list   <- entry lex
+      path: lex -> blockTokens -> list
+  link   <- entry lex
+      path: lex -> inlineTokens -> link
+  reflink   <- entry lex
+      path: lex -> inlineTokens -> reflink
+  emStrong   <- entry lex
+      path: lex -> inlineTokens -> emStrong
+  del   <- entry lex
+      path: lex -> inlineTokens -> del
+  l.lex   <- entry lex
+      path: lex
+  l.blockTokens   <- entry lex
+      path: lex -> blockTokens
+  l.inlineTokens   <- entry lex
+      path: lex -> inlineTokens
+  listitem   <- entry lex
+      path: lex -> blockTokens -> list -> listitem
+  strong   <- entry lex
+      path: lex -> blockTokens -> text -> parseInline -> strong
+  em   <- entry lex
+      path: lex -> blockTokens -> text -> parseInline -> em
+  image   <- entry lex
+      path: lex -> blockTokens -> text -> parseInline -> image
+  text   <- entry lex
+      path: lex -> blockTokens -> text
+  l.parse   <- entry lex
+      path: lex -> blockTokens -> blockquote -> parse
+  l.parseInline   <- entry lex
+      path: lex -> blockTokens -> text -> parseInline
+
+lib                      time=0.5s  jelly_functions=314  edges=383  topology=15  traversals=36  triggered=34
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Markdown/npm/marked/results/findings.json

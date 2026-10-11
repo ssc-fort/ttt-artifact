@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/EL/go/expr/results/ttt-analysis.txt",
+  "note": "traceable to the triggered traversals (*expr/compiler.compiler).BinaryNode, .ArrayNode, .CallNode, .ChainNode, .ConditionalNode and .MapNode \u2014 the compiler's recursive AST walk, reached from expr.Compile, which is the API this PoV calls. The analysis also reports 8 composites on the ast node types."
+}

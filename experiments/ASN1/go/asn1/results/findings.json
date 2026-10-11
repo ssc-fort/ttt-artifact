@@ -1,0 +1,150 @@
+{
+  "target": "encoding/asn1",
+  "analysisMillis": 263,
+  "composites": [],
+  "traversals": [
+    {
+      "method": "(*encoding/asn1.taggedEncoder).Encode",
+      "componentType": "encoding/asn1.taggedEncoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/marshal.go:135:25"
+    },
+    {
+      "method": "(*encoding/asn1.taggedEncoder).Len",
+      "componentType": "encoding/asn1.taggedEncoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/marshal.go:131:25"
+    },
+    {
+      "method": "(encoding/asn1.multiEncoder).Encode",
+      "componentType": "encoding/asn1.encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/marshal.go:75:23"
+    },
+    {
+      "method": "(encoding/asn1.multiEncoder).Len",
+      "componentType": "encoding/asn1.encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/marshal.go:67:23"
+    },
+    {
+      "method": "(encoding/asn1.setEncoder).Encode",
+      "componentType": "encoding/asn1.encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/marshal.go:93:21"
+    },
+    {
+      "method": "(encoding/asn1.setEncoder).Len",
+      "componentType": "encoding/asn1.encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/marshal.go:85:21"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*encoding/asn1.taggedEncoder).Encode",
+      "entryPoint": "(*encoding/asn1.taggedEncoder).Encode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*encoding/asn1.taggedEncoder).Len",
+      "entryPoint": "(*encoding/asn1.taggedEncoder).Len",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(encoding/asn1.multiEncoder).Encode",
+      "entryPoint": "(encoding/asn1.multiEncoder).Encode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(encoding/asn1.multiEncoder).Len",
+      "entryPoint": "(encoding/asn1.multiEncoder).Len",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(encoding/asn1.setEncoder).Encode",
+      "entryPoint": "(encoding/asn1.setEncoder).Encode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(encoding/asn1.setEncoder).Len",
+      "entryPoint": "(encoding/asn1.setEncoder).Len",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*encoding/asn1.taggedEncoder).Encode",
+      "entryPoint": "(*encoding/asn1.taggedEncoder).Encode",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "(encoding/asn1.multiEncoder).Encode",
+      "entryPoint": "(encoding/asn1.multiEncoder).Encode",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "encoding/asn1.parseField",
+      "entryPoint": "encoding/asn1.UnmarshalWithParams",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "encoding/asn1.parseSequenceOf",
+      "entryPoint": "encoding/asn1.UnmarshalWithParams",
+      "callPathLength": 3,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*encoding/asn1.taggedEncoder).Encode",
+      "via": "input buffer",
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/marshal.go:137:15"
+    },
+    {
+      "func": "(encoding/asn1.multiEncoder).Encode",
+      "via": "input buffer",
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/marshal.go:78:11"
+    },
+    {
+      "func": "encoding/asn1.parseField",
+      "via": "input buffer",
+      "resolutionSites": [
+        "encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:562:12",
+        "encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:585:11",
+        "encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:603:13",
+        "encoding/asn1.parseBitString (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:205:8"
+      ],
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/asn1.go:980:33"
+    },
+    {
+      "func": "encoding/asn1.parseSequenceOf",
+      "via": "input buffer",
+      "resolutionSites": [
+        "encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:562:12",
+        "encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:585:11",
+        "encoding/asn1.parseTagAndLength (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:603:13",
+        "encoding/asn1.parseBase128Int (slice index) at /usr/local/go/src/encoding/asn1/asn1.go:311:13"
+      ],
+      "triggered": true,
+      "pos": "/usr/local/go/src/encoding/asn1/asn1.go:681:27"
+    }
+  ],
+  "entryPoints": 29
+}

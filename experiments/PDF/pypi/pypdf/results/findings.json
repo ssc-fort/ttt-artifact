@@ -1,0 +1,3264 @@
+{
+  "target": "pypdf",
+  "analysisMillis": 25218,
+  "composites": [
+    {
+      "container": "_doc_common.PdfDocCommon",
+      "component": "_doc_common.PdfDocCommon",
+      "intermediate": null,
+      "field": "flattened_pages",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_doc_common.LazyDict",
+      "component": "_doc_common.LazyDict",
+      "intermediate": null,
+      "field": "_raw_dict",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_reader.PdfReader",
+      "component": "_reader.PdfReader",
+      "intermediate": null,
+      "field": "flattened_pages",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_reader.PdfReader",
+      "component": "_reader.PdfReader",
+      "intermediate": null,
+      "field": "resolved_objects",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_reader.PdfReader",
+      "component": "_reader.PdfReader",
+      "intermediate": null,
+      "field": "xref",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_reader.PdfReader",
+      "component": "_reader.PdfReader",
+      "intermediate": null,
+      "field": "xref_free_entry",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_reader.PdfReader",
+      "component": "_reader.PdfReader",
+      "intermediate": null,
+      "field": "xref_objStm",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_writer.PdfWriter",
+      "component": "_writer.PdfWriter",
+      "intermediate": null,
+      "field": "flattened_pages",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_writer.PdfWriter",
+      "component": "_writer.PdfWriter",
+      "intermediate": null,
+      "field": "_idnum_hash",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_writer.PdfWriter",
+      "component": "_writer.PdfWriter",
+      "intermediate": null,
+      "field": "_id_translated",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "generic._data_structures.ContentStream",
+      "component": "generic._data_structures.ContentStream",
+      "intermediate": null,
+      "field": "_operations",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "xmp.XmpInformation",
+      "component": "xmp.XmpInformation",
+      "intermediate": null,
+      "field": "_custom_properties",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_codecs._codecs.LzwCodec",
+      "component": "_codecs._codecs.LzwCodec",
+      "intermediate": null,
+      "field": "_and_table",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "_crypt_providers._pycryptodome.CryptRC4",
+      "component": "_crypt_providers._pycryptodome.CryptRC4",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_crypt_providers._pycryptodome.CryptAES",
+      "component": "_crypt_providers._pycryptodome.CryptAES",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_doc_common.DocumentInformation",
+      "component": "_doc_common.DocumentInformation",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_doc_common.PdfDocCommon",
+      "component": "_doc_common.PdfDocCommon",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_doc_common.LazyDict",
+      "component": "_doc_common.LazyDict",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_encryption.CryptFilter",
+      "component": "_encryption.CryptFilter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_encryption.Encryption",
+      "component": "_encryption.Encryption",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_page.PageObject",
+      "component": "_page.PageObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_page",
+      "component": "_page",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_reader.PdfReader",
+      "component": "_reader.PdfReader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_text_extraction._layout_mode._fixed_width_page",
+      "component": "_text_extraction._layout_mode._fixed_width_page",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_writer.PdfWriter",
+      "component": "_writer.PdfWriter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_writer",
+      "component": "_writer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._base.AnnotationDictionary",
+      "component": "annotations._base.AnnotationDictionary",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.Text",
+      "component": "annotations._markup_annotations.Text",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.FreeText",
+      "component": "annotations._markup_annotations.FreeText",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.Line",
+      "component": "annotations._markup_annotations.Line",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.PolyLine",
+      "component": "annotations._markup_annotations.PolyLine",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.Rectangle",
+      "component": "annotations._markup_annotations.Rectangle",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.Highlight",
+      "component": "annotations._markup_annotations.Highlight",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.Ellipse",
+      "component": "annotations._markup_annotations.Ellipse",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.Polygon",
+      "component": "annotations._markup_annotations.Polygon",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._non_markup_annotations.Link",
+      "component": "annotations._non_markup_annotations.Link",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._non_markup_annotations.Popup",
+      "component": "annotations._non_markup_annotations.Popup",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters.LZWDecode",
+      "component": "filters.LZWDecode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters.JBIG2Decode",
+      "component": "filters.JBIG2Decode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters.Decoder",
+      "component": "filters.Decoder",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters",
+      "component": "filters",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._appearance_stream.BaseStreamAppearance",
+      "component": "generic._appearance_stream.BaseStreamAppearance",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._appearance_stream.TextStreamAppearance",
+      "component": "generic._appearance_stream.TextStreamAppearance",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.IndirectObject",
+      "component": "generic._base.IndirectObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.FloatObject",
+      "component": "generic._base.FloatObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.NumberObject",
+      "component": "generic._base.NumberObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.TextStringObject",
+      "component": "generic._base.TextStringObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures.ArrayObject",
+      "component": "generic._data_structures.ArrayObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures.DictionaryObject",
+      "component": "generic._data_structures.DictionaryObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures.TreeObject",
+      "component": "generic._data_structures.TreeObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures.StreamObject",
+      "component": "generic._data_structures.StreamObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures.EncodedStreamObject",
+      "component": "generic._data_structures.EncodedStreamObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures.ContentStream",
+      "component": "generic._data_structures.ContentStream",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures.Field",
+      "component": "generic._data_structures.Field",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures.Destination",
+      "component": "generic._data_structures.Destination",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._data_structures",
+      "component": "generic._data_structures",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._image_xobject",
+      "component": "generic._image_xobject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._outline.OutlineItem",
+      "component": "generic._outline.OutlineItem",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._rectangle.RectangleObject",
+      "component": "generic._rectangle.RectangleObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._viewerpref.ViewerPreferences",
+      "component": "generic._viewerpref.ViewerPreferences",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "pagerange.PageRange",
+      "component": "pagerange.PageRange",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "xmp._XmpBuilder",
+      "component": "xmp._XmpBuilder",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "xmp.XmpInformation",
+      "component": "xmp.XmpInformation",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._utils",
+      "component": "generic._utils",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.NameObject",
+      "component": "generic._base.NameObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.NullObject",
+      "component": "generic._base.NullObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.BooleanObject",
+      "component": "generic._base.BooleanObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_utils",
+      "component": "_utils",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._fit.Fit",
+      "component": "generic._fit.Fit",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations",
+      "component": "annotations._markup_annotations",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_utils.Version",
+      "component": "_utils.Version",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_codecs",
+      "component": "_codecs",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_font.FontDescriptor",
+      "component": "_font.FontDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_font.Font",
+      "component": "_font.Font",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "annotations._markup_annotations.MarkupAnnotation",
+      "component": "annotations._markup_annotations.MarkupAnnotation",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._link",
+      "component": "generic._link",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.ByteStringObject",
+      "component": "generic._base.ByteStringObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base.PdfObject",
+      "component": "generic._base.PdfObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._link.NamedReferenceLink",
+      "component": "generic._link.NamedReferenceLink",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_crypt_providers._pycryptodome",
+      "component": "_crypt_providers._pycryptodome",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_encryption.AlgV5",
+      "component": "_encryption.AlgV5",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_encryption.AlgV4",
+      "component": "_encryption.AlgV4",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_crypt_providers._fallback",
+      "component": "_crypt_providers._fallback",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_page.ImageFile",
+      "component": "_page.ImageFile",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_encryption",
+      "component": "_encryption",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "generic._base",
+      "component": "generic._base",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters.CCITTFaxDecode",
+      "component": "filters.CCITTFaxDecode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters.ASCII85Decode",
+      "component": "filters.ASCII85Decode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters.FlateDecode",
+      "component": "filters.FlateDecode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters.ASCIIHexDecode",
+      "component": "filters.ASCIIHexDecode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_codecs._codecs.LzwCodec",
+      "component": "_codecs._codecs.LzwCodec",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "filters.RunLengthDecode",
+      "component": "filters.RunLengthDecode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "_crypt_providers._pycryptodome.CryptRC4.encrypt",
+      "componentType": "_crypt_providers._pycryptodome.CryptRC4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.CryptRC4.decrypt",
+      "componentType": "_crypt_providers._pycryptodome.CryptRC4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.CryptAES.encrypt",
+      "componentType": "_crypt_providers._pycryptodome.CryptAES",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.CryptAES.decrypt",
+      "componentType": "_crypt_providers._pycryptodome.CryptAES",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.DocumentInformation.__init__",
+      "componentType": "_doc_common.DocumentInformation",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._get_named_destinations",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._get_qualified_field_name",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._get_outline",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._flatten",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.LazyDict.__getitem__",
+      "componentType": "_doc_common.LazyDict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.CryptFilter.encrypt_object",
+      "componentType": "_encryption.CryptFilter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.CryptFilter.decrypt_object",
+      "componentType": "_encryption.CryptFilter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.Encryption.encrypt_object",
+      "componentType": "_encryption.Encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.Encryption.decrypt_object",
+      "componentType": "_encryption.Encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.PageObject.__init__",
+      "componentType": "_page.PageObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.PageObject.hash_bin",
+      "componentType": "_page.PageObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.PageObject.hash_value_data",
+      "componentType": "_page.PageObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.PageObject._get_ids_image",
+      "componentType": "_page.PageObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.PageObject._get_image",
+      "componentType": "_page.PageObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.PageObject.scale",
+      "componentType": "_page.PageObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page._get_fonts_walk",
+      "componentType": "_page",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader.close",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._get_named_destinations",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_text_extraction._layout_mode._fixed_width_page.recurse_to_target_op",
+      "componentType": "_text_extraction._layout_mode._fixed_width_page",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._add_object",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.update_page_form_field_values",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.reattach_fields",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.add_outline_item_destination",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.add_outline_item",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.remove_objects_from_page",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._remove_objects_from_page__clean_forms",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._get_filtered_outline",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._insert_filtered_outline",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.find_outline_item",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer._pdf_objectify",
+      "componentType": "_writer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._base.AnnotationDictionary.__init__",
+      "componentType": "annotations._base.AnnotationDictionary",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.Text.__init__",
+      "componentType": "annotations._markup_annotations.Text",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.FreeText.__init__",
+      "componentType": "annotations._markup_annotations.FreeText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.Line.__init__",
+      "componentType": "annotations._markup_annotations.Line",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.PolyLine.__init__",
+      "componentType": "annotations._markup_annotations.PolyLine",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.Rectangle.__init__",
+      "componentType": "annotations._markup_annotations.Rectangle",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.Highlight.__init__",
+      "componentType": "annotations._markup_annotations.Highlight",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.Ellipse.__init__",
+      "componentType": "annotations._markup_annotations.Ellipse",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.Polygon.__init__",
+      "componentType": "annotations._markup_annotations.Polygon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._non_markup_annotations.Link.__init__",
+      "componentType": "annotations._non_markup_annotations.Link",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._non_markup_annotations.Popup.__init__",
+      "componentType": "annotations._non_markup_annotations.Popup",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.LZWDecode.decode",
+      "componentType": "filters.LZWDecode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.JBIG2Decode.decode",
+      "componentType": "filters.JBIG2Decode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.Decoder.decode",
+      "componentType": "filters.Decoder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.decompress",
+      "componentType": "filters",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._appearance_stream.BaseStreamAppearance.__init__",
+      "componentType": "generic._appearance_stream.BaseStreamAppearance",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._appearance_stream.TextStreamAppearance._scale_text",
+      "componentType": "generic._appearance_stream.TextStreamAppearance",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._appearance_stream.TextStreamAppearance.__init__",
+      "componentType": "generic._appearance_stream.TextStreamAppearance",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.clone",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.get_object",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.__iter__",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.__float__",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.__int__",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.__str__",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.FloatObject.__new__",
+      "componentType": "generic._base.FloatObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NumberObject.__new__",
+      "componentType": "generic._base.NumberObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.TextStringObject.__new__",
+      "componentType": "generic._base.TextStringObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.replicate",
+      "componentType": "generic._data_structures.ArrayObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.clone",
+      "componentType": "generic._data_structures.ArrayObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.hash_bin",
+      "componentType": "generic._data_structures.ArrayObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.write_to_stream",
+      "componentType": "generic._data_structures.ArrayObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.replicate",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject._clone",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.hash_bin",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.__setitem__",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.setdefault",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.__getitem__",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.write_to_stream",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.TreeObject.__init__",
+      "componentType": "generic._data_structures.TreeObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.TreeObject.inc_parent_counter_default",
+      "componentType": "generic._data_structures.TreeObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.TreeObject.inc_parent_counter_outline",
+      "componentType": "generic._data_structures.TreeObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.StreamObject.replicate",
+      "componentType": "generic._data_structures.StreamObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.StreamObject._clone",
+      "componentType": "generic._data_structures.StreamObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.StreamObject.hash_bin",
+      "componentType": "generic._data_structures.StreamObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.StreamObject.hash_value_data",
+      "componentType": "generic._data_structures.StreamObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.StreamObject.write_to_stream",
+      "componentType": "generic._data_structures.StreamObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.EncodedStreamObject.get_data",
+      "componentType": "generic._data_structures.EncodedStreamObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.EncodedStreamObject.set_data",
+      "componentType": "generic._data_structures.EncodedStreamObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ContentStream.replicate",
+      "componentType": "generic._data_structures.ContentStream",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ContentStream.set_data",
+      "componentType": "generic._data_structures.ContentStream",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ContentStream.write_to_stream",
+      "componentType": "generic._data_structures.ContentStream",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.Field.__init__",
+      "componentType": "generic._data_structures.Field",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.Destination.__init__",
+      "componentType": "generic._data_structures.Destination",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.Destination.write_to_stream",
+      "componentType": "generic._data_structures.Destination",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.read_object",
+      "componentType": "generic._data_structures",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._image_xobject._get_image_mode",
+      "componentType": "generic._image_xobject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._image_xobject._xobj_to_image",
+      "componentType": "generic._image_xobject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._outline.OutlineItem.write_to_stream",
+      "componentType": "generic._outline.OutlineItem",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._rectangle.RectangleObject.__init__",
+      "componentType": "generic._rectangle.RectangleObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._viewerpref.ViewerPreferences.__init__",
+      "componentType": "generic._viewerpref.ViewerPreferences",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._viewerpref.ViewerPreferences.__new__",
+      "componentType": "generic._viewerpref.ViewerPreferences",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pagerange.PageRange.indices",
+      "componentType": "pagerange.PageRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "xmp._XmpBuilder.__init__",
+      "componentType": "xmp._XmpBuilder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "xmp._XmpBuilder.start_element_handler",
+      "componentType": "xmp._XmpBuilder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "xmp._XmpBuilder.install",
+      "componentType": "xmp._XmpBuilder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "xmp.XmpInformation.write_to_stream",
+      "componentType": "xmp.XmpInformation",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters._decompress_with_limit",
+      "componentType": "filters",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._get_object_from_stream",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.read_from_stream",
+      "componentType": "generic._data_structures.ArrayObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._utils.read_string_from_stream",
+      "componentType": "generic._utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NameObject.unnumber",
+      "componentType": "generic._base.NameObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NameObject.read_from_stream",
+      "componentType": "generic._base.NameObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NumberObject.read_from_stream",
+      "componentType": "generic._base.NumberObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NullObject.read_from_stream",
+      "componentType": "generic._base.NullObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._utils.read_hex_string_from_stream",
+      "componentType": "generic._utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.BooleanObject.read_from_stream",
+      "componentType": "generic._base.BooleanObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject._read_unsized_from_stream",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.read_until_regex",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.read_from_stream",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._get_xref_issues",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._find_eof_marker",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._find_previous_startxref_pos",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.read_block_backwards",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.read_previous_line",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._find_startxref_pos",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._read_standard_xref_table",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._read_xref",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._read_xref_other_error",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._sanitize_pdf15_xref_stream_index_pairs",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._read_pdf15_xref_stream",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._process_xref_stream",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._read_xref_tables_and_trailers",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._rebuild_xref_table",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._build_destination",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._build_outline_item",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.insert_page",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._clone_outline",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._add_articles_thread",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.add_filtered_articles",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._create_stream",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._merge__process_named_dests",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.get_outline_root",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._fit.Fit.fit",
+      "componentType": "generic._fit.Fit",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.TreeObject.insert_child",
+      "componentType": "generic._data_structures.TreeObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._rectangle.RectangleObject._ensure_is_number",
+      "componentType": "generic._rectangle.RectangleObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ContentStream.__init__",
+      "componentType": "generic._data_structures.ContentStream",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations._get_bounding_rectangle",
+      "componentType": "annotations._markup_annotations",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.Version._parse_version",
+      "componentType": "_utils.Version",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.Version.__init__",
+      "componentType": "_utils.Version",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.TextStringObject.get_original_bytes",
+      "componentType": "generic._base.TextStringObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._replace_object",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.clone_reader_document_root",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.clone_document_from_reader",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.__init__",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_codecs.fill_from_encoding",
+      "componentType": "_codecs",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_font.FontDescriptor.as_font_descriptor_resource",
+      "componentType": "_font.FontDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_font.Font._create_widths_list_and_unicode_stream",
+      "componentType": "_font.Font",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_font.Font.as_font_resource",
+      "componentType": "_font.Font",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_font.Font._get_typographic_maps",
+      "componentType": "_font.Font",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._appearance_stream.TextStreamAppearance._generate_appearance_stream_data",
+      "componentType": "generic._appearance_stream.TextStreamAppearance",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._fit.Fit.__init__",
+      "componentType": "generic._fit.Fit",
+      "flowConfirmed": true
+    },
+    {
+      "method": "annotations._markup_annotations.MarkupAnnotation.__init__",
+      "componentType": "annotations._markup_annotations.MarkupAnnotation",
+      "flowConfirmed": true
+    },
+    {
+      "method": "xmp.XmpInformation.__init__",
+      "componentType": "xmp.XmpInformation",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._utils.create_string_object",
+      "componentType": "generic._utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer._create_outline_item",
+      "componentType": "_writer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._insert_filtered_annotations",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._get_page_in_node",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils._get_max_pdf_version_header",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._link._build_link",
+      "componentType": "generic._link",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._link.extract_links",
+      "componentType": "generic._link",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.TextStringObject.clone",
+      "componentType": "generic._base.TextStringObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.clone",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ContentStream._clone",
+      "componentType": "generic._data_structures.ContentStream",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.ByteStringObject.clone",
+      "componentType": "generic._base.ByteStringObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ContentStream.clone",
+      "componentType": "generic._data_structures.ContentStream",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.BooleanObject.clone",
+      "componentType": "generic._base.BooleanObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NumberObject.clone",
+      "componentType": "generic._base.NumberObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NameObject.clone",
+      "componentType": "generic._base.NameObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NullObject.clone",
+      "componentType": "generic._base.NullObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.PdfObject._reference_clone",
+      "componentType": "generic._base.PdfObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.FloatObject.clone",
+      "componentType": "generic._base.FloatObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._add_page",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.add_page",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._write_trailer",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._write_increment",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon.get_named_dest_root",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.add_named_destination_array",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.add_named_destination",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._link.NamedReferenceLink.patch_reference",
+      "componentType": "generic._link.NamedReferenceLink",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._resolve_links",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._write_xref_table",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NumberObject.as_numeric",
+      "componentType": "generic._base.NumberObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NumberObject.hash_bin",
+      "componentType": "generic._base.NumberObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.list_objects_in_increment",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._image_xobject.__handle_flate__indexed",
+      "componentType": "generic._image_xobject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._image_xobject._handle_flate",
+      "componentType": "generic._image_xobject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._image_xobject._get_mode_and_invert_color",
+      "componentType": "generic._image_xobject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._image_xobject._handle_jpx",
+      "componentType": "generic._image_xobject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._image_xobject._apply_decode",
+      "componentType": "generic._image_xobject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.Encryption.verify_v4",
+      "componentType": "_encryption.Encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.aes_ecb_decrypt",
+      "componentType": "_crypt_providers._pycryptodome",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV5.verify_perms",
+      "componentType": "_encryption.AlgV5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.rc4_decrypt",
+      "componentType": "_crypt_providers._pycryptodome",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV4.verify_user_password",
+      "componentType": "_encryption.AlgV4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV5.verify_user_password",
+      "componentType": "_encryption.AlgV5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._fallback.rc4_decrypt",
+      "componentType": "_crypt_providers._fallback",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV4.verify_owner_password",
+      "componentType": "_encryption.AlgV4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader.decrypt",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.aes_cbc_decrypt",
+      "componentType": "_crypt_providers._pycryptodome",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV5.verify_owner_password",
+      "componentType": "_encryption.AlgV5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.Encryption.verify_v5",
+      "componentType": "_encryption.Encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.Encryption.verify",
+      "componentType": "_encryption.Encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._handle_encryption",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._initialize_stream",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader.__init__",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.ImageFile.replace",
+      "componentType": "_page.ImageFile",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer._rolling_checksum",
+      "componentType": "_writer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._compute_document_identifier",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.generate_file_identifiers",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption._saslprep",
+      "componentType": "_encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.Encryption._encode_password",
+      "componentType": "_encryption.Encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.aes_ecb_encrypt",
+      "componentType": "_crypt_providers._pycryptodome",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV5.compute_Perms_value",
+      "componentType": "_encryption.AlgV5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV5.generate_values",
+      "componentType": "_encryption.AlgV5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV5.compute_U_value",
+      "componentType": "_encryption.AlgV5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV4.compute_O_value",
+      "componentType": "_encryption.AlgV4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV5.calculate_hash",
+      "componentType": "_encryption.AlgV5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.aes_cbc_encrypt",
+      "componentType": "_crypt_providers._pycryptodome",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV5.compute_O_value",
+      "componentType": "_encryption.AlgV5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._fallback.rc4_encrypt",
+      "componentType": "_crypt_providers._fallback",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.rc4_encrypt",
+      "componentType": "_crypt_providers._pycryptodome",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.AlgV4.compute_U_value",
+      "componentType": "_encryption.AlgV4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.Encryption.compute_values_v4",
+      "componentType": "_encryption.Encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_encryption.Encryption.write_entry",
+      "componentType": "_encryption.Encryption",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.encrypt",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.is_null_or_none",
+      "componentType": "generic._base",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.CCITTFaxDecode.decode",
+      "componentType": "filters.CCITTFaxDecode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.ASCII85Decode.decode",
+      "componentType": "filters.ASCII85Decode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.FlateDecode._get_parameters",
+      "componentType": "filters.FlateDecode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.CCITTFaxDecode._get_parameters",
+      "componentType": "filters.CCITTFaxDecode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.FlateDecode.decode",
+      "componentType": "filters.FlateDecode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.ASCIIHexDecode.decode",
+      "componentType": "filters.ASCIIHexDecode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.decode_stream_data",
+      "componentType": "filters",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._viewerpref.ViewerPreferences._set_int",
+      "componentType": "generic._viewerpref.ViewerPreferences",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NameObject.renumber",
+      "componentType": "generic._base.NameObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NameObject.write_to_stream",
+      "componentType": "generic._base.NameObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.BooleanObject.write_to_stream",
+      "componentType": "generic._base.BooleanObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.TextStringObject.get_encoded_bytes",
+      "componentType": "generic._base.TextStringObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.TextStringObject.write_to_stream",
+      "componentType": "generic._base.TextStringObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NullObject.write_to_stream",
+      "componentType": "generic._base.NullObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.FloatObject.write_to_stream",
+      "componentType": "generic._base.FloatObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.write_to_stream",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.NumberObject.write_to_stream",
+      "componentType": "generic._base.NumberObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.ByteStringObject.write_to_stream",
+      "componentType": "generic._base.ByteStringObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject._get_object_with_check",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.__getitem__",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.raw_get",
+      "componentType": "generic._data_structures.DictionaryObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._data_structures.ContentStream.get_data",
+      "componentType": "generic._data_structures.ContentStream",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_codecs._codecs.LzwCodec._pack_codes_into_bytes",
+      "componentType": "_codecs._codecs.LzwCodec",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_codecs._codecs.LzwCodec.encode",
+      "componentType": "_codecs._codecs.LzwCodec",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter._write_pdf_structure",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.write_stream",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.write",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_codecs._codecs.LzwCodec.decode",
+      "componentType": "_codecs._codecs.LzwCodec",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.clean_page",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.merge",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_writer.PdfWriter.append",
+      "componentType": "_writer.PdfWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "filters.RunLengthDecode.decode",
+      "componentType": "filters.RunLengthDecode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader._basic_validation",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.skip_over_comment",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.read_non_whitespace",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.skip_over_whitespace",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_utils.read_until_whitespace",
+      "componentType": "_utils",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader.read_object_header",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader.read",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "generic._base.IndirectObject.read_from_stream",
+      "componentType": "generic._base.IndirectObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_reader.PdfReader.get_object",
+      "componentType": "_reader.PdfReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._check_kids",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._build_field",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_doc_common.PdfDocCommon.get_fields",
+      "componentType": "_doc_common.PdfDocCommon",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.PageObject.extract_xform_text",
+      "componentType": "_page.PageObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_page.PageObject._extract_text",
+      "componentType": "_page.PageObject",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "generic._base.IndirectObject.read_from_stream",
+      "entryPoint": "generic._base.IndirectObject.read_from_stream",
+      "callPathLength": 0
+    },
+    {
+      "method": "_writer.PdfWriter.merge",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.replicate",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "_encryption.Encryption.encrypt_object",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_utils.read_until_regex",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._viewerpref.ViewerPreferences.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_reader.PdfReader._read_pdf15_xref_stream",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "filters.RunLengthDecode.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._base.NullObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "annotations._markup_annotations.MarkupAnnotation.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.aes_ecb_encrypt",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 10
+    },
+    {
+      "method": "generic._base.PdfObject._reference_clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._image_xobject._apply_decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 9
+    },
+    {
+      "method": "generic._image_xobject._get_image_mode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 10
+    },
+    {
+      "method": "generic._data_structures.ContentStream.replicate",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "annotations._markup_annotations._get_bounding_rectangle",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_writer.PdfWriter.add_outline_item_destination",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._base.TextStringObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_encryption.CryptFilter.encrypt_object",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._data_structures.StreamObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._base.NullObject.read_from_stream",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 0
+    },
+    {
+      "method": "_utils.Version.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_writer.PdfWriter._write_xref_table",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._data_structures.StreamObject.replicate",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "generic._utils.create_string_object",
+      "entryPoint": "generic._data_structures.read_object",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._data_structures.StreamObject._clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_writer.PdfWriter._add_articles_thread",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_writer.PdfWriter._clone_outline",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._outline.OutlineItem.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._data_structures.ContentStream.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._base.NumberObject.as_numeric",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_crypt_providers._fallback.rc4_decrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "_encryption.Encryption.verify_v4",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._base.ByteStringObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_reader.PdfReader.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_reader.PdfReader._read_xref_other_error",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "annotations._markup_annotations.Rectangle.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "filters.CCITTFaxDecode._get_parameters",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "_writer.PdfWriter._replace_object",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._appearance_stream.TextStreamAppearance.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_codecs._codecs.LzwCodec.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._base.BooleanObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._appearance_stream.BaseStreamAppearance.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_writer.PdfWriter.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_page.PageObject.hash_bin",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._rectangle.RectangleObject._ensure_is_number",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "generic._data_structures.TreeObject.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.CryptAES.decrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.rc4_encrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "_font.Font._create_widths_list_and_unicode_stream",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "pagerange.PageRange.indices",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._data_structures.ContentStream.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_writer.PdfWriter._write_increment",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_writer.PdfWriter._get_filtered_outline",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer.PdfWriter.insert_page",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer._rolling_checksum",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 9
+    },
+    {
+      "method": "annotations._markup_annotations.FreeText.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._build_destination",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "filters.FlateDecode._get_parameters",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._appearance_stream.TextStreamAppearance._generate_appearance_stream_data",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "generic._base.NameObject.unnumber",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._base.TextStringObject.get_encoded_bytes",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_writer.PdfWriter.clean_page",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer._create_outline_item",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_reader.PdfReader._read_xref_tables_and_trailers",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._utils.read_hex_string_from_stream",
+      "entryPoint": "generic._data_structures.read_object",
+      "callPathLength": 1
+    },
+    {
+      "method": "_writer.PdfWriter.append",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._data_structures.read_object",
+      "entryPoint": "generic._data_structures.read_object",
+      "callPathLength": 0
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_encryption.Encryption.decrypt_object",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._base.TextStringObject.get_original_bytes",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_writer.PdfWriter.add_named_destination",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "generic._fit.Fit.fit",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_reader.PdfReader._sanitize_pdf15_xref_stream_index_pairs",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_page.ImageFile.replace",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "_encryption.AlgV5.verify_owner_password",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "generic._base.BooleanObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer.PdfWriter.write_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_codecs._codecs.LzwCodec._pack_codes_into_bytes",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._base.NameObject.read_from_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 0
+    },
+    {
+      "method": "_writer.PdfWriter._resolve_links",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._viewerpref.ViewerPreferences._set_int",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer.PdfWriter.add_named_destination_array",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._base.ByteStringObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer.PdfWriter._merge__process_named_dests",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "filters.Decoder.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "_reader.PdfReader._find_previous_startxref_pos",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.raw_get",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_reader.PdfReader._read_standard_xref_table",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._data_structures.EncodedStreamObject.set_data",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._base.is_null_or_none",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._base.FloatObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._image_xobject.__handle_flate__indexed",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 10
+    },
+    {
+      "method": "_writer.PdfWriter._compute_document_identifier",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "_writer.PdfWriter.encrypt",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "filters.ASCII85Decode.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._base.IndirectObject._get_object_with_check",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "generic._image_xobject._handle_flate",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 9
+    },
+    {
+      "method": "filters.CCITTFaxDecode.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "_codecs.fill_from_encoding",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_writer.PdfWriter._insert_filtered_outline",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_reader.PdfReader._initialize_stream",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_encryption.AlgV4.compute_U_value",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.hash_bin",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._base.FloatObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_encryption.AlgV4.compute_O_value",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 9
+    },
+    {
+      "method": "filters.decode_stream_data",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "filters.JBIG2Decode.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "_writer.PdfWriter.get_outline_root",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._image_xobject._handle_jpx",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 9
+    },
+    {
+      "method": "generic._data_structures.Destination.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._base.NameObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_encryption.AlgV5.verify_user_password",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._get_page_in_node",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "xmp.XmpInformation.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.aes_ecb_decrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "_reader.PdfReader._process_xref_stream",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._data_structures.ContentStream.set_data",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_utils.Version._parse_version",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "generic._data_structures.TreeObject.insert_child",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._base.BooleanObject.read_from_stream",
+      "entryPoint": "generic._base.BooleanObject.read_from_stream",
+      "callPathLength": 0
+    },
+    {
+      "method": "_reader.PdfReader.read",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "_writer.PdfWriter.clone_document_from_reader",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_reader.PdfReader._get_xref_issues",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._base.IndirectObject.get_object",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._base.IndirectObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_encryption.Encryption.write_entry",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "generic._data_structures.Field.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_page.PageObject.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_encryption._saslprep",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_reader.PdfReader._find_eof_marker",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._viewerpref.ViewerPreferences.__new__",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "annotations._markup_annotations.Ellipse.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_reader.PdfReader._basic_validation",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._rectangle.RectangleObject.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_writer.PdfWriter.add_outline_item",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "annotations._markup_annotations.Highlight.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_encryption.CryptFilter.decrypt_object",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "_utils.read_until_whitespace",
+      "entryPoint": "generic._data_structures.read_object",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._base.NullObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "annotations._non_markup_annotations.Link.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "annotations._markup_annotations.PolyLine.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._data_structures.EncodedStreamObject.get_data",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "_doc_common.DocumentInformation.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._appearance_stream.TextStreamAppearance._scale_text",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.__getitem__",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_utils.read_block_backwards",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.CryptRC4.decrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._base.TextStringObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer.PdfWriter._add_object",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer.PdfWriter._add_page",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_reader.PdfReader.get_object",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "_writer.PdfWriter.list_objects_in_increment",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_encryption.AlgV5.calculate_hash",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "_reader.PdfReader._find_startxref_pos",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "_writer.PdfWriter._create_stream",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_font.Font.as_font_resource",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "generic._base.NameObject.renumber",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.CryptAES.encrypt",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_encryption.AlgV4.verify_user_password",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "generic._base.IndirectObject.__getitem__",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_utils.skip_over_whitespace",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.read_from_stream",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 0
+    },
+    {
+      "method": "_writer.PdfWriter.add_filtered_articles",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_doc_common.PdfDocCommon.get_named_dest_root",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._base.NumberObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._base.IndirectObject.write_to_stream",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "filters.decompress",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "annotations._non_markup_annotations.Popup.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._data_structures.Destination.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_encryption.AlgV5.verify_perms",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_encryption.AlgV4.verify_owner_password",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_utils._get_max_pdf_version_header",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_reader.PdfReader._read_xref",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._link._build_link",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.aes_cbc_decrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.aes_cbc_encrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.CryptRC4.encrypt",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 6
+    },
+    {
+      "method": "_writer.PdfWriter.clone_reader_document_root",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "generic._image_xobject._get_mode_and_invert_color",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 9
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._flatten",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.replicate",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "_crypt_providers._fallback.rc4_encrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_writer.PdfWriter._write_pdf_structure",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_reader.PdfReader.read_object_header",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "generic._link.NamedReferenceLink.patch_reference",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_writer.PdfWriter.generate_file_identifiers",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "_codecs._codecs.LzwCodec.encode",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "_encryption.AlgV5.compute_O_value",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 9
+    },
+    {
+      "method": "filters.LZWDecode.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "_writer.PdfWriter.write",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "_writer.PdfWriter.add_page",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject._read_unsized_from_stream",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "_encryption.Encryption.verify_v5",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_encryption.Encryption.verify",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._link.extract_links",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._base.NumberObject.read_from_stream",
+      "entryPoint": "generic._base.NumberObject.read_from_stream",
+      "callPathLength": 0
+    },
+    {
+      "method": "_reader.PdfReader._rebuild_xref_table",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "_reader.PdfReader.decrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._base.NameObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._fit.Fit.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_writer.PdfWriter._insert_filtered_annotations",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_reader.PdfReader.close",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._data_structures.StreamObject.hash_bin",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._base.NumberObject.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_encryption.AlgV5.compute_Perms_value",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 9
+    },
+    {
+      "method": "annotations._markup_annotations.Line.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "filters.ASCIIHexDecode.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "_encryption.Encryption.compute_values_v4",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "xmp._XmpBuilder.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "filters._decompress_with_limit",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._data_structures.ContentStream.clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "generic._utils.read_string_from_stream",
+      "entryPoint": "generic._data_structures.read_object",
+      "callPathLength": 1
+    },
+    {
+      "method": "_writer.PdfWriter._write_trailer",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_utils.read_non_whitespace",
+      "entryPoint": "generic._data_structures.read_object",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._data_structures.ContentStream._clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "annotations._base.AnnotationDictionary.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_doc_common.PdfDocCommon._build_outline_item",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_font.FontDescriptor.as_font_descriptor_resource",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "_reader.PdfReader._get_object_from_stream",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "_font.Font._get_typographic_maps",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "generic._data_structures.ContentStream.get_data",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "xmp.XmpInformation.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_encryption.Encryption._encode_password",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._base.FloatObject.__new__",
+      "entryPoint": "generic._base.NumberObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._base.NumberObject.hash_bin",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "_reader.PdfReader._handle_encryption",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "generic._base.NumberObject.__new__",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "annotations._markup_annotations.Text.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._base.TextStringObject.__new__",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 2
+    },
+    {
+      "method": "annotations._markup_annotations.Polygon.__init__",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "generic._data_structures.ArrayObject.hash_bin",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 5
+    },
+    {
+      "method": "filters.FlateDecode.decode",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 1
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject.read_from_stream",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 0
+    },
+    {
+      "method": "generic._data_structures.DictionaryObject._clone",
+      "entryPoint": "generic._data_structures.ArrayObject.read_from_stream",
+      "callPathLength": 4
+    },
+    {
+      "method": "_crypt_providers._pycryptodome.rc4_decrypt",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "generic._image_xobject._xobj_to_image",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "_utils.skip_over_comment",
+      "entryPoint": "generic._data_structures.read_object",
+      "callPathLength": 1
+    },
+    {
+      "method": "_encryption.AlgV5.compute_U_value",
+      "entryPoint": "generic._data_structures.DictionaryObject.read_from_stream",
+      "callPathLength": 7
+    },
+    {
+      "method": "_encryption.AlgV5.generate_values",
+      "entryPoint": "generic._base.NameObject.read_from_stream",
+      "callPathLength": 8
+    },
+    {
+      "method": "_utils.read_previous_line",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 3
+    },
+    {
+      "method": "_doc_common.LazyDict.__getitem__",
+      "entryPoint": "generic._base.NullObject.read_from_stream",
+      "callPathLength": 5
+    }
+  ]
+}

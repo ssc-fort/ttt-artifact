@@ -1,0 +1,29 @@
+{
+  "target": "$ARTIFACT_ROOT/experiments/Regex/mvn/re2j/lib/re2j-1.8.jar",
+  "analysisMillis": 8743,
+  "composites": [
+    {"container": "com.google.re2j.RE2", "component": "com.google.re2j.RE2", "intermediate": "com.google.re2j.Machine", "field": "pooled", "kind": "INDIRECT"},
+    {"container": "com.google.re2j.Machine", "component": "com.google.re2j.Machine", "intermediate": "com.google.re2j.RE2", "field": "re2", "kind": "INDIRECT"},
+    {"container": "com.google.re2j.Machine", "component": "com.google.re2j.Machine", "intermediate": null, "field": "next", "kind": "FIELD"},
+    {"container": "com.google.re2j.Regexp", "component": "com.google.re2j.Regexp", "intermediate": null, "field": "subs", "kind": "ARRAY"}
+  ],
+  "traversals": [
+    {"method": "<com.google.re2j.Parser: com.google.re2j.Regexp collapse(com.google.re2j.Regexp[],com.google.re2j.Regexp$Op)>", "componentType": "com.google.re2j.Regexp", "flowConfirmed": false},
+    {"method": "<com.google.re2j.Parser: com.google.re2j.Regexp[] factor(com.google.re2j.Regexp[],int)>", "componentType": "com.google.re2j.Regexp", "flowConfirmed": false},
+    {"method": "<com.google.re2j.Parser: com.google.re2j.Regexp removeLeadingString(com.google.re2j.Regexp,int)>", "componentType": "com.google.re2j.Regexp", "flowConfirmed": true},
+    {"method": "<com.google.re2j.Machine: com.google.re2j.Machine$Thread add(com.google.re2j.Machine$Queue,int,int,int[],int,com.google.re2j.Machine$Thread)>", "componentType": "com.google.re2j.Machine", "flowConfirmed": true},
+    {"method": "<com.google.re2j.Regexp: void appendTo(java.lang.StringBuilder)>", "componentType": "com.google.re2j.Regexp", "flowConfirmed": true},
+    {"method": "<com.google.re2j.Regexp: int maxCap()>", "componentType": "com.google.re2j.Regexp", "flowConfirmed": true},
+    {"method": "<com.google.re2j.Compiler: com.google.re2j.Compiler$Frag compile(com.google.re2j.Regexp)>", "componentType": "com.google.re2j.Regexp", "flowConfirmed": true},
+    {"method": "<com.google.re2j.Simplify: com.google.re2j.Regexp simplify(com.google.re2j.Regexp)>", "componentType": "com.google.re2j.Regexp", "flowConfirmed": true}
+  ],
+  "triggeredTraversals": [
+    {"method": "<com.google.re2j.Parser: com.google.re2j.Regexp collapse(com.google.re2j.Regexp[],com.google.re2j.Regexp$Op)>", "entryPoint": "<com.google.re2j.Pattern: com.google.re2j.Pattern compile(java.lang.String)>", "callPathLength": 7},
+    {"method": "<com.google.re2j.Parser: com.google.re2j.Regexp[] factor(com.google.re2j.Regexp[],int)>", "entryPoint": "<com.google.re2j.Pattern: com.google.re2j.Pattern compile(java.lang.String)>", "callPathLength": 8},
+    {"method": "<com.google.re2j.Parser: com.google.re2j.Regexp removeLeadingString(com.google.re2j.Regexp,int)>", "entryPoint": "<com.google.re2j.Pattern: com.google.re2j.Pattern compile(java.lang.String)>", "callPathLength": 9},
+    {"method": "<com.google.re2j.Machine: com.google.re2j.Machine$Thread add(com.google.re2j.Machine$Queue,int,int,int[],int,com.google.re2j.Machine$Thread)>", "entryPoint": "<com.google.re2j.Pattern: boolean matches(java.lang.String,java.lang.CharSequence)>", "callPathLength": 7},
+    {"method": "<com.google.re2j.Regexp: int maxCap()>", "entryPoint": "<com.google.re2j.Pattern: com.google.re2j.Pattern compile(java.lang.String)>", "callPathLength": 4},
+    {"method": "<com.google.re2j.Compiler: com.google.re2j.Compiler$Frag compile(com.google.re2j.Regexp)>", "entryPoint": "<com.google.re2j.Pattern: com.google.re2j.Pattern compile(java.lang.String)>", "callPathLength": 5},
+    {"method": "<com.google.re2j.Simplify: com.google.re2j.Regexp simplify(com.google.re2j.Regexp)>", "entryPoint": "<com.google.re2j.Pattern: com.google.re2j.Pattern compile(java.lang.String)>", "callPathLength": 4}
+  ]
+}

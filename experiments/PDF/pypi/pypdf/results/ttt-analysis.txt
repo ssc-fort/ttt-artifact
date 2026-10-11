@@ -1,0 +1,1322 @@
+note: PyCG exceeded 25s — falling back to the AST call graph.
+==================================================================
+TTT analysis report: pypdf
+time: 25.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [92]
+  PdfDocCommon -> PdfDocCommon [COLLECTION] (field flattened_pages)   [_doc_common.PdfDocCommon <: _doc_common.PdfDocCommon]
+  LazyDict -> LazyDict [COLLECTION] (field _raw_dict)   [_doc_common.LazyDict <: _doc_common.LazyDict]
+  PdfReader -> PdfReader [COLLECTION] (field flattened_pages)   [_reader.PdfReader <: _reader.PdfReader]
+  PdfReader -> PdfReader [COLLECTION] (field resolved_objects)   [_reader.PdfReader <: _reader.PdfReader]
+  PdfReader -> PdfReader [COLLECTION] (field xref)   [_reader.PdfReader <: _reader.PdfReader]
+  PdfReader -> PdfReader [COLLECTION] (field xref_free_entry)   [_reader.PdfReader <: _reader.PdfReader]
+  PdfReader -> PdfReader [COLLECTION] (field xref_objStm)   [_reader.PdfReader <: _reader.PdfReader]
+  PdfWriter -> PdfWriter [COLLECTION] (field flattened_pages)   [_writer.PdfWriter <: _writer.PdfWriter]
+  PdfWriter -> PdfWriter [COLLECTION] (field _idnum_hash)   [_writer.PdfWriter <: _writer.PdfWriter]
+  PdfWriter -> PdfWriter [COLLECTION] (field _id_translated)   [_writer.PdfWriter <: _writer.PdfWriter]
+  ContentStream -> ContentStream [COLLECTION] (field _operations)   [generic._data_structures.ContentStream <: generic._data_structures.ContentStream]
+  XmpInformation -> XmpInformation [COLLECTION] (field _custom_properties)   [xmp.XmpInformation <: xmp.XmpInformation]
+  LzwCodec -> LzwCodec [COLLECTION] (field _and_table)   [_codecs._codecs.LzwCodec <: _codecs._codecs.LzwCodec]
+  CryptRC4 -> CryptRC4 [INFERRED] (field (inferred: recursive self/param descent))   [_crypt_providers._pycryptodome.CryptRC4 <: _crypt_providers._pycryptodome.CryptRC4]
+  CryptAES -> CryptAES [INFERRED] (field (inferred: recursive self/param descent))   [_crypt_providers._pycryptodome.CryptAES <: _crypt_providers._pycryptodome.CryptAES]
+  DocumentInformation -> DocumentInformation [INFERRED] (field (inferred: recursive self/param descent))   [_doc_common.DocumentInformation <: _doc_common.DocumentInformation]
+  PdfDocCommon -> PdfDocCommon [INFERRED] (field (inferred: recursive self/param descent))   [_doc_common.PdfDocCommon <: _doc_common.PdfDocCommon]
+  LazyDict -> LazyDict [INFERRED] (field (inferred: recursive self/param descent))   [_doc_common.LazyDict <: _doc_common.LazyDict]
+  CryptFilter -> CryptFilter [INFERRED] (field (inferred: recursive self/param descent))   [_encryption.CryptFilter <: _encryption.CryptFilter]
+  Encryption -> Encryption [INFERRED] (field (inferred: recursive self/param descent))   [_encryption.Encryption <: _encryption.Encryption]
+  PageObject -> PageObject [INFERRED] (field (inferred: recursive self/param descent))   [_page.PageObject <: _page.PageObject]
+  _page -> _page [INFERRED] (field (inferred: recursive self/param descent))   [_page <: _page]
+  PdfReader -> PdfReader [INFERRED] (field (inferred: recursive self/param descent))   [_reader.PdfReader <: _reader.PdfReader]
+  _fixed_width_page -> _fixed_width_page [INFERRED] (field (inferred: recursive self/param descent))   [_text_extraction._layout_mode._fixed_width_page <: _text_extraction._layout_mode._fixed_width_page]
+  PdfWriter -> PdfWriter [INFERRED] (field (inferred: recursive self/param descent))   [_writer.PdfWriter <: _writer.PdfWriter]
+  _writer -> _writer [INFERRED] (field (inferred: recursive self/param descent))   [_writer <: _writer]
+  AnnotationDictionary -> AnnotationDictionary [INFERRED] (field (inferred: recursive self/param descent))   [annotations._base.AnnotationDictionary <: annotations._base.AnnotationDictionary]
+  Text -> Text [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.Text <: annotations._markup_annotations.Text]
+  FreeText -> FreeText [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.FreeText <: annotations._markup_annotations.FreeText]
+  Line -> Line [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.Line <: annotations._markup_annotations.Line]
+  PolyLine -> PolyLine [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.PolyLine <: annotations._markup_annotations.PolyLine]
+  Rectangle -> Rectangle [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.Rectangle <: annotations._markup_annotations.Rectangle]
+  Highlight -> Highlight [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.Highlight <: annotations._markup_annotations.Highlight]
+  Ellipse -> Ellipse [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.Ellipse <: annotations._markup_annotations.Ellipse]
+  Polygon -> Polygon [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.Polygon <: annotations._markup_annotations.Polygon]
+  Link -> Link [INFERRED] (field (inferred: recursive self/param descent))   [annotations._non_markup_annotations.Link <: annotations._non_markup_annotations.Link]
+  Popup -> Popup [INFERRED] (field (inferred: recursive self/param descent))   [annotations._non_markup_annotations.Popup <: annotations._non_markup_annotations.Popup]
+  LZWDecode -> LZWDecode [INFERRED] (field (inferred: recursive self/param descent))   [filters.LZWDecode <: filters.LZWDecode]
+  JBIG2Decode -> JBIG2Decode [INFERRED] (field (inferred: recursive self/param descent))   [filters.JBIG2Decode <: filters.JBIG2Decode]
+  Decoder -> Decoder [INFERRED] (field (inferred: recursive self/param descent))   [filters.Decoder <: filters.Decoder]
+  filters -> filters [INFERRED] (field (inferred: recursive self/param descent))   [filters <: filters]
+  BaseStreamAppearance -> BaseStreamAppearance [INFERRED] (field (inferred: recursive self/param descent))   [generic._appearance_stream.BaseStreamAppearance <: generic._appearance_stream.BaseStreamAppearance]
+  TextStreamAppearance -> TextStreamAppearance [INFERRED] (field (inferred: recursive self/param descent))   [generic._appearance_stream.TextStreamAppearance <: generic._appearance_stream.TextStreamAppearance]
+  IndirectObject -> IndirectObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.IndirectObject <: generic._base.IndirectObject]
+  FloatObject -> FloatObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.FloatObject <: generic._base.FloatObject]
+  NumberObject -> NumberObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.NumberObject <: generic._base.NumberObject]
+  TextStringObject -> TextStringObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.TextStringObject <: generic._base.TextStringObject]
+  ArrayObject -> ArrayObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures.ArrayObject <: generic._data_structures.ArrayObject]
+  DictionaryObject -> DictionaryObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures.DictionaryObject <: generic._data_structures.DictionaryObject]
+  TreeObject -> TreeObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures.TreeObject <: generic._data_structures.TreeObject]
+  StreamObject -> StreamObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures.StreamObject <: generic._data_structures.StreamObject]
+  EncodedStreamObject -> EncodedStreamObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures.EncodedStreamObject <: generic._data_structures.EncodedStreamObject]
+  ContentStream -> ContentStream [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures.ContentStream <: generic._data_structures.ContentStream]
+  Field -> Field [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures.Field <: generic._data_structures.Field]
+  Destination -> Destination [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures.Destination <: generic._data_structures.Destination]
+  _data_structures -> _data_structures [INFERRED] (field (inferred: recursive self/param descent))   [generic._data_structures <: generic._data_structures]
+  _image_xobject -> _image_xobject [INFERRED] (field (inferred: recursive self/param descent))   [generic._image_xobject <: generic._image_xobject]
+  OutlineItem -> OutlineItem [INFERRED] (field (inferred: recursive self/param descent))   [generic._outline.OutlineItem <: generic._outline.OutlineItem]
+  RectangleObject -> RectangleObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._rectangle.RectangleObject <: generic._rectangle.RectangleObject]
+  ViewerPreferences -> ViewerPreferences [INFERRED] (field (inferred: recursive self/param descent))   [generic._viewerpref.ViewerPreferences <: generic._viewerpref.ViewerPreferences]
+  PageRange -> PageRange [INFERRED] (field (inferred: recursive self/param descent))   [pagerange.PageRange <: pagerange.PageRange]
+  _XmpBuilder -> _XmpBuilder [INFERRED] (field (inferred: recursive self/param descent))   [xmp._XmpBuilder <: xmp._XmpBuilder]
+  XmpInformation -> XmpInformation [INFERRED] (field (inferred: recursive self/param descent))   [xmp.XmpInformation <: xmp.XmpInformation]
+  _utils -> _utils [INFERRED] (field (inferred: recursive self/param descent))   [generic._utils <: generic._utils]
+  NameObject -> NameObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.NameObject <: generic._base.NameObject]
+  NullObject -> NullObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.NullObject <: generic._base.NullObject]
+  BooleanObject -> BooleanObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.BooleanObject <: generic._base.BooleanObject]
+  _utils -> _utils [INFERRED] (field (inferred: recursive self/param descent))   [_utils <: _utils]
+  Fit -> Fit [INFERRED] (field (inferred: recursive self/param descent))   [generic._fit.Fit <: generic._fit.Fit]
+  _markup_annotations -> _markup_annotations [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations <: annotations._markup_annotations]
+  Version -> Version [INFERRED] (field (inferred: recursive self/param descent))   [_utils.Version <: _utils.Version]
+  _codecs -> _codecs [INFERRED] (field (inferred: recursive self/param descent))   [_codecs <: _codecs]
+  FontDescriptor -> FontDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [_font.FontDescriptor <: _font.FontDescriptor]
+  Font -> Font [INFERRED] (field (inferred: recursive self/param descent))   [_font.Font <: _font.Font]
+  MarkupAnnotation -> MarkupAnnotation [INFERRED] (field (inferred: recursive self/param descent))   [annotations._markup_annotations.MarkupAnnotation <: annotations._markup_annotations.MarkupAnnotation]
+  _link -> _link [INFERRED] (field (inferred: recursive self/param descent))   [generic._link <: generic._link]
+  ByteStringObject -> ByteStringObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.ByteStringObject <: generic._base.ByteStringObject]
+  PdfObject -> PdfObject [INFERRED] (field (inferred: recursive self/param descent))   [generic._base.PdfObject <: generic._base.PdfObject]
+  NamedReferenceLink -> NamedReferenceLink [INFERRED] (field (inferred: recursive self/param descent))   [generic._link.NamedReferenceLink <: generic._link.NamedReferenceLink]
+  _pycryptodome -> _pycryptodome [INFERRED] (field (inferred: recursive self/param descent))   [_crypt_providers._pycryptodome <: _crypt_providers._pycryptodome]
+  AlgV5 -> AlgV5 [INFERRED] (field (inferred: recursive self/param descent))   [_encryption.AlgV5 <: _encryption.AlgV5]
+  AlgV4 -> AlgV4 [INFERRED] (field (inferred: recursive self/param descent))   [_encryption.AlgV4 <: _encryption.AlgV4]
+  _fallback -> _fallback [INFERRED] (field (inferred: recursive self/param descent))   [_crypt_providers._fallback <: _crypt_providers._fallback]
+  ImageFile -> ImageFile [INFERRED] (field (inferred: recursive self/param descent))   [_page.ImageFile <: _page.ImageFile]
+  _encryption -> _encryption [INFERRED] (field (inferred: recursive self/param descent))   [_encryption <: _encryption]
+  _base -> _base [INFERRED] (field (inferred: recursive self/param descent))   [generic._base <: generic._base]
+  CCITTFaxDecode -> CCITTFaxDecode [INFERRED] (field (inferred: recursive self/param descent))   [filters.CCITTFaxDecode <: filters.CCITTFaxDecode]
+  ASCII85Decode -> ASCII85Decode [INFERRED] (field (inferred: recursive self/param descent))   [filters.ASCII85Decode <: filters.ASCII85Decode]
+  FlateDecode -> FlateDecode [INFERRED] (field (inferred: recursive self/param descent))   [filters.FlateDecode <: filters.FlateDecode]
+  ASCIIHexDecode -> ASCIIHexDecode [INFERRED] (field (inferred: recursive self/param descent))   [filters.ASCIIHexDecode <: filters.ASCIIHexDecode]
+  LzwCodec -> LzwCodec [INFERRED] (field (inferred: recursive self/param descent))   [_codecs._codecs.LzwCodec <: _codecs._codecs.LzwCodec]
+  RunLengthDecode -> RunLengthDecode [INFERRED] (field (inferred: recursive self/param descent))   [filters.RunLengthDecode <: filters.RunLengthDecode]
+
+METHODS with a composite-typed parameter  [692]
+  _crypt_providers._pycryptodome.CryptRC4.__init__
+  _crypt_providers._pycryptodome.CryptRC4.encrypt
+  _crypt_providers._pycryptodome.CryptRC4.decrypt
+  _crypt_providers._pycryptodome.CryptAES.__init__
+  _crypt_providers._pycryptodome.CryptAES.encrypt
+  _crypt_providers._pycryptodome.CryptAES.decrypt
+  _doc_common.DocumentInformation.__init__
+  _doc_common.DocumentInformation._get_text
+  _doc_common.DocumentInformation.title
+  _doc_common.DocumentInformation.title_raw
+  _doc_common.DocumentInformation.author
+  _doc_common.DocumentInformation.author_raw
+  _doc_common.DocumentInformation.subject
+  _doc_common.DocumentInformation.subject_raw
+  _doc_common.DocumentInformation.creator
+  _doc_common.DocumentInformation.creator_raw
+  _doc_common.DocumentInformation.producer
+  _doc_common.DocumentInformation.producer_raw
+  _doc_common.DocumentInformation.creation_date
+  _doc_common.DocumentInformation.creation_date_raw
+  _doc_common.DocumentInformation.modification_date
+  _doc_common.DocumentInformation.modification_date_raw
+  _doc_common.DocumentInformation.keywords
+  _doc_common.DocumentInformation.keywords_raw
+  _doc_common.PdfDocCommon.root_object
+  _doc_common.PdfDocCommon.pdf_header
+  _doc_common.PdfDocCommon.get_object
+  _doc_common.PdfDocCommon._replace_object
+  _doc_common.PdfDocCommon._info
+  _doc_common.PdfDocCommon.metadata
+  _doc_common.PdfDocCommon.xmp_metadata
+  _doc_common.PdfDocCommon.viewer_preferences
+  _doc_common.PdfDocCommon.get_num_pages
+  _doc_common.PdfDocCommon.get_page
+  _doc_common.PdfDocCommon._get_page_in_node
+  _doc_common.PdfDocCommon.named_destinations
+  _doc_common.PdfDocCommon.get_named_dest_root
+  _doc_common.PdfDocCommon._get_named_destinations
+  _doc_common.PdfDocCommon.get_fields
+  _doc_common.PdfDocCommon._get_qualified_field_name
+  _doc_common.PdfDocCommon._build_field
+  _doc_common.PdfDocCommon._check_kids
+  _doc_common.PdfDocCommon._write_field
+  _doc_common.PdfDocCommon.get_form_text_fields
+  _doc_common.PdfDocCommon.get_pages_showing_field
+  _doc_common.PdfDocCommon.open_destination
+  _doc_common.PdfDocCommon.outline
+  _doc_common.PdfDocCommon._get_outline
+  _doc_common.PdfDocCommon.threads
+  _doc_common.PdfDocCommon._get_page_number_by_indirect
+  _doc_common.PdfDocCommon.get_page_number
+  _doc_common.PdfDocCommon.get_destination_page_number
+  _doc_common.PdfDocCommon._build_destination
+  _doc_common.PdfDocCommon._build_outline_item
+  _doc_common.PdfDocCommon.pages
+  _doc_common.PdfDocCommon.page_labels
+  _doc_common.PdfDocCommon.page_layout
+  _doc_common.PdfDocCommon.page_mode
+  _doc_common.PdfDocCommon._flatten
+  _doc_common.PdfDocCommon.remove_page
+  _doc_common.PdfDocCommon._get_indirect_object
+  _doc_common.PdfDocCommon.decode_permissions
+  _doc_common.PdfDocCommon.user_access_permissions
+  _doc_common.PdfDocCommon.are_permissions_valid
+  _doc_common.PdfDocCommon.is_encrypted
+  _doc_common.PdfDocCommon.xfa
+  _doc_common.PdfDocCommon.attachments
+  _doc_common.PdfDocCommon.attachment_list
+  _doc_common.PdfDocCommon._list_attachments
+  _doc_common.PdfDocCommon._get_attachment_list
+  _doc_common.PdfDocCommon._get_attachments
+  _doc_common.PdfDocCommon._repr_mimebundle_
+  _doc_common.LazyDict.__init__
+  _doc_common.LazyDict.__getitem__
+  _doc_common.LazyDict.__iter__
+  _doc_common.LazyDict.__len__
+  _doc_common.LazyDict.__str__
+  _encryption.CryptFilter.__init__
+  _encryption.CryptFilter.encrypt_object
+  _encryption.CryptFilter.decrypt_object
+  _encryption.Encryption.__init__
+  _encryption.Encryption.is_decrypted
+  _encryption.Encryption.encrypt_object
+  _encryption.Encryption.decrypt_object
+  _encryption.Encryption._is_encryption_object
+  _encryption.Encryption._make_crypt_filter
+  _encryption.Encryption._get_crypt
+  _encryption.Encryption._encode_password
+  _encryption.Encryption.verify
+  _encryption.Encryption.verify_v4
+  _encryption.Encryption.verify_v5
+  _encryption.Encryption.write_entry
+  _encryption.Encryption.compute_values_v4
+  _encryption.Encryption.read
+  _encryption.Encryption.make
+  _page.PageObject.__init__
+  _page.PageObject.hash_bin
+  _page.PageObject.hash_value_data
+  _page.PageObject.user_unit
+  _page.PageObject.create_blank_page
+  _page.PageObject._get_ids_image
+  _page.PageObject._get_image
+  _page.PageObject.images
+  _page.PageObject.inline_images
+  _page.PageObject._translate_value_inline_image
+  _page.PageObject._parse_images_from_content_stream
+  _page.PageObject.rotation
+  _page.PageObject.transfer_rotation_to_content
+  _page.PageObject.rotate
+  _page.PageObject._merge_resources
+  _page.PageObject._content_stream_rename
+  _page.PageObject._add_transformation_matrix
+  _page.PageObject._get_contents_as_bytes
+  _page.PageObject.get_contents
+  _page.PageObject.replace_contents
+  _page.PageObject.merge_page
+  _page.PageObject._merge_page
+  _page.PageObject._merge_page_writer
+  _page.PageObject._expand_mediabox
+  _page.PageObject.merge_transformed_page
+  _page.PageObject.merge_scaled_page
+  _page.PageObject.merge_rotated_page
+  _page.PageObject.merge_translated_page
+  _page.PageObject.add_transformation
+  _page.PageObject.scale
+  _page.PageObject.scale_by
+  _page.PageObject.scale_to
+  _page.PageObject.compress_content_streams
+  _page.PageObject.page_number
+  _page.PageObject._debug_for_extract
+  _page.PageObject._extract_text
+  _page.PageObject._layout_mode_fonts
+  _page.PageObject._layout_mode_text
+  _page.PageObject.extract_text
+  _page.PageObject.extract_xform_text
+  _page.PageObject._get_fonts
+  _page.PageObject.annotations
+  _page._get_rectangle
+  _page._set_rectangle
+  _page._delete_rectangle
+  _page._create_rectangle_accessor
+  _page._get_fonts_walk
+  _reader.PdfReader.__init__
+  _reader.PdfReader._initialize_stream
+  _reader.PdfReader._handle_encryption
+  _reader.PdfReader.__enter__
+  _reader.PdfReader.__exit__
+  _reader.PdfReader.close
+  _reader.PdfReader.root_object
+  _reader.PdfReader._info
+  _reader.PdfReader._ID
+  _reader.PdfReader.pdf_header
+  _reader.PdfReader.xmp_metadata
+  _reader.PdfReader._get_page_number_by_indirect
+  _reader.PdfReader._get_object_from_stream
+  _reader.PdfReader.get_object
+  _reader.PdfReader.read_object_header
+  _reader.PdfReader.cache_get_indirect_object
+  _reader.PdfReader.cache_indirect_object
+  _reader.PdfReader._replace_object
+  _reader.PdfReader.read
+  _reader.PdfReader._basic_validation
+  _reader.PdfReader._find_eof_marker
+  _reader.PdfReader._find_startxref_pos
+  _reader.PdfReader._find_previous_startxref_pos
+  _reader.PdfReader._load_recovery_cache
+  _reader.PdfReader._read_standard_xref_table
+  _reader.PdfReader._read_xref_tables_and_trailers
+  _reader.PdfReader._process_xref_stream
+  _reader.PdfReader._read_xref
+  _reader.PdfReader._read_xref_other_error
+  _reader.PdfReader._sanitize_pdf15_xref_stream_index_pairs
+  _reader.PdfReader._read_pdf15_xref_stream
+  _reader.PdfReader._get_xref_issues
+  _reader.PdfReader._find_pdf_objects
+  _reader.PdfReader._find_pdf_trailers
+  _reader.PdfReader._rebuild_xref_table
+  _reader.PdfReader._read_xref_subsections
+  _reader.PdfReader._pairs
+  _reader.PdfReader.decrypt
+  _reader.PdfReader.is_encrypted
+  _reader.PdfReader.add_form_topname
+  _reader.PdfReader.rename_form_topname
+  _reader.PdfReader._repr_mimebundle_
+  _reader.PdfReader._get_named_destinations
+  _text_extraction._layout_mode._fixed_width_page.resolve_font
+  _text_extraction._layout_mode._fixed_width_page.bt_group
+  _text_extraction._layout_mode._fixed_width_page.recurse_to_target_op
+  _text_extraction._layout_mode._fixed_width_page.y_coordinate_groups
+  _text_extraction._layout_mode._fixed_width_page.text_show_operations
+  _text_extraction._layout_mode._fixed_width_page.fixed_char_width
+  _text_extraction._layout_mode._fixed_width_page.fixed_width_page
+  _writer.PdfWriter.__init__
+  _writer.PdfWriter.is_encrypted
+  _writer.PdfWriter.root_object
+  _writer.PdfWriter._info
+  _writer.PdfWriter.xmp_metadata
+  _writer.PdfWriter.with_as_usage
+  _writer.PdfWriter.__enter__
+  _writer.PdfWriter.__exit__
+  _writer.PdfWriter.pdf_header
+  _writer.PdfWriter._add_object
+  _writer.PdfWriter.get_object
+  _writer.PdfWriter._replace_object
+  _writer.PdfWriter._add_page
+  _writer.PdfWriter.set_need_appearances_writer
+  _writer.PdfWriter.create_viewer_preferences
+  _writer.PdfWriter.add_page
+  _writer.PdfWriter.insert_page
+  _writer.PdfWriter._get_page_number_by_indirect
+  _writer.PdfWriter.add_blank_page
+  _writer.PdfWriter.insert_blank_page
+  _writer.PdfWriter.open_destination
+  _writer.PdfWriter.add_js
+  _writer.PdfWriter.add_attachment
+  _writer.PdfWriter.append_pages_from_reader
+  _writer.PdfWriter._merge_content_stream_to_page
+  _writer.PdfWriter._add_apstream_object
+  _writer.PdfWriter.update_page_form_field_values
+  _writer.PdfWriter.reattach_fields
+  _writer.PdfWriter._collect_incremental_clone_object_ids
+  _writer.PdfWriter.clone_reader_document_root
+  _writer.PdfWriter.clone_document_from_reader
+  _writer.PdfWriter._compute_document_identifier
+  _writer.PdfWriter.generate_file_identifiers
+  _writer.PdfWriter.encrypt
+  _writer.PdfWriter._resolve_links
+  _writer.PdfWriter.write_stream
+  _writer.PdfWriter.write
+  _writer.PdfWriter.list_objects_in_increment
+  _writer.PdfWriter._write_increment
+  _writer.PdfWriter._write_pdf_structure
+  _writer.PdfWriter._write_xref_table
+  _writer.PdfWriter._write_trailer
+  _writer.PdfWriter.metadata
+  _writer.PdfWriter.add_metadata
+  _writer.PdfWriter.compress_identical_objects
+  _writer.PdfWriter.get_reference
+  _writer.PdfWriter.get_outline_root
+  _writer.PdfWriter.get_threads_root
+  _writer.PdfWriter.threads
+  _writer.PdfWriter.add_outline_item_destination
+  _writer.PdfWriter.add_outline_item_dict
+  _writer.PdfWriter.add_outline_item
+  _writer.PdfWriter.add_outline
+  _writer.PdfWriter.add_named_destination_array
+  _writer.PdfWriter.add_named_destination_object
+  _writer.PdfWriter.add_named_destination
+  _writer.PdfWriter.remove_links
+  _writer.PdfWriter.remove_annotations
+  _writer.PdfWriter._remove_annots_from_page
+  _writer.PdfWriter.remove_objects_from_page
+  _writer.PdfWriter._remove_objects_from_page__clean
+  _writer.PdfWriter._remove_objects_from_page__clean_forms
+  _writer.PdfWriter.remove_images
+  _writer.PdfWriter.remove_text
+  _writer.PdfWriter.add_uri
+  _writer.PdfWriter._get_page_layout
+  _writer.PdfWriter._set_page_layout
+  _writer.PdfWriter.set_page_layout
+  _writer.PdfWriter.page_layout
+  _writer.PdfWriter._get_page_mode
+  _writer.PdfWriter.page_mode
+  _writer.PdfWriter.add_annotation
+  _writer.PdfWriter.clean_page
+  _writer.PdfWriter._create_stream
+  _writer.PdfWriter.append
+  _writer.PdfWriter.merge
+  _writer.PdfWriter._merge__process_named_dests
+  _writer.PdfWriter._add_articles_thread
+  _writer.PdfWriter.add_filtered_articles
+  _writer.PdfWriter._get_cloned_page
+  _writer.PdfWriter._insert_filtered_annotations
+  _writer.PdfWriter._get_filtered_outline
+  _writer.PdfWriter._clone_outline
+  _writer.PdfWriter._insert_filtered_outline
+  _writer.PdfWriter.close
+  _writer.PdfWriter.find_outline_item
+  _writer.PdfWriter.reset_translation
+  _writer.PdfWriter.set_page_label
+  _writer.PdfWriter._set_page_label
+  _writer.PdfWriter._repr_mimebundle_
+  _writer._rolling_checksum
+  _writer._pdf_objectify
+  _writer._create_outline_item
+  annotations._base.AnnotationDictionary.__init__
+  annotations._base.AnnotationDictionary.flags
+  annotations._markup_annotations.Text.__init__
+  annotations._markup_annotations.FreeText.__init__
+  annotations._markup_annotations.Line.__init__
+  annotations._markup_annotations.PolyLine.__init__
+  annotations._markup_annotations.Rectangle.__init__
+  annotations._markup_annotations.Highlight.__init__
+  annotations._markup_annotations.Ellipse.__init__
+  annotations._markup_annotations.Polygon.__init__
+  annotations._non_markup_annotations.Link.__init__
+  annotations._non_markup_annotations.Popup.__init__
+  filters.LZWDecode.decode
+  filters.JBIG2Decode.decode
+  filters.JBIG2Decode._is_binary_compatible
+  filters.Decoder.__init__
+  filters.Decoder.decode
+  filters._decompress_with_limit
+  filters.decompress
+  filters.__create_old_class_instance
+  filters._deprecate_inline_image_filters
+  filters.decode_stream_data
+  generic._appearance_stream.BaseStreamAppearance.__init__
+  generic._appearance_stream.TextStreamAppearance._scale_text
+  generic._appearance_stream.TextStreamAppearance._generate_appearance_stream_data
+  generic._appearance_stream.TextStreamAppearance.__init__
+  generic._appearance_stream.TextStreamAppearance._find_annotation_font_resource
+  generic._appearance_stream.TextStreamAppearance._sync_appearance_stream_font_resources
+  generic._appearance_stream.TextStreamAppearance.from_text_annotation
+  generic._base.IndirectObject.__init__
+  generic._base.IndirectObject.__hash__
+  generic._base.IndirectObject.hash_bin
+  generic._base.IndirectObject.replicate
+  generic._base.IndirectObject.clone
+  generic._base.IndirectObject.indirect_reference
+  generic._base.IndirectObject.get_object
+  generic._base.IndirectObject.__deepcopy__
+  generic._base.IndirectObject._get_object_with_check
+  generic._base.IndirectObject.__getattr__
+  generic._base.IndirectObject.__getitem__
+  generic._base.IndirectObject.__contains__
+  generic._base.IndirectObject.__iter__
+  generic._base.IndirectObject.__float__
+  generic._base.IndirectObject.__int__
+  generic._base.IndirectObject.__str__
+  generic._base.IndirectObject.__repr__
+  generic._base.IndirectObject.__eq__
+  generic._base.IndirectObject.__ne__
+  generic._base.IndirectObject.write_to_stream
+  generic._base.IndirectObject.read_from_stream
+  generic._base.FloatObject.__new__
+  generic._base.FloatObject.clone
+  generic._base.FloatObject.hash_bin
+  generic._base.FloatObject.myrepr
+  generic._base.FloatObject.__repr__
+  generic._base.FloatObject.as_numeric
+  generic._base.FloatObject.write_to_stream
+  generic._base.NumberObject.__new__
+  generic._base.NumberObject.clone
+  generic._base.NumberObject.hash_bin
+  generic._base.NumberObject.as_numeric
+  generic._base.NumberObject.write_to_stream
+  generic._base.NumberObject.read_from_stream
+  generic._base.TextStringObject.__new__
+  generic._base.TextStringObject.clone
+  generic._base.TextStringObject.hash_bin
+  generic._base.TextStringObject.original_bytes
+  generic._base.TextStringObject.get_original_bytes
+  generic._base.TextStringObject.get_encoded_bytes
+  generic._base.TextStringObject.write_to_stream
+  generic._data_structures.ArrayObject.replicate
+  generic._data_structures.ArrayObject.clone
+  generic._data_structures.ArrayObject.hash_bin
+  generic._data_structures.ArrayObject.items
+  generic._data_structures.ArrayObject._to_lst
+  generic._data_structures.ArrayObject.__add__
+  generic._data_structures.ArrayObject.__iadd__
+  generic._data_structures.ArrayObject.__isub__
+  generic._data_structures.ArrayObject.write_to_stream
+  generic._data_structures.ArrayObject.read_from_stream
+  generic._data_structures.DictionaryObject.replicate
+  generic._data_structures.DictionaryObject.clone
+  generic._data_structures.DictionaryObject._clone
+  generic._data_structures.DictionaryObject.hash_bin
+  generic._data_structures.DictionaryObject.raw_get
+  generic._data_structures.DictionaryObject.get_inherited
+  generic._data_structures.DictionaryObject.__setitem__
+  generic._data_structures.DictionaryObject.setdefault
+  generic._data_structures.DictionaryObject.__getitem__
+  generic._data_structures.DictionaryObject.xmp_metadata
+  generic._data_structures.DictionaryObject.write_to_stream
+  generic._data_structures.DictionaryObject._get_next_object_position
+  generic._data_structures.DictionaryObject._read_unsized_from_stream
+  generic._data_structures.DictionaryObject.read_from_stream
+  generic._data_structures.TreeObject.__init__
+  generic._data_structures.TreeObject.has_children
+  generic._data_structures.TreeObject.__iter__
+  generic._data_structures.TreeObject.children
+  generic._data_structures.TreeObject.add_child
+  generic._data_structures.TreeObject.inc_parent_counter_default
+  generic._data_structures.TreeObject.inc_parent_counter_outline
+  generic._data_structures.TreeObject.insert_child
+  generic._data_structures.TreeObject._remove_node_from_tree
+  generic._data_structures.TreeObject.remove_child
+  generic._data_structures.TreeObject.remove_from_tree
+  generic._data_structures.TreeObject.empty_tree
+  generic._data_structures.StreamObject.__init__
+  generic._data_structures.StreamObject.replicate
+  generic._data_structures.StreamObject._clone
+  generic._data_structures.StreamObject.hash_bin
+  generic._data_structures.StreamObject.get_data
+  generic._data_structures.StreamObject.set_data
+  generic._data_structures.StreamObject.hash_value_data
+  generic._data_structures.StreamObject.write_to_stream
+  generic._data_structures.StreamObject.initialize_from_dictionary
+  generic._data_structures.StreamObject.flate_encode
+  generic._data_structures.StreamObject.decode_as_image
+  generic._data_structures.EncodedStreamObject.__init__
+  generic._data_structures.EncodedStreamObject.get_data
+  generic._data_structures.EncodedStreamObject.set_data
+  generic._data_structures.ContentStream.__init__
+  generic._data_structures.ContentStream.replicate
+  generic._data_structures.ContentStream.clone
+  generic._data_structures.ContentStream._clone
+  generic._data_structures.ContentStream._parse_content_stream
+  generic._data_structures.ContentStream._read_inline_image
+  generic._data_structures.ContentStream.get_data
+  generic._data_structures.ContentStream.set_data
+  generic._data_structures.ContentStream.operations
+  generic._data_structures.ContentStream.isolate_graphics_state
+  generic._data_structures.ContentStream.write_to_stream
+  generic._data_structures.Field.__init__
+  generic._data_structures.Field.field_type
+  generic._data_structures.Field.parent
+  generic._data_structures.Field.kids
+  generic._data_structures.Field.name
+  generic._data_structures.Field.alternate_name
+  generic._data_structures.Field.mapping_name
+  generic._data_structures.Field.flags
+  generic._data_structures.Field.value
+  generic._data_structures.Field.default_value
+  generic._data_structures.Field.additional_actions
+  generic._data_structures.Destination.__init__
+  generic._data_structures.Destination.dest_array
+  generic._data_structures.Destination.write_to_stream
+  generic._data_structures.Destination.title
+  generic._data_structures.Destination.page
+  generic._data_structures.Destination.typ
+  generic._data_structures.Destination.zoom
+  generic._data_structures.Destination.left
+  generic._data_structures.Destination.right
+  generic._data_structures.Destination.top
+  generic._data_structures.Destination.bottom
+  generic._data_structures.Destination.color
+  generic._data_structures.Destination.font_format
+  generic._data_structures.Destination.outline_count
+  generic._data_structures._reset_node_tree_relationship
+  generic._data_structures.read_object
+  generic._image_xobject._get_image_mode
+  generic._image_xobject.bits2byte
+  generic._image_xobject._image_from_bytes
+  generic._image_xobject.__handle_flate__indexed
+  generic._image_xobject._handle_flate
+  generic._image_xobject._handle_jpx
+  generic._image_xobject._apply_decode
+  generic._image_xobject._get_mode_and_invert_color
+  generic._image_xobject._xobj_to_image
+  generic._outline.OutlineItem.write_to_stream
+  generic._rectangle.RectangleObject.__init__
+  generic._rectangle.RectangleObject._ensure_is_number
+  generic._rectangle.RectangleObject.scale
+  generic._rectangle.RectangleObject.__repr__
+  generic._rectangle.RectangleObject.left
+  generic._rectangle.RectangleObject.bottom
+  generic._rectangle.RectangleObject.right
+  generic._rectangle.RectangleObject.top
+  generic._rectangle.RectangleObject.lower_left
+  generic._rectangle.RectangleObject.lower_right
+  generic._rectangle.RectangleObject.upper_left
+  generic._rectangle.RectangleObject.upper_right
+  generic._rectangle.RectangleObject.width
+  generic._rectangle.RectangleObject.height
+  generic._viewerpref.ViewerPreferences.__init__
+  generic._viewerpref.ViewerPreferences._get_bool
+  generic._viewerpref.ViewerPreferences._set_bool
+  generic._viewerpref.ViewerPreferences._get_name
+  generic._viewerpref.ViewerPreferences._set_name
+  generic._viewerpref.ViewerPreferences._get_arr
+  generic._viewerpref.ViewerPreferences._set_arr
+  generic._viewerpref.ViewerPreferences._get_int
+  generic._viewerpref.ViewerPreferences._set_int
+  generic._viewerpref.ViewerPreferences.PRINT_SCALING
+  generic._viewerpref.ViewerPreferences.__new__
+  pagerange.PageRange.__init__
+  pagerange.PageRange.valid
+  pagerange.PageRange.to_slice
+  pagerange.PageRange.__str__
+  pagerange.PageRange.__repr__
+  pagerange.PageRange.indices
+  pagerange.PageRange.__eq__
+  pagerange.PageRange.__hash__
+  pagerange.PageRange.__add__
+  xmp._XmpBuilder.__init__
+  xmp._XmpBuilder.custom_entity_declaration_handler
+  xmp._XmpBuilder.start_element_handler
+  xmp._XmpBuilder.install
+  xmp.XmpInformation.__init__
+  xmp.XmpInformation.create
+  xmp.XmpInformation.write_to_stream
+  xmp.XmpInformation.get_element
+  xmp.XmpInformation.get_nodes_in_namespace
+  xmp.XmpInformation._get_text
+  xmp.XmpInformation._get_single_value
+  xmp.XmpInformation._getter_bag
+  xmp.XmpInformation._get_seq_values
+  xmp.XmpInformation._get_langalt_values
+  xmp.XmpInformation.dc_contributor
+  xmp.XmpInformation.dc_coverage
+  xmp.XmpInformation.dc_creator
+  xmp.XmpInformation.dc_date
+  xmp.XmpInformation.dc_description
+  xmp.XmpInformation.dc_format
+  xmp.XmpInformation.dc_identifier
+  xmp.XmpInformation.dc_language
+  xmp.XmpInformation.dc_publisher
+  xmp.XmpInformation.dc_relation
+  xmp.XmpInformation.dc_rights
+  xmp.XmpInformation.dc_source
+  xmp.XmpInformation.dc_subject
+  xmp.XmpInformation.dc_title
+  xmp.XmpInformation.dc_type
+  xmp.XmpInformation.pdf_keywords
+  xmp.XmpInformation.pdf_pdfversion
+  xmp.XmpInformation.pdf_producer
+  xmp.XmpInformation.xmp_create_date
+  xmp.XmpInformation.xmp_modify_date
+  xmp.XmpInformation.xmp_metadata_date
+  xmp.XmpInformation.xmp_creator_tool
+  xmp.XmpInformation.xmpmm_document_id
+  xmp.XmpInformation.xmpmm_instance_id
+  xmp.XmpInformation.pdfaid_part
+  xmp.XmpInformation.pdfaid_conformance
+  xmp.XmpInformation.custom_properties
+  xmp.XmpInformation._get_or_create_description
+  xmp.XmpInformation._clear_cache_entry
+  xmp.XmpInformation._set_single_value
+  xmp.XmpInformation._set_bag_values
+  xmp.XmpInformation._set_seq_values
+  xmp.XmpInformation._set_langalt_values
+  xmp.XmpInformation._get_namespace_prefix
+  xmp.XmpInformation._update_stream
+  generic._utils.hex_to_rgb
+  generic._utils.read_hex_string_from_stream
+  generic._utils.read_string_from_stream
+  generic._utils.create_string_object
+  generic._utils.decode_pdfdocencoding
+  generic._base.NameObject.clone
+  generic._base.NameObject.hash_bin
+  generic._base.NameObject.write_to_stream
+  generic._base.NameObject.renumber
+  generic._base.NameObject._sanitize
+  generic._base.NameObject.surfix
+  generic._base.NameObject.unnumber
+  generic._base.NameObject.read_from_stream
+  generic._base.NullObject.clone
+  generic._base.NullObject.hash_bin
+  generic._base.NullObject.write_to_stream
+  generic._base.NullObject.read_from_stream
+  generic._base.NullObject.__repr__
+  generic._base.NullObject.__eq__
+  generic._base.NullObject.__hash__
+  generic._base.BooleanObject.__init__
+  generic._base.BooleanObject.clone
+  generic._base.BooleanObject.hash_bin
+  generic._base.BooleanObject.__eq__
+  generic._base.BooleanObject.__hash__
+  generic._base.BooleanObject.__repr__
+  generic._base.BooleanObject.write_to_stream
+  generic._base.BooleanObject.read_from_stream
+  _utils.parse_iso8824_date
+  _utils.format_iso8824_date
+  _utils._get_max_pdf_version_header
+  _utils.read_until_whitespace
+  _utils.read_non_whitespace
+  _utils.skip_over_whitespace
+  _utils.check_if_whitespace_only
+  _utils.skip_over_comment
+  _utils.read_until_regex
+  _utils.read_block_backwards
+  _utils.read_previous_line
+  _utils.matrix_multiply
+  _utils.mark_location
+  _utils.deprecate
+  _utils.deprecation
+  _utils.deprecate_with_replacement
+  _utils.deprecation_with_replacement
+  _utils.deprecate_no_replacement
+  _utils.deprecation_no_replacement
+  _utils.logger_error
+  _utils.logger_warning
+  _utils.rename_kwargs
+  _utils._human_readable_bytes
+  generic._fit.Fit.__init__
+  generic._fit.Fit.xyz
+  generic._fit.Fit.fit
+  generic._fit.Fit.fit_horizontally
+  generic._fit.Fit.fit_vertically
+  generic._fit.Fit.fit_rectangle
+  generic._fit.Fit.fit_box
+  generic._fit.Fit.fit_box_horizontally
+  generic._fit.Fit.fit_box_vertically
+  generic._fit.Fit.__str__
+  annotations._markup_annotations._get_bounding_rectangle
+  _utils.Version.__init__
+  _utils.Version._parse_version
+  _utils.Version.__eq__
+  _utils.Version.__hash__
+  _utils.Version.__lt__
+  _codecs.fill_from_encoding
+  _codecs.rev_encoding
+  _font.FontDescriptor.as_font_descriptor_resource
+  _font.Font._collect_tt_t1_character_widths
+  _font.Font._collect_cid_character_widths
+  _font.Font._get_space_char
+  _font.Font._add_default_width
+  _font.Font._add_space_width
+  _font.Font._parse_font_descriptor
+  _font.Font.from_font_resource
+  _font.Font._font_flags_from_truetype_font_tables
+  _font.Font.from_truetype_font_file
+  _font.Font._get_typographic_maps
+  _font.Font._create_widths_list_and_unicode_stream
+  _font.Font.as_font_resource
+  _font.Font._add_to_writer
+  _font.Font.get_text_width
+  _font.Font.can_encode
+  annotations._markup_annotations.MarkupAnnotation.__init__
+  generic._link.extract_links
+  generic._link._build_link
+  generic._link._create_link
+  generic._base.ByteStringObject.clone
+  generic._base.ByteStringObject.hash_bin
+  generic._base.ByteStringObject.original_bytes
+  generic._base.ByteStringObject.write_to_stream
+  generic._base.ByteStringObject.__str__
+  generic._base.PdfObject.hash_bin
+  generic._base.PdfObject.hash_value_data
+  generic._base.PdfObject.hash_value
+  generic._base.PdfObject.replicate
+  generic._base.PdfObject.clone
+  generic._base.PdfObject._reference_clone
+  generic._base.PdfObject.get_object
+  generic._base.PdfObject.write_to_stream
+  generic._link.NamedReferenceLink.__init__
+  generic._link.NamedReferenceLink.find_referenced_page
+  generic._link.NamedReferenceLink.patch_reference
+  _crypt_providers._pycryptodome.rc4_encrypt
+  _crypt_providers._pycryptodome.rc4_decrypt
+  _crypt_providers._pycryptodome.aes_ecb_encrypt
+  _crypt_providers._pycryptodome.aes_ecb_decrypt
+  _crypt_providers._pycryptodome.aes_cbc_encrypt
+  _crypt_providers._pycryptodome.aes_cbc_decrypt
+  _encryption.AlgV5.verify_owner_password
+  _encryption.AlgV5.verify_user_password
+  _encryption.AlgV5.calculate_hash
+  _encryption.AlgV5.verify_perms
+  _encryption.AlgV5.generate_values
+  _encryption.AlgV5.compute_U_value
+  _encryption.AlgV5.compute_O_value
+  _encryption.AlgV5.compute_Perms_value
+  _encryption.AlgV4.compute_key
+  _encryption.AlgV4.compute_O_value_key
+  _encryption.AlgV4.compute_O_value
+  _encryption.AlgV4.compute_U_value
+  _encryption.AlgV4.verify_user_password
+  _encryption.AlgV4.verify_owner_password
+  _crypt_providers._fallback.rc4_encrypt
+  _crypt_providers._fallback.rc4_decrypt
+  _crypt_providers._fallback.aes_ecb_encrypt
+  _crypt_providers._fallback.aes_ecb_decrypt
+  _crypt_providers._fallback.aes_cbc_encrypt
+  _crypt_providers._fallback.aes_cbc_decrypt
+  _page.ImageFile.replace
+  _page.ImageFile.__str__
+  _page.ImageFile.__repr__
+  _encryption._padding
+  _encryption._saslprep
+  generic._base.encode_pdfdocencoding
+  generic._base.is_null_or_none
+  filters.CCITTFaxDecode._get_parameters
+  filters.CCITTFaxDecode.decode
+  filters.ASCII85Decode.decode
+  filters.FlateDecode.decode
+  filters.FlateDecode._get_parameters
+  filters.FlateDecode._decode_png_prediction
+  filters.FlateDecode.encode
+  filters.ASCIIHexDecode.decode
+  _codecs._codecs.LzwCodec.__init__
+  _codecs._codecs.LzwCodec._initialize_encoding_table
+  _codecs._codecs.LzwCodec._increase_next_code
+  _codecs._codecs.LzwCodec.encode
+  _codecs._codecs.LzwCodec._pack_codes_into_bytes
+  _codecs._codecs.LzwCodec._initialize_decoding_table
+  _codecs._codecs.LzwCodec._next_code_decode
+  _codecs._codecs.LzwCodec.decode
+  _codecs._codecs.LzwCodec._add_entry_decode
+  filters.RunLengthDecode.decode
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [277]
+  _crypt_providers._pycryptodome.CryptRC4.encrypt   (component CryptRC4) [confirmed]
+  _crypt_providers._pycryptodome.CryptRC4.decrypt   (component CryptRC4) [confirmed]
+  _crypt_providers._pycryptodome.CryptAES.encrypt   (component CryptAES) [confirmed]
+  _crypt_providers._pycryptodome.CryptAES.decrypt   (component CryptAES) [confirmed]
+  _doc_common.DocumentInformation.__init__   (component DocumentInformation) [confirmed]
+  _doc_common.PdfDocCommon._get_named_destinations   (component PdfDocCommon) [confirmed]
+  _doc_common.PdfDocCommon._get_qualified_field_name   (component PdfDocCommon) [confirmed]
+  _doc_common.PdfDocCommon._get_outline   (component PdfDocCommon) [confirmed]
+  _doc_common.PdfDocCommon._flatten   (component PdfDocCommon) [confirmed]
+  _doc_common.LazyDict.__getitem__   (component LazyDict) [confirmed]
+  _encryption.CryptFilter.encrypt_object   (component CryptFilter) [confirmed]
+  _encryption.CryptFilter.decrypt_object   (component CryptFilter) [confirmed]
+  _encryption.Encryption.encrypt_object   (component Encryption) [confirmed]
+  _encryption.Encryption.decrypt_object   (component Encryption) [confirmed]
+  _page.PageObject.__init__   (component PageObject) [confirmed]
+  _page.PageObject.hash_bin   (component PageObject) [confirmed]
+  _page.PageObject.hash_value_data   (component PageObject) [confirmed]
+  _page.PageObject._get_ids_image   (component PageObject) [confirmed]
+  _page.PageObject._get_image   (component PageObject) [confirmed]
+  _page.PageObject.scale   (component PageObject) [confirmed]
+  _page._get_fonts_walk   (component _page) [confirmed]
+  _reader.PdfReader.close   (component PdfReader) [confirmed]
+  _reader.PdfReader._get_named_destinations   (component PdfReader) [confirmed]
+  _text_extraction._layout_mode._fixed_width_page.recurse_to_target_op   (component _fixed_width_page) [confirmed]
+  _writer.PdfWriter._add_object   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.update_page_form_field_values   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.reattach_fields   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.add_outline_item_destination   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.add_outline_item   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.remove_objects_from_page   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._remove_objects_from_page__clean_forms   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._get_filtered_outline   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._insert_filtered_outline   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.find_outline_item   (component PdfWriter) [confirmed]
+  _writer._pdf_objectify   (component _writer) [confirmed]
+  annotations._base.AnnotationDictionary.__init__   (component AnnotationDictionary) [confirmed]
+  annotations._markup_annotations.Text.__init__   (component Text) [confirmed]
+  annotations._markup_annotations.FreeText.__init__   (component FreeText) [confirmed]
+  annotations._markup_annotations.Line.__init__   (component Line) [confirmed]
+  annotations._markup_annotations.PolyLine.__init__   (component PolyLine) [confirmed]
+  annotations._markup_annotations.Rectangle.__init__   (component Rectangle) [confirmed]
+  annotations._markup_annotations.Highlight.__init__   (component Highlight) [confirmed]
+  annotations._markup_annotations.Ellipse.__init__   (component Ellipse) [confirmed]
+  annotations._markup_annotations.Polygon.__init__   (component Polygon) [confirmed]
+  annotations._non_markup_annotations.Link.__init__   (component Link) [confirmed]
+  annotations._non_markup_annotations.Popup.__init__   (component Popup) [confirmed]
+  filters.LZWDecode.decode   (component LZWDecode) [confirmed]
+  filters.JBIG2Decode.decode   (component JBIG2Decode) [confirmed]
+  filters.Decoder.decode   (component Decoder) [confirmed]
+  filters.decompress   (component filters) [confirmed]
+  generic._appearance_stream.BaseStreamAppearance.__init__   (component BaseStreamAppearance) [confirmed]
+  generic._appearance_stream.TextStreamAppearance._scale_text   (component TextStreamAppearance) [confirmed]
+  generic._appearance_stream.TextStreamAppearance.__init__   (component TextStreamAppearance) [confirmed]
+  generic._base.IndirectObject.clone   (component IndirectObject) [confirmed]
+  generic._base.IndirectObject.get_object   (component IndirectObject) [confirmed]
+  generic._base.IndirectObject.__iter__   (component IndirectObject) [confirmed]
+  generic._base.IndirectObject.__float__   (component IndirectObject) [confirmed]
+  generic._base.IndirectObject.__int__   (component IndirectObject) [confirmed]
+  generic._base.IndirectObject.__str__   (component IndirectObject) [confirmed]
+  generic._base.FloatObject.__new__   (component FloatObject) [confirmed]
+  generic._base.NumberObject.__new__   (component NumberObject) [confirmed]
+  generic._base.TextStringObject.__new__   (component TextStringObject) [confirmed]
+  generic._data_structures.ArrayObject.replicate   (component ArrayObject) [confirmed]
+  generic._data_structures.ArrayObject.clone   (component ArrayObject) [confirmed]
+  generic._data_structures.ArrayObject.hash_bin   (component ArrayObject) [confirmed]
+  generic._data_structures.ArrayObject.write_to_stream   (component ArrayObject) [confirmed]
+  generic._data_structures.DictionaryObject.replicate   (component DictionaryObject) [confirmed]
+  generic._data_structures.DictionaryObject._clone   (component DictionaryObject) [confirmed]
+  generic._data_structures.DictionaryObject.hash_bin   (component DictionaryObject) [confirmed]
+  generic._data_structures.DictionaryObject.__setitem__   (component DictionaryObject) [confirmed]
+  generic._data_structures.DictionaryObject.setdefault   (component DictionaryObject) [confirmed]
+  generic._data_structures.DictionaryObject.__getitem__   (component DictionaryObject) [confirmed]
+  generic._data_structures.DictionaryObject.write_to_stream   (component DictionaryObject) [confirmed]
+  generic._data_structures.TreeObject.__init__   (component TreeObject) [confirmed]
+  generic._data_structures.TreeObject.inc_parent_counter_default   (component TreeObject) [confirmed]
+  generic._data_structures.TreeObject.inc_parent_counter_outline   (component TreeObject) [confirmed]
+  generic._data_structures.StreamObject.replicate   (component StreamObject) [confirmed]
+  generic._data_structures.StreamObject._clone   (component StreamObject) [confirmed]
+  generic._data_structures.StreamObject.hash_bin   (component StreamObject) [confirmed]
+  generic._data_structures.StreamObject.hash_value_data   (component StreamObject) [confirmed]
+  generic._data_structures.StreamObject.write_to_stream   (component StreamObject) [confirmed]
+  generic._data_structures.EncodedStreamObject.get_data   (component EncodedStreamObject) [confirmed]
+  generic._data_structures.EncodedStreamObject.set_data   (component EncodedStreamObject) [confirmed]
+  generic._data_structures.ContentStream.replicate   (component ContentStream) [confirmed]
+  generic._data_structures.ContentStream.set_data   (component ContentStream) [confirmed]
+  generic._data_structures.ContentStream.write_to_stream   (component ContentStream) [confirmed]
+  generic._data_structures.Field.__init__   (component Field) [confirmed]
+  generic._data_structures.Destination.__init__   (component Destination) [confirmed]
+  generic._data_structures.Destination.write_to_stream   (component Destination) [confirmed]
+  generic._data_structures.read_object   (component _data_structures) [confirmed]
+  generic._image_xobject._get_image_mode   (component _image_xobject) [confirmed]
+  generic._image_xobject._xobj_to_image   (component _image_xobject) [confirmed]
+  generic._outline.OutlineItem.write_to_stream   (component OutlineItem) [confirmed]
+  generic._rectangle.RectangleObject.__init__   (component RectangleObject) [confirmed]
+  generic._viewerpref.ViewerPreferences.__init__   (component ViewerPreferences) [confirmed]
+  generic._viewerpref.ViewerPreferences.__new__   (component ViewerPreferences) [confirmed]
+  pagerange.PageRange.indices   (component PageRange) [confirmed]
+  xmp._XmpBuilder.__init__   (component _XmpBuilder) [confirmed]
+  xmp._XmpBuilder.start_element_handler   (component _XmpBuilder) [confirmed]
+  xmp._XmpBuilder.install   (component _XmpBuilder) [confirmed]
+  xmp.XmpInformation.write_to_stream   (component XmpInformation) [confirmed]
+  filters._decompress_with_limit   (component filters) [confirmed]
+  _reader.PdfReader._get_object_from_stream   (component PdfReader) [confirmed]
+  generic._data_structures.ArrayObject.read_from_stream   (component ArrayObject) [confirmed]
+  generic._utils.read_string_from_stream   (component _utils) [confirmed]
+  generic._base.NameObject.unnumber   (component NameObject) [confirmed]
+  generic._base.NameObject.read_from_stream   (component NameObject) [confirmed]
+  generic._base.NumberObject.read_from_stream   (component NumberObject) [confirmed]
+  generic._base.NullObject.read_from_stream   (component NullObject) [confirmed]
+  generic._utils.read_hex_string_from_stream   (component _utils) [confirmed]
+  generic._base.BooleanObject.read_from_stream   (component BooleanObject) [confirmed]
+  generic._data_structures.DictionaryObject._read_unsized_from_stream   (component DictionaryObject) [confirmed]
+  _utils.read_until_regex   (component _utils) [confirmed]
+  generic._data_structures.DictionaryObject.read_from_stream   (component DictionaryObject) [confirmed]
+  _reader.PdfReader._get_xref_issues   (component PdfReader) [confirmed]
+  _reader.PdfReader._find_eof_marker   (component PdfReader) [confirmed]
+  _reader.PdfReader._find_previous_startxref_pos   (component PdfReader) [confirmed]
+  _utils.read_block_backwards   (component _utils) [confirmed]
+  _utils.read_previous_line   (component _utils) [confirmed]
+  _reader.PdfReader._find_startxref_pos   (component PdfReader) [confirmed]
+  _reader.PdfReader._read_standard_xref_table   (component PdfReader) [confirmed]
+  _reader.PdfReader._read_xref   (component PdfReader) [confirmed]
+  _reader.PdfReader._read_xref_other_error   (component PdfReader) [confirmed]
+  _reader.PdfReader._sanitize_pdf15_xref_stream_index_pairs   (component PdfReader) [confirmed]
+  _reader.PdfReader._read_pdf15_xref_stream   (component PdfReader) [confirmed]
+  _reader.PdfReader._process_xref_stream   (component PdfReader) [confirmed]
+  _reader.PdfReader._read_xref_tables_and_trailers   (component PdfReader) [confirmed]
+  _reader.PdfReader._rebuild_xref_table   (component PdfReader) [confirmed]
+  _doc_common.PdfDocCommon._build_destination   (component PdfDocCommon) [confirmed]
+  _doc_common.PdfDocCommon._build_outline_item   (component PdfDocCommon) [confirmed]
+  _writer.PdfWriter.insert_page   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._clone_outline   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._add_articles_thread   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.add_filtered_articles   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._create_stream   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._merge__process_named_dests   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.get_outline_root   (component PdfWriter) [confirmed]
+  generic._fit.Fit.fit   (component Fit) [confirmed]
+  generic._data_structures.TreeObject.insert_child   (component TreeObject) [confirmed]
+  generic._rectangle.RectangleObject._ensure_is_number   (component RectangleObject) [confirmed]
+  generic._data_structures.ContentStream.__init__   (component ContentStream) [confirmed]
+  annotations._markup_annotations._get_bounding_rectangle   (component _markup_annotations) [confirmed]
+  _utils.Version._parse_version   (component Version) [confirmed]
+  _utils.Version.__init__   (component Version) [confirmed]
+  generic._base.TextStringObject.get_original_bytes   (component TextStringObject) [confirmed]
+  _writer.PdfWriter._replace_object   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.clone_reader_document_root   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.clone_document_from_reader   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.__init__   (component PdfWriter) [confirmed]
+  _codecs.fill_from_encoding   (component _codecs) [confirmed]
+  _font.FontDescriptor.as_font_descriptor_resource   (component FontDescriptor) [confirmed]
+  _font.Font._create_widths_list_and_unicode_stream   (component Font) [confirmed]
+  _font.Font.as_font_resource   (component Font) [confirmed]
+  _font.Font._get_typographic_maps   (component Font) [confirmed]
+  generic._appearance_stream.TextStreamAppearance._generate_appearance_stream_data   (component TextStreamAppearance) [confirmed]
+  generic._fit.Fit.__init__   (component Fit) [confirmed]
+  annotations._markup_annotations.MarkupAnnotation.__init__   (component MarkupAnnotation) [confirmed]
+  xmp.XmpInformation.__init__   (component XmpInformation) [confirmed]
+  generic._utils.create_string_object   (component _utils) [confirmed]
+  _writer._create_outline_item   (component _writer) [confirmed]
+  _writer.PdfWriter._insert_filtered_annotations   (component PdfWriter) [confirmed]
+  _doc_common.PdfDocCommon._get_page_in_node   (component PdfDocCommon) [confirmed]
+  _utils._get_max_pdf_version_header   (component _utils) [confirmed]
+  generic._link._build_link   (component _link) [confirmed]
+  generic._link.extract_links   (component _link) [confirmed]
+  generic._base.TextStringObject.clone   (component TextStringObject) [confirmed]
+  generic._data_structures.DictionaryObject.clone   (component DictionaryObject) [confirmed]
+  generic._data_structures.ContentStream._clone   (component ContentStream) [confirmed]
+  generic._base.ByteStringObject.clone   (component ByteStringObject) [confirmed]
+  generic._data_structures.ContentStream.clone   (component ContentStream) [confirmed]
+  generic._base.BooleanObject.clone   (component BooleanObject) [confirmed]
+  generic._base.NumberObject.clone   (component NumberObject) [confirmed]
+  generic._base.NameObject.clone   (component NameObject) [confirmed]
+  generic._base.NullObject.clone   (component NullObject) [confirmed]
+  generic._base.PdfObject._reference_clone   (component PdfObject) [confirmed]
+  generic._base.FloatObject.clone   (component FloatObject) [confirmed]
+  _writer.PdfWriter._add_page   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.add_page   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._write_trailer   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._write_increment   (component PdfWriter) [confirmed]
+  _doc_common.PdfDocCommon.get_named_dest_root   (component PdfDocCommon) [confirmed]
+  _writer.PdfWriter.add_named_destination_array   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.add_named_destination   (component PdfWriter) [confirmed]
+  generic._link.NamedReferenceLink.patch_reference   (component NamedReferenceLink) [confirmed]
+  _writer.PdfWriter._resolve_links   (component PdfWriter) [confirmed]
+  _writer.PdfWriter._write_xref_table   (component PdfWriter) [confirmed]
+  generic._base.NumberObject.as_numeric   (component NumberObject) [confirmed]
+  generic._base.NumberObject.hash_bin   (component NumberObject) [confirmed]
+  _writer.PdfWriter.list_objects_in_increment   (component PdfWriter) [confirmed]
+  generic._image_xobject.__handle_flate__indexed   (component _image_xobject) [confirmed]
+  generic._image_xobject._handle_flate   (component _image_xobject) [confirmed]
+  generic._image_xobject._get_mode_and_invert_color   (component _image_xobject) [confirmed]
+  generic._image_xobject._handle_jpx   (component _image_xobject) [confirmed]
+  generic._image_xobject._apply_decode   (component _image_xobject) [confirmed]
+  _encryption.Encryption.verify_v4   (component Encryption) [confirmed]
+  _crypt_providers._pycryptodome.aes_ecb_decrypt   (component _pycryptodome) [confirmed]
+  _encryption.AlgV5.verify_perms   (component AlgV5) [confirmed]
+  _crypt_providers._pycryptodome.rc4_decrypt   (component _pycryptodome) [confirmed]
+  _encryption.AlgV4.verify_user_password   (component AlgV4) [confirmed]
+  _encryption.AlgV5.verify_user_password   (component AlgV5) [confirmed]
+  _crypt_providers._fallback.rc4_decrypt   (component _fallback) [confirmed]
+  _encryption.AlgV4.verify_owner_password   (component AlgV4) [confirmed]
+  _reader.PdfReader.decrypt   (component PdfReader) [confirmed]
+  _crypt_providers._pycryptodome.aes_cbc_decrypt   (component _pycryptodome) [confirmed]
+  _encryption.AlgV5.verify_owner_password   (component AlgV5) [confirmed]
+  _encryption.Encryption.verify_v5   (component Encryption) [confirmed]
+  _encryption.Encryption.verify   (component Encryption) [confirmed]
+  _reader.PdfReader._handle_encryption   (component PdfReader) [confirmed]
+  _reader.PdfReader._initialize_stream   (component PdfReader) [confirmed]
+  _reader.PdfReader.__init__   (component PdfReader) [confirmed]
+  _page.ImageFile.replace   (component ImageFile) [confirmed]
+  _writer._rolling_checksum   (component _writer) [confirmed]
+  _writer.PdfWriter._compute_document_identifier   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.generate_file_identifiers   (component PdfWriter) [confirmed]
+  _encryption._saslprep   (component _encryption) [confirmed]
+  _encryption.Encryption._encode_password   (component Encryption) [confirmed]
+  _crypt_providers._pycryptodome.aes_ecb_encrypt   (component _pycryptodome) [confirmed]
+  _encryption.AlgV5.compute_Perms_value   (component AlgV5) [confirmed]
+  _encryption.AlgV5.generate_values   (component AlgV5) [confirmed]
+  _encryption.AlgV5.compute_U_value   (component AlgV5) [confirmed]
+  _encryption.AlgV4.compute_O_value   (component AlgV4) [confirmed]
+  _encryption.AlgV5.calculate_hash   (component AlgV5) [confirmed]
+  _crypt_providers._pycryptodome.aes_cbc_encrypt   (component _pycryptodome) [confirmed]
+  _encryption.AlgV5.compute_O_value   (component AlgV5) [confirmed]
+  _crypt_providers._fallback.rc4_encrypt   (component _fallback) [confirmed]
+  _crypt_providers._pycryptodome.rc4_encrypt   (component _pycryptodome) [confirmed]
+  _encryption.AlgV4.compute_U_value   (component AlgV4) [confirmed]
+  _encryption.Encryption.compute_values_v4   (component Encryption) [confirmed]
+  _encryption.Encryption.write_entry   (component Encryption) [confirmed]
+  _writer.PdfWriter.encrypt   (component PdfWriter) [confirmed]
+  generic._base.is_null_or_none   (component _base) [confirmed]
+  filters.CCITTFaxDecode.decode   (component CCITTFaxDecode) [confirmed]
+  filters.ASCII85Decode.decode   (component ASCII85Decode) [confirmed]
+  filters.FlateDecode._get_parameters   (component FlateDecode) [confirmed]
+  filters.CCITTFaxDecode._get_parameters   (component CCITTFaxDecode) [confirmed]
+  filters.FlateDecode.decode   (component FlateDecode) [confirmed]
+  filters.ASCIIHexDecode.decode   (component ASCIIHexDecode) [confirmed]
+  filters.decode_stream_data   (component filters) [confirmed]
+  generic._viewerpref.ViewerPreferences._set_int   (component ViewerPreferences) [confirmed]
+  generic._base.NameObject.renumber   (component NameObject) [confirmed]
+  generic._base.NameObject.write_to_stream   (component NameObject) [confirmed]
+  generic._base.BooleanObject.write_to_stream   (component BooleanObject) [confirmed]
+  generic._base.TextStringObject.get_encoded_bytes   (component TextStringObject) [confirmed]
+  generic._base.TextStringObject.write_to_stream   (component TextStringObject) [confirmed]
+  generic._base.NullObject.write_to_stream   (component NullObject) [confirmed]
+  generic._base.FloatObject.write_to_stream   (component FloatObject) [confirmed]
+  generic._base.IndirectObject.write_to_stream   (component IndirectObject) [confirmed]
+  generic._base.NumberObject.write_to_stream   (component NumberObject) [confirmed]
+  generic._base.ByteStringObject.write_to_stream   (component ByteStringObject) [confirmed]
+  generic._base.IndirectObject._get_object_with_check   (component IndirectObject) [confirmed]
+  generic._base.IndirectObject.__getitem__   (component IndirectObject) [confirmed]
+  generic._data_structures.DictionaryObject.raw_get   (component DictionaryObject) [confirmed]
+  generic._data_structures.ContentStream.get_data   (component ContentStream) [confirmed]
+  _codecs._codecs.LzwCodec._pack_codes_into_bytes   (component LzwCodec) [confirmed]
+  _codecs._codecs.LzwCodec.encode   (component LzwCodec) [confirmed]
+  _writer.PdfWriter._write_pdf_structure   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.write_stream   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.write   (component PdfWriter) [confirmed]
+  _codecs._codecs.LzwCodec.decode   (component LzwCodec) [confirmed]
+  _writer.PdfWriter.clean_page   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.merge   (component PdfWriter) [confirmed]
+  _writer.PdfWriter.append   (component PdfWriter) [confirmed]
+  filters.RunLengthDecode.decode   (component RunLengthDecode) [confirmed]
+  _reader.PdfReader._basic_validation   (component PdfReader) [confirmed]
+  _utils.skip_over_comment   (component _utils) [confirmed]
+  _utils.read_non_whitespace   (component _utils) [confirmed]
+  _utils.skip_over_whitespace   (component _utils) [confirmed]
+  _utils.read_until_whitespace   (component _utils) [confirmed]
+  _reader.PdfReader.read_object_header   (component PdfReader) [confirmed]
+  _reader.PdfReader.read   (component PdfReader) [confirmed]
+  generic._base.IndirectObject.read_from_stream   (component IndirectObject) [confirmed]
+  _reader.PdfReader.get_object   (component PdfReader) [confirmed]
+  _doc_common.PdfDocCommon._check_kids   (component PdfDocCommon) [confirmed]
+  _doc_common.PdfDocCommon._build_field   (component PdfDocCommon) [confirmed]
+  _doc_common.PdfDocCommon.get_fields   (component PdfDocCommon) [confirmed]
+  _page.PageObject.extract_xform_text   (component PageObject) [confirmed]
+  _page.PageObject._extract_text   (component PageObject) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [245]
+  generic._base.IndirectObject.read_from_stream   reachable from read_from_stream  (call path 0)
+  _writer.PdfWriter.merge   reachable from read_from_stream  (call path 2)
+  generic._data_structures.ArrayObject.replicate   reachable from read_from_stream  (call path 8)
+  _encryption.Encryption.encrypt_object   reachable from read_from_stream  (call path 5)
+  _utils.read_until_regex   reachable from read_from_stream  (call path 1)
+  generic._viewerpref.ViewerPreferences.__init__   reachable from read_from_stream  (call path 5)
+  _reader.PdfReader._read_pdf15_xref_stream   reachable from read_from_stream  (call path 3)
+  filters.RunLengthDecode.decode   reachable from read_from_stream  (call path 1)
+  generic._base.NullObject.clone   reachable from read_from_stream  (call path 3)
+  annotations._markup_annotations.MarkupAnnotation.__init__   reachable from read_from_stream  (call path 5)
+  _crypt_providers._pycryptodome.aes_ecb_encrypt   reachable from read_from_stream  (call path 10)
+  generic._base.PdfObject._reference_clone   reachable from read_from_stream  (call path 4)
+  generic._image_xobject._apply_decode   reachable from read_from_stream  (call path 9)
+  generic._image_xobject._get_image_mode   reachable from read_from_stream  (call path 10)
+  generic._data_structures.ContentStream.replicate   reachable from read_from_stream  (call path 8)
+  annotations._markup_annotations._get_bounding_rectangle   reachable from read_from_stream  (call path 6)
+  _writer.PdfWriter.add_outline_item_destination   reachable from read_from_stream  (call path 4)
+  generic._base.TextStringObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  _encryption.CryptFilter.encrypt_object   reachable from read_from_stream  (call path 5)
+  generic._data_structures.StreamObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  generic._base.NullObject.read_from_stream   reachable from read_from_stream  (call path 0)
+  _utils.Version.__init__   reachable from read_from_stream  (call path 5)
+  _writer.PdfWriter._write_xref_table   reachable from read_from_stream  (call path 4)
+  generic._data_structures.StreamObject.replicate   reachable from read_from_stream  (call path 8)
+  generic._utils.create_string_object   reachable from read_object  (call path 2)
+  generic._data_structures.StreamObject._clone   reachable from read_from_stream  (call path 4)
+  _writer.PdfWriter._add_articles_thread   reachable from read_from_stream  (call path 4)
+  _writer.PdfWriter._clone_outline   reachable from read_from_stream  (call path 4)
+  generic._outline.OutlineItem.write_to_stream   reachable from read_from_stream  (call path 3)
+  generic._data_structures.ContentStream.write_to_stream   reachable from read_from_stream  (call path 3)
+  generic._base.NumberObject.as_numeric   reachable from read_from_stream  (call path 6)
+  _crypt_providers._fallback.rc4_decrypt   reachable from read_from_stream  (call path 7)
+  _encryption.Encryption.verify_v4   reachable from read_from_stream  (call path 5)
+  generic._base.ByteStringObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  _reader.PdfReader.__init__   reachable from read_from_stream  (call path 3)
+  _reader.PdfReader._read_xref_other_error   reachable from read_from_stream  (call path 3)
+  annotations._markup_annotations.Rectangle.__init__   reachable from read_from_stream  (call path 5)
+  filters.CCITTFaxDecode._get_parameters   reachable from read_from_stream  (call path 2)
+  _writer.PdfWriter._replace_object   reachable from read_from_stream  (call path 4)
+  generic._appearance_stream.TextStreamAppearance.__init__   reachable from read_from_stream  (call path 5)
+  _codecs._codecs.LzwCodec.decode   reachable from read_from_stream  (call path 1)
+  generic._base.BooleanObject.clone   reachable from read_from_stream  (call path 3)
+  generic._appearance_stream.BaseStreamAppearance.__init__   reachable from read_from_stream  (call path 5)
+  _writer.PdfWriter.__init__   reachable from read_from_stream  (call path 5)
+  _page.PageObject.hash_bin   reachable from read_from_stream  (call path 5)
+  generic._rectangle.RectangleObject._ensure_is_number   reachable from read_from_stream  (call path 6)
+  generic._data_structures.TreeObject.__init__   reachable from read_from_stream  (call path 4)
+  _crypt_providers._pycryptodome.CryptAES.decrypt   reachable from read_from_stream  (call path 3)
+  _crypt_providers._pycryptodome.rc4_encrypt   reachable from read_from_stream  (call path 8)
+  _font.Font._create_widths_list_and_unicode_stream   reachable from read_from_stream  (call path 7)
+  pagerange.PageRange.indices   reachable from read_from_stream  (call path 3)
+  generic._data_structures.ContentStream.__init__   reachable from read_from_stream  (call path 5)
+  _writer.PdfWriter._write_increment   reachable from read_from_stream  (call path 4)
+  _writer.PdfWriter._get_filtered_outline   reachable from read_from_stream  (call path 3)
+  _writer.PdfWriter.insert_page   reachable from read_from_stream  (call path 3)
+  _writer._rolling_checksum   reachable from read_from_stream  (call path 9)
+  annotations._markup_annotations.FreeText.__init__   reachable from read_from_stream  (call path 5)
+  _doc_common.PdfDocCommon._build_destination   reachable from read_from_stream  (call path 5)
+  filters.FlateDecode._get_parameters   reachable from read_from_stream  (call path 2)
+  generic._appearance_stream.TextStreamAppearance._generate_appearance_stream_data   reachable from read_from_stream  (call path 6)
+  generic._base.NameObject.unnumber   reachable from read_from_stream  (call path 1)
+  generic._base.TextStringObject.get_encoded_bytes   reachable from read_from_stream  (call path 4)
+  _writer.PdfWriter.clean_page   reachable from read_from_stream  (call path 3)
+  _writer._create_outline_item   reachable from read_from_stream  (call path 4)
+  _reader.PdfReader._read_xref_tables_and_trailers   reachable from read_from_stream  (call path 2)
+  generic._utils.read_hex_string_from_stream   reachable from read_object  (call path 1)
+  _writer.PdfWriter.append   reachable from read_from_stream  (call path 1)
+  generic._data_structures.read_object   reachable from read_object  (call path 0)
+  generic._data_structures.DictionaryObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  _encryption.Encryption.decrypt_object   reachable from read_from_stream  (call path 2)
+  generic._base.TextStringObject.get_original_bytes   reachable from read_from_stream  (call path 6)
+  _writer.PdfWriter.add_named_destination   reachable from read_from_stream  (call path 6)
+  generic._fit.Fit.fit   reachable from read_from_stream  (call path 5)
+  _reader.PdfReader._sanitize_pdf15_xref_stream_index_pairs   reachable from read_from_stream  (call path 4)
+  _page.ImageFile.replace   reachable from read_from_stream  (call path 7)
+  _encryption.AlgV5.verify_owner_password   reachable from read_from_stream  (call path 6)
+  generic._base.BooleanObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  _writer.PdfWriter.write_stream   reachable from read_from_stream  (call path 3)
+  _codecs._codecs.LzwCodec._pack_codes_into_bytes   reachable from read_from_stream  (call path 3)
+  generic._base.NameObject.read_from_stream   reachable from read_from_stream  (call path 0)
+  _writer.PdfWriter._resolve_links   reachable from read_from_stream  (call path 4)
+  generic._viewerpref.ViewerPreferences._set_int   reachable from read_from_stream  (call path 3)
+  _writer.PdfWriter.add_named_destination_array   reachable from read_from_stream  (call path 4)
+  generic._base.ByteStringObject.clone   reachable from read_from_stream  (call path 3)
+  _writer.PdfWriter._merge__process_named_dests   reachable from read_from_stream  (call path 3)
+  filters.Decoder.decode   reachable from read_from_stream  (call path 1)
+  _reader.PdfReader._find_previous_startxref_pos   reachable from read_from_stream  (call path 3)
+  generic._data_structures.DictionaryObject.raw_get   reachable from read_from_stream  (call path 4)
+  _reader.PdfReader._read_standard_xref_table   reachable from read_from_stream  (call path 4)
+  generic._data_structures.EncodedStreamObject.set_data   reachable from read_from_stream  (call path 3)
+  generic._base.is_null_or_none   reachable from read_from_stream  (call path 2)
+  generic._base.FloatObject.clone   reachable from read_from_stream  (call path 3)
+  generic._image_xobject.__handle_flate__indexed   reachable from read_from_stream  (call path 10)
+  _writer.PdfWriter._compute_document_identifier   reachable from read_from_stream  (call path 8)
+  _writer.PdfWriter.encrypt   reachable from read_from_stream  (call path 6)
+  filters.ASCII85Decode.decode   reachable from read_from_stream  (call path 1)
+  generic._base.IndirectObject._get_object_with_check   reachable from read_from_stream  (call path 6)
+  generic._image_xobject._handle_flate   reachable from read_from_stream  (call path 9)
+  filters.CCITTFaxDecode.decode   reachable from read_from_stream  (call path 1)
+  _codecs.fill_from_encoding   reachable from read_from_stream  (call path 6)
+  _writer.PdfWriter._insert_filtered_outline   reachable from read_from_stream  (call path 3)
+  _reader.PdfReader._initialize_stream   reachable from read_from_stream  (call path 4)
+  _encryption.AlgV4.compute_U_value   reachable from read_from_stream  (call path 7)
+  generic._data_structures.DictionaryObject.hash_bin   reachable from read_from_stream  (call path 5)
+  generic._base.FloatObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  _encryption.AlgV4.compute_O_value   reachable from read_from_stream  (call path 9)
+  filters.decode_stream_data   reachable from read_from_stream  (call path 3)
+  filters.JBIG2Decode.decode   reachable from read_from_stream  (call path 1)
+  _writer.PdfWriter.get_outline_root   reachable from read_from_stream  (call path 3)
+  generic._data_structures.ArrayObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  generic._image_xobject._handle_jpx   reachable from read_from_stream  (call path 9)
+  generic._data_structures.Destination.write_to_stream   reachable from read_from_stream  (call path 3)
+  generic._base.NameObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  _encryption.AlgV5.verify_user_password   reachable from read_from_stream  (call path 6)
+  _doc_common.PdfDocCommon._get_page_in_node   reachable from read_from_stream  (call path 5)
+  xmp.XmpInformation.write_to_stream   reachable from read_from_stream  (call path 3)
+  _crypt_providers._pycryptodome.aes_ecb_decrypt   reachable from read_from_stream  (call path 7)
+  _reader.PdfReader._process_xref_stream   reachable from read_from_stream  (call path 3)
+  generic._data_structures.ContentStream.set_data   reachable from read_from_stream  (call path 3)
+  _utils.Version._parse_version   reachable from read_from_stream  (call path 6)
+  generic._data_structures.TreeObject.insert_child   reachable from read_from_stream  (call path 4)
+  generic._base.BooleanObject.read_from_stream   reachable from read_from_stream  (call path 0)
+  _reader.PdfReader.read   reachable from read_from_stream  (call path 1)
+  _writer.PdfWriter.clone_document_from_reader   reachable from read_from_stream  (call path 6)
+  _reader.PdfReader._get_xref_issues   reachable from read_from_stream  (call path 2)
+  generic._base.IndirectObject.get_object   reachable from read_from_stream  (call path 1)
+  generic._base.IndirectObject.clone   reachable from read_from_stream  (call path 3)
+  _encryption.Encryption.write_entry   reachable from read_from_stream  (call path 7)
+  generic._data_structures.Field.__init__   reachable from read_from_stream  (call path 5)
+  _page.PageObject.__init__   reachable from read_from_stream  (call path 5)
+  _encryption._saslprep   reachable from read_from_stream  (call path 6)
+  _reader.PdfReader._find_eof_marker   reachable from read_from_stream  (call path 2)
+  generic._viewerpref.ViewerPreferences.__new__   reachable from read_from_stream  (call path 2)
+  annotations._markup_annotations.Ellipse.__init__   reachable from read_from_stream  (call path 5)
+  _reader.PdfReader._basic_validation   reachable from read_from_stream  (call path 2)
+  generic._rectangle.RectangleObject.__init__   reachable from read_from_stream  (call path 5)
+  _writer.PdfWriter.add_outline_item   reachable from read_from_stream  (call path 3)
+  annotations._markup_annotations.Highlight.__init__   reachable from read_from_stream  (call path 5)
+  _encryption.CryptFilter.decrypt_object   reachable from read_from_stream  (call path 2)
+  _utils.read_until_whitespace   reachable from read_object  (call path 1)
+  generic._base.NullObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  annotations._non_markup_annotations.Link.__init__   reachable from read_from_stream  (call path 5)
+  annotations._markup_annotations.PolyLine.__init__   reachable from read_from_stream  (call path 5)
+  generic._data_structures.EncodedStreamObject.get_data   reachable from read_from_stream  (call path 2)
+  _doc_common.DocumentInformation.__init__   reachable from read_from_stream  (call path 5)
+  generic._appearance_stream.TextStreamAppearance._scale_text   reachable from read_from_stream  (call path 7)
+  generic._data_structures.DictionaryObject.__getitem__   reachable from read_from_stream  (call path 5)
+  _utils.read_block_backwards   reachable from read_from_stream  (call path 4)
+  _crypt_providers._pycryptodome.CryptRC4.decrypt   reachable from read_from_stream  (call path 3)
+  generic._base.TextStringObject.clone   reachable from read_from_stream  (call path 3)
+  _writer.PdfWriter._add_object   reachable from read_from_stream  (call path 3)
+  _writer.PdfWriter._add_page   reachable from read_from_stream  (call path 4)
+  _reader.PdfReader.get_object   reachable from read_from_stream  (call path 1)
+  _writer.PdfWriter.list_objects_in_increment   reachable from read_from_stream  (call path 4)
+  _encryption.AlgV5.calculate_hash   reachable from read_from_stream  (call path 7)
+  _reader.PdfReader._find_startxref_pos   reachable from read_from_stream  (call path 2)
+  _writer.PdfWriter._create_stream   reachable from read_from_stream  (call path 3)
+  _font.Font.as_font_resource   reachable from read_from_stream  (call path 6)
+  generic._base.NameObject.renumber   reachable from read_from_stream  (call path 4)
+  _crypt_providers._pycryptodome.CryptAES.encrypt   reachable from read_from_stream  (call path 6)
+  _encryption.AlgV4.verify_user_password   reachable from read_from_stream  (call path 6)
+  generic._base.IndirectObject.__getitem__   reachable from read_from_stream  (call path 5)
+  _utils.skip_over_whitespace   reachable from read_from_stream  (call path 2)
+  generic._data_structures.ArrayObject.read_from_stream   reachable from read_from_stream  (call path 0)
+  _writer.PdfWriter.add_filtered_articles   reachable from read_from_stream  (call path 3)
+  _doc_common.PdfDocCommon.get_named_dest_root   reachable from read_from_stream  (call path 4)
+  generic._base.NumberObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  generic._base.IndirectObject.write_to_stream   reachable from read_from_stream  (call path 3)
+  filters.decompress   reachable from read_from_stream  (call path 2)
+  annotations._non_markup_annotations.Popup.__init__   reachable from read_from_stream  (call path 5)
+  generic._data_structures.Destination.__init__   reachable from read_from_stream  (call path 4)
+  _encryption.AlgV5.verify_perms   reachable from read_from_stream  (call path 6)
+  _encryption.AlgV4.verify_owner_password   reachable from read_from_stream  (call path 6)
+  _utils._get_max_pdf_version_header   reachable from read_from_stream  (call path 5)
+  _reader.PdfReader._read_xref   reachable from read_from_stream  (call path 3)
+  generic._link._build_link   reachable from read_from_stream  (call path 6)
+  _crypt_providers._pycryptodome.aes_cbc_decrypt   reachable from read_from_stream  (call path 7)
+  _crypt_providers._pycryptodome.aes_cbc_encrypt   reachable from read_from_stream  (call path 8)
+  _crypt_providers._pycryptodome.CryptRC4.encrypt   reachable from read_from_stream  (call path 6)
+  _writer.PdfWriter.clone_reader_document_root   reachable from read_from_stream  (call path 7)
+  generic._image_xobject._get_mode_and_invert_color   reachable from read_from_stream  (call path 9)
+  generic._data_structures.DictionaryObject.clone   reachable from read_from_stream  (call path 3)
+  _doc_common.PdfDocCommon._flatten   reachable from read_from_stream  (call path 8)
+  generic._data_structures.DictionaryObject.replicate   reachable from read_from_stream  (call path 8)
+  _crypt_providers._fallback.rc4_encrypt   reachable from read_from_stream  (call path 8)
+  generic._data_structures.ArrayObject.clone   reachable from read_from_stream  (call path 3)
+  _writer.PdfWriter._write_pdf_structure   reachable from read_from_stream  (call path 4)
+  _reader.PdfReader.read_object_header   reachable from read_from_stream  (call path 2)
+  generic._link.NamedReferenceLink.patch_reference   reachable from read_from_stream  (call path 5)
+  _writer.PdfWriter.generate_file_identifiers   reachable from read_from_stream  (call path 7)
+  _codecs._codecs.LzwCodec.encode   reachable from read_from_stream  (call path 2)
+  _encryption.AlgV5.compute_O_value   reachable from read_from_stream  (call path 9)
+  filters.LZWDecode.decode   reachable from read_from_stream  (call path 1)
+  _writer.PdfWriter.write   reachable from read_from_stream  (call path 2)
+  _writer.PdfWriter.add_page   reachable from read_from_stream  (call path 3)
+  generic._data_structures.DictionaryObject._read_unsized_from_stream   reachable from read_from_stream  (call path 1)
+  _encryption.Encryption.verify_v5   reachable from read_from_stream  (call path 5)
+  _encryption.Encryption.verify   reachable from read_from_stream  (call path 4)
+  generic._link.extract_links   reachable from read_from_stream  (call path 5)
+  generic._base.NumberObject.read_from_stream   reachable from read_from_stream  (call path 0)
+  _reader.PdfReader._rebuild_xref_table   reachable from read_from_stream  (call path 2)
+  _reader.PdfReader.decrypt   reachable from read_from_stream  (call path 3)
+  generic._base.NameObject.clone   reachable from read_from_stream  (call path 3)
+  generic._fit.Fit.__init__   reachable from read_from_stream  (call path 5)
+  _writer.PdfWriter._insert_filtered_annotations   reachable from read_from_stream  (call path 3)
+  _reader.PdfReader.close   reachable from read_from_stream  (call path 3)
+  generic._data_structures.StreamObject.hash_bin   reachable from read_from_stream  (call path 5)
+  generic._base.NumberObject.clone   reachable from read_from_stream  (call path 3)
+  _encryption.AlgV5.compute_Perms_value   reachable from read_from_stream  (call path 9)
+  annotations._markup_annotations.Line.__init__   reachable from read_from_stream  (call path 5)
+  filters.ASCIIHexDecode.decode   reachable from read_from_stream  (call path 1)
+  _encryption.Encryption.compute_values_v4   reachable from read_from_stream  (call path 8)
+  xmp._XmpBuilder.__init__   reachable from read_from_stream  (call path 5)
+  filters._decompress_with_limit   reachable from read_from_stream  (call path 3)
+  generic._data_structures.ContentStream.clone   reachable from read_from_stream  (call path 3)
+  generic._utils.read_string_from_stream   reachable from read_object  (call path 1)
+  _writer.PdfWriter._write_trailer   reachable from read_from_stream  (call path 4)
+  _utils.read_non_whitespace   reachable from read_object  (call path 1)
+  generic._data_structures.ContentStream._clone   reachable from read_from_stream  (call path 4)
+  annotations._base.AnnotationDictionary.__init__   reachable from read_from_stream  (call path 5)
+  _doc_common.PdfDocCommon._build_outline_item   reachable from read_from_stream  (call path 4)
+  _font.FontDescriptor.as_font_descriptor_resource   reachable from read_from_stream  (call path 7)
+  _reader.PdfReader._get_object_from_stream   reachable from read_from_stream  (call path 2)
+  _font.Font._get_typographic_maps   reachable from read_from_stream  (call path 7)
+  generic._data_structures.ContentStream.get_data   reachable from read_from_stream  (call path 2)
+  xmp.XmpInformation.__init__   reachable from read_from_stream  (call path 5)
+  _encryption.Encryption._encode_password   reachable from read_from_stream  (call path 5)
+  generic._base.FloatObject.__new__   reachable from read_from_stream  (call path 1)
+  generic._base.NumberObject.hash_bin   reachable from read_from_stream  (call path 5)
+  _reader.PdfReader._handle_encryption   reachable from read_from_stream  (call path 4)
+  generic._base.NumberObject.__new__   reachable from read_from_stream  (call path 1)
+  annotations._markup_annotations.Text.__init__   reachable from read_from_stream  (call path 5)
+  generic._base.TextStringObject.__new__   reachable from read_from_stream  (call path 2)
+  annotations._markup_annotations.Polygon.__init__   reachable from read_from_stream  (call path 5)
+  generic._data_structures.ArrayObject.hash_bin   reachable from read_from_stream  (call path 5)
+  filters.FlateDecode.decode   reachable from read_from_stream  (call path 1)
+  generic._data_structures.DictionaryObject.read_from_stream   reachable from read_from_stream  (call path 0)
+  generic._data_structures.DictionaryObject._clone   reachable from read_from_stream  (call path 4)
+  _crypt_providers._pycryptodome.rc4_decrypt   reachable from read_from_stream  (call path 7)
+  generic._image_xobject._xobj_to_image   reachable from read_from_stream  (call path 8)
+  _utils.skip_over_comment   reachable from read_object  (call path 1)
+  _encryption.AlgV5.compute_U_value   reachable from read_from_stream  (call path 7)
+  _encryption.AlgV5.generate_values   reachable from read_from_stream  (call path 8)
+  _utils.read_previous_line   reachable from read_from_stream  (call path 3)
+  _doc_common.LazyDict.__getitem__   reachable from read_from_stream  (call path 5)
+
+pypdf                    time= 25.2s  topology=92    methods(composite)=692   traversals=277  triggered=245  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/PDF/pypi/pypdf/results/findings.json

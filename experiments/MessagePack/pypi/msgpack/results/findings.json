@@ -1,0 +1,150 @@
+{
+  "target": "msgpack",
+  "analysisMillis": 12,
+  "composites": [
+    {
+      "container": "ext.ExtType",
+      "component": "ext.ExtType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "fallback.Unpacker",
+      "component": "fallback.Unpacker",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "fallback.Packer",
+      "component": "fallback.Packer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "ext.Timestamp",
+      "component": "ext.Timestamp",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "fallback",
+      "component": "fallback",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "pack",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ext.ExtType.__new__",
+      "componentType": "ext.ExtType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Unpacker._unpack",
+      "componentType": "fallback.Unpacker",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Packer._pack",
+      "componentType": "fallback.Packer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Packer.getbuffer",
+      "componentType": "fallback.Packer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ext.Timestamp.to_bytes",
+      "componentType": "ext.Timestamp",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Packer._pack_map_header",
+      "componentType": "fallback.Packer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Packer._pack_map_pairs",
+      "componentType": "fallback.Packer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Packer._pack_raw_header",
+      "componentType": "fallback.Packer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Packer._pack_bin_header",
+      "componentType": "fallback.Packer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Packer._pack_array_header",
+      "componentType": "fallback.Packer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Packer.pack",
+      "componentType": "fallback.Packer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.Unpacker.unpack",
+      "componentType": "fallback.Unpacker",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ext.Timestamp.from_bytes",
+      "componentType": "ext.Timestamp",
+      "flowConfirmed": true
+    },
+    {
+      "method": "fallback.unpackb",
+      "componentType": "fallback",
+      "flowConfirmed": true
+    },
+    {
+      "method": "unpack",
+      "componentType": "",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "unpack",
+      "entryPoint": "fallback.Unpacker._unpack",
+      "callPathLength": 2
+    },
+    {
+      "method": "fallback.unpackb",
+      "entryPoint": "fallback.unpackb",
+      "callPathLength": 0
+    },
+    {
+      "method": "fallback.Unpacker.unpack",
+      "entryPoint": "fallback.Unpacker._unpack",
+      "callPathLength": 2
+    },
+    {
+      "method": "ext.Timestamp.from_bytes",
+      "entryPoint": "fallback.Unpacker._unpack",
+      "callPathLength": 1
+    },
+    {
+      "method": "fallback.Unpacker._unpack",
+      "entryPoint": "fallback.Unpacker._unpack",
+      "callPathLength": 0
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Kryo experiment bench. Depends on the target library + the ttt-analysis artifact for the
+  harness classes.
+
+  Prerequisite: mvn -q -DskipTests install   (from the repo root)
+  Run:          mvn -f experiments/Kryo/mvn/kryo/bench/pom.xml -q compile exec:java \
+                    -Dexec.args="20 8000 3 experiments/Kryo/mvn/kryo"
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>anon.experiments</groupId>
+    <artifactId>kryo-experiment</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <properties>
+        <maven.compiler.release>11</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <kryo.version>5.6.2</kryo.version>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.esotericsoftware</groupId>
+            <artifactId>kryo</artifactId>
+            <version>${kryo.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>anon</groupId>
+            <artifactId>ttt-analysis</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.2.0</version>
+                <configuration>
+                    <mainClass>anon.experiments.kryo.Bench</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/YAML/go/go-yaml/results/ttt-analysis.txt",
+  "note": "traceable to the triggered traversals (*goccy/go-yaml.Decoder).decodeArray and its siblings on ast.Node (heap flow yes), reached from Unmarshal. Paired with the gopkg.in/yaml.v3 instance of the same number: yaml.v3 is canonical by 15x but its upstream is archived, goccy is the live alternative, so the pair measures whether the guards differ."
+}

@@ -1,0 +1,393 @@
+{
+  "target": "yaml",
+  "analysisMillis": 43,
+  "composites": [
+    {
+      "container": "serializer.Serializer",
+      "component": "serializer.Serializer",
+      "intermediate": null,
+      "field": "serialized_nodes",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "serializer.Serializer",
+      "component": "serializer.Serializer",
+      "intermediate": null,
+      "field": "anchors",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "composer.Composer",
+      "component": "composer.Composer",
+      "intermediate": null,
+      "field": "anchors",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "YAMLObjectMetaclass",
+      "component": "YAMLObjectMetaclass",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "constructor.SafeConstructor",
+      "component": "constructor.SafeConstructor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "constructor.UnsafeConstructor",
+      "component": "constructor.UnsafeConstructor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cyaml.CBaseLoader",
+      "component": "cyaml.CBaseLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cyaml.CSafeLoader",
+      "component": "cyaml.CSafeLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cyaml.CFullLoader",
+      "component": "cyaml.CFullLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cyaml.CUnsafeLoader",
+      "component": "cyaml.CUnsafeLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cyaml.CLoader",
+      "component": "cyaml.CLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cyaml.CBaseDumper",
+      "component": "cyaml.CBaseDumper",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cyaml.CSafeDumper",
+      "component": "cyaml.CSafeDumper",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cyaml.CDumper",
+      "component": "cyaml.CDumper",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "dumper.BaseDumper",
+      "component": "dumper.BaseDumper",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "dumper.SafeDumper",
+      "component": "dumper.SafeDumper",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "dumper.Dumper",
+      "component": "dumper.Dumper",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "loader.BaseLoader",
+      "component": "loader.BaseLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "loader.FullLoader",
+      "component": "loader.FullLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "loader.SafeLoader",
+      "component": "loader.SafeLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "loader.Loader",
+      "component": "loader.Loader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "loader.UnsafeLoader",
+      "component": "loader.UnsafeLoader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "serializer.Serializer",
+      "component": "serializer.Serializer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "composer.Composer",
+      "component": "composer.Composer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "YAMLObjectMetaclass.__init__",
+      "componentType": "YAMLObjectMetaclass",
+      "flowConfirmed": true
+    },
+    {
+      "method": "emit",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "add_implicit_resolver",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "add_path_resolver",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "add_constructor",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "add_multi_constructor",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "add_representer",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "add_multi_representer",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "constructor.SafeConstructor.construct_scalar",
+      "componentType": "constructor.SafeConstructor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "constructor.SafeConstructor.flatten_mapping",
+      "componentType": "constructor.SafeConstructor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "constructor.SafeConstructor.construct_mapping",
+      "componentType": "constructor.SafeConstructor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "constructor.UnsafeConstructor.find_python_module",
+      "componentType": "constructor.UnsafeConstructor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "constructor.UnsafeConstructor.find_python_name",
+      "componentType": "constructor.UnsafeConstructor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "constructor.UnsafeConstructor.make_python_instance",
+      "componentType": "constructor.UnsafeConstructor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "constructor.UnsafeConstructor.set_python_instance_state",
+      "componentType": "constructor.UnsafeConstructor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cyaml.CBaseLoader.__init__",
+      "componentType": "cyaml.CBaseLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cyaml.CSafeLoader.__init__",
+      "componentType": "cyaml.CSafeLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cyaml.CFullLoader.__init__",
+      "componentType": "cyaml.CFullLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cyaml.CUnsafeLoader.__init__",
+      "componentType": "cyaml.CUnsafeLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cyaml.CLoader.__init__",
+      "componentType": "cyaml.CLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cyaml.CBaseDumper.__init__",
+      "componentType": "cyaml.CBaseDumper",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cyaml.CSafeDumper.__init__",
+      "componentType": "cyaml.CSafeDumper",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cyaml.CDumper.__init__",
+      "componentType": "cyaml.CDumper",
+      "flowConfirmed": true
+    },
+    {
+      "method": "dumper.BaseDumper.__init__",
+      "componentType": "dumper.BaseDumper",
+      "flowConfirmed": true
+    },
+    {
+      "method": "dumper.SafeDumper.__init__",
+      "componentType": "dumper.SafeDumper",
+      "flowConfirmed": true
+    },
+    {
+      "method": "dumper.Dumper.__init__",
+      "componentType": "dumper.Dumper",
+      "flowConfirmed": true
+    },
+    {
+      "method": "loader.BaseLoader.__init__",
+      "componentType": "loader.BaseLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "loader.FullLoader.__init__",
+      "componentType": "loader.FullLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "loader.SafeLoader.__init__",
+      "componentType": "loader.SafeLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "loader.Loader.__init__",
+      "componentType": "loader.Loader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "loader.UnsafeLoader.__init__",
+      "componentType": "loader.UnsafeLoader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "serializer.Serializer.anchor_node",
+      "componentType": "serializer.Serializer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "serializer.Serializer.serialize_node",
+      "componentType": "serializer.Serializer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "composer.Composer.compose_mapping_node",
+      "componentType": "composer.Composer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "composer.Composer.compose_sequence_node",
+      "componentType": "composer.Composer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "composer.Composer.compose_node",
+      "componentType": "composer.Composer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "serialize",
+      "componentType": "",
+      "flowConfirmed": true
+    },
+    {
+      "method": "serialize_all",
+      "componentType": "",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "composer.Composer.compose_sequence_node",
+      "entryPoint": "composer.Composer.compose_node",
+      "callPathLength": 1
+    },
+    {
+      "method": "composer.Composer.compose_node",
+      "entryPoint": "composer.Composer.compose_node",
+      "callPathLength": 0
+    },
+    {
+      "method": "composer.Composer.compose_mapping_node",
+      "entryPoint": "composer.Composer.compose_node",
+      "callPathLength": 1
+    },
+    {
+      "method": "constructor.SafeConstructor.flatten_mapping",
+      "entryPoint": "constructor.SafeConstructor.construct_mapping",
+      "callPathLength": 1
+    },
+    {
+      "method": "constructor.SafeConstructor.construct_mapping",
+      "entryPoint": "constructor.SafeConstructor.construct_mapping",
+      "callPathLength": 0
+    }
+  ]
+}

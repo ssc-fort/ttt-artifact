@@ -1,0 +1,640 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/Kryo/mvn/kryo/lib/kryo-5.6.2.jar
+time: 13.5 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [49]
+  Composite[cont=DefaultGenerics, comp=Generics, field=kryo via Kryo, kind=INDIRECT]
+  Composite[cont=DefaultInstantiatorStrategy, comp=InstantiatorStrategy, field=fallbackStrategy, kind=FIELD]
+  Composite[cont=MapReferenceResolver, comp=ReferenceResolver, field=kryo via Kryo, kind=INDIRECT]
+  Composite[cont=DefaultClassResolver, comp=ClassResolver, field=kryo via Kryo, kind=INDIRECT]
+  Composite[cont=Generics$GenericType, comp=Generics$GenericType, field=arguments, kind=ARRAY]
+  Composite[cont=CollectionSerializer, comp=Serializer, field=elementSerializer, kind=FIELD]
+  Composite[cont=MapSerializer, comp=Serializer, field=keySerializer, kind=FIELD]
+  Composite[cont=MapSerializer, comp=Serializer, field=valueSerializer, kind=FIELD]
+  Composite[cont=FieldSerializer, comp=FieldSerializer, field=cachedFields via CachedFields, kind=INDIRECT]
+  Composite[cont=Pool$SoftReferenceQueue, comp=Queue, field=delegate, kind=COLLECTION]
+  Composite[cont=Pool$3, comp=Queue, field=this$0 via Pool, kind=INDIRECT]
+  Composite[cont=Pool$2, comp=Queue, field=this$0 via Pool, kind=INDIRECT]
+  Composite[cont=Pool$1, comp=Queue, field=this$0 via Pool, kind=INDIRECT]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=u via AnnotationWriter, kind=INDIRECT]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=v via AnnotationWriter, kind=INDIRECT]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=N via AnnotationWriter, kind=INDIRECT]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=O via AnnotationWriter, kind=INDIRECT]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=B via FieldWriter, kind=INDIRECT]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=C via FieldWriter, kind=INDIRECT]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=D via MethodWriter, kind=INDIRECT]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=E via MethodWriter, kind=INDIRECT]
+  Composite[cont=MethodVisitor, comp=MethodVisitor, field=mv, kind=FIELD]
+  Composite[cont=TaggedFieldSerializer, comp=Serializer, field=writeTags via FieldSerializer$CachedField, kind=INDIRECT]
+  Composite[cont=TaggedFieldSerializer, comp=Serializer, field=readTags via FieldSerializer$CachedField, kind=INDIRECT]
+  Composite[cont=CachedFields, comp=CachedFields, field=serializer via FieldSerializer, kind=INDIRECT]
+  Composite[cont=ClassVisitor, comp=ClassVisitor, field=cv, kind=FIELD]
+  Composite[cont=Item, comp=Item, field=k, kind=FIELD]
+  Composite[cont=AnnotationWriter, comp=AnnotationWriter, field=a via ClassWriter, kind=INDIRECT]
+  Composite[cont=AnnotationWriter, comp=AnnotationWriter, field=g, kind=FIELD]
+  Composite[cont=AnnotationWriter, comp=AnnotationWriter, field=h, kind=FIELD]
+  Composite[cont=Attribute, comp=Attribute, field=a, kind=FIELD]
+  Composite[cont=FieldWriter, comp=FieldWriter, field=b via ClassWriter, kind=INDIRECT]
+  Composite[cont=MethodWriter, comp=MethodWriter, field=b via ClassWriter, kind=INDIRECT]
+  Composite[cont=AnnotationVisitor, comp=AnnotationVisitor, field=av, kind=FIELD]
+  Composite[cont=FieldVisitor, comp=FieldVisitor, field=fv, kind=FIELD]
+  Composite[cont=Label, comp=Label, field=h via Frame, kind=INDIRECT]
+  Composite[cont=Label, comp=Label, field=i, kind=FIELD]
+  Composite[cont=Label, comp=Label, field=j via Edge, kind=INDIRECT]
+  Composite[cont=Label, comp=Label, field=k, kind=FIELD]
+  Composite[cont=Handler, comp=Handler, field=f, kind=FIELD]
+  Composite[cont=Frame, comp=Frame, field=b via Label, kind=INDIRECT]
+  Composite[cont=Edge, comp=Edge, field=b via Label, kind=INDIRECT]
+  Composite[cont=Edge, comp=Edge, field=c, kind=FIELD]
+  Composite[cont=BeanSerializer, comp=Serializer, field=properties via BeanSerializer$CachedProperty, kind=INDIRECT]
+  Composite[cont=BeanSerializer$CachedProperty, comp=BeanSerializer$CachedProperty, field=this$0 via BeanSerializer, kind=INDIRECT]
+  Composite[cont=BlowfishSerializer, comp=Serializer, field=serializer, kind=FIELD]
+  Composite[cont=DeflateSerializer, comp=Serializer, field=serializer, kind=FIELD]
+  Composite[cont=HashMapReferenceResolver, comp=ReferenceResolver, field=kryo via Kryo, kind=INDIRECT]
+  Composite[cont=ListReferenceResolver, comp=ReferenceResolver, field=kryo via Kryo, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [991]
+  <com.esotericsoftware.kryo.util.DefaultGenerics: void <init>(com.esotericsoftware.kryo.Kryo)>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: com.esotericsoftware.kryo.util.Generics$GenericsHierarchy buildHierarchy(java.lang.Class)>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: void pushGenericType(com.esotericsoftware.kryo.util.Generics$GenericType)>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: void popGenericType()>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: com.esotericsoftware.kryo.util.Generics$GenericType[] nextGenericTypes()>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: java.lang.Class nextGenericClass()>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: int pushTypeVariables(com.esotericsoftware.kryo.util.Generics$GenericsHierarchy,com.esotericsoftware.kryo.util.Generics$GenericType[])>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: void popTypeVariables(int)>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: java.lang.Class resolveTypeVariable(java.lang.reflect.TypeVariable)>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: int getGenericTypesSize()>
+  <com.esotericsoftware.kryo.util.DefaultGenerics: java.lang.String toString()>
+  <com.esotericsoftware.kryo.util.Generics: com.esotericsoftware.kryo.util.Generics$GenericsHierarchy buildHierarchy(java.lang.Class)>
+  <com.esotericsoftware.kryo.util.Generics: void pushGenericType(com.esotericsoftware.kryo.util.Generics$GenericType)>
+  <com.esotericsoftware.kryo.util.Generics: void popGenericType()>
+  <com.esotericsoftware.kryo.util.Generics: com.esotericsoftware.kryo.util.Generics$GenericType[] nextGenericTypes()>
+  <com.esotericsoftware.kryo.util.Generics: java.lang.Class nextGenericClass()>
+  <com.esotericsoftware.kryo.util.Generics: int pushTypeVariables(com.esotericsoftware.kryo.util.Generics$GenericsHierarchy,com.esotericsoftware.kryo.util.Generics$GenericType[])>
+  <com.esotericsoftware.kryo.util.Generics: void popTypeVariables(int)>
+  <com.esotericsoftware.kryo.util.Generics: java.lang.Class resolveTypeVariable(java.lang.reflect.TypeVariable)>
+  <com.esotericsoftware.kryo.util.Generics: int getGenericTypesSize()>
+  <com.esotericsoftware.kryo.Kryo: void <init>()>
+  <com.esotericsoftware.kryo.Kryo: void <init>(com.esotericsoftware.kryo.ReferenceResolver)>
+  <com.esotericsoftware.kryo.Kryo: void <init>(com.esotericsoftware.kryo.ClassResolver,com.esotericsoftware.kryo.ReferenceResolver)>
+  <com.esotericsoftware.kryo.Kryo: void setDefaultSerializer(com.esotericsoftware.kryo.SerializerFactory)>
+  <com.esotericsoftware.kryo.Kryo: void setDefaultSerializer(java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: void addDefaultSerializer(java.lang.Class,com.esotericsoftware.kryo.Serializer)>
+  <com.esotericsoftware.kryo.Kryo: void addDefaultSerializer(java.lang.Class,com.esotericsoftware.kryo.SerializerFactory)>
+  <com.esotericsoftware.kryo.Kryo: void addDefaultSerializer(java.lang.String,java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: void addDefaultSerializer(java.lang.Class,java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: int insertDefaultSerializer(java.lang.Class,com.esotericsoftware.kryo.SerializerFactory)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Serializer getDefaultSerializer(java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Serializer getDefaultSerializerForAnnotatedType(java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Serializer newDefaultSerializer(java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration register(java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration register(java.lang.Class,int)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration register(java.lang.Class,com.esotericsoftware.kryo.Serializer)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration register(java.lang.Class,com.esotericsoftware.kryo.Serializer,int)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration register(com.esotericsoftware.kryo.Registration)>
+  <com.esotericsoftware.kryo.Kryo: int getNextRegistrationId()>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration getRegistration(java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: java.lang.String unregisteredClassMessage(java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration getRegistration(int)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Serializer getSerializer(java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration writeClass(com.esotericsoftware.kryo.io.Output,java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: void writeObject(com.esotericsoftware.kryo.io.Output,java.lang.Object)>
+  <com.esotericsoftware.kryo.Kryo: void writeObject(com.esotericsoftware.kryo.io.Output,java.lang.Object,com.esotericsoftware.kryo.Serializer)>
+  <com.esotericsoftware.kryo.Kryo: void writeObjectOrNull(com.esotericsoftware.kryo.io.Output,java.lang.Object,java.lang.Class)>
+  <com.esotericsoftware.kryo.Kryo: void writeObjectOrNull(com.esotericsoftware.kryo.io.Output,java.lang.Object,com.esotericsoftware.kryo.Serializer)>
+  <com.esotericsoftware.kryo.Kryo: void writeClassAndObject(com.esotericsoftware.kryo.io.Output,java.lang.Object)>
+  <com.esotericsoftware.kryo.Kryo: boolean writeReferenceOrNull(com.esotericsoftware.kryo.io.Output,java.lang.Object,boolean)>
+  ... (941 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [174]
+  Traversal[<com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration getRegistration(java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.Kryo: void writeObject(com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: void writeObject(com.esotericsoftware.kryo.io.Output,java.lang.Object,com.esotericsoftware.kryo.Serializer)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: void writeObjectOrNull(com.esotericsoftware.kryo.io.Output,java.lang.Object,java.lang.Class)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: void writeObjectOrNull(com.esotericsoftware.kryo.io.Output,java.lang.Object,com.esotericsoftware.kryo.Serializer)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: void writeClassAndObject(com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readObject(com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readObject(com.esotericsoftware.kryo.io.Input,java.lang.Class,com.esotericsoftware.kryo.Serializer)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readObjectOrNull(com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readObjectOrNull(com.esotericsoftware.kryo.io.Input,java.lang.Class,com.esotericsoftware.kryo.Serializer)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readClassAndObject(com.esotericsoftware.kryo.io.Input)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object copy(java.lang.Object)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.SerializerFactory$CompatibleFieldSerializerFactory: com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer newSerializer(com.esotericsoftware.kryo.Kryo,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.SerializerFactory$FieldSerializerFactory: com.esotericsoftware.kryo.serializers.FieldSerializer newSerializer(com.esotericsoftware.kryo.Kryo,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.SerializerFactory$TaggedFieldSerializerFactory: com.esotericsoftware.kryo.serializers.TaggedFieldSerializer newSerializer(com.esotericsoftware.kryo.Kryo,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.SerializerFactory$VersionFieldSerializerFactory: com.esotericsoftware.kryo.serializers.VersionFieldSerializer newSerializer(com.esotericsoftware.kryo.Kryo,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.BeanSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on BeanSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.BeanSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on BeanSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.BlowfishSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on BlowfishSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.BlowfishSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on BlowfishSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.BlowfishSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on BlowfishSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.CachedFields: void rebuild()>  on CachedFields]
+  Traversal[<com.esotericsoftware.kryo.serializers.CachedFields: void addField(java.lang.reflect.Field,boolean,java.util.ArrayList,java.util.ArrayList)>  on CachedFields]
+  Traversal[<com.esotericsoftware.kryo.serializers.CachedFields: void applyAnnotations(com.esotericsoftware.kryo.serializers.FieldSerializer$CachedField)>  on CachedFields]
+  Traversal[<com.esotericsoftware.kryo.serializers.CachedFields: com.esotericsoftware.kryo.Serializer newSerializer(java.lang.Class,java.lang.Class,java.lang.Class)>  on CachedFields (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.ClosureSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ClosureSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Collection)>  on CollectionSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: java.util.Collection read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on CollectionSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: java.util.Collection copy(com.esotericsoftware.kryo.Kryo,java.util.Collection)>  on CollectionSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on CollectionSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on CollectionSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer: void <init>(com.esotericsoftware.kryo.Kryo,java.lang.Class,com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer$CompatibleFieldSerializerConfig)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object[])>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: java.lang.Object[] read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: java.lang.Object[] copy(com.esotericsoftware.kryo.Kryo,java.lang.Object[])>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$StringArraySerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.String[])>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$StringArraySerializer: java.lang.String[] read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$StringArraySerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ArraysAsListSerializer: java.util.List read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ArraysAsListSerializer: java.util.List copy(com.esotericsoftware.kryo.Kryo,java.util.List)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ArraysAsListSerializer: java.util.Collection copy(com.esotericsoftware.kryo.Kryo,java.util.Collection)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ArraysAsListSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.concurrent.atomic.AtomicReference)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: java.util.concurrent.atomic.AtomicReference read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: java.util.concurrent.atomic.AtomicReference copy(com.esotericsoftware.kryo.Kryo,java.util.concurrent.atomic.AtomicReference)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.List)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: java.util.List read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: java.util.List copy(com.esotericsoftware.kryo.Kryo,java.util.List)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Map)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: java.util.Map read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: java.util.Map copy(com.esotericsoftware.kryo.Kryo,java.util.Map)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Set)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: java.util.Set read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: java.util.Set copy(com.esotericsoftware.kryo.Kryo,java.util.Set)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ConcurrentSkipListMapSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.concurrent.ConcurrentSkipListMap)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ConcurrentSkipListMapSerializer: java.util.concurrent.ConcurrentSkipListMap create(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class,int)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ConcurrentSkipListMapSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Map)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSetSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.EnumSet)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSetSerializer: java.util.EnumSet read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSetSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$PriorityQueueSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.PriorityQueue)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$PriorityQueueSerializer: java.util.PriorityQueue create(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class,int)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$PriorityQueueSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Collection)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeMapSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.TreeMap)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeMapSerializer: java.util.TreeMap create(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class,int)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeMapSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Map)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeSetSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.TreeSet)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeSetSerializer: java.util.TreeSet create(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class,int)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeSetSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Collection)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.DeflateSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on DeflateSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.DeflateSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on DeflateSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.DeflateSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on DeflateSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.FieldSerializer: void <init>(com.esotericsoftware.kryo.Kryo,java.lang.Class,com.esotericsoftware.kryo.serializers.FieldSerializer$FieldSerializerConfig)>  on FieldSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.FieldSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on FieldSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.FieldSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on FieldSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.FieldSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on FieldSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableListSerializer: java.util.List read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableListSerializer: java.util.List copy(com.esotericsoftware.kryo.Kryo,java.util.List)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableListSerializer: java.util.Collection copy(com.esotericsoftware.kryo.Kryo,java.util.Collection)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableListSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableMapSerializer: java.util.Map read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableMapSerializer: java.util.Map copy(com.esotericsoftware.kryo.Kryo,java.util.Map)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableMapSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableSetSerializer: java.util.Set read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableSetSerializer: java.util.Set copy(com.esotericsoftware.kryo.Kryo,java.util.Set)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableSetSerializer: java.util.Collection copy(com.esotericsoftware.kryo.Kryo,java.util.Collection)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableSetSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.MapSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Map)>  on MapSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.MapSerializer: java.util.Map read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on MapSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.MapSerializer: java.util.Map copy(com.esotericsoftware.kryo.Kryo,java.util.Map)>  on MapSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.MapSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on MapSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.MapSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on MapSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Optional)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: java.util.Optional read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: java.util.Optional copy(com.esotericsoftware.kryo.Kryo,java.util.Optional)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.RecordSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.RecordSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.TaggedFieldSerializer: void <init>(com.esotericsoftware.kryo.Kryo,java.lang.Class,com.esotericsoftware.kryo.serializers.TaggedFieldSerializer$TaggedFieldSerializerConfig)>  on TaggedFieldSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.TaggedFieldSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on TaggedFieldSerializer (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.TaggedFieldSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on TaggedFieldSerializer]
+  Traversal[<com.esotericsoftware.kryo.serializers.VersionFieldSerializer: void <init>(com.esotericsoftware.kryo.Kryo,java.lang.Class,com.esotericsoftware.kryo.serializers.VersionFieldSerializer$VersionFieldSerializerConfig)>  on Kryo]
+  Traversal[<com.esotericsoftware.kryo.serializers.VersionFieldSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.serializers.VersionFieldSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  on Kryo (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.util.DefaultInstantiatorStrategy: org.objenesis.instantiator.ObjectInstantiator newInstantiatorOf(java.lang.Class)>  on DefaultInstantiatorStrategy (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.kryo.util.Generics$GenericType: void <init>(java.lang.Class,java.lang.Class,java.lang.reflect.Type)>  on Generics$GenericType]
+  Traversal[<com.esotericsoftware.kryo.util.Generics$GenericType: void initialize(java.lang.Class,java.lang.Class,java.lang.reflect.Type)>  on Generics$GenericType]
+  Traversal[<com.esotericsoftware.kryo.util.Pool$SoftReferenceQueue: int size()>  on Pool$SoftReferenceQueue (flow unconfirmed)]
+  Traversal[<com.esotericsoftware.asm.ClassWriter: byte[] toByteArray()>  on ClassWriter]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitParameter(java.lang.String,int)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotationDefault()>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotation(java.lang.String,boolean)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitTypeAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitParameterAnnotation(int,java.lang.String,boolean)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitAttribute(com.esotericsoftware.asm.Attribute)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitCode()>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitFrame(int,int,java.lang.Object[],int,java.lang.Object[])>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitInsn(int)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitIntInsn(int,int)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitVarInsn(int,int)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitTypeInsn(int,java.lang.String)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitFieldInsn(int,java.lang.String,java.lang.String,java.lang.String)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitMethodInsn(int,java.lang.String,java.lang.String,java.lang.String)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitMethodInsn(int,java.lang.String,java.lang.String,java.lang.String,boolean)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitInvokeDynamicInsn(java.lang.String,java.lang.String,com.esotericsoftware.asm.Handle,java.lang.Object[])>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitJumpInsn(int,com.esotericsoftware.asm.Label)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitLabel(com.esotericsoftware.asm.Label)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitLdcInsn(java.lang.Object)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitIincInsn(int,int)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitTableSwitchInsn(int,int,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label[])>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitLookupSwitchInsn(com.esotericsoftware.asm.Label,int[],com.esotericsoftware.asm.Label[])>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitMultiANewArrayInsn(java.lang.String,int)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitInsnAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitTryCatchBlock(com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label,java.lang.String)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitTryCatchAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitLocalVariable(java.lang.String,java.lang.String,java.lang.String,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label,int)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitLocalVariableAnnotation(int,com.esotericsoftware.asm.TypePath,com.esotericsoftware.asm.Label[],com.esotericsoftware.asm.Label[],int[],java.lang.String,boolean)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitLineNumber(int,com.esotericsoftware.asm.Label)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitMaxs(int,int)>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.MethodVisitor: void visitEnd()>  on MethodVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: void visit(int,int,java.lang.String,java.lang.String,java.lang.String,java.lang.String[])>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: void visitSource(java.lang.String,java.lang.String)>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: void visitOuterClass(java.lang.String,java.lang.String,java.lang.String)>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotation(java.lang.String,boolean)>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: com.esotericsoftware.asm.AnnotationVisitor visitTypeAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: void visitAttribute(com.esotericsoftware.asm.Attribute)>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: void visitInnerClass(java.lang.String,java.lang.String,java.lang.String,int)>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: com.esotericsoftware.asm.FieldVisitor visitField(int,java.lang.String,java.lang.String,java.lang.String,java.lang.Object)>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: com.esotericsoftware.asm.MethodVisitor visitMethod(int,java.lang.String,java.lang.String,java.lang.String,java.lang.String[])>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.ClassVisitor: void visitEnd()>  on ClassVisitor]
+  Traversal[<com.esotericsoftware.asm.AnnotationVisitor: void visit(java.lang.String,java.lang.Object)>  on AnnotationVisitor]
+  Traversal[<com.esotericsoftware.asm.AnnotationVisitor: void visitEnum(java.lang.String,java.lang.String,java.lang.String)>  on AnnotationVisitor]
+  Traversal[<com.esotericsoftware.asm.AnnotationVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotation(java.lang.String,java.lang.String)>  on AnnotationVisitor]
+  Traversal[<com.esotericsoftware.asm.AnnotationVisitor: com.esotericsoftware.asm.AnnotationVisitor visitArray(java.lang.String)>  on AnnotationVisitor]
+  Traversal[<com.esotericsoftware.asm.AnnotationVisitor: void visitEnd()>  on AnnotationVisitor]
+  Traversal[<com.esotericsoftware.asm.FieldVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotation(java.lang.String,boolean)>  on FieldVisitor]
+  Traversal[<com.esotericsoftware.asm.FieldVisitor: com.esotericsoftware.asm.AnnotationVisitor visitTypeAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  on FieldVisitor]
+  Traversal[<com.esotericsoftware.asm.FieldVisitor: void visitAttribute(com.esotericsoftware.asm.Attribute)>  on FieldVisitor]
+  Traversal[<com.esotericsoftware.asm.FieldVisitor: void visitEnd()>  on FieldVisitor]
+  Traversal[<com.esotericsoftware.asm.Handler: com.esotericsoftware.asm.Handler a(com.esotericsoftware.asm.Handler,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label)>  on Handler]
+
+TRIGGER   — traversals reachable from the entry point  [174]
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: com.esotericsoftware.kryo.Registration getRegistration(java.lang.Class)>  reachable from getRegistration  (depth 1)]
+      path: getRegistration
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: void writeObject(com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 1)]
+      path: writeObject
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: void writeObject(com.esotericsoftware.kryo.io.Output,java.lang.Object,com.esotericsoftware.kryo.Serializer)>  reachable from writeObject  (depth 4)]
+      path: writeObject -> write -> write -> writeObject
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: void writeObjectOrNull(com.esotericsoftware.kryo.io.Output,java.lang.Object,java.lang.Class)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> writeObjectOrNull
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: void writeObjectOrNull(com.esotericsoftware.kryo.io.Output,java.lang.Object,com.esotericsoftware.kryo.Serializer)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> writeObjectOrNull
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: void writeClassAndObject(com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> writeClassAndObject
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readObject(com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 1)]
+      path: readObject
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readObject(com.esotericsoftware.kryo.io.Input,java.lang.Class,com.esotericsoftware.kryo.Serializer)>  reachable from readObject  (depth 3)]
+      path: readObject -> read -> readObject
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readObjectOrNull(com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 3)]
+      path: readObject -> read -> readObjectOrNull
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readObjectOrNull(com.esotericsoftware.kryo.io.Input,java.lang.Class,com.esotericsoftware.kryo.Serializer)>  reachable from readObject  (depth 3)]
+      path: readObject -> read -> readObjectOrNull
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object readClassAndObject(com.esotericsoftware.kryo.io.Input)>  reachable from readObject  (depth 3)]
+      path: readObject -> read -> readClassAndObject
+  TriggeredTraversal[<com.esotericsoftware.kryo.Kryo: java.lang.Object copy(java.lang.Object)>  reachable from copy  (depth 1)]
+      path: copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.SerializerFactory$CompatibleFieldSerializerFactory: com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer newSerializer(com.esotericsoftware.kryo.Kryo,java.lang.Class)>  reachable from getDefaultSerializer  (depth 2)]
+      path: getDefaultSerializer -> newSerializer
+  TriggeredTraversal[<com.esotericsoftware.kryo.SerializerFactory$FieldSerializerFactory: com.esotericsoftware.kryo.serializers.FieldSerializer newSerializer(com.esotericsoftware.kryo.Kryo,java.lang.Class)>  reachable from getDefaultSerializer  (depth 2)]
+      path: getDefaultSerializer -> newSerializer
+  TriggeredTraversal[<com.esotericsoftware.kryo.SerializerFactory$TaggedFieldSerializerFactory: com.esotericsoftware.kryo.serializers.TaggedFieldSerializer newSerializer(com.esotericsoftware.kryo.Kryo,java.lang.Class)>  reachable from getDefaultSerializer  (depth 2)]
+      path: getDefaultSerializer -> newSerializer
+  TriggeredTraversal[<com.esotericsoftware.kryo.SerializerFactory$VersionFieldSerializerFactory: com.esotericsoftware.kryo.serializers.VersionFieldSerializer newSerializer(com.esotericsoftware.kryo.Kryo,java.lang.Class)>  reachable from getDefaultSerializer  (depth 2)]
+      path: getDefaultSerializer -> newSerializer
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.BeanSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.BeanSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.BlowfishSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.BlowfishSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.BlowfishSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CachedFields: void rebuild()>  reachable from getDefaultSerializer  (depth 4)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CachedFields: void addField(java.lang.reflect.Field,boolean,java.util.ArrayList,java.util.ArrayList)>  reachable from getDefaultSerializer  (depth 5)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CachedFields: void applyAnnotations(com.esotericsoftware.kryo.serializers.FieldSerializer$CachedField)>  reachable from getDefaultSerializer  (depth 6)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> applyAnnotations
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CachedFields: com.esotericsoftware.kryo.Serializer newSerializer(java.lang.Class,java.lang.Class,java.lang.Class)>  reachable from getDefaultSerializer  (depth 7)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> applyAnnotations -> newSerializer
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ClosureSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ClosureSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Collection)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: java.util.Collection read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: java.util.Collection copy(com.esotericsoftware.kryo.Kryo,java.util.Collection)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CollectionSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer: void <init>(com.esotericsoftware.kryo.Kryo,java.lang.Class,com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer$CompatibleFieldSerializerConfig)>  reachable from getDefaultSerializer  (depth 3)]
+      path: getDefaultSerializer -> newSerializer -> <init>
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.CompatibleFieldSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object[])>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: java.lang.Object[] read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: java.lang.Object[] copy(com.esotericsoftware.kryo.Kryo,java.lang.Object[])>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$ObjectArraySerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$StringArraySerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.String[])>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$StringArraySerializer: java.lang.String[] read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultArraySerializers$StringArraySerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ArraysAsListSerializer: java.util.List read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ArraysAsListSerializer: java.util.List copy(com.esotericsoftware.kryo.Kryo,java.util.List)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ArraysAsListSerializer: java.util.Collection copy(com.esotericsoftware.kryo.Kryo,java.util.Collection)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ArraysAsListSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.concurrent.atomic.AtomicReference)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: java.util.concurrent.atomic.AtomicReference read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: java.util.concurrent.atomic.AtomicReference copy(com.esotericsoftware.kryo.Kryo,java.util.concurrent.atomic.AtomicReference)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$AtomicReferenceSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.List)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: java.util.List read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: java.util.List copy(com.esotericsoftware.kryo.Kryo,java.util.List)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonListSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Map)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: java.util.Map read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: java.util.Map copy(com.esotericsoftware.kryo.Kryo,java.util.Map)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonMapSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Set)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: java.util.Set read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: java.util.Set copy(com.esotericsoftware.kryo.Kryo,java.util.Set)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$CollectionsSingletonSetSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ConcurrentSkipListMapSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.concurrent.ConcurrentSkipListMap)>  reachable from writeObject  (depth 5)]
+      path: writeObject -> write -> write -> writeHeader -> writeHeader
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ConcurrentSkipListMapSerializer: java.util.concurrent.ConcurrentSkipListMap create(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class,int)>  reachable from readObject  (depth 3)]
+      path: readObject -> read -> create
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$ConcurrentSkipListMapSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Map)>  reachable from writeObject  (depth 4)]
+      path: writeObject -> write -> write -> writeHeader
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSetSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.EnumSet)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSetSerializer: java.util.EnumSet read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$EnumSetSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$PriorityQueueSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.PriorityQueue)>  reachable from writeObject  (depth 5)]
+      path: writeObject -> write -> write -> writeHeader -> writeHeader
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$PriorityQueueSerializer: java.util.PriorityQueue create(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class,int)>  reachable from readObject  (depth 3)]
+      path: readObject -> read -> create
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$PriorityQueueSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Collection)>  reachable from writeObject  (depth 4)]
+      path: writeObject -> write -> write -> writeHeader
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeMapSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.TreeMap)>  reachable from writeObject  (depth 5)]
+      path: writeObject -> write -> write -> writeHeader -> writeHeader
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeMapSerializer: java.util.TreeMap create(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class,int)>  reachable from readObject  (depth 3)]
+      path: readObject -> read -> create
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeMapSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Map)>  reachable from writeObject  (depth 4)]
+      path: writeObject -> write -> write -> writeHeader
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeSetSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.TreeSet)>  reachable from writeObject  (depth 5)]
+      path: writeObject -> write -> write -> writeHeader -> writeHeader
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeSetSerializer: java.util.TreeSet create(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class,int)>  reachable from readObject  (depth 3)]
+      path: readObject -> read -> create
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DefaultSerializers$TreeSetSerializer: void writeHeader(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Collection)>  reachable from writeObject  (depth 4)]
+      path: writeObject -> write -> write -> writeHeader
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DeflateSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DeflateSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.DeflateSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.FieldSerializer: void <init>(com.esotericsoftware.kryo.Kryo,java.lang.Class,com.esotericsoftware.kryo.serializers.FieldSerializer$FieldSerializerConfig)>  reachable from getDefaultSerializer  (depth 3)]
+      path: getDefaultSerializer -> newSerializer -> <init>
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.FieldSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.FieldSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.FieldSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableListSerializer: java.util.List read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableListSerializer: java.util.List copy(com.esotericsoftware.kryo.Kryo,java.util.List)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableListSerializer: java.util.Collection copy(com.esotericsoftware.kryo.Kryo,java.util.Collection)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableListSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableMapSerializer: java.util.Map read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableMapSerializer: java.util.Map copy(com.esotericsoftware.kryo.Kryo,java.util.Map)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableMapSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableSetSerializer: java.util.Set read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableSetSerializer: java.util.Set copy(com.esotericsoftware.kryo.Kryo,java.util.Set)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableSetSerializer: java.util.Collection copy(com.esotericsoftware.kryo.Kryo,java.util.Collection)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.ImmutableCollectionsSerializers$JdkImmutableSetSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.MapSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Map)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.MapSerializer: java.util.Map read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.MapSerializer: java.util.Map copy(com.esotericsoftware.kryo.Kryo,java.util.Map)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.MapSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.MapSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.util.Optional)>  reachable from writeObject  (depth 3)]
+      path: writeObject -> write -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: java.util.Optional read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: java.util.Optional copy(com.esotericsoftware.kryo.Kryo,java.util.Optional)>  reachable from copy  (depth 3)]
+      path: copy -> copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: java.lang.Object copy(com.esotericsoftware.kryo.Kryo,java.lang.Object)>  reachable from copy  (depth 2)]
+      path: copy -> copy
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.OptionalSerializers$OptionalSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.RecordSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.RecordSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.TaggedFieldSerializer: void <init>(com.esotericsoftware.kryo.Kryo,java.lang.Class,com.esotericsoftware.kryo.serializers.TaggedFieldSerializer$TaggedFieldSerializerConfig)>  reachable from getDefaultSerializer  (depth 3)]
+      path: getDefaultSerializer -> newSerializer -> <init>
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.TaggedFieldSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.TaggedFieldSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.VersionFieldSerializer: void <init>(com.esotericsoftware.kryo.Kryo,java.lang.Class,com.esotericsoftware.kryo.serializers.VersionFieldSerializer$VersionFieldSerializerConfig)>  reachable from getDefaultSerializer  (depth 3)]
+      path: getDefaultSerializer -> newSerializer -> <init>
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.VersionFieldSerializer: void write(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Output,java.lang.Object)>  reachable from writeObject  (depth 2)]
+      path: writeObject -> write
+  TriggeredTraversal[<com.esotericsoftware.kryo.serializers.VersionFieldSerializer: java.lang.Object read(com.esotericsoftware.kryo.Kryo,com.esotericsoftware.kryo.io.Input,java.lang.Class)>  reachable from readObject  (depth 2)]
+      path: readObject -> read
+  TriggeredTraversal[<com.esotericsoftware.kryo.util.DefaultInstantiatorStrategy: org.objenesis.instantiator.ObjectInstantiator newInstantiatorOf(java.lang.Class)>  reachable from readObject  (depth 5)]
+      path: readObject -> read -> newInstance -> newInstantiator -> newInstantiatorOf
+  TriggeredTraversal[<com.esotericsoftware.kryo.util.Generics$GenericType: void <init>(java.lang.Class,java.lang.Class,java.lang.reflect.Type)>  reachable from getDefaultSerializer  (depth 6)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> <init>
+  TriggeredTraversal[<com.esotericsoftware.kryo.util.Generics$GenericType: void initialize(java.lang.Class,java.lang.Class,java.lang.reflect.Type)>  reachable from getDefaultSerializer  (depth 7)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> <init> -> initialize
+  TriggeredTraversal[<com.esotericsoftware.kryo.util.Pool$SoftReferenceQueue: int size()>  reachable from writeObject  (depth 4)]
+      path: writeObject -> write -> write -> size
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassWriter: byte[] toByteArray()>  reachable from getDefaultSerializer  (depth 7)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitParameter(java.lang.String,int)>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> visitParameter
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotationDefault()>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> visitAnnotationDefault
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotation(java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> visitAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitTypeAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> visitTypeAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitParameterAnnotation(int,java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> b -> visitParameterAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitAttribute(com.esotericsoftware.asm.Attribute)>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> visitAttribute
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitCode()>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitCode
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitFrame(int,int,java.lang.Object[],int,java.lang.Object[])>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertGetObject -> visitFrame
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitInsn(int)>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitIntInsn(int,int)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitIntInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitVarInsn(int,int)>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitVarInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitTypeInsn(int,java.lang.String)>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertGetObject -> visitTypeInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitFieldInsn(int,java.lang.String,java.lang.String,java.lang.String)>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertGetObject -> visitFieldInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitMethodInsn(int,java.lang.String,java.lang.String,java.lang.String)>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitMethodInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitMethodInsn(int,java.lang.String,java.lang.String,java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 9)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitMethodInsn -> visitMethodInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitInvokeDynamicInsn(java.lang.String,java.lang.String,com.esotericsoftware.asm.Handle,java.lang.Object[])>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitInvokeDynamicInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitJumpInsn(int,com.esotericsoftware.asm.Label)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitJumpInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitLabel(com.esotericsoftware.asm.Label)>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertGetObject -> visitLabel
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitLdcInsn(java.lang.Object)>  reachable from getDefaultSerializer  (depth 9)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertGetObject -> insertThrowExceptionForFieldNotFound -> visitLdcInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitIincInsn(int,int)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitIincInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitTableSwitchInsn(int,int,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label[])>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertGetObject -> visitTableSwitchInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitLookupSwitchInsn(com.esotericsoftware.asm.Label,int[],com.esotericsoftware.asm.Label[])>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitLookupSwitchInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitMultiANewArrayInsn(java.lang.String,int)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitMultiANewArrayInsn
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitInsnAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitInsnAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitTryCatchBlock(com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label,java.lang.String)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitTryCatchBlock
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitTryCatchAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 13)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> a -> visitTryCatchAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitLocalVariable(java.lang.String,java.lang.String,java.lang.String,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label,int)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitLocalVariable
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: com.esotericsoftware.asm.AnnotationVisitor visitLocalVariableAnnotation(int,com.esotericsoftware.asm.TypePath,com.esotericsoftware.asm.Label[],com.esotericsoftware.asm.Label[],int[],java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitLocalVariableAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitLineNumber(int,com.esotericsoftware.asm.Label)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> a -> visitLineNumber
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitMaxs(int,int)>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitMaxs
+  TriggeredTraversal[<com.esotericsoftware.asm.MethodVisitor: void visitEnd()>  reachable from getDefaultSerializer  (depth 8)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitEnd
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: void visit(int,int,java.lang.String,java.lang.String,java.lang.String,java.lang.String[])>  reachable from getDefaultSerializer  (depth 10)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> visit
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: void visitSource(java.lang.String,java.lang.String)>  reachable from getDefaultSerializer  (depth 10)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> visitSource
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: void visitOuterClass(java.lang.String,java.lang.String,java.lang.String)>  reachable from getDefaultSerializer  (depth 10)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> visitOuterClass
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotation(java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 10)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> visitAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: com.esotericsoftware.asm.AnnotationVisitor visitTypeAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 10)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> visitTypeAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: void visitAttribute(com.esotericsoftware.asm.Attribute)>  reachable from getDefaultSerializer  (depth 10)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> visitAttribute
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: void visitInnerClass(java.lang.String,java.lang.String,java.lang.String,int)>  reachable from getDefaultSerializer  (depth 10)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> visitInnerClass
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: com.esotericsoftware.asm.FieldVisitor visitField(int,java.lang.String,java.lang.String,java.lang.String,java.lang.Object)>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> visitField
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: com.esotericsoftware.asm.MethodVisitor visitMethod(int,java.lang.String,java.lang.String,java.lang.String,java.lang.String[])>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> b -> visitMethod
+  TriggeredTraversal[<com.esotericsoftware.asm.ClassVisitor: void visitEnd()>  reachable from getDefaultSerializer  (depth 10)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> visitEnd
+  TriggeredTraversal[<com.esotericsoftware.asm.AnnotationVisitor: void visit(java.lang.String,java.lang.Object)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> a -> visit
+  TriggeredTraversal[<com.esotericsoftware.asm.AnnotationVisitor: void visitEnum(java.lang.String,java.lang.String,java.lang.String)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> a -> visitEnum
+  TriggeredTraversal[<com.esotericsoftware.asm.AnnotationVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotation(java.lang.String,java.lang.String)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> a -> visitAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.AnnotationVisitor: com.esotericsoftware.asm.AnnotationVisitor visitArray(java.lang.String)>  reachable from getDefaultSerializer  (depth 12)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> a -> visitArray
+  TriggeredTraversal[<com.esotericsoftware.asm.AnnotationVisitor: void visitEnd()>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> visitEnd
+  TriggeredTraversal[<com.esotericsoftware.asm.FieldVisitor: com.esotericsoftware.asm.AnnotationVisitor visitAnnotation(java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> visitAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.FieldVisitor: com.esotericsoftware.asm.AnnotationVisitor visitTypeAnnotation(int,com.esotericsoftware.asm.TypePath,java.lang.String,boolean)>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> visitTypeAnnotation
+  TriggeredTraversal[<com.esotericsoftware.asm.FieldVisitor: void visitAttribute(com.esotericsoftware.asm.Attribute)>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> visitAttribute
+  TriggeredTraversal[<com.esotericsoftware.asm.FieldVisitor: void visitEnd()>  reachable from getDefaultSerializer  (depth 11)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> toByteArray -> accept -> accept -> a -> visitEnd
+  TriggeredTraversal[<com.esotericsoftware.asm.Handler: com.esotericsoftware.asm.Handler a(com.esotericsoftware.asm.Handler,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label)>  reachable from getDefaultSerializer  (depth 9)]
+      path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitMaxs -> a
+
+$ARTIFACT_ROOT/experiments/Kryo/mvn/kryo/lib/kryo-5.6.2.jar time= 13.5s  topology=49    methods(composite)=991   traversals=174  triggered=174
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Kryo/mvn/kryo/results/findings.json

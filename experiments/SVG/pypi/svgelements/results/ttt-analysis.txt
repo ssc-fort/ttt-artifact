@@ -1,0 +1,867 @@
+note: PyCG exceeded 25s — falling back to the AST call graph.
+==================================================================
+TTT analysis report: svgelements
+time: 25.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [37]
+  Path -> Path [COLLECTION] (field _segments)   [svgelements.Path <: svgelements.Path]
+  _Polyshape -> _Polyshape [COLLECTION] (field points)   [svgelements._Polyshape <: svgelements._Polyshape]
+  SVG -> SVG [COLLECTION] (field objects)   [svgelements.SVG <: svgelements.SVG]
+  Length -> Length [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Length <: svgelements.Length]
+  Matrix -> Matrix [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Matrix <: svgelements.Matrix]
+  Transformable -> Transformable [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Transformable <: svgelements.Transformable]
+  Shape -> Shape [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Shape <: svgelements.Shape]
+  PathSegment -> PathSegment [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.PathSegment <: svgelements.PathSegment]
+  Move -> Move [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Move <: svgelements.Move]
+  Curve -> Curve [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Curve <: svgelements.Curve]
+  Linear -> Linear [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Linear <: svgelements.Linear]
+  QuadraticBezier -> QuadraticBezier [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.QuadraticBezier <: svgelements.QuadraticBezier]
+  CubicBezier -> CubicBezier [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.CubicBezier <: svgelements.CubicBezier]
+  Arc -> Arc [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Arc <: svgelements.Arc]
+  Path -> Path [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Path <: svgelements.Path]
+  Rect -> Rect [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Rect <: svgelements.Rect]
+  _RoundShape -> _RoundShape [INFERRED] (field (inferred: recursive self/param descent))   [svgelements._RoundShape <: svgelements._RoundShape]
+  Ellipse -> Ellipse [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Ellipse <: svgelements.Ellipse]
+  Circle -> Circle [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Circle <: svgelements.Circle]
+  SimpleLine -> SimpleLine [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.SimpleLine <: svgelements.SimpleLine]
+  _Polyshape -> _Polyshape [INFERRED] (field (inferred: recursive self/param descent))   [svgelements._Polyshape <: svgelements._Polyshape]
+  Polyline -> Polyline [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Polyline <: svgelements.Polyline]
+  Polygon -> Polygon [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Polygon <: svgelements.Polygon]
+  Subpath -> Subpath [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Subpath <: svgelements.Subpath]
+  Group -> Group [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Group <: svgelements.Group]
+  Use -> Use [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Use <: svgelements.Use]
+  ClipPath -> ClipPath [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.ClipPath <: svgelements.ClipPath]
+  Pattern -> Pattern [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Pattern <: svgelements.Pattern]
+  Text -> Text [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Text <: svgelements.Text]
+  Image -> Image [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Image <: svgelements.Image]
+  Desc -> Desc [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Desc <: svgelements.Desc]
+  Title -> Title [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Title <: svgelements.Title]
+  SVG -> SVG [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.SVG <: svgelements.SVG]
+  svgelements -> svgelements [INFERRED] (field (inferred: recursive self/param descent))   [svgelements <: svgelements]
+  Color -> Color [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Color <: svgelements.Color]
+  SVGLexicalParser -> SVGLexicalParser [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.SVGLexicalParser <: svgelements.SVGLexicalParser]
+  Viewbox -> Viewbox [INFERRED] (field (inferred: recursive self/param descent))   [svgelements.Viewbox <: svgelements.Viewbox]
+
+METHODS with a composite-typed parameter  [538]
+  svgelements.Length.__init__
+  svgelements.Length.__float__
+  svgelements.Length.__imul__
+  svgelements.Length.__iadd__
+  svgelements.Length.__abs__
+  svgelements.Length.__truediv__
+  svgelements.Length.__lt__
+  svgelements.Length.__le__
+  svgelements.Length.__gt__
+  svgelements.Length.__ge__
+  svgelements.Length.__ne__
+  svgelements.Length.__add__
+  svgelements.Length.__mul__
+  svgelements.Length.__rdiv__
+  svgelements.Length.__neg__
+  svgelements.Length.__isub__
+  svgelements.Length.__sub__
+  svgelements.Length.__rsub__
+  svgelements.Length.__copy__
+  svgelements.Length.__repr__
+  svgelements.Length.__str__
+  svgelements.Length.__eq__
+  svgelements.Length.value_in_units
+  svgelements.Length.in_pixels
+  svgelements.Length.in_inches
+  svgelements.Length.to_mm
+  svgelements.Length.to_cm
+  svgelements.Length.to_inch
+  svgelements.Length.value
+  svgelements.Length.str
+  svgelements.Matrix.__init__
+  svgelements.Matrix.__ne__
+  svgelements.Matrix.__eq__
+  svgelements.Matrix.__len__
+  svgelements.Matrix.__invert__
+  svgelements.Matrix.__matmul__
+  svgelements.Matrix.__rmatmul__
+  svgelements.Matrix.__imatmul__
+  svgelements.Matrix.__getitem__
+  svgelements.Matrix.__setitem__
+  svgelements.Matrix.__repr__
+  svgelements.Matrix.__copy__
+  svgelements.Matrix.__str__
+  svgelements.Matrix.rotation
+  svgelements.Matrix.parse
+  svgelements.Matrix.render
+  svgelements.Matrix.determinant
+  svgelements.Matrix.value_trans_x
+  svgelements.Matrix.value_trans_y
+  svgelements.Matrix.value_scale_x
+  svgelements.Matrix.value_scale_y
+  svgelements.Matrix.value_skew_x
+  svgelements.Matrix.value_skew_y
+  svgelements.Matrix.reset
+  svgelements.Matrix.inverse
+  svgelements.Matrix.vector
+  svgelements.Matrix.is_identity
+  svgelements.Matrix.post_cat
+  svgelements.Matrix.post_scale
+  svgelements.Matrix.post_scale_x
+  svgelements.Matrix.post_scale_y
+  svgelements.Matrix.post_translate
+  svgelements.Matrix.post_translate_x
+  svgelements.Matrix.post_translate_y
+  svgelements.Matrix.post_rotate
+  svgelements.Matrix.post_skew
+  svgelements.Matrix.post_skew_x
+  svgelements.Matrix.post_skew_y
+  svgelements.Matrix.pre_cat
+  svgelements.Matrix.pre_scale
+  svgelements.Matrix.pre_scale_x
+  svgelements.Matrix.pre_scale_y
+  svgelements.Matrix.pre_translate
+  svgelements.Matrix.pre_translate_x
+  svgelements.Matrix.pre_translate_y
+  svgelements.Matrix.pre_rotate
+  svgelements.Matrix.pre_skew
+  svgelements.Matrix.pre_skew_x
+  svgelements.Matrix.pre_skew_y
+  svgelements.Matrix.point_in_inverse_space
+  svgelements.Matrix.point_in_matrix_space
+  svgelements.Matrix.transform_point
+  svgelements.Matrix.transform_vector
+  svgelements.Matrix.affine
+  svgelements.Matrix.perspective
+  svgelements.Matrix.map
+  svgelements.Matrix.map3
+  svgelements.Matrix.scale
+  svgelements.Matrix.scale_x
+  svgelements.Matrix.scale_y
+  svgelements.Matrix.translate
+  svgelements.Matrix.translate_x
+  svgelements.Matrix.translate_y
+  svgelements.Matrix.rotate
+  svgelements.Matrix.skew
+  svgelements.Matrix.skew_x
+  svgelements.Matrix.skew_y
+  svgelements.Matrix.identity
+  svgelements.Matrix.matrix_multiply
+  svgelements.Transformable.__init__
+  svgelements.Transformable.property_by_object
+  svgelements.Transformable.property_by_values
+  svgelements.Transformable.__mul__
+  svgelements.Transformable.__imul__
+  svgelements.Transformable.__abs__
+  svgelements.Transformable.reify
+  svgelements.Transformable.render
+  svgelements.Transformable.bbox
+  svgelements.Transformable.rotation
+  svgelements.Shape.__init__
+  svgelements.Shape.property_by_object
+  svgelements.Shape.property_by_values
+  svgelements.Shape.render
+  svgelements.Shape.__eq__
+  svgelements.Shape.__ne__
+  svgelements.Shape.__iadd__
+  svgelements.Shape.__matmul__
+  svgelements.Shape.__rmatmul__
+  svgelements.Shape.__imatmul__
+  svgelements.Shape._calc_lengths
+  svgelements.Shape.npoint
+  svgelements.Shape.point
+  svgelements.Shape.length
+  svgelements.Shape.segments
+  svgelements.Shape.d
+  svgelements.Shape.bbox
+  svgelements.Shape._init_shape
+  svgelements.Shape._repr_shape
+  svgelements.Shape._str_shape
+  svgelements.Shape._name
+  svgelements.PathSegment.__init__
+  svgelements.PathSegment.__repr__
+  svgelements.PathSegment.__mul__
+  svgelements.PathSegment.__iadd__
+  svgelements.PathSegment.__str__
+  svgelements.PathSegment.__iter__
+  svgelements.PathSegment.__next__
+  svgelements.PathSegment.segment_length
+  svgelements.PathSegment._line_length
+  svgelements.PathSegment.bbox
+  svgelements.PathSegment.reverse
+  svgelements.PathSegment.point
+  svgelements.PathSegment.npoint
+  svgelements.PathSegment.length
+  svgelements.PathSegment.d
+  svgelements.PathSegment.intersect
+  svgelements.PathSegment.find_intersections
+  svgelements.Move.__init__
+  svgelements.Move.__imul__
+  svgelements.Move.__copy__
+  svgelements.Move.__eq__
+  svgelements.Move.__ne__
+  svgelements.Move.__len__
+  svgelements.Move.__getitem__
+  svgelements.Move.bbox
+  svgelements.Move.d
+  svgelements.Curve.__init__
+  svgelements.Curve.as_circular_arcs
+  svgelements.Linear.__init__
+  svgelements.Linear.__copy__
+  svgelements.Linear.__eq__
+  svgelements.Linear.__ne__
+  svgelements.Linear.__imul__
+  svgelements.Linear.__len__
+  svgelements.Linear.__getitem__
+  svgelements.Linear.npoint
+  svgelements.Linear.length
+  svgelements.Linear.closest_segment_point
+  svgelements.Linear.d
+  svgelements.QuadraticBezier.__init__
+  svgelements.QuadraticBezier.__repr__
+  svgelements.QuadraticBezier.__copy__
+  svgelements.QuadraticBezier.__eq__
+  svgelements.QuadraticBezier.__ne__
+  svgelements.QuadraticBezier.__imul__
+  svgelements.QuadraticBezier.__len__
+  svgelements.QuadraticBezier.__getitem__
+  svgelements.QuadraticBezier.npoint
+  svgelements.QuadraticBezier.bbox
+  svgelements.QuadraticBezier.length
+  svgelements.QuadraticBezier.is_smooth_from
+  svgelements.QuadraticBezier.d
+  svgelements.CubicBezier.__init__
+  svgelements.CubicBezier.__repr__
+  svgelements.CubicBezier.__copy__
+  svgelements.CubicBezier.__eq__
+  svgelements.CubicBezier.__ne__
+  svgelements.CubicBezier.__imul__
+  svgelements.CubicBezier.__len__
+  svgelements.CubicBezier.__getitem__
+  svgelements.CubicBezier.reverse
+  svgelements.CubicBezier.npoint
+  svgelements.CubicBezier.bbox
+  svgelements.CubicBezier._real_minmax
+  svgelements.CubicBezier._length_scipy
+  svgelements.CubicBezier._length_default
+  svgelements.CubicBezier.length
+  svgelements.CubicBezier.is_smooth_from
+  svgelements.CubicBezier.d
+  svgelements.Arc.__init__
+  svgelements.Arc.__repr__
+  svgelements.Arc.__copy__
+  svgelements.Arc.__eq__
+  svgelements.Arc.__ne__
+  svgelements.Arc.__imul__
+  svgelements.Arc.__len__
+  svgelements.Arc.__getitem__
+  svgelements.Arc.theta
+  svgelements.Arc.delta
+  svgelements.Arc.reverse
+  svgelements.Arc.npoint
+  svgelements.Arc._points_numpy
+  svgelements.Arc._integral_length
+  svgelements.Arc._exact_length
+  svgelements.Arc.length
+  svgelements.Arc._svg_complex_parameterize
+  svgelements.Arc._svg_parameterize
+  svgelements.Arc.as_quad_curves
+  svgelements.Arc.as_cubic_curves
+  svgelements.Arc.is_circular
+  svgelements.Arc.radius
+  svgelements.Arc.rx
+  svgelements.Arc.ry
+  svgelements.Arc.get_rotation
+  svgelements.Arc.get_start_angle
+  svgelements.Arc.get_end_angle
+  svgelements.Arc.get_start_t
+  svgelements.Arc.get_end_t
+  svgelements.Arc.point_at_angle
+  svgelements.Arc.angle_at_point
+  svgelements.Arc.t_at_point
+  svgelements.Arc.point_at_t
+  svgelements.Arc.get_ellipse
+  svgelements.Arc.bbox
+  svgelements.Arc.d
+  svgelements.Path.__init__
+  svgelements.Path.__copy__
+  svgelements.Path.__getitem__
+  svgelements.Path._validate_subpath
+  svgelements.Path._validate_move
+  svgelements.Path._validate_close
+  svgelements.Path._validate_connection
+  svgelements.Path.__setitem__
+  svgelements.Path.__delitem__
+  svgelements.Path.__iadd__
+  svgelements.Path.__add__
+  svgelements.Path.__radd__
+  svgelements.Path.__len__
+  svgelements.Path.__str__
+  svgelements.Path.__repr__
+  svgelements.Path.__eq__
+  svgelements.Path.__ne__
+  svgelements.Path.parse
+  svgelements.Path.validate_connections
+  svgelements.Path._is_valid
+  svgelements.Path.first_point
+  svgelements.Path.current_point
+  svgelements.Path.z_point
+  svgelements.Path.smooth_point
+  svgelements.Path.start
+  svgelements.Path.end
+  svgelements.Path.move
+  svgelements.Path.line
+  svgelements.Path.vertical
+  svgelements.Path.horizontal
+  svgelements.Path.smooth_quad
+  svgelements.Path.quad
+  svgelements.Path.smooth_cubic
+  svgelements.Path.cubic
+  svgelements.Path.arc
+  svgelements.Path.closed
+  svgelements.Path.append
+  svgelements.Path.insert
+  svgelements.Path.extend
+  svgelements.Path.direct_close
+  svgelements.Path.reverse
+  svgelements.Path.subpath
+  svgelements.Path.count_subpaths
+  svgelements.Path.as_subpaths
+  svgelements.Path.as_points
+  svgelements.Path.reify
+  svgelements.Path.svg_d
+  svgelements.Path.d
+  svgelements.Path.segments
+  svgelements.Path.approximate_arcs_with_cubics
+  svgelements.Path.approximate_arcs_with_quads
+  svgelements.Path.approximate_bezier_with_circular_arcs
+  svgelements.Rect.__init__
+  svgelements.Rect.property_by_object
+  svgelements.Rect.property_by_values
+  svgelements.Rect.property_by_args
+  svgelements.Rect._validate_rect
+  svgelements.Rect._attrs
+  svgelements.Rect.__repr__
+  svgelements.Rect.__str__
+  svgelements.Rect.__copy__
+  svgelements.Rect.implicit_position
+  svgelements.Rect.implicit_x
+  svgelements.Rect.implicit_y
+  svgelements.Rect.implicit_width
+  svgelements.Rect.implicit_height
+  svgelements.Rect.implicit_rx
+  svgelements.Rect.implicit_ry
+  svgelements.Rect.segments
+  svgelements.Rect.reify
+  svgelements.Rect.render
+  svgelements.Rect.is_degenerate
+  svgelements._RoundShape.__init__
+  svgelements._RoundShape.property_by_object
+  svgelements._RoundShape.property_by_values
+  svgelements._RoundShape.property_by_args
+  svgelements._RoundShape._attrs
+  svgelements._RoundShape.__repr__
+  svgelements._RoundShape.__str__
+  svgelements._RoundShape.implicit_rx
+  svgelements._RoundShape.implicit_ry
+  svgelements._RoundShape.implicit_center
+  svgelements._RoundShape.segments
+  svgelements._RoundShape.reify
+  svgelements._RoundShape.render
+  svgelements._RoundShape.is_degenerate
+  svgelements._RoundShape.unit_matrix
+  svgelements._RoundShape.arc_t
+  svgelements._RoundShape.arc_angle
+  svgelements._RoundShape.point_at_angle
+  svgelements._RoundShape.angle_at_point
+  svgelements._RoundShape.t_at_point
+  svgelements._RoundShape.point_at_t
+  svgelements._RoundShape.point
+  svgelements._RoundShape._ramanujan_length
+  svgelements.Ellipse.__init__
+  svgelements.Ellipse.__copy__
+  svgelements.Ellipse._name
+  svgelements.Circle.__init__
+  svgelements.Circle.__copy__
+  svgelements.Circle._name
+  svgelements.SimpleLine.__init__
+  svgelements.SimpleLine.property_by_object
+  svgelements.SimpleLine.property_by_values
+  svgelements.SimpleLine.property_by_args
+  svgelements.SimpleLine._attrs
+  svgelements.SimpleLine.__repr__
+  svgelements.SimpleLine.__str__
+  svgelements.SimpleLine.__copy__
+  svgelements.SimpleLine.implicit_x1
+  svgelements.SimpleLine.implicit_y1
+  svgelements.SimpleLine.implicit_x2
+  svgelements.SimpleLine.implicit_y2
+  svgelements.SimpleLine.segments
+  svgelements.SimpleLine.reify
+  svgelements.SimpleLine.render
+  svgelements._Polyshape.__init__
+  svgelements._Polyshape.property_by_object
+  svgelements._Polyshape.property_by_values
+  svgelements._Polyshape.property_by_args
+  svgelements._Polyshape._init_points
+  svgelements._Polyshape.__repr__
+  svgelements._Polyshape.__str__
+  svgelements._Polyshape.__len__
+  svgelements._Polyshape.__getitem__
+  svgelements._Polyshape.segments
+  svgelements._Polyshape.reify
+  svgelements._Polyshape.is_degenerate
+  svgelements.Polyline.__init__
+  svgelements.Polyline.__copy__
+  svgelements.Polyline._name
+  svgelements.Polygon.__init__
+  svgelements.Polygon.__copy__
+  svgelements.Polygon._name
+  svgelements.Subpath.__init__
+  svgelements.Subpath.__copy__
+  svgelements.Subpath.__getitem__
+  svgelements.Subpath.__setitem__
+  svgelements.Subpath.__delitem__
+  svgelements.Subpath.__iadd__
+  svgelements.Subpath.__add__
+  svgelements.Subpath.__radd__
+  svgelements.Subpath.__imul__
+  svgelements.Subpath.__mul__
+  svgelements.Subpath.__iter__
+  svgelements.Subpath.__len__
+  svgelements.Subpath.__str__
+  svgelements.Subpath.__repr__
+  svgelements.Subpath.__eq__
+  svgelements.Subpath.__ne__
+  svgelements.Subpath.segments
+  svgelements.Subpath._numeric_index
+  svgelements.Subpath.index_to_path_index
+  svgelements.Subpath.bbox
+  svgelements.Subpath.d
+  svgelements.Subpath._reverse_segments
+  svgelements.Subpath.reverse
+  svgelements.Group.__init__
+  svgelements.Group.__imul__
+  svgelements.Group.render
+  svgelements.Group.__copy__
+  svgelements.Group.property_by_object
+  svgelements.Group.property_by_values
+  svgelements.Group.select
+  svgelements.Group.reify
+  svgelements.Group.union_bbox
+  svgelements.Group.bbox
+  svgelements.Use.__init__
+  svgelements.Use.property_by_object
+  svgelements.Use.property_by_values
+  svgelements.Use.render
+  svgelements.Use.select
+  svgelements.Use.union_bbox
+  svgelements.Use.bbox
+  svgelements.ClipPath.__init__
+  svgelements.ClipPath.property_by_object
+  svgelements.ClipPath.property_by_values
+  svgelements.Pattern.__init__
+  svgelements.Pattern.__int__
+  svgelements.Pattern.viewbox_transform
+  svgelements.Pattern.property_by_object
+  svgelements.Pattern.property_by_values
+  svgelements.Pattern.render
+  svgelements.Text.__init__
+  svgelements.Text.__str__
+  svgelements.Text.__repr__
+  svgelements.Text.__eq__
+  svgelements.Text.__ne__
+  svgelements.Text.property_by_object
+  svgelements.Text.parse_font
+  svgelements.Text.font_list
+  svgelements.Text.weight
+  svgelements.Text.font_face
+  svgelements.Text.property_by_values
+  svgelements.Text.reify
+  svgelements.Text.render
+  svgelements.Text.__copy__
+  svgelements.Text.bbox
+  svgelements.Image.__init__
+  svgelements.Image.__repr__
+  svgelements.Image.__eq__
+  svgelements.Image.__ne__
+  svgelements.Image.property_by_object
+  svgelements.Image.property_by_values
+  svgelements.Image.render
+  svgelements.Image.__copy__
+  svgelements.Image.viewbox_transform
+  svgelements.Image.load
+  svgelements.Image.load_data
+  svgelements.Image.load_file
+  svgelements.Image.set_values_by_image
+  svgelements.Image.bbox
+  svgelements.Desc.__init__
+  svgelements.Desc.__eq__
+  svgelements.Desc.__repr__
+  svgelements.Desc.property_by_args
+  svgelements.Desc.property_by_object
+  svgelements.Desc.property_by_values
+  svgelements.Title.__init__
+  svgelements.Title.__eq__
+  svgelements.Title.__repr__
+  svgelements.Title.property_by_args
+  svgelements.Title.property_by_object
+  svgelements.Title.property_by_values
+  svgelements.SVG.__init__
+  svgelements.SVG.implicit_position
+  svgelements.SVG.implicit_x
+  svgelements.SVG.implicit_y
+  svgelements.SVG.implicit_width
+  svgelements.SVG.implicit_height
+  svgelements.SVG.property_by_object
+  svgelements.SVG.property_by_values
+  svgelements.SVG.get_element_by_id
+  svgelements.SVG.get_element_by_url
+  svgelements.SVG.render
+  svgelements.SVG.elements
+  svgelements.SVG.viewbox_transform
+  svgelements.SVG._use_structure_parse
+  svgelements.SVG.parse
+  svgelements.tostring
+  svgelements.write
+  svgelements._write_node
+  svgelements._pretty_print
+  svgelements.Color.__init__
+  svgelements.Color.__int__
+  svgelements.Color.__str__
+  svgelements.Color.__repr__
+  svgelements.Color.__eq__
+  svgelements.Color.__ne__
+  svgelements.Color.__abs__
+  svgelements.Color.rgb_to_int
+  svgelements.Color.hsl_to_int
+  svgelements.Color.parse
+  svgelements.Color.parse_color_lookup
+  svgelements.Color.parse_color_hex
+  svgelements.Color.parse_color_rgb
+  svgelements.Color.parse_color_rgbp
+  svgelements.Color.parse_color_hsl
+  svgelements.Color.distinct
+  svgelements.Color.rgb
+  svgelements.Color.bgr
+  svgelements.Color.rgba
+  svgelements.Color.argb
+  svgelements.Color.opacity
+  svgelements.Color.alpha
+  svgelements.Color.red
+  svgelements.Color.green
+  svgelements.Color.blue
+  svgelements.Color.hexa
+  svgelements.Color.hexrgb
+  svgelements.Color.hex
+  svgelements.Color.hue
+  svgelements.Color.saturation
+  svgelements.Color.lightness
+  svgelements.Color.intensity
+  svgelements.Color.brightness
+  svgelements.Color.blackness
+  svgelements.Color.luminance
+  svgelements.Color.luma
+  svgelements.Color.over
+  svgelements.Color.distance
+  svgelements.Color.distance_sq
+  svgelements.Color.crimp
+  svgelements.Color.hsl
+  svgelements.Color.distance_to
+  svgelements.Color.blend
+  svgelements.SVGLexicalParser.__init__
+  svgelements.SVGLexicalParser._command
+  svgelements.SVGLexicalParser._more
+  svgelements.SVGLexicalParser._number
+  svgelements.SVGLexicalParser._flag
+  svgelements.SVGLexicalParser._coord
+  svgelements.SVGLexicalParser._rcoord
+  svgelements.SVGLexicalParser.parse
+  svgelements.Viewbox.__init__
+  svgelements.Viewbox.__eq__
+  svgelements.Viewbox.__str__
+  svgelements.Viewbox.__repr__
+  svgelements.Viewbox.property_by_object
+  svgelements.Viewbox.property_by_values
+  svgelements.Viewbox.set_viewbox
+  svgelements.Viewbox.transform
+  svgelements.Viewbox.viewbox_transform
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [156]
+  svgelements.Length.value   (component Length) [confirmed]
+  svgelements.Length.str   (component Length) [confirmed]
+  svgelements.Matrix.parse   (component Matrix) [confirmed]
+  svgelements.Matrix.post_scale   (component Matrix) [confirmed]
+  svgelements.Matrix.post_skew   (component Matrix) [confirmed]
+  svgelements.Matrix.pre_scale   (component Matrix) [confirmed]
+  svgelements.Matrix.pre_rotate   (component Matrix) [confirmed]
+  svgelements.Matrix.pre_skew   (component Matrix) [confirmed]
+  svgelements.Transformable.render   (component Transformable) [confirmed]
+  svgelements.Shape.__init__   (component Shape) [confirmed]
+  svgelements.Shape.property_by_object   (component Shape) [confirmed]
+  svgelements.Shape.property_by_values   (component Shape) [confirmed]
+  svgelements.Shape.render   (component Shape) [confirmed]
+  svgelements.Shape.npoint   (component Shape) [confirmed]
+  svgelements.Shape.point   (component Shape) [confirmed]
+  svgelements.Shape.d   (component Shape) [confirmed]
+  svgelements.Shape.bbox   (component Shape) [confirmed]
+  svgelements.PathSegment.segment_length   (component PathSegment) [confirmed]
+  svgelements.PathSegment.find_intersections   (component PathSegment) [confirmed]
+  svgelements.Move.__init__   (component Move) [confirmed]
+  svgelements.Curve.__init__   (component Curve) [confirmed]
+  svgelements.Curve.as_circular_arcs   (component Curve) [confirmed]
+  svgelements.Linear.__init__   (component Linear) [confirmed]
+  svgelements.QuadraticBezier.__init__   (component QuadraticBezier) [confirmed]
+  svgelements.CubicBezier.__init__   (component CubicBezier) [confirmed]
+  svgelements.CubicBezier.reverse   (component CubicBezier) [confirmed]
+  svgelements.Arc.__init__   (component Arc) [confirmed]
+  svgelements.Arc.reverse   (component Arc) [confirmed]
+  svgelements.Path.__init__   (component Path) [confirmed]
+  svgelements.Path.__eq__   (component Path) [confirmed]
+  svgelements.Path.parse   (component Path) [confirmed]
+  svgelements.Path.append   (component Path) [confirmed]
+  svgelements.Path.insert   (component Path) [confirmed]
+  svgelements.Path.extend   (component Path) [confirmed]
+  svgelements.Path.reverse   (component Path) [confirmed]
+  svgelements.Path.reify   (component Path) [confirmed]
+  svgelements.Rect.__init__   (component Rect) [confirmed]
+  svgelements.Rect.property_by_object   (component Rect) [confirmed]
+  svgelements.Rect.property_by_values   (component Rect) [confirmed]
+  svgelements.Rect.reify   (component Rect) [confirmed]
+  svgelements.Rect.render   (component Rect) [confirmed]
+  svgelements._RoundShape.__init__   (component _RoundShape) [confirmed]
+  svgelements._RoundShape.property_by_object   (component _RoundShape) [confirmed]
+  svgelements._RoundShape.property_by_values   (component _RoundShape) [confirmed]
+  svgelements._RoundShape.segments   (component _RoundShape) [confirmed]
+  svgelements._RoundShape.reify   (component _RoundShape) [confirmed]
+  svgelements._RoundShape.render   (component _RoundShape) [confirmed]
+  svgelements.Ellipse.__init__   (component Ellipse) [confirmed]
+  svgelements.Circle.__init__   (component Circle) [confirmed]
+  svgelements.SimpleLine.__init__   (component SimpleLine) [confirmed]
+  svgelements.SimpleLine.property_by_object   (component SimpleLine) [confirmed]
+  svgelements.SimpleLine.property_by_values   (component SimpleLine) [confirmed]
+  svgelements.SimpleLine.reify   (component SimpleLine) [confirmed]
+  svgelements.SimpleLine.render   (component SimpleLine) [confirmed]
+  svgelements._Polyshape.__init__   (component _Polyshape) [confirmed]
+  svgelements._Polyshape.property_by_object   (component _Polyshape) [confirmed]
+  svgelements._Polyshape.property_by_values   (component _Polyshape) [confirmed]
+  svgelements._Polyshape.reify   (component _Polyshape) [confirmed]
+  svgelements.Polyline.__init__   (component Polyline) [confirmed]
+  svgelements.Polygon.__init__   (component Polygon) [confirmed]
+  svgelements.Subpath.__eq__   (component Subpath) [confirmed]
+  svgelements.Subpath.bbox   (component Subpath) [confirmed]
+  svgelements.Subpath.reverse   (component Subpath) [confirmed]
+  svgelements.Group.__init__   (component Group) [confirmed]
+  svgelements.Group.render   (component Group) [confirmed]
+  svgelements.Group.property_by_object   (component Group) [confirmed]
+  svgelements.Group.property_by_values   (component Group) [confirmed]
+  svgelements.Group.select   (component Group) [confirmed]
+  svgelements.Group.reify   (component Group) [confirmed]
+  svgelements.Use.__init__   (component Use) [confirmed]
+  svgelements.Use.property_by_object   (component Use) [confirmed]
+  svgelements.Use.property_by_values   (component Use) [confirmed]
+  svgelements.Use.render   (component Use) [confirmed]
+  svgelements.Use.select   (component Use) [confirmed]
+  svgelements.ClipPath.__init__   (component ClipPath) [confirmed]
+  svgelements.ClipPath.property_by_object   (component ClipPath) [confirmed]
+  svgelements.ClipPath.property_by_values   (component ClipPath) [confirmed]
+  svgelements.Pattern.__init__   (component Pattern) [confirmed]
+  svgelements.Pattern.property_by_object   (component Pattern) [confirmed]
+  svgelements.Pattern.property_by_values   (component Pattern) [confirmed]
+  svgelements.Pattern.render   (component Pattern) [confirmed]
+  svgelements.Text.__init__   (component Text) [confirmed]
+  svgelements.Text.property_by_object   (component Text) [confirmed]
+  svgelements.Text.property_by_values   (component Text) [confirmed]
+  svgelements.Text.reify   (component Text) [confirmed]
+  svgelements.Text.render   (component Text) [confirmed]
+  svgelements.Text.bbox   (component Text) [confirmed]
+  svgelements.Image.__init__   (component Image) [confirmed]
+  svgelements.Image.property_by_object   (component Image) [confirmed]
+  svgelements.Image.property_by_values   (component Image) [confirmed]
+  svgelements.Image.render   (component Image) [confirmed]
+  svgelements.Desc.__init__   (component Desc) [confirmed]
+  svgelements.Desc.property_by_object   (component Desc) [confirmed]
+  svgelements.Desc.property_by_values   (component Desc) [confirmed]
+  svgelements.Title.__init__   (component Title) [confirmed]
+  svgelements.Title.property_by_object   (component Title) [confirmed]
+  svgelements.Title.property_by_values   (component Title) [confirmed]
+  svgelements.SVG.__init__   (component SVG) [confirmed]
+  svgelements.SVG.property_by_object   (component SVG) [confirmed]
+  svgelements.SVG.property_by_values   (component SVG) [confirmed]
+  svgelements.SVG.render   (component SVG) [confirmed]
+  svgelements.SVG.parse   (component SVG) [confirmed]
+  svgelements.tostring   (component svgelements) [confirmed]
+  svgelements.write   (component svgelements) [confirmed]
+  svgelements._write_node   (component svgelements) [confirmed]
+  svgelements._pretty_print   (component svgelements) [confirmed]
+  svgelements.Path.vertical   (component Path) [confirmed]
+  svgelements.Path.arc   (component Path) [confirmed]
+  svgelements.Path.quad   (component Path) [confirmed]
+  svgelements.Path.smooth_quad   (component Path) [confirmed]
+  svgelements.Path.cubic   (component Path) [confirmed]
+  svgelements.Path.horizontal   (component Path) [confirmed]
+  svgelements.Path.smooth_cubic   (component Path) [confirmed]
+  svgelements.SimpleLine.segments   (component SimpleLine) [confirmed]
+  svgelements._Polyshape.segments   (component _Polyshape) [confirmed]
+  svgelements.Path.line   (component Path) [confirmed]
+  svgelements.Path.move   (component Path) [confirmed]
+  svgelements.Rect.segments   (component Rect) [confirmed]
+  svgelements.Matrix.pre_skew_y   (component Matrix) [confirmed]
+  svgelements.Matrix.pre_skew_x   (component Matrix) [confirmed]
+  svgelements.Matrix.pre_cat   (component Matrix) [confirmed]
+  svgelements.Matrix.pre_translate   (component Matrix) [confirmed]
+  svgelements.SVG._use_structure_parse   (component SVG) [confirmed]
+  svgelements.Color.distance_to   (component Color) [confirmed]
+  svgelements.Color.distance_sq   (component Color) [confirmed]
+  svgelements.Color.distance   (component Color) [confirmed]
+  svgelements.Color.__init__   (component Color) [confirmed]
+  svgelements.Matrix.post_translate   (component Matrix) [confirmed]
+  svgelements.Matrix.__imatmul__   (component Matrix) [confirmed]
+  svgelements.Matrix.post_cat   (component Matrix) [confirmed]
+  svgelements.Matrix.post_rotate   (component Matrix) [confirmed]
+  svgelements.Arc._svg_parameterize   (component Arc) [confirmed]
+  svgelements.Arc._svg_complex_parameterize   (component Arc) [confirmed]
+  svgelements.Color.parse_color_hsl   (component Color) [confirmed]
+  svgelements.Color.parse   (component Color) [confirmed]
+  svgelements.Matrix.__init__   (component Matrix) [confirmed]
+  svgelements.Path.closed   (component Path) [confirmed]
+  svgelements.SVGLexicalParser.parse   (component SVGLexicalParser) [confirmed]
+  svgelements.Image.viewbox_transform   (component Image) [confirmed]
+  svgelements.SVG.viewbox_transform   (component SVG) [confirmed]
+  svgelements.Pattern.viewbox_transform   (component Pattern) [confirmed]
+  svgelements.Viewbox.transform   (component Viewbox) [confirmed]
+  svgelements.Path.d   (component Path) [confirmed]
+  svgelements.Path.svg_d   (component Path) [confirmed]
+  svgelements.Subpath.d   (component Subpath) [confirmed]
+  svgelements.Shape.length   (component Shape) [confirmed]
+  svgelements.Arc.length   (component Arc) [confirmed]
+  svgelements.PathSegment._line_length   (component PathSegment) [confirmed]
+  svgelements.CubicBezier._length_default   (component CubicBezier) [confirmed]
+  svgelements.CubicBezier.length   (component CubicBezier) [confirmed]
+  svgelements.Shape._calc_lengths   (component Shape) [confirmed]
+  svgelements.Use.union_bbox   (component Use) [confirmed]
+  svgelements.Group.bbox   (component Group) [confirmed]
+  svgelements.Group.union_bbox   (component Group) [confirmed]
+  svgelements.Use.bbox   (component Use) [confirmed]
+  svgelements.Subpath._reverse_segments   (component Subpath) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [120]
+  svgelements._RoundShape.reify   reachable from parse  (call path 1)
+  svgelements.Title.__init__   reachable from parse  (call path 1)
+  svgelements.Matrix.__imatmul__   reachable from __init__  (call path 5)
+  svgelements.Circle.__init__   reachable from parse  (call path 1)
+  svgelements.Image.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.Shape.render   reachable from render  (call path 1)
+  svgelements.Matrix.post_rotate   reachable from __init__  (call path 3)
+  svgelements.Use.render   reachable from render  (call path 1)
+  svgelements.SimpleLine.render   reachable from render  (call path 1)
+  svgelements.Group.render   reachable from render  (call path 1)
+  svgelements.Path.smooth_quad   reachable from parse  (call path 1)
+  svgelements.Color.parse_color_hsl   reachable from parse  (call path 1)
+  svgelements.Rect.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.Arc._svg_complex_parameterize   reachable from __init__  (call path 2)
+  svgelements.Rect.render   reachable from render  (call path 1)
+  svgelements.Matrix.pre_rotate   reachable from parse  (call path 1)
+  svgelements.Group.reify   reachable from parse  (call path 1)
+  svgelements.Path.parse   reachable from parse  (call path 0)
+  svgelements.Pattern.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.Matrix.pre_cat   reachable from parse  (call path 1)
+  svgelements.Text.__init__   reachable from parse  (call path 1)
+  svgelements.Transformable.render   reachable from render  (call path 1)
+  svgelements.Image.render   reachable from render  (call path 1)
+  svgelements.Matrix.post_cat   reachable from __init__  (call path 4)
+  svgelements.Path.line   reachable from parse  (call path 1)
+  svgelements.Color.distance   reachable from implicit_height  (call path 2)
+  svgelements._Polyshape.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.SimpleLine.__init__   reachable from parse  (call path 1)
+  svgelements.Matrix.__init__   reachable from __init__  (call path 1)
+  svgelements.SimpleLine.reify   reachable from parse  (call path 1)
+  svgelements.ClipPath.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.Use.__init__   reachable from parse  (call path 1)
+  svgelements.Path.append   reachable from parse  (call path 1)
+  svgelements.SimpleLine.segments   reachable from parse  (call path 2)
+  svgelements.Shape.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.SVG.property_by_object   reachable from property_by_object  (call path 0)
+  svgelements.Rect.segments   reachable from parse  (call path 2)
+  svgelements.Move.__init__   reachable from __init__  (call path 1)
+  svgelements.Path.reify   reachable from parse  (call path 1)
+  svgelements.Ellipse.__init__   reachable from parse  (call path 1)
+  svgelements.Matrix.pre_translate   reachable from parse  (call path 1)
+  svgelements.QuadraticBezier.__init__   reachable from __init__  (call path 1)
+  svgelements.Path.cubic   reachable from parse  (call path 1)
+  svgelements.Polyline.__init__   reachable from parse  (call path 1)
+  svgelements.Path.quad   reachable from parse  (call path 1)
+  svgelements.Matrix.parse   reachable from parse  (call path 0)
+  svgelements.SVG.__init__   reachable from __init__  (call path 0)
+  svgelements.SVG.parse   reachable from parse  (call path 0)
+  svgelements._RoundShape.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.Desc.__init__   reachable from parse  (call path 1)
+  svgelements.Group.__init__   reachable from parse  (call path 1)
+  svgelements.Text.reify   reachable from parse  (call path 1)
+  svgelements.Color.distance_sq   reachable from implicit_height  (call path 3)
+  svgelements._Polyshape.__init__   reachable from __init__  (call path 1)
+  svgelements.Shape.__init__   reachable from __init__  (call path 1)
+  svgelements.Path.move   reachable from parse  (call path 1)
+  svgelements.Desc.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements._RoundShape.segments   reachable from parse  (call path 2)
+  svgelements.SimpleLine.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.SVGLexicalParser.parse   reachable from parse  (call path 0)
+  svgelements.Length.str   reachable from parse  (call path 1)
+  svgelements.Rect.reify   reachable from parse  (call path 1)
+  svgelements.Title.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.Matrix.pre_skew_x   reachable from parse  (call path 1)
+  svgelements.Color.parse   reachable from parse  (call path 0)
+  svgelements._Polyshape.segments   reachable from parse  (call path 2)
+  svgelements.Path.extend   reachable from parse  (call path 2)
+  svgelements.Pattern.__init__   reachable from parse  (call path 1)
+  svgelements.Path.arc   reachable from parse  (call path 1)
+  svgelements.Matrix.post_translate   reachable from __init__  (call path 4)
+  svgelements._RoundShape.render   reachable from render  (call path 1)
+  svgelements.SVG._use_structure_parse   reachable from _use_structure_parse  (call path 0)
+  svgelements.ClipPath.__init__   reachable from parse  (call path 1)
+  svgelements.Color.distance_to   reachable from implicit_height  (call path 1)
+  svgelements.Path.closed   reachable from parse  (call path 1)
+  svgelements.Path.horizontal   reachable from parse  (call path 1)
+  svgelements.Arc.__init__   reachable from __init__  (call path 1)
+  svgelements.Matrix.pre_skew   reachable from parse  (call path 1)
+  svgelements.Use.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.Color.__init__   reachable from __init__  (call path 1)
+  svgelements.Path.__init__   reachable from parse  (call path 1)
+  svgelements._Polyshape.reify   reachable from parse  (call path 1)
+  svgelements.Linear.__init__   reachable from __init__  (call path 1)
+  svgelements.Pattern.render   reachable from render  (call path 1)
+  svgelements.Text.render   reachable from render  (call path 1)
+  svgelements.Matrix.pre_skew_y   reachable from parse  (call path 1)
+  svgelements.Text.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.CubicBezier.__init__   reachable from __init__  (call path 1)
+  svgelements.SVG.render   reachable from render  (call path 0)
+  svgelements.Path.smooth_cubic   reachable from parse  (call path 1)
+  svgelements.Matrix.pre_scale   reachable from parse  (call path 1)
+  svgelements.Rect.__init__   reachable from parse  (call path 1)
+  svgelements.Polygon.__init__   reachable from parse  (call path 1)
+  svgelements.Arc._svg_parameterize   reachable from __init__  (call path 2)
+  svgelements.Image.__init__   reachable from parse  (call path 1)
+  svgelements.Length.value   reachable from property_by_values  (call path 1)
+  svgelements._RoundShape.__init__   reachable from __init__  (call path 1)
+  svgelements.Group.property_by_object   reachable from property_by_object  (call path 1)
+  svgelements.Path.vertical   reachable from parse  (call path 1)
+  svgelements.Curve.__init__   reachable from __init__  (call path 1)
+  svgelements.SVG.viewbox_transform   reachable from viewbox_transform  (call path 0)
+  svgelements.Image.viewbox_transform   reachable from viewbox_transform  (call path 2)
+  svgelements.Viewbox.transform   reachable from viewbox_transform  (call path 1)
+  svgelements.Pattern.viewbox_transform   reachable from viewbox_transform  (call path 2)
+  svgelements.SimpleLine.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Group.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Rect.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Title.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.ClipPath.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Image.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements._RoundShape.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Pattern.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.SVG.property_by_values   reachable from property_by_values  (call path 0)
+  svgelements._Polyshape.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Use.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Shape.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Desc.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Text.property_by_values   reachable from property_by_values  (call path 1)
+  svgelements.Use.select   reachable from elements  (call path 1)
+  svgelements.Group.select   reachable from elements  (call path 1)
+
+svgelements              time= 25.1s  topology=37    methods(composite)=538   traversals=156  triggered=120  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/SVG/pypi/svgelements/results/findings.json

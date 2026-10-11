@@ -1,0 +1,523 @@
+{
+  "target": "js-yaml",
+  "backend": "jelly",
+  "analysisMillis": 659,
+  "jelly": {
+    "functions": 752,
+    "funEdges": 1204,
+    "files": 30
+  },
+  "composites": [
+    {
+      "container": "readFlowCollection",
+      "component": "readFlowCollection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "readBlockSequence",
+      "component": "readBlockSequence",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "readBlockMapping",
+      "component": "readBlockMapping",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "tryReadBlockMappingFromProperty",
+      "component": "tryReadBlockMappingFromProperty",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "composeNode",
+      "component": "composeNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writeFlowSequence",
+      "component": "writeFlowSequence",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writeBlockSequence",
+      "component": "writeBlockSequence",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writeFlowMapping",
+      "component": "writeFlowMapping",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writeBlockMapping",
+      "component": "writeBlockMapping",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writeNode",
+      "component": "writeNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "inspectNode",
+      "component": "inspectNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "t",
+      "component": "t",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "j",
+      "component": "j",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "M",
+      "component": "M",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_",
+      "component": "_",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "D",
+      "component": "D",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "U",
+      "component": "U",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Y",
+      "component": "Y",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "q",
+      "component": "q",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "H",
+      "component": "H",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "P",
+      "component": "P",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "B",
+      "component": "B",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "$",
+      "component": "$",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Z",
+      "component": "Z",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Q",
+      "component": "Q",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "z",
+      "component": "z",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "k",
+      "component": "k",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "S",
+      "component": "S",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "I",
+      "component": "I",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "T",
+      "component": "T",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "O",
+      "component": "O",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "readFlowCollection",
+      "componentType": "readFlowCollection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readBlockSequence",
+      "componentType": "readBlockSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readBlockMapping",
+      "componentType": "readBlockMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "tryReadBlockMappingFromProperty",
+      "componentType": "tryReadBlockMappingFromProperty",
+      "flowConfirmed": true
+    },
+    {
+      "method": "composeNode",
+      "componentType": "composeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeFlowSequence",
+      "componentType": "writeFlowSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeBlockSequence",
+      "componentType": "writeBlockSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeFlowMapping",
+      "componentType": "writeFlowMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeBlockMapping",
+      "componentType": "writeBlockMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeNode",
+      "componentType": "writeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "inspectNode",
+      "componentType": "inspectNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "t",
+      "componentType": "t",
+      "flowConfirmed": true
+    },
+    {
+      "method": "j",
+      "componentType": "j",
+      "flowConfirmed": true
+    },
+    {
+      "method": "M",
+      "componentType": "M",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_",
+      "componentType": "_",
+      "flowConfirmed": true
+    },
+    {
+      "method": "D",
+      "componentType": "D",
+      "flowConfirmed": true
+    },
+    {
+      "method": "U",
+      "componentType": "U",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Y",
+      "componentType": "Y",
+      "flowConfirmed": true
+    },
+    {
+      "method": "q",
+      "componentType": "q",
+      "flowConfirmed": true
+    },
+    {
+      "method": "H",
+      "componentType": "H",
+      "flowConfirmed": true
+    },
+    {
+      "method": "P",
+      "componentType": "P",
+      "flowConfirmed": true
+    },
+    {
+      "method": "B",
+      "componentType": "B",
+      "flowConfirmed": true
+    },
+    {
+      "method": "$",
+      "componentType": "$",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Z",
+      "componentType": "Z",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Q",
+      "componentType": "Q",
+      "flowConfirmed": true
+    },
+    {
+      "method": "z",
+      "componentType": "z",
+      "flowConfirmed": true
+    },
+    {
+      "method": "k",
+      "componentType": "k",
+      "flowConfirmed": true
+    },
+    {
+      "method": "S",
+      "componentType": "S",
+      "flowConfirmed": true
+    },
+    {
+      "method": "I",
+      "componentType": "I",
+      "flowConfirmed": true
+    },
+    {
+      "method": "T",
+      "componentType": "T",
+      "flowConfirmed": true
+    },
+    {
+      "method": "O",
+      "componentType": "O",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readFlowCollection",
+      "componentType": "readFlowCollection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readBlockSequence",
+      "componentType": "readBlockSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readBlockMapping",
+      "componentType": "readBlockMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "tryReadBlockMappingFromProperty",
+      "componentType": "tryReadBlockMappingFromProperty",
+      "flowConfirmed": true
+    },
+    {
+      "method": "composeNode",
+      "componentType": "composeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeFlowSequence",
+      "componentType": "writeFlowSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeBlockSequence",
+      "componentType": "writeBlockSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeFlowMapping",
+      "componentType": "writeFlowMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeBlockMapping",
+      "componentType": "writeBlockMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeNode",
+      "componentType": "writeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "inspectNode",
+      "componentType": "inspectNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeFlowSequence",
+      "componentType": "writeFlowSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeBlockSequence",
+      "componentType": "writeBlockSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeFlowMapping",
+      "componentType": "writeFlowMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeBlockMapping",
+      "componentType": "writeBlockMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writeNode",
+      "componentType": "writeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "inspectNode",
+      "componentType": "inspectNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readFlowCollection",
+      "componentType": "readFlowCollection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readBlockSequence",
+      "componentType": "readBlockSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "readBlockMapping",
+      "componentType": "readBlockMapping",
+      "flowConfirmed": true
+    },
+    {
+      "method": "tryReadBlockMappingFromProperty",
+      "componentType": "tryReadBlockMappingFromProperty",
+      "flowConfirmed": true
+    },
+    {
+      "method": "composeNode",
+      "componentType": "composeNode",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "readFlowCollection",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "readBlockSequence",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "readBlockMapping",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "tryReadBlockMappingFromProperty",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "composeNode",
+      "entryPoint": "loadAll",
+      "callPathLength": 4
+    }
+  ]
+}

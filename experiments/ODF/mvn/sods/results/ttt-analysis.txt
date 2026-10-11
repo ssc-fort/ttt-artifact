@@ -1,0 +1,91 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/ODF/mvn/sods/lib/SODS-1.10.1.jar
+time: 8.9 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [10]
+  Composite[cont=Cell, comp=Cell, field=group via GroupCell, kind=INDIRECT]
+  Composite[cont=Style, comp=Style, field=conditionalFormats via ConditionalFormat, kind=INDIRECT]
+  Composite[cont=GroupCell, comp=GroupCell, field=cell via Cell, kind=INDIRECT]
+  Composite[cont=Sheet, comp=Sheet, field=charts via Chart, kind=INDIRECT]
+  Composite[cont=ConditionalFormat, comp=ConditionalFormat, field=apply via Style, kind=INDIRECT]
+  Composite[cont=Chart, comp=Chart, field=series via ChartSeries, kind=INDIRECT]
+  Composite[cont=Chart, comp=Chart, field=sheet via Sheet, kind=INDIRECT]
+  Composite[cont=Sheet$LegacyRleCellStore, comp=CellStore, field=sheet via Sheet, kind=INDIRECT]
+  Composite[cont=ChartSeries, comp=ChartSeries, field=chart via Chart, kind=INDIRECT]
+  Composite[cont=Sheet$lambda_applyUniformWriteRects_3__34, comp=RangeIterator, field=cap0, kind=FIELD]
+
+METHODS with a composite-typed parameter  [394]
+  <com.github.miachm.sods.Cell: void <init>()>
+  <com.github.miachm.sods.Cell: com.github.miachm.sods.GroupCell getGroup()>
+  <com.github.miachm.sods.Cell: void setGroup(com.github.miachm.sods.GroupCell)>
+  <com.github.miachm.sods.Cell: com.github.miachm.sods.Style getStyle()>
+  <com.github.miachm.sods.Cell: com.github.miachm.sods.Style getStyleCopy()>
+  <com.github.miachm.sods.Cell: void setStyle(com.github.miachm.sods.Style)>
+  <com.github.miachm.sods.Cell: void clear()>
+  <com.github.miachm.sods.Cell: java.lang.String getFormula()>
+  <com.github.miachm.sods.Cell: java.lang.Object getValue()>
+  <com.github.miachm.sods.Cell: void setValue(java.lang.Object)>
+  <com.github.miachm.sods.Cell: void setFormula(java.lang.String)>
+  <com.github.miachm.sods.Cell: java.lang.String convertFormula(java.lang.String)>
+  <com.github.miachm.sods.Cell: com.github.miachm.sods.OfficeAnnotation getAnnotation()>
+  <com.github.miachm.sods.Cell: void setAnnotation(com.github.miachm.sods.OfficeAnnotation)>
+  <com.github.miachm.sods.Cell: java.util.List getLinkedValues()>
+  <com.github.miachm.sods.Cell: boolean hasLinkedValues()>
+  <com.github.miachm.sods.Cell: void setLinkedValues(java.util.List)>
+  <com.github.miachm.sods.Cell: void addLinkedValue(com.github.miachm.sods.LinkedValue)>
+  <com.github.miachm.sods.Cell: boolean equals(java.lang.Object)>
+  <com.github.miachm.sods.Cell: int hashCode()>
+  <com.github.miachm.sods.Cell: java.lang.String toString()>
+  <com.github.miachm.sods.GroupCell: void <init>(com.github.miachm.sods.Vector,com.github.miachm.sods.Vector,com.github.miachm.sods.Cell)>
+  <com.github.miachm.sods.GroupCell: com.github.miachm.sods.Vector getCord()>
+  <com.github.miachm.sods.GroupCell: com.github.miachm.sods.Vector getLength()>
+  <com.github.miachm.sods.GroupCell: com.github.miachm.sods.Cell getCell()>
+  <com.github.miachm.sods.GroupCell: int compareTo(com.github.miachm.sods.GroupCell)>
+  <com.github.miachm.sods.GroupCell: boolean equals(java.lang.Object)>
+  <com.github.miachm.sods.GroupCell: int hashCode()>
+  <com.github.miachm.sods.GroupCell: int compareTo(java.lang.Object)>
+  <com.github.miachm.sods.Style: void <init>()>
+  <com.github.miachm.sods.Style: void <init>(boolean,boolean,boolean,com.github.miachm.sods.Color,com.github.miachm.sods.Color,int)>
+  <com.github.miachm.sods.Style: void <init>(boolean,boolean,boolean,com.github.miachm.sods.Color,com.github.miachm.sods.Color,int,com.github.miachm.sods.Borders,boolean)>
+  <com.github.miachm.sods.Style: boolean isDefault()>
+  <com.github.miachm.sods.Style: boolean isBold()>
+  <com.github.miachm.sods.Style: boolean isItalic()>
+  <com.github.miachm.sods.Style: com.github.miachm.sods.Color getFontColor()>
+  <com.github.miachm.sods.Style: com.github.miachm.sods.Color getBackgroundColor()>
+  <com.github.miachm.sods.Style: int getFontSize()>
+  <com.github.miachm.sods.Style: void addCondition(com.github.miachm.sods.ConditionalFormat)>
+  <com.github.miachm.sods.Style: java.util.List getConditions()>
+  <com.github.miachm.sods.Style: void removeCondition(int)>
+  <com.github.miachm.sods.Style: void setBackgroundColor(com.github.miachm.sods.Color)>
+  <com.github.miachm.sods.Style: void setFontColor(com.github.miachm.sods.Color)>
+  <com.github.miachm.sods.Style: void setBold(boolean)>
+  <com.github.miachm.sods.Style: void setItalic(boolean)>
+  <com.github.miachm.sods.Style: boolean isUnderline()>
+  <com.github.miachm.sods.Style: void setUnderline(boolean)>
+  <com.github.miachm.sods.Style: boolean isLineThrough()>
+  <com.github.miachm.sods.Style: void setLineThrough(boolean)>
+  <com.github.miachm.sods.Style: void setFontSize(int)>
+  ... (344 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [4]
+  Traversal[<com.github.miachm.sods.Sheet: void lambda$applyUniformWriteRects$3(com.github.miachm.sods.RangeIterator,int,int,int,int,com.github.miachm.sods.Cell,int,int)>  on RangeIterator (flow unconfirmed)]
+  Traversal[<com.github.miachm.sods.StyleWriter: void writeCellStyle(javax.xml.stream.XMLStreamWriter,com.github.miachm.sods.Style)>  on Style]
+  Traversal[<com.github.miachm.sods.StyleWriter: void writeCellStyle(javax.xml.stream.XMLStreamWriter,com.github.miachm.sods.Style,java.lang.String)>  on Style]
+  Traversal[<com.github.miachm.sods.Sheet$lambda_applyUniformWriteRects_3__34: void call(com.github.miachm.sods.Cell,int,int)>  on Sheet$lambda_applyUniformWriteRects_3__34]
+
+TRIGGER   — traversals reachable from the entry point  [4]
+  TriggeredTraversal[<com.github.miachm.sods.Sheet: void lambda$applyUniformWriteRects$3(com.github.miachm.sods.RangeIterator,int,int,int,int,com.github.miachm.sods.Cell,int,int)>  reachable from <init>  (depth 13)]
+      path: <init> -> load -> load -> processContent -> parseContent -> parseSheet -> merge -> iterateRangeEachLogicalCell -> iterateWrite -> iterateCellsForWriting -> iterateRowCellsForWriting -> call -> lambda$applyUniformWriteRects$3
+  TriggeredTraversal[<com.github.miachm.sods.StyleWriter: void writeCellStyle(javax.xml.stream.XMLStreamWriter,com.github.miachm.sods.Style)>  reachable from save  (depth 7)]
+      path: save -> save -> save -> save -> writeSettingsStyleFile -> writeCellStyle -> writeCellStyle
+  TriggeredTraversal[<com.github.miachm.sods.StyleWriter: void writeCellStyle(javax.xml.stream.XMLStreamWriter,com.github.miachm.sods.Style,java.lang.String)>  reachable from save  (depth 6)]
+      path: save -> save -> save -> save -> writeSettingsStyleFile -> writeCellStyle
+  TriggeredTraversal[<com.github.miachm.sods.Sheet$lambda_applyUniformWriteRects_3__34: void call(com.github.miachm.sods.Cell,int,int)>  reachable from <init>  (depth 12)]
+      path: <init> -> load -> load -> processContent -> parseContent -> parseSheet -> merge -> iterateRangeEachLogicalCell -> iterateWrite -> iterateCellsForWriting -> iterateRowCellsForWriting -> call
+
+$ARTIFACT_ROOT/experiments/ODF/mvn/sods/lib/SODS-1.10.1.jar time=  8.9s  topology=10    methods(composite)=394   traversals=4    triggered=4  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/ODF/mvn/sods/results/findings.json

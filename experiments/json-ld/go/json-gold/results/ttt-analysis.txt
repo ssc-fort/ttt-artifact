@@ -1,0 +1,25 @@
+go-ttt — github.com/piprate/json-gold/ld  (144 entry points, 410 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                         ON          HEAP-FLOW  TRIGGERED
+  (*github.com/piprate/json-gold/ld.Context).AsMap                 ld.Context  yes        yes
+  (*github.com/piprate/json-gold/ld.Context).CompactIri            ld.Context  yes        yes
+  (*github.com/piprate/json-gold/ld.Context).ExpandIri             ld.Context  yes        yes
+  (*github.com/piprate/json-gold/ld.Context).createTermDefinition  ld.Context  yes        yes
+  (*github.com/piprate/json-gold/ld.Context).parse                 ld.Context  yes        yes
+  (*github.com/piprate/json-gold/ld.JsonLdApi).Compact             ld.Context  yes        yes
+  (*github.com/piprate/json-gold/ld.JsonLdApi).Expand              ld.Context  yes        yes
+  (*github.com/piprate/json-gold/ld.JsonLdApi).expandIndexMap      ld.Context  yes        yes
+  (*github.com/piprate/json-gold/ld.JsonLdApi).expandObject        ld.Context  yes        yes
+  github.com/piprate/json-gold/ld.CopyContext                      ld.Context  yes        yes
+  github.com/piprate/json-gold/ld.RemovePreserve                   ld.Context  yes        yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION  VIA  TRIGGERED  SITE
+  (none)

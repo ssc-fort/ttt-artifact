@@ -1,0 +1,50 @@
+{
+  "target": "github.com/go-text/typesetting/font",
+  "analysisMillis": 244,
+  "composites": [],
+  "traversals": [
+    {
+      "method": "(github.com/go-text/typesetting/font.remaperPUASimp).Lookup",
+      "componentType": "github.com/go-text/typesetting/font.remaperPUASimp",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/go-text/typesetting@v0.3.4/font/cmap.go:631:26"
+    },
+    {
+      "method": "(github.com/go-text/typesetting/font.remaperPUATrad).Lookup",
+      "componentType": "github.com/go-text/typesetting/font.remaperPUATrad",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/go-text/typesetting@v0.3.4/font/cmap.go:648:26"
+    },
+    {
+      "method": "(github.com/go-text/typesetting/font.remaperSymbol).Lookup",
+      "componentType": "github.com/go-text/typesetting/font.remaperSymbol",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/go-text/typesetting@v0.3.4/font/cmap.go:608:25"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(github.com/go-text/typesetting/font.remaperPUASimp).Lookup",
+      "entryPoint": "(github.com/go-text/typesetting/font.remaperPUASimp).Lookup",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/go-text/typesetting/font.remaperPUATrad).Lookup",
+      "entryPoint": "(github.com/go-text/typesetting/font.remaperPUATrad).Lookup",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/go-text/typesetting/font.remaperSymbol).Lookup",
+      "entryPoint": "(github.com/go-text/typesetting/font.remaperSymbol).Lookup",
+      "callPathLength": 1,
+      "kind": "heap"
+    }
+  ],
+  "bufferTraversals": [],
+  "entryPoints": 85
+}

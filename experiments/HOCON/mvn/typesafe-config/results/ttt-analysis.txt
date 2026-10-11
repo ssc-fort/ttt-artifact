@@ -1,0 +1,412 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/HOCON/mvn/typesafe-config/lib/config-1.4.9.jar
+time: 9.3 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [22]
+  Composite[cont=Path, comp=Path, field=remainder, kind=FIELD]
+  Composite[cont=SerializedConfigValue, comp=ConfigValue, field=value, kind=FIELD]
+  Composite[cont=SimpleConfigObject, comp=AbstractConfigValue, field=value, kind=COLLECTION]
+  Composite[cont=SimpleConfigObject, comp=Map, field=value, kind=COLLECTION]
+  Composite[cont=SimpleConfigList, comp=AbstractConfigValue, field=value, kind=COLLECTION]
+  Composite[cont=SimpleConfigList, comp=List, field=value, kind=COLLECTION]
+  Composite[cont=AbstractConfigObject, comp=AbstractConfigObject, field=config via SimpleConfig, kind=INDIRECT]
+  Composite[cont=SimpleConfig, comp=SimpleConfig, field=object via AbstractConfigObject, kind=INDIRECT]
+  Composite[cont=ConfigDelayedMerge, comp=AbstractConfigValue, field=stack, kind=COLLECTION]
+  Composite[cont=SimpleConfigList$3, comp=ListIterator, field=val$i, kind=FIELD]
+  Composite[cont=SimpleConfigList$2, comp=Iterator, field=val$i, kind=FIELD]
+  Composite[cont=ConfigDelayedMergeObject, comp=AbstractConfigValue, field=stack, kind=COLLECTION]
+  Composite[cont=ResolveSource$Node, comp=ResolveSource$Node, field=next, kind=FIELD]
+  Composite[cont=Tokens$Substitution, comp=Token, field=value, kind=COLLECTION]
+  Composite[cont=SimpleIncluder, comp=ConfigIncluder, field=fallback, kind=FIELD]
+  Composite[cont=SimpleIncluder$Proxy, comp=ConfigIncluder, field=delegate, kind=FIELD]
+  Composite[cont=SimpleIncludeContext, comp=ConfigIncludeContext, field=parseable via Parseable, kind=INDIRECT]
+  Composite[cont=BadMap$Entry, comp=BadMap$Entry, field=next, kind=FIELD]
+  Composite[cont=ConfigNodeComplexValue, comp=AbstractConfigNode, field=children, kind=COLLECTION]
+  Composite[cont=ConfigNodeField, comp=AbstractConfigNode, field=children, kind=COLLECTION]
+  Composite[cont=ConfigNodeInclude, comp=AbstractConfigNode, field=children, kind=COLLECTION]
+  Composite[cont=ConfigConcatenation, comp=AbstractConfigValue, field=pieces, kind=COLLECTION]
+
+METHODS with a composite-typed parameter  [742]
+  <com.typesafe.config.impl.Path: void <init>(java.lang.String,com.typesafe.config.impl.Path)>
+  <com.typesafe.config.impl.Path: void <init>(java.lang.String[])>
+  <com.typesafe.config.impl.Path: void <init>(java.util.List)>
+  <com.typesafe.config.impl.Path: void <init>(java.util.Iterator)>
+  <com.typesafe.config.impl.Path: java.lang.String first()>
+  <com.typesafe.config.impl.Path: com.typesafe.config.impl.Path remainder()>
+  <com.typesafe.config.impl.Path: com.typesafe.config.impl.Path parent()>
+  <com.typesafe.config.impl.Path: java.lang.String last()>
+  <com.typesafe.config.impl.Path: com.typesafe.config.impl.Path prepend(com.typesafe.config.impl.Path)>
+  <com.typesafe.config.impl.Path: int length()>
+  <com.typesafe.config.impl.Path: com.typesafe.config.impl.Path subPath(int)>
+  <com.typesafe.config.impl.Path: com.typesafe.config.impl.Path subPath(int,int)>
+  <com.typesafe.config.impl.Path: boolean startsWith(com.typesafe.config.impl.Path)>
+  <com.typesafe.config.impl.Path: boolean equals(java.lang.Object)>
+  <com.typesafe.config.impl.Path: int hashCode()>
+  <com.typesafe.config.impl.Path: void appendToStringBuilder(java.lang.StringBuilder)>
+  <com.typesafe.config.impl.Path: java.lang.String toString()>
+  <com.typesafe.config.impl.Path: java.lang.String render()>
+  <com.typesafe.config.impl.SerializedConfigValue: void <init>()>
+  <com.typesafe.config.impl.SerializedConfigValue: void <init>(com.typesafe.config.ConfigValue)>
+  <com.typesafe.config.impl.SerializedConfigValue: void <init>(com.typesafe.config.Config)>
+  <com.typesafe.config.impl.SerializedConfigValue: java.lang.Object readResolve()>
+  <com.typesafe.config.impl.SerializedConfigValue: void writeValueData(java.io.DataOutput,com.typesafe.config.ConfigValue)>
+  <com.typesafe.config.impl.SerializedConfigValue: void writeValue(java.io.DataOutput,com.typesafe.config.ConfigValue,com.typesafe.config.impl.SimpleConfigOrigin)>
+  <com.typesafe.config.impl.SerializedConfigValue: void writeExternal(java.io.ObjectOutput)>
+  <com.typesafe.config.impl.SerializedConfigValue: void readExternal(java.io.ObjectInput)>
+  <com.typesafe.config.impl.SerializedConfigValue: java.io.DataInput fieldIn(java.io.ObjectInput)>
+  <com.typesafe.config.impl.SerializedConfigValue: com.typesafe.config.ConfigValueType valueType()>
+  <com.typesafe.config.impl.SerializedConfigValue: java.lang.Object unwrapped()>
+  <com.typesafe.config.impl.SerializedConfigValue: com.typesafe.config.impl.SerializedConfigValue newCopy(com.typesafe.config.ConfigOrigin)>
+  <com.typesafe.config.impl.SerializedConfigValue: java.lang.String toString()>
+  <com.typesafe.config.impl.SerializedConfigValue: boolean equals(java.lang.Object)>
+  <com.typesafe.config.impl.SerializedConfigValue: int hashCode()>
+  <com.typesafe.config.impl.SerializedConfigValue: com.typesafe.config.impl.AbstractConfigValue newCopy(com.typesafe.config.ConfigOrigin)>
+  <com.typesafe.config.ConfigValue: com.typesafe.config.ConfigOrigin origin()>
+  <com.typesafe.config.ConfigValue: com.typesafe.config.ConfigValueType valueType()>
+  <com.typesafe.config.ConfigValue: java.lang.Object unwrapped()>
+  <com.typesafe.config.ConfigValue: java.lang.String render()>
+  <com.typesafe.config.ConfigValue: java.lang.String render(com.typesafe.config.ConfigRenderOptions)>
+  <com.typesafe.config.ConfigValue: com.typesafe.config.ConfigValue withFallback(com.typesafe.config.ConfigMergeable)>
+  <com.typesafe.config.ConfigValue: com.typesafe.config.Config atPath(java.lang.String)>
+  <com.typesafe.config.ConfigValue: com.typesafe.config.Config atKey(java.lang.String)>
+  <com.typesafe.config.ConfigValue: com.typesafe.config.ConfigValue withOrigin(com.typesafe.config.ConfigOrigin)>
+  <com.typesafe.config.ConfigValue: com.typesafe.config.ConfigMergeable withFallback(com.typesafe.config.ConfigMergeable)>
+  <com.typesafe.config.impl.SimpleConfigObject: void <init>(com.typesafe.config.ConfigOrigin,java.util.Map,com.typesafe.config.impl.ResolveStatus,boolean)>
+  <com.typesafe.config.impl.SimpleConfigObject: void <init>(com.typesafe.config.ConfigOrigin,java.util.Map)>
+  <com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject withOnlyKey(java.lang.String)>
+  <com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject withoutKey(java.lang.String)>
+  <com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject withOnlyPathOrNull(com.typesafe.config.impl.Path)>
+  <com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject withOnlyPath(com.typesafe.config.impl.Path)>
+  ... (692 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [107]
+  Traversal[<com.typesafe.config.impl.AbstractConfigObject: com.typesafe.config.impl.AbstractConfigObject withFallback(com.typesafe.config.ConfigMergeable)>  on AbstractConfigObject]
+  Traversal[<com.typesafe.config.impl.AbstractConfigValue$NoExceptionsModifier: com.typesafe.config.impl.AbstractConfigValue modifyChildMayThrow(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  on AbstractConfigValue (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.AbstractConfigValue: boolean hasDescendantInList(java.util.List,com.typesafe.config.impl.AbstractConfigValue)>  on List (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.AbstractConfigValue: com.typesafe.config.impl.AbstractConfigValue withFallback(com.typesafe.config.ConfigMergeable)>  on AbstractConfigValue (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.AbstractConfigValue: void render(java.lang.StringBuilder,int,boolean,java.lang.String,com.typesafe.config.ConfigRenderOptions)>  on AbstractConfigValue]
+  Traversal[<com.typesafe.config.impl.AbstractConfigValue: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  on AbstractConfigValue (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.BadMap$Entry: java.lang.Object find(java.lang.Object)>  on BadMap$Entry]
+  Traversal[<com.typesafe.config.impl.ConfigConcatenation: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  on ConfigConcatenation]
+  Traversal[<com.typesafe.config.impl.ConfigConcatenation: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  on ConfigConcatenation]
+  Traversal[<com.typesafe.config.impl.ConfigConcatenation: com.typesafe.config.impl.ConfigConcatenation relativized(com.typesafe.config.impl.Path)>  on ConfigConcatenation (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigConcatenation: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  on ConfigConcatenation]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  on ConfigDelayedMerge]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ReplaceableMergeStack,java.util.List,com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  on List]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  on ConfigDelayedMerge]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: com.typesafe.config.impl.ConfigDelayedMerge relativized(com.typesafe.config.impl.Path)>  on ConfigDelayedMerge (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: boolean stackIgnoresFallbacks(java.util.List)>  on List (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: boolean ignoresFallbacks()>  on ConfigDelayedMerge]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: void render(java.lang.StringBuilder,int,boolean,java.lang.String,com.typesafe.config.ConfigRenderOptions)>  on ConfigDelayedMerge]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  on ConfigDelayedMerge]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMerge: void render(java.util.List,java.lang.StringBuilder,int,boolean,java.lang.String,com.typesafe.config.ConfigRenderOptions)>  on List (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  on ConfigDelayedMergeObject]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  on ConfigDelayedMergeObject]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: com.typesafe.config.impl.ConfigDelayedMergeObject relativized(com.typesafe.config.impl.Path)>  on ConfigDelayedMergeObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: boolean ignoresFallbacks()>  on ConfigDelayedMergeObject]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: com.typesafe.config.impl.ConfigDelayedMergeObject withFallback(com.typesafe.config.ConfigMergeable)>  on ConfigDelayedMergeObject]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: void render(java.lang.StringBuilder,int,boolean,java.lang.String,com.typesafe.config.ConfigRenderOptions)>  on ConfigDelayedMergeObject]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  on ConfigDelayedMergeObject]
+  Traversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: com.typesafe.config.impl.AbstractConfigValue attemptPeekWithPartialResolve(java.lang.String)>  on ConfigDelayedMergeObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigDocumentParser$ParseContext: com.typesafe.config.impl.AbstractConfigNodeValue parseValue(com.typesafe.config.impl.Token)>  on Token (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigNodeComplexValue: java.util.Collection tokens()>  on ConfigNodeComplexValue (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigNodeField: java.util.Collection tokens()>  on ConfigNodeField (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigNodeInclude: java.util.Collection tokens()>  on ConfigNodeInclude (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigParser$ParseContext: com.typesafe.config.impl.AbstractConfigValue parseValue(com.typesafe.config.impl.AbstractConfigNodeValue,java.util.List)>  on List (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigParser$ParseContext: void parseInclude(java.util.Map,com.typesafe.config.impl.ConfigNodeInclude)>  on Map (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ConfigParser: com.typesafe.config.impl.AbstractConfigValue parse(com.typesafe.config.impl.ConfigNodeRoot,com.typesafe.config.ConfigOrigin,com.typesafe.config.ConfigParseOptions,com.typesafe.config.ConfigIncludeContext)>  on ConfigIncludeContext (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.ConfigObject parse(com.typesafe.config.ConfigParseOptions)>  on Parseable]
+  Traversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue parseValue(com.typesafe.config.ConfigParseOptions)>  on Parseable]
+  Traversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue parseValue(com.typesafe.config.ConfigOrigin,com.typesafe.config.ConfigParseOptions)>  on Parseable]
+  Traversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue rawParseValue(com.typesafe.config.ConfigOrigin,com.typesafe.config.ConfigParseOptions)>  on Parseable]
+  Traversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue rawParseValue(java.io.Reader,com.typesafe.config.ConfigOrigin,com.typesafe.config.ConfigParseOptions)>  on Parseable]
+  Traversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.ConfigObject parse()>  on Parseable]
+  Traversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue parseValue()>  on Parseable]
+  Traversal[<com.typesafe.config.impl.Path: void appendToStringBuilder(java.lang.StringBuilder)>  on Path]
+  Traversal[<com.typesafe.config.impl.PathParser: void addPathText(java.util.List,boolean,java.lang.String)>  on List]
+  Traversal[<com.typesafe.config.impl.PathParser: com.typesafe.config.impl.Path fastPathBuild(com.typesafe.config.impl.Path,java.lang.String,int)>  on Path (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.PropertiesParser: com.typesafe.config.impl.AbstractConfigObject fromPathMap(com.typesafe.config.ConfigOrigin,java.util.Map)>  on Map (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.PropertiesParser: com.typesafe.config.impl.AbstractConfigObject fromPathMap(com.typesafe.config.ConfigOrigin,java.util.Map,boolean)>  on Map]
+  Traversal[<com.typesafe.config.impl.ResolveContext: com.typesafe.config.impl.ResolveResult resolve(com.typesafe.config.impl.AbstractConfigValue,com.typesafe.config.impl.ResolveSource)>  on AbstractConfigValue]
+  Traversal[<com.typesafe.config.impl.ResolveContext: com.typesafe.config.impl.ResolveResult realResolve(com.typesafe.config.impl.AbstractConfigValue,com.typesafe.config.impl.ResolveSource)>  on AbstractConfigValue (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.ResolveSource: com.typesafe.config.impl.ResolveSource$ResultWithPath findInObject(com.typesafe.config.impl.AbstractConfigObject,com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.Path)>  on AbstractConfigObject]
+  Traversal[<com.typesafe.config.impl.ResolveSource: com.typesafe.config.impl.ResolveSource$ValueWithPath findInObject(com.typesafe.config.impl.AbstractConfigObject,com.typesafe.config.impl.Path,com.typesafe.config.impl.ResolveSource$Node)>  on AbstractConfigObject]
+  Traversal[<com.typesafe.config.impl.ResolveSource: com.typesafe.config.impl.ResolveSource$Node replace(com.typesafe.config.impl.ResolveSource$Node,com.typesafe.config.impl.Container,com.typesafe.config.impl.AbstractConfigValue)>  on ResolveSource$Node]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList$1: com.typesafe.config.impl.AbstractConfigValue modifyChild(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  on AbstractConfigValue (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList$2: boolean hasNext()>  on SimpleConfigList$2 (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList$2: com.typesafe.config.ConfigValue next()>  on SimpleConfigList$2 (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList$3: boolean hasNext()>  on SimpleConfigList$3 (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList$3: com.typesafe.config.ConfigValue next()>  on SimpleConfigList$3 (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList$3: boolean hasPrevious()>  on SimpleConfigList$3 (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList$3: com.typesafe.config.ConfigValue previous()>  on SimpleConfigList$3 (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList$ResolveModifier: com.typesafe.config.impl.AbstractConfigValue modifyChildMayThrow(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  on AbstractConfigValue]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: java.util.List unwrapped()>  on SimpleConfigList (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  on SimpleConfigList]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.SimpleConfigList modify(com.typesafe.config.impl.AbstractConfigValue$NoExceptionsModifier,com.typesafe.config.impl.ResolveStatus)>  on SimpleConfigList]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.SimpleConfigList modifyMayThrow(com.typesafe.config.impl.AbstractConfigValue$Modifier,com.typesafe.config.impl.ResolveStatus)>  on SimpleConfigList (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  on SimpleConfigList]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.SimpleConfigList relativized(com.typesafe.config.impl.Path)>  on SimpleConfigList]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  on SimpleConfigList]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.AbstractConfigValue get(int)>  on SimpleConfigList (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: boolean isEmpty()>  on SimpleConfigList (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: java.util.Iterator iterator()>  on SimpleConfigList (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: int size()>  on SimpleConfigList (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: java.util.List subList(int,int)>  on SimpleConfigList (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigList: java.lang.Object[] toArray(java.lang.Object[])>  on SimpleConfigList (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject$1: com.typesafe.config.impl.AbstractConfigValue modifyChild(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  on AbstractConfigValue (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject$ResolveModifier: com.typesafe.config.impl.AbstractConfigValue modifyChildMayThrow(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  on AbstractConfigValue]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: java.util.Map unwrapped()>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject mergedWithObject(com.typesafe.config.impl.AbstractConfigObject)>  on SimpleConfigObject]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject modify(com.typesafe.config.impl.AbstractConfigValue$NoExceptionsModifier)>  on SimpleConfigObject]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject modifyMayThrow(com.typesafe.config.impl.AbstractConfigValue$Modifier)>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  on SimpleConfigObject]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject relativized(com.typesafe.config.impl.Path)>  on SimpleConfigObject]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  on SimpleConfigObject]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.AbstractConfigValue get(java.lang.Object)>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: boolean mapEquals(java.util.Map,java.util.Map)>  on Map (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: int mapHash(java.util.Map)>  on Map (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: boolean containsKey(java.lang.Object)>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: java.util.Set keySet()>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: java.util.Set entrySet()>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: boolean isEmpty()>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: int size()>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleConfigObject: java.util.Collection values()>  on SimpleConfigObject (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder$Proxy: com.typesafe.config.ConfigObject include(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  on SimpleIncluder$Proxy (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder$Proxy: com.typesafe.config.ConfigObject includeResources(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  on SimpleIncluder$Proxy]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder$Proxy: com.typesafe.config.ConfigObject includeURL(com.typesafe.config.ConfigIncludeContext,java.net.URL)>  on SimpleIncluder$Proxy]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder$Proxy: com.typesafe.config.ConfigObject includeFile(com.typesafe.config.ConfigIncludeContext,java.io.File)>  on SimpleIncluder$Proxy]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject include(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  on SimpleIncluder]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeWithoutFallback(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  on ConfigIncludeContext]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeURL(com.typesafe.config.ConfigIncludeContext,java.net.URL)>  on SimpleIncluder]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeURLWithoutFallback(com.typesafe.config.ConfigIncludeContext,java.net.URL)>  on ConfigIncludeContext]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeFile(com.typesafe.config.ConfigIncludeContext,java.io.File)>  on SimpleIncluder]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeFileWithoutFallback(com.typesafe.config.ConfigIncludeContext,java.io.File)>  on ConfigIncludeContext]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeResources(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  on SimpleIncluder]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeResourceWithoutFallback(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  on ConfigIncludeContext]
+  Traversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigIncluder withFallback(com.typesafe.config.ConfigIncluder)>  on SimpleIncluder (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.Tokenizer: java.lang.String render(java.util.Iterator)>  on Iterator (flow unconfirmed)]
+  Traversal[<com.typesafe.config.impl.Tokens$Substitution: java.lang.String tokenText()>  on Tokens$Substitution]
+
+TRIGGER   — traversals reachable from the entry point  [107]
+  TriggeredTraversal[<com.typesafe.config.impl.AbstractConfigObject: com.typesafe.config.impl.AbstractConfigObject withFallback(com.typesafe.config.ConfigMergeable)>  reachable from load  (depth 5)]
+      path: load -> load -> load -> withFallback -> withFallback
+  TriggeredTraversal[<com.typesafe.config.impl.AbstractConfigValue$NoExceptionsModifier: com.typesafe.config.impl.AbstractConfigValue modifyChildMayThrow(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow
+  TriggeredTraversal[<com.typesafe.config.impl.AbstractConfigValue: boolean hasDescendantInList(java.util.List,com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 12)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> pushParent -> hasDescendant -> hasDescendantInList
+  TriggeredTraversal[<com.typesafe.config.impl.AbstractConfigValue: com.typesafe.config.impl.AbstractConfigValue withFallback(com.typesafe.config.ConfigMergeable)>  reachable from load  (depth 6)]
+      path: load -> load -> load -> withFallback -> withFallback -> withFallback
+  TriggeredTraversal[<com.typesafe.config.impl.AbstractConfigValue: void render(java.lang.StringBuilder,int,boolean,java.lang.String,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 14)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render
+  TriggeredTraversal[<com.typesafe.config.impl.AbstractConfigValue: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 15)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render -> render
+  TriggeredTraversal[<com.typesafe.config.impl.BadMap$Entry: java.lang.Object find(java.lang.Object)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> find
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigConcatenation: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  reachable from load  (depth 9)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigConcatenation: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> pushParent -> hasDescendant
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigConcatenation: com.typesafe.config.impl.ConfigConcatenation relativized(com.typesafe.config.impl.Path)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild -> relativized
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigConcatenation: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 15)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render -> render
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  reachable from load  (depth 9)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ReplaceableMergeStack,java.util.List,com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  reachable from load  (depth 10)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> resolveSubstitutions
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> pushParent -> hasDescendant
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: com.typesafe.config.impl.ConfigDelayedMerge relativized(com.typesafe.config.impl.Path)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild -> relativized
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: boolean stackIgnoresFallbacks(java.util.List)>  reachable from load  (depth 8)]
+      path: load -> load -> load -> withFallback -> withFallback -> withFallback -> ignoresFallbacks -> stackIgnoresFallbacks
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: boolean ignoresFallbacks()>  reachable from load  (depth 7)]
+      path: load -> load -> load -> withFallback -> withFallback -> withFallback -> ignoresFallbacks
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: void render(java.lang.StringBuilder,int,boolean,java.lang.String,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 14)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 15)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render -> render
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMerge: void render(java.util.List,java.lang.StringBuilder,int,boolean,java.lang.String,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 15)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render -> render
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  reachable from load  (depth 9)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> pushParent -> hasDescendant
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: com.typesafe.config.impl.ConfigDelayedMergeObject relativized(com.typesafe.config.impl.Path)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild -> relativized
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: boolean ignoresFallbacks()>  reachable from load  (depth 7)]
+      path: load -> load -> load -> withFallback -> withFallback -> withFallback -> ignoresFallbacks
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: com.typesafe.config.impl.ConfigDelayedMergeObject withFallback(com.typesafe.config.ConfigMergeable)>  reachable from load  (depth 5)]
+      path: load -> load -> load -> withFallback -> withFallback
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: void render(java.lang.StringBuilder,int,boolean,java.lang.String,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 14)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 15)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render -> render
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDelayedMergeObject: com.typesafe.config.impl.AbstractConfigValue attemptPeekWithPartialResolve(java.lang.String)>  reachable from load  (depth 12)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> resolveSubstitutions -> allKeysShadowed -> attemptPeekWithPartialResolve
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigDocumentParser$ParseContext: com.typesafe.config.impl.AbstractConfigNodeValue parseValue(com.typesafe.config.impl.Token)>  reachable from load  (depth 13)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigNodeComplexValue: java.util.Collection tokens()>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> render -> tokens
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigNodeField: java.util.Collection tokens()>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> render -> tokens
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigNodeInclude: java.util.Collection tokens()>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> render -> tokens
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigParser$ParseContext: com.typesafe.config.impl.AbstractConfigValue parseValue(com.typesafe.config.impl.AbstractConfigNodeValue,java.util.List)>  reachable from load  (depth 13)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigParser$ParseContext: void parseInclude(java.util.Map,com.typesafe.config.impl.ConfigNodeInclude)>  reachable from load  (depth 15)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude
+  TriggeredTraversal[<com.typesafe.config.impl.ConfigParser: com.typesafe.config.impl.AbstractConfigValue parse(com.typesafe.config.impl.ConfigNodeRoot,com.typesafe.config.ConfigOrigin,com.typesafe.config.ConfigParseOptions,com.typesafe.config.ConfigIncludeContext)>  reachable from load  (depth 11)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse
+  TriggeredTraversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.ConfigObject parse(com.typesafe.config.ConfigParseOptions)>  reachable from load  (depth 6)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse
+  TriggeredTraversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue parseValue(com.typesafe.config.ConfigParseOptions)>  reachable from load  (depth 7)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue
+  TriggeredTraversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue parseValue(com.typesafe.config.ConfigOrigin,com.typesafe.config.ConfigParseOptions)>  reachable from load  (depth 8)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue
+  TriggeredTraversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue rawParseValue(com.typesafe.config.ConfigOrigin,com.typesafe.config.ConfigParseOptions)>  reachable from load  (depth 9)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue
+  TriggeredTraversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue rawParseValue(java.io.Reader,com.typesafe.config.ConfigOrigin,com.typesafe.config.ConfigParseOptions)>  reachable from load  (depth 10)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue
+  TriggeredTraversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.ConfigObject parse()>  reachable from load  (depth 9)]
+      path: load -> load -> load -> defaultReferenceUnresolved -> defaultReference -> computeCachedConfig -> getOrElseUpdate -> call -> parse
+  TriggeredTraversal[<com.typesafe.config.impl.Parseable: com.typesafe.config.impl.AbstractConfigValue parseValue()>  reachable from load  (depth 10)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> parseValue
+  TriggeredTraversal[<com.typesafe.config.impl.Path: void appendToStringBuilder(java.lang.StringBuilder)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> render -> appendToStringBuilder
+  TriggeredTraversal[<com.typesafe.config.impl.PathParser: void addPathText(java.util.List,boolean,java.lang.String)>  reachable from load  (depth 17)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> value -> parsePathExpression -> parsePathExpression -> addPathText
+  TriggeredTraversal[<com.typesafe.config.impl.PathParser: com.typesafe.config.impl.Path fastPathBuild(com.typesafe.config.impl.Path,java.lang.String,int)>  reachable from load  (depth 18)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> fromProperties -> fromEntrySet -> fromPathMap -> fromAnyRef -> fromPathMap -> newPath -> parsePath -> speculativeFastParsePath -> fastPathBuild
+  TriggeredTraversal[<com.typesafe.config.impl.PropertiesParser: com.typesafe.config.impl.AbstractConfigObject fromPathMap(com.typesafe.config.ConfigOrigin,java.util.Map)>  reachable from load  (depth 14)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> fromProperties -> fromEntrySet -> fromPathMap -> fromAnyRef -> fromPathMap
+  TriggeredTraversal[<com.typesafe.config.impl.PropertiesParser: com.typesafe.config.impl.AbstractConfigObject fromPathMap(com.typesafe.config.ConfigOrigin,java.util.Map,boolean)>  reachable from load  (depth 12)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> fromProperties -> fromEntrySet -> fromPathMap
+  TriggeredTraversal[<com.typesafe.config.impl.ResolveContext: com.typesafe.config.impl.ResolveResult resolve(com.typesafe.config.impl.AbstractConfigValue,com.typesafe.config.impl.ResolveSource)>  reachable from load  (depth 7)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve
+  TriggeredTraversal[<com.typesafe.config.impl.ResolveContext: com.typesafe.config.impl.ResolveResult realResolve(com.typesafe.config.impl.AbstractConfigValue,com.typesafe.config.impl.ResolveSource)>  reachable from load  (depth 8)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve
+  TriggeredTraversal[<com.typesafe.config.impl.ResolveSource: com.typesafe.config.impl.ResolveSource$ResultWithPath findInObject(com.typesafe.config.impl.AbstractConfigObject,com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.Path)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> lookupSubst -> findInObject
+  TriggeredTraversal[<com.typesafe.config.impl.ResolveSource: com.typesafe.config.impl.ResolveSource$ValueWithPath findInObject(com.typesafe.config.impl.AbstractConfigObject,com.typesafe.config.impl.Path,com.typesafe.config.impl.ResolveSource$Node)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> lookupSubst -> findInObject -> findInObject -> findInObject
+  TriggeredTraversal[<com.typesafe.config.impl.ResolveSource: com.typesafe.config.impl.ResolveSource$Node replace(com.typesafe.config.impl.ResolveSource$Node,com.typesafe.config.impl.Container,com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> resolveSubstitutions -> replaceWithinCurrentParent -> replaceCurrentParent -> replace
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList$1: com.typesafe.config.impl.AbstractConfigValue modifyChild(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 12)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList$2: boolean hasNext()>  reachable from load  (depth 6)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> hasNext
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList$2: com.typesafe.config.ConfigValue next()>  reachable from load  (depth 6)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> next
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList$3: boolean hasNext()>  reachable from load  (depth 6)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> hasNext
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList$3: com.typesafe.config.ConfigValue next()>  reachable from load  (depth 6)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> next
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList$3: boolean hasPrevious()>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> createValueUnderPath -> hasPrevious
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList$3: com.typesafe.config.ConfigValue previous()>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> createValueUnderPath -> previous
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList$ResolveModifier: com.typesafe.config.impl.AbstractConfigValue modifyChildMayThrow(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: java.util.List unwrapped()>  reachable from load  (depth 12)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> unwrapped
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> pushParent -> hasDescendant
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.SimpleConfigList modify(com.typesafe.config.impl.AbstractConfigValue$NoExceptionsModifier,com.typesafe.config.impl.ResolveStatus)>  reachable from load  (depth 14)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild -> relativized -> modify
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.SimpleConfigList modifyMayThrow(com.typesafe.config.impl.AbstractConfigValue$Modifier,com.typesafe.config.impl.ResolveStatus)>  reachable from load  (depth 10)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  reachable from load  (depth 9)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.SimpleConfigList relativized(com.typesafe.config.impl.Path)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild -> relativized
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 15)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render -> render
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: com.typesafe.config.impl.AbstractConfigValue get(int)>  reachable from load  (depth 9)]
+      path: load -> load -> load -> withFallback -> withFallback -> withFallback -> ignoresFallbacks -> stackIgnoresFallbacks -> get
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: boolean isEmpty()>  reachable from load  (depth 10)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> isEmpty
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: java.util.Iterator iterator()>  reachable from load  (depth 7)]
+      path: load -> load -> parseResourcesAnySyntax -> <clinit> -> <init> -> fromValues -> iterator
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: int size()>  reachable from load  (depth 9)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> depth -> size
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: java.util.List subList(int,int)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> resolveSubstitutions -> makeReplacement -> makeReplacement -> subList
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigList: java.lang.Object[] toArray(java.lang.Object[])>  reachable from load  (depth 12)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> traceLoadsEnabled -> <clinit> -> loadDiagnostics -> split -> split -> split -> toArray
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject$1: com.typesafe.config.impl.AbstractConfigValue modifyChild(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 12)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject$ResolveModifier: com.typesafe.config.impl.AbstractConfigValue modifyChildMayThrow(java.lang.String,com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: boolean hasDescendant(com.typesafe.config.impl.AbstractConfigValue)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> pushParent -> hasDescendant
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: java.util.Map unwrapped()>  reachable from load  (depth 12)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> unwrapped
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject mergedWithObject(com.typesafe.config.impl.AbstractConfigObject)>  reachable from load  (depth 7)]
+      path: load -> load -> load -> withFallback -> withFallback -> withFallback -> mergedWithObject
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject modify(com.typesafe.config.impl.AbstractConfigValue$NoExceptionsModifier)>  reachable from load  (depth 14)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild -> relativized -> modify
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject modifyMayThrow(com.typesafe.config.impl.AbstractConfigValue$Modifier)>  reachable from load  (depth 10)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.ResolveResult resolveSubstitutions(com.typesafe.config.impl.ResolveContext,com.typesafe.config.impl.ResolveSource)>  reachable from load  (depth 9)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.SimpleConfigObject relativized(com.typesafe.config.impl.Path)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> resolveSubstitutions -> modifyMayThrow -> modifyChildMayThrow -> modifyChild -> relativized
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: void render(java.lang.StringBuilder,int,boolean,com.typesafe.config.ConfigRenderOptions)>  reachable from load  (depth 15)]
+      path: load -> load -> load -> defaultOverrides -> defaultOverrides -> systemProperties -> systemPropertiesAsConfig -> systemPropertiesAsConfigObject -> <clinit> -> access$000 -> loadSystemProperties -> getSystemProperties -> toString -> render -> render
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: com.typesafe.config.impl.AbstractConfigValue get(java.lang.Object)>  reachable from load  (depth 8)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> traceLoadsEnabled -> <clinit> -> get
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: boolean mapEquals(java.util.Map,java.util.Map)>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> find -> equals -> mapEquals
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: int mapHash(java.util.Map)>  reachable from load  (depth 12)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> mapHash
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: boolean containsKey(java.lang.Object)>  reachable from load  (depth 11)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> contains -> containsKey -> containsKey
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: java.util.Set keySet()>  reachable from load  (depth 8)]
+      path: load -> load -> load -> withFallback -> withFallback -> withFallback -> mergedWithObject -> keySet
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: java.util.Set entrySet()>  reachable from load  (depth 12)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> entrySet
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: boolean isEmpty()>  reachable from load  (depth 10)]
+      path: load -> load -> load -> withFallback -> withFallback -> withFallback -> mergedWithObject -> mergeOrigins -> mergeOrigins -> isEmpty
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: int size()>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> find -> equals -> size
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleConfigObject: java.util.Collection values()>  reachable from load  (depth 7)]
+      path: load -> load -> parseResourcesAnySyntax -> <clinit> -> empty -> <init> -> values
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder$Proxy: com.typesafe.config.ConfigObject include(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> include
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder$Proxy: com.typesafe.config.ConfigObject includeResources(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeResources
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder$Proxy: com.typesafe.config.ConfigObject includeURL(com.typesafe.config.ConfigIncludeContext,java.net.URL)>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeURL
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder$Proxy: com.typesafe.config.ConfigObject includeFile(com.typesafe.config.ConfigIncludeContext,java.io.File)>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeFile
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject include(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> include
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeWithoutFallback(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  reachable from load  (depth 17)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> include -> includeWithoutFallback
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeURL(com.typesafe.config.ConfigIncludeContext,java.net.URL)>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeURL
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeURLWithoutFallback(com.typesafe.config.ConfigIncludeContext,java.net.URL)>  reachable from load  (depth 17)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeURL -> includeURLWithoutFallback
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeFile(com.typesafe.config.ConfigIncludeContext,java.io.File)>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeFile
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeFileWithoutFallback(com.typesafe.config.ConfigIncludeContext,java.io.File)>  reachable from load  (depth 17)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeFile -> includeFileWithoutFallback
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeResources(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  reachable from load  (depth 16)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeResources
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigObject includeResourceWithoutFallback(com.typesafe.config.ConfigIncludeContext,java.lang.String)>  reachable from load  (depth 17)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> parseValue -> rawParseValue -> rawParseValue -> parse -> parse -> parseValue -> parseObject -> parseInclude -> includeResources -> includeResourceWithoutFallback
+  TriggeredTraversal[<com.typesafe.config.impl.SimpleIncluder: com.typesafe.config.ConfigIncluder withFallback(com.typesafe.config.ConfigIncluder)>  reachable from load  (depth 10)]
+      path: load -> load -> parseResourcesAnySyntax -> parseResourcesAnySyntax -> fromBasename -> parse -> parseValue -> fixupOptions -> appendIncluder -> withFallback
+  TriggeredTraversal[<com.typesafe.config.impl.Tokenizer: java.lang.String render(java.util.Iterator)>  reachable from load  (depth 14)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> render -> tokenText -> render
+  TriggeredTraversal[<com.typesafe.config.impl.Tokens$Substitution: java.lang.String tokenText()>  reachable from load  (depth 13)]
+      path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> render -> tokenText
+
+$ARTIFACT_ROOT/experiments/HOCON/mvn/typesafe-config/lib/config-1.4.9.jar time=  9.3s  topology=22    methods(composite)=742   traversals=107  triggered=107
+wrote findings JSON to $ARTIFACT_ROOT/experiments/HOCON/mvn/typesafe-config/results/findings.json

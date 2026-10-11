@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/YAML/npm/js-yaml/instances/03-alias-bomb",
+  "note": "Payload shape ported from the sibling npm library js-yaml onto eemeli/yaml; predates this library's analysis run. The js-yaml original emitted a literal backslash-n via L.join('\\\\n') in a non-template string and never parsed -- fixed in this port. The later TTT run independently confirms the matching traversals -- Alias.toJSON / getAliasCount / Document.toJS, plus resolveFlowCollection during compose, triggered from entry parse / parseAllDocuments -- but the instance did not originate from it."
+}

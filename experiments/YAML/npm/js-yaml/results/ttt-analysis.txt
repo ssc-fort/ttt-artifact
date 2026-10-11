@@ -1,0 +1,107 @@
+==================================================================
+TTT analysis report (Jelly backend): js-yaml
+time: 0.7 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [31]
+  readFlowCollection -> readFlowCollection [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  readBlockSequence -> readBlockSequence [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  readBlockMapping -> readBlockMapping [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  tryReadBlockMappingFromProperty -> tryReadBlockMappingFromProperty [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  composeNode -> composeNode [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  writeFlowSequence -> writeFlowSequence [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  writeBlockSequence -> writeBlockSequence [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  writeFlowMapping -> writeFlowMapping [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  writeBlockMapping -> writeBlockMapping [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  writeNode -> writeNode [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  inspectNode -> inspectNode [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  t -> t [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  j -> j [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  M -> M [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _ -> _ [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  D -> D [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  U -> U [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Y -> Y [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  q -> q [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  H -> H [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  P -> P [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  B -> B [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  $ -> $ [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Z -> Z [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Q -> Q [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  z -> z [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  k -> k [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  S -> S [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  I -> I [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  T -> T [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  O -> O [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [53]
+  readFlowCollection   (component readFlowCollection) [confirmed]
+  readBlockSequence   (component readBlockSequence) [confirmed]
+  readBlockMapping   (component readBlockMapping) [confirmed]
+  tryReadBlockMappingFromProperty   (component tryReadBlockMappingFromProperty) [confirmed]
+  composeNode   (component composeNode) [confirmed]
+  writeFlowSequence   (component writeFlowSequence) [confirmed]
+  writeBlockSequence   (component writeBlockSequence) [confirmed]
+  writeFlowMapping   (component writeFlowMapping) [confirmed]
+  writeBlockMapping   (component writeBlockMapping) [confirmed]
+  writeNode   (component writeNode) [confirmed]
+  inspectNode   (component inspectNode) [confirmed]
+  t   (component t) [confirmed]
+  j   (component j) [confirmed]
+  M   (component M) [confirmed]
+  _   (component _) [confirmed]
+  D   (component D) [confirmed]
+  U   (component U) [confirmed]
+  Y   (component Y) [confirmed]
+  q   (component q) [confirmed]
+  H   (component H) [confirmed]
+  P   (component P) [confirmed]
+  B   (component B) [confirmed]
+  $   (component $) [confirmed]
+  Z   (component Z) [confirmed]
+  Q   (component Q) [confirmed]
+  z   (component z) [confirmed]
+  k   (component k) [confirmed]
+  S   (component S) [confirmed]
+  I   (component I) [confirmed]
+  T   (component T) [confirmed]
+  O   (component O) [confirmed]
+  readFlowCollection   (component readFlowCollection) [confirmed]
+  readBlockSequence   (component readBlockSequence) [confirmed]
+  readBlockMapping   (component readBlockMapping) [confirmed]
+  tryReadBlockMappingFromProperty   (component tryReadBlockMappingFromProperty) [confirmed]
+  composeNode   (component composeNode) [confirmed]
+  writeFlowSequence   (component writeFlowSequence) [confirmed]
+  writeBlockSequence   (component writeBlockSequence) [confirmed]
+  writeFlowMapping   (component writeFlowMapping) [confirmed]
+  writeBlockMapping   (component writeBlockMapping) [confirmed]
+  writeNode   (component writeNode) [confirmed]
+  inspectNode   (component inspectNode) [confirmed]
+  writeFlowSequence   (component writeFlowSequence) [confirmed]
+  writeBlockSequence   (component writeBlockSequence) [confirmed]
+  writeFlowMapping   (component writeFlowMapping) [confirmed]
+  writeBlockMapping   (component writeBlockMapping) [confirmed]
+  writeNode   (component writeNode) [confirmed]
+  inspectNode   (component inspectNode) [confirmed]
+  readFlowCollection   (component readFlowCollection) [confirmed]
+  readBlockSequence   (component readBlockSequence) [confirmed]
+  readBlockMapping   (component readBlockMapping) [confirmed]
+  tryReadBlockMappingFromProperty   (component tryReadBlockMappingFromProperty) [confirmed]
+  composeNode   (component composeNode) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [5]
+  readFlowCollection   <- entry loadAll
+      path: loadAll -> loadDocuments -> readDocument -> composeNode -> readFlowCollection
+  readBlockSequence   <- entry loadAll
+      path: loadAll -> loadDocuments -> readDocument -> composeNode -> readBlockSequence
+  readBlockMapping   <- entry loadAll
+      path: loadAll -> loadDocuments -> readDocument -> composeNode -> readBlockMapping
+  tryReadBlockMappingFromProperty   <- entry loadAll
+      path: loadAll -> loadDocuments -> readDocument -> composeNode -> tryReadBlockMappingFromProperty
+  composeNode   <- entry loadAll
+      path: loadAll -> loadDocuments -> readDocument -> composeNode
+
+js-yaml                  time=0.7s  jelly_functions=752  edges=1204  topology=31  traversals=53  triggered=5
+wrote findings JSON to $ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/results/findings.json

@@ -1,0 +1,148 @@
+==================================================================
+TTT analysis report: pickle
+time: 0.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [8]
+  _Unpickler -> _Unpickler [COLLECTION] (field memo)   [pickle._Unpickler <: pickle._Unpickler]
+  _Unpickler -> _Unpickler [COLLECTION] (field metastack)   [pickle._Unpickler <: pickle._Unpickler]
+  _Unpickler -> _Unpickler [COLLECTION] (field stack)   [pickle._Unpickler <: pickle._Unpickler]
+  _Pickler -> _Pickler [COLLECTION] (field memo)   [pickle._Pickler <: pickle._Pickler]
+  _Framer -> _Framer [INFERRED] (field (inferred: recursive self/param descent))   [pickle._Framer <: pickle._Framer]
+  _Unframer -> _Unframer [INFERRED] (field (inferred: recursive self/param descent))   [pickle._Unframer <: pickle._Unframer]
+  _Unpickler -> _Unpickler [INFERRED] (field (inferred: recursive self/param descent))   [pickle._Unpickler <: pickle._Unpickler]
+  _Pickler -> _Pickler [INFERRED] (field (inferred: recursive self/param descent))   [pickle._Pickler <: pickle._Pickler]
+
+METHODS with a composite-typed parameter  [113]
+  pickle._Framer.__init__
+  pickle._Framer.start_framing
+  pickle._Framer.end_framing
+  pickle._Framer.commit_frame
+  pickle._Framer.write
+  pickle._Framer.write_large_bytes
+  pickle._Unframer.__init__
+  pickle._Unframer.readinto
+  pickle._Unframer.read
+  pickle._Unframer.readline
+  pickle._Unframer.load_frame
+  pickle._Unpickler.__init__
+  pickle._Unpickler.load
+  pickle._Unpickler.pop_mark
+  pickle._Unpickler.persistent_load
+  pickle._Unpickler.load_proto
+  pickle._Unpickler.load_frame
+  pickle._Unpickler.load_persid
+  pickle._Unpickler.load_binpersid
+  pickle._Unpickler.load_none
+  pickle._Unpickler.load_false
+  pickle._Unpickler.load_true
+  pickle._Unpickler.load_int
+  pickle._Unpickler.load_binint
+  pickle._Unpickler.load_binint1
+  pickle._Unpickler.load_binint2
+  pickle._Unpickler.load_long
+  pickle._Unpickler.load_long1
+  pickle._Unpickler.load_long4
+  pickle._Unpickler.load_float
+  pickle._Unpickler.load_binfloat
+  pickle._Unpickler._decode_string
+  pickle._Unpickler.load_string
+  pickle._Unpickler.load_binstring
+  pickle._Unpickler.load_binbytes
+  pickle._Unpickler.load_unicode
+  pickle._Unpickler.load_binunicode
+  pickle._Unpickler.load_binunicode8
+  pickle._Unpickler.load_binbytes8
+  pickle._Unpickler.load_bytearray8
+  pickle._Unpickler.load_next_buffer
+  pickle._Unpickler.load_readonly_buffer
+  pickle._Unpickler.load_short_binstring
+  pickle._Unpickler.load_short_binbytes
+  pickle._Unpickler.load_short_binunicode
+  pickle._Unpickler.load_tuple
+  pickle._Unpickler.load_empty_tuple
+  pickle._Unpickler.load_tuple1
+  pickle._Unpickler.load_tuple2
+  pickle._Unpickler.load_tuple3
+  pickle._Unpickler.load_empty_list
+  pickle._Unpickler.load_empty_dictionary
+  pickle._Unpickler.load_empty_set
+  pickle._Unpickler.load_frozenset
+  pickle._Unpickler.load_list
+  pickle._Unpickler.load_dict
+  pickle._Unpickler._instantiate
+  pickle._Unpickler.load_inst
+  pickle._Unpickler.load_obj
+  pickle._Unpickler.load_newobj
+  pickle._Unpickler.load_newobj_ex
+  pickle._Unpickler.load_global
+  pickle._Unpickler.load_stack_global
+  pickle._Unpickler.load_ext1
+  pickle._Unpickler.load_ext2
+  pickle._Unpickler.load_ext4
+  pickle._Unpickler.get_extension
+  pickle._Unpickler.find_class
+  pickle._Unpickler.load_reduce
+  pickle._Unpickler.load_pop
+  pickle._Unpickler.load_pop_mark
+  pickle._Unpickler.load_dup
+  pickle._Unpickler.load_get
+  pickle._Unpickler.load_binget
+  pickle._Unpickler.load_long_binget
+  pickle._Unpickler.load_put
+  pickle._Unpickler.load_binput
+  pickle._Unpickler.load_long_binput
+  pickle._Unpickler.load_memoize
+  pickle._Unpickler.load_append
+  pickle._Unpickler.load_appends
+  pickle._Unpickler.load_setitem
+  pickle._Unpickler.load_setitems
+  pickle._Unpickler.load_additems
+  pickle._Unpickler.load_build
+  pickle._Unpickler.load_mark
+  pickle._Unpickler.load_stop
+  pickle._Pickler.__init__
+  pickle._Pickler.clear_memo
+  pickle._Pickler.dump
+  pickle._Pickler.memoize
+  pickle._Pickler.put
+  pickle._Pickler.get
+  pickle._Pickler.save
+  pickle._Pickler.persistent_id
+  pickle._Pickler.save_pers
+  pickle._Pickler.save_reduce
+  pickle._Pickler.save_none
+  pickle._Pickler.save_bool
+  pickle._Pickler.save_long
+  pickle._Pickler.save_float
+  pickle._Pickler.save_bytes
+  pickle._Pickler.save_bytearray
+  pickle._Pickler.save_str
+  pickle._Pickler.save_tuple
+  pickle._Pickler.save_list
+  pickle._Pickler._batch_appends
+  pickle._Pickler.save_dict
+  pickle._Pickler._batch_setitems
+  pickle._Pickler.save_set
+  pickle._Pickler.save_frozenset
+  pickle._Pickler.save_global
+  pickle._Pickler.save_type
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [11]
+  pickle._Framer.write   (component _Framer) [confirmed]
+  pickle._Unframer.readinto   (component _Unframer) [confirmed]
+  pickle._Unframer.read   (component _Unframer) [confirmed]
+  pickle._Unframer.readline   (component _Unframer) [confirmed]
+  pickle._Unpickler.load_frame   (component _Unpickler) [confirmed]
+  pickle._Pickler.save_global   (component _Pickler) [confirmed]
+  pickle._Pickler.save_pers   (component _Pickler) [confirmed]
+  pickle._Pickler._batch_setitems   (component _Pickler) [confirmed]
+  pickle._Pickler._batch_appends   (component _Pickler) [confirmed]
+  pickle._Pickler.save_reduce   (component _Pickler) [confirmed]
+  pickle._Pickler.save   (component _Pickler) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [1]
+  pickle._Unframer.read   reachable from load  (call path 1)
+
+pickle                   time=  0.2s  topology=8     methods(composite)=113   traversals=11   triggered=1  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Pickle/pypi/pickle/results/findings.json

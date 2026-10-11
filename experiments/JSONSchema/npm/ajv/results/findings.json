@@ -1,0 +1,706 @@
+{
+  "target": "dist",
+  "backend": "jelly",
+  "analysisMillis": 751,
+  "jelly": {
+    "functions": 1125,
+    "funEdges": 2880,
+    "files": 106
+  },
+  "composites": [
+    {
+      "container": "reportError",
+      "component": "reportError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reportExtraError",
+      "component": "reportExtraError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "resetErrorsCount",
+      "component": "resetErrorsCount",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "addError",
+      "component": "addError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "errorObjectCode",
+      "component": "errorObjectCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "errorObject",
+      "component": "errorObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "compileSchema",
+      "component": "compileSchema",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "hasRef",
+      "component": "hasRef",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "evaluatedPropsToName",
+      "component": "evaluatedPropsToName",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Def",
+      "component": "Def",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Assign",
+      "component": "Assign",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "ParentNode",
+      "component": "ParentNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "If",
+      "component": "If",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "CodeGen",
+      "component": "CodeGen",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "optimizeExpr",
+      "component": "optimizeExpr",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "not",
+      "component": "not",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "parseCode",
+      "component": "parseCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "parseNullable",
+      "component": "parseNullable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "parseEmpty",
+      "component": "parseEmpty",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "parseWith",
+      "component": "parseWith",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "partialParse",
+      "component": "partialParse",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "tryParseToken",
+      "component": "tryParseToken",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "jsonSyntaxError",
+      "component": "jsonSyntaxError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "serializeCode",
+      "component": "serializeCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "topBoolOrEmptySchema",
+      "component": "topBoolOrEmptySchema",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "boolOrEmptySchema",
+      "component": "boolOrEmptySchema",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "coerceAndCheckDataType",
+      "component": "coerceAndCheckDataType",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "coerceData",
+      "component": "coerceData",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "checkDataTypes",
+      "component": "checkDataTypes",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reportTypeError",
+      "component": "reportTypeError",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "assignDefaults",
+      "component": "assignDefaults",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "validateFunctionCode",
+      "component": "validateFunctionCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "validateFunction",
+      "component": "validateFunction",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "destructureValCxtES5",
+      "component": "destructureValCxtES5",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "topSchemaObjCode",
+      "component": "topSchemaObjCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "subschemaCode",
+      "component": "subschemaCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "subSchemaObjCode",
+      "component": "subSchemaObjCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "typeAndKeywords",
+      "component": "typeAndKeywords",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "returnResults",
+      "component": "returnResults",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "schemaKeywords",
+      "component": "schemaKeywords",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "groupKeywords",
+      "component": "groupKeywords",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "iterateKeywords",
+      "component": "iterateKeywords",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "KeywordCxt",
+      "component": "KeywordCxt",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "keywordCode",
+      "component": "keywordCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "macroKeywordCode",
+      "component": "macroKeywordCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "funcKeywordCode",
+      "component": "funcKeywordCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reportErrs",
+      "component": "reportErrs",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "addErrs",
+      "component": "addErrs",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "validateCode",
+      "component": "validateCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "isOwnProperty",
+      "component": "isOwnProperty",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "additionalPropertyCode",
+      "component": "additionalPropertyCode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "applyAdditionalSchema",
+      "component": "applyAdditionalSchema",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "code",
+      "component": "code",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "reportError",
+      "componentType": "reportError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reportExtraError",
+      "componentType": "reportExtraError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "resetErrorsCount",
+      "componentType": "resetErrorsCount",
+      "flowConfirmed": true
+    },
+    {
+      "method": "addError",
+      "componentType": "addError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "errorObjectCode",
+      "componentType": "errorObjectCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "errorObject",
+      "componentType": "errorObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "compileSchema",
+      "componentType": "compileSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "hasRef",
+      "componentType": "hasRef",
+      "flowConfirmed": true
+    },
+    {
+      "method": "evaluatedPropsToName",
+      "componentType": "evaluatedPropsToName",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Def.optimizeNames",
+      "componentType": "Def",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Assign.names",
+      "componentType": "Assign",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ParentNode.render",
+      "componentType": "ParentNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "If.optimizeNodes",
+      "componentType": "If",
+      "flowConfirmed": true
+    },
+    {
+      "method": "CodeGen.if",
+      "componentType": "CodeGen",
+      "flowConfirmed": true
+    },
+    {
+      "method": "CodeGen._for",
+      "componentType": "CodeGen",
+      "flowConfirmed": true
+    },
+    {
+      "method": "CodeGen.return",
+      "componentType": "CodeGen",
+      "flowConfirmed": true
+    },
+    {
+      "method": "CodeGen.try",
+      "componentType": "CodeGen",
+      "flowConfirmed": true
+    },
+    {
+      "method": "CodeGen.block",
+      "componentType": "CodeGen",
+      "flowConfirmed": true
+    },
+    {
+      "method": "CodeGen.func",
+      "componentType": "CodeGen",
+      "flowConfirmed": true
+    },
+    {
+      "method": "CodeGen.optimize",
+      "componentType": "CodeGen",
+      "flowConfirmed": true
+    },
+    {
+      "method": "optimizeExpr",
+      "componentType": "optimizeExpr",
+      "flowConfirmed": true
+    },
+    {
+      "method": "not",
+      "componentType": "not",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseCode",
+      "componentType": "parseCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseNullable",
+      "componentType": "parseNullable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseEmpty",
+      "componentType": "parseEmpty",
+      "flowConfirmed": true
+    },
+    {
+      "method": "parseWith",
+      "componentType": "parseWith",
+      "flowConfirmed": true
+    },
+    {
+      "method": "partialParse",
+      "componentType": "partialParse",
+      "flowConfirmed": true
+    },
+    {
+      "method": "tryParseToken",
+      "componentType": "tryParseToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "jsonSyntaxError",
+      "componentType": "jsonSyntaxError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "serializeCode",
+      "componentType": "serializeCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "topBoolOrEmptySchema",
+      "componentType": "topBoolOrEmptySchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "boolOrEmptySchema",
+      "componentType": "boolOrEmptySchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "coerceAndCheckDataType",
+      "componentType": "coerceAndCheckDataType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "coerceData",
+      "componentType": "coerceData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "checkDataTypes",
+      "componentType": "checkDataTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reportTypeError",
+      "componentType": "reportTypeError",
+      "flowConfirmed": true
+    },
+    {
+      "method": "assignDefaults",
+      "componentType": "assignDefaults",
+      "flowConfirmed": true
+    },
+    {
+      "method": "validateFunctionCode",
+      "componentType": "validateFunctionCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "validateFunction",
+      "componentType": "validateFunction",
+      "flowConfirmed": true
+    },
+    {
+      "method": "destructureValCxtES5",
+      "componentType": "destructureValCxtES5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "topSchemaObjCode",
+      "componentType": "topSchemaObjCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "subschemaCode",
+      "componentType": "subschemaCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "subSchemaObjCode",
+      "componentType": "subSchemaObjCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "typeAndKeywords",
+      "componentType": "typeAndKeywords",
+      "flowConfirmed": true
+    },
+    {
+      "method": "returnResults",
+      "componentType": "returnResults",
+      "flowConfirmed": true
+    },
+    {
+      "method": "schemaKeywords",
+      "componentType": "schemaKeywords",
+      "flowConfirmed": true
+    },
+    {
+      "method": "groupKeywords",
+      "componentType": "groupKeywords",
+      "flowConfirmed": true
+    },
+    {
+      "method": "iterateKeywords",
+      "componentType": "iterateKeywords",
+      "flowConfirmed": true
+    },
+    {
+      "method": "KeywordCxt.failResult",
+      "componentType": "KeywordCxt",
+      "flowConfirmed": true
+    },
+    {
+      "method": "KeywordCxt.pass",
+      "componentType": "KeywordCxt",
+      "flowConfirmed": true
+    },
+    {
+      "method": "KeywordCxt.error",
+      "componentType": "KeywordCxt",
+      "flowConfirmed": true
+    },
+    {
+      "method": "KeywordCxt.ok",
+      "componentType": "KeywordCxt",
+      "flowConfirmed": true
+    },
+    {
+      "method": "KeywordCxt.block$data",
+      "componentType": "KeywordCxt",
+      "flowConfirmed": true
+    },
+    {
+      "method": "KeywordCxt.subschema",
+      "componentType": "KeywordCxt",
+      "flowConfirmed": true
+    },
+    {
+      "method": "keywordCode",
+      "componentType": "keywordCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "macroKeywordCode",
+      "componentType": "macroKeywordCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "funcKeywordCode",
+      "componentType": "funcKeywordCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reportErrs",
+      "componentType": "reportErrs",
+      "flowConfirmed": true
+    },
+    {
+      "method": "addErrs",
+      "componentType": "addErrs",
+      "flowConfirmed": true
+    },
+    {
+      "method": "validateCode",
+      "componentType": "validateCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "isOwnProperty",
+      "componentType": "isOwnProperty",
+      "flowConfirmed": true
+    },
+    {
+      "method": "additionalPropertyCode",
+      "componentType": "additionalPropertyCode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "applyAdditionalSchema",
+      "componentType": "applyAdditionalSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "code",
+      "componentType": "code",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": []
+}

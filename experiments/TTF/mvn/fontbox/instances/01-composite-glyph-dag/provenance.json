@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/TTF/mvn/fontbox/results/ttt-analysis.txt",
+  "match": "Composite[cont=GlyfCompositeDescript, comp=GlyphDescription, field=descriptions, kind=COLLECTION]; Traversal[GlyfCompositeDescript.<init> / resolve() / initDescriptions(int) on GlyfCompositeDescript]; TriggeredTraversal reachable from getPath via getPath -> getGlyph -> getGlyph -> getGlyphData -> initData -> <init>",
+  "note": "All three T's are reported for this library and the PoV's consume() calls getPath -- the exact trigger the analysis names. The payload shape predates this analysis run: it comes from the disclosure work reported to security@apache.org on 2026-07-31 (disclosures/fontbox/01-composite-glyph-dag, fixed upstream as PDFBOX-6231), whose own README records the sibling instance 02 as proving the defect 'from analyzer output alone'. The in-process generator TtfGen.java is a Java port of go-ttt/ttfgen/ttfgen.go, itself a port of that disclosure's make_dag_ttf.py, so the font needs no Python or fontTools at run time."
+}

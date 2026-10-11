@@ -1,0 +1,92 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/Markdown/mvn/commonmark/lib/commonmark-0.28.0.jar
+time: 1.9 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [14]
+  Composite[cont=Node, comp=Node, field=parent, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=firstChild, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=lastChild, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=prev, kind=FIELD]
+  Composite[cont=Node, comp=Node, field=next, kind=FIELD]
+  Composite[cont=Delimiter, comp=Delimiter, field=previous, kind=FIELD]
+  Composite[cont=Delimiter, comp=Delimiter, field=next, kind=FIELD]
+  Composite[cont=Bracket, comp=Bracket, field=previous, kind=FIELD]
+  Composite[cont=StaggeredDelimiterProcessor, comp=DelimiterProcessor, field=processors, kind=COLLECTION]
+  Composite[cont=MarkdownRenderer$1, comp=MarkdownNodeRendererFactory, field=this$0 via MarkdownRenderer, kind=INDIRECT]
+  Composite[cont=CoreMarkdownNodeRenderer$ListHolder, comp=CoreMarkdownNodeRenderer$ListHolder, field=parent, kind=FIELD]
+  Composite[cont=TextContentRenderer$1, comp=TextContentNodeRendererFactory, field=this$0 via TextContentRenderer, kind=INDIRECT]
+  Composite[cont=CoreTextContentNodeRenderer$ListHolder, comp=CoreTextContentNodeRenderer$ListHolder, field=parent, kind=FIELD]
+  Composite[cont=HtmlRenderer$1, comp=HtmlNodeRendererFactory, field=this$0 via HtmlRenderer, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [138]
+  <org.commonmark.node.Node: void <init>()>
+  <org.commonmark.node.Node: void accept(org.commonmark.node.Visitor)>
+  <org.commonmark.node.Node: org.commonmark.node.Node getNext()>
+  <org.commonmark.node.Node: org.commonmark.node.Node getPrevious()>
+  <org.commonmark.node.Node: org.commonmark.node.Node getFirstChild()>
+  <org.commonmark.node.Node: org.commonmark.node.Node getLastChild()>
+  <org.commonmark.node.Node: org.commonmark.node.Node getParent()>
+  <org.commonmark.node.Node: void setParent(org.commonmark.node.Node)>
+  <org.commonmark.node.Node: void appendChild(org.commonmark.node.Node)>
+  <org.commonmark.node.Node: void prependChild(org.commonmark.node.Node)>
+  <org.commonmark.node.Node: void unlink()>
+  <org.commonmark.node.Node: void insertAfter(org.commonmark.node.Node)>
+  <org.commonmark.node.Node: void insertBefore(org.commonmark.node.Node)>
+  <org.commonmark.node.Node: java.util.List getSourceSpans()>
+  <org.commonmark.node.Node: void setSourceSpans(java.util.List)>
+  <org.commonmark.node.Node: void addSourceSpan(org.commonmark.node.SourceSpan)>
+  <org.commonmark.node.Node: java.lang.String toString()>
+  <org.commonmark.node.Node: java.lang.String toStringAttributes()>
+  <org.commonmark.internal.Delimiter: void <init>(java.util.List,char,boolean,boolean,org.commonmark.internal.Delimiter)>
+  <org.commonmark.internal.Delimiter: boolean canOpen()>
+  <org.commonmark.internal.Delimiter: boolean canClose()>
+  <org.commonmark.internal.Delimiter: int length()>
+  <org.commonmark.internal.Delimiter: int originalLength()>
+  <org.commonmark.internal.Delimiter: org.commonmark.node.Text getOpener()>
+  <org.commonmark.internal.Delimiter: org.commonmark.node.Text getCloser()>
+  <org.commonmark.internal.Delimiter: java.lang.Iterable getOpeners(int)>
+  <org.commonmark.internal.Delimiter: java.lang.Iterable getClosers(int)>
+  <org.commonmark.internal.Bracket: org.commonmark.internal.Bracket link(org.commonmark.node.Text,org.commonmark.parser.beta.Position,org.commonmark.parser.beta.Position,org.commonmark.internal.Bracket,org.commonmark.internal.Delimiter)>
+  <org.commonmark.internal.Bracket: org.commonmark.internal.Bracket withMarker(org.commonmark.node.Text,org.commonmark.parser.beta.Position,org.commonmark.node.Text,org.commonmark.parser.beta.Position,org.commonmark.parser.beta.Position,org.commonmark.internal.Bracket,org.commonmark.internal.Delimiter)>
+  <org.commonmark.internal.Bracket: void <init>(org.commonmark.node.Text,org.commonmark.parser.beta.Position,org.commonmark.node.Text,org.commonmark.parser.beta.Position,org.commonmark.parser.beta.Position,org.commonmark.internal.Bracket,org.commonmark.internal.Delimiter)>
+  <org.commonmark.internal.StaggeredDelimiterProcessor: void <init>(char)>
+  <org.commonmark.internal.StaggeredDelimiterProcessor: char getOpeningCharacter()>
+  <org.commonmark.internal.StaggeredDelimiterProcessor: char getClosingCharacter()>
+  <org.commonmark.internal.StaggeredDelimiterProcessor: int getMinLength()>
+  <org.commonmark.internal.StaggeredDelimiterProcessor: void add(org.commonmark.parser.delimiter.DelimiterProcessor)>
+  <org.commonmark.internal.StaggeredDelimiterProcessor: org.commonmark.parser.delimiter.DelimiterProcessor findProcessor(int)>
+  <org.commonmark.internal.StaggeredDelimiterProcessor: int process(org.commonmark.parser.delimiter.DelimiterRun,org.commonmark.parser.delimiter.DelimiterRun)>
+  <org.commonmark.parser.delimiter.DelimiterProcessor: char getOpeningCharacter()>
+  <org.commonmark.parser.delimiter.DelimiterProcessor: char getClosingCharacter()>
+  <org.commonmark.parser.delimiter.DelimiterProcessor: int getMinLength()>
+  <org.commonmark.parser.delimiter.DelimiterProcessor: int process(org.commonmark.parser.delimiter.DelimiterRun,org.commonmark.parser.delimiter.DelimiterRun)>
+  <org.commonmark.renderer.markdown.MarkdownRenderer$1: void <init>(org.commonmark.renderer.markdown.MarkdownRenderer)>
+  <org.commonmark.renderer.markdown.MarkdownRenderer$1: org.commonmark.renderer.NodeRenderer create(org.commonmark.renderer.markdown.MarkdownNodeRendererContext)>
+  <org.commonmark.renderer.markdown.MarkdownRenderer$1: java.util.Set getSpecialCharacters()>
+  <org.commonmark.renderer.markdown.MarkdownNodeRendererFactory: org.commonmark.renderer.NodeRenderer create(org.commonmark.renderer.markdown.MarkdownNodeRendererContext)>
+  <org.commonmark.renderer.markdown.MarkdownNodeRendererFactory: java.util.Set getSpecialCharacters()>
+  <org.commonmark.renderer.markdown.MarkdownRenderer: void <init>(org.commonmark.renderer.markdown.MarkdownRenderer$Builder)>
+  <org.commonmark.renderer.markdown.MarkdownRenderer: void render(org.commonmark.node.Node,java.lang.Appendable)>
+  <org.commonmark.renderer.markdown.MarkdownRenderer: java.lang.String render(org.commonmark.node.Node)>
+  <org.commonmark.renderer.markdown.CoreMarkdownNodeRenderer$ListHolder: void <init>(org.commonmark.renderer.markdown.CoreMarkdownNodeRenderer$ListHolder)>
+  ... (88 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [3]
+  Traversal[<org.commonmark.internal.StaggeredDelimiterProcessor: int process(org.commonmark.parser.delimiter.DelimiterRun,org.commonmark.parser.delimiter.DelimiterRun)>  on StaggeredDelimiterProcessor (flow unconfirmed)]
+  Traversal[<org.commonmark.internal.InlineParserImpl: void mergeChildTextNodes(org.commonmark.node.Node)>  on Node]
+  Traversal[<org.commonmark.internal.InlineParserImpl: void mergeTextNodesInclusive(org.commonmark.node.Node,org.commonmark.node.Node)>  on Node]
+
+TRIGGER   — traversals reachable from the entry point  [3]
+  TriggeredTraversal[<org.commonmark.internal.StaggeredDelimiterProcessor: int process(org.commonmark.parser.delimiter.DelimiterRun,org.commonmark.parser.delimiter.DelimiterRun)>  reachable from parse  (depth 8)]
+      path: parse -> parse -> finalizeAndProcess -> processInlines -> parseInlines -> parse -> processDelimiters -> process
+  TriggeredTraversal[<org.commonmark.internal.InlineParserImpl: void mergeChildTextNodes(org.commonmark.node.Node)>  reachable from parse  (depth 7)]
+      path: parse -> parse -> finalizeAndProcess -> processInlines -> parseInlines -> parse -> mergeChildTextNodes
+  TriggeredTraversal[<org.commonmark.internal.InlineParserImpl: void mergeTextNodesInclusive(org.commonmark.node.Node,org.commonmark.node.Node)>  reachable from parse  (depth 8)]
+      path: parse -> parse -> finalizeAndProcess -> processInlines -> parseInlines -> parse -> mergeChildTextNodes -> mergeTextNodesInclusive
+
+$ARTIFACT_ROOT/experiments/Markdown/mvn/commonmark/lib/commonmark-0.28.0.jar time=  1.9s  topology=14    methods(composite)=138   traversals=3    triggered=3  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Markdown/mvn/commonmark/results/findings.json

@@ -1,0 +1,57 @@
+go-ttt — github.com/yuin/goldmark/...  (707 entry points, 698 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION  ON  HEAP-FLOW  TRIGGERED
+  (none)
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                                              VIA                  TRIGGERED  SITE
+  (*github.com/yuin/goldmark/ast.AutoLink).Dump                         input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/inline.go:577:12
+  (*github.com/yuin/goldmark/ast.BaseNode).Text                         input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/ast.go:426:19
+  (*github.com/yuin/goldmark/ast.Blockquote).Dump                       input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:368:12
+  (*github.com/yuin/goldmark/ast.CodeBlock).Dump                        input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:273:12
+  (*github.com/yuin/goldmark/ast.CodeSpan).Dump                         input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/inline.go:335:12
+  (*github.com/yuin/goldmark/ast.Emphasis).Dump                         input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/inline.go:366:12
+  (*github.com/yuin/goldmark/ast.FencedCodeBlock).Dump                  input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:335:12
+  (*github.com/yuin/goldmark/ast.HTMLBlock).Dump                        input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:531:9
+  (*github.com/yuin/goldmark/ast.Heading).Dump                          input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:217:12
+  (*github.com/yuin/goldmark/ast.Image).Dump                            input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/inline.go:515:12
+  (*github.com/yuin/goldmark/ast.Link).Dump                             input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/inline.go:470:12
+  (*github.com/yuin/goldmark/ast.LinkReferenceDefinition).Dump          input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:603:12
+  (*github.com/yuin/goldmark/ast.List).Dump                             input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:423:12
+  (*github.com/yuin/goldmark/ast.ListItem).Dump                         input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:456:12
+  (*github.com/yuin/goldmark/ast.Paragraph).Dump                        input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:164:12
+  (*github.com/yuin/goldmark/ast.RawHTML).Dump                          input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/inline.go:640:12
+  (*github.com/yuin/goldmark/ast.Text).Dump                             input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/inline.go:172:12
+  (*github.com/yuin/goldmark/ast.TextBlock).Dump                        input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:124:12
+  (*github.com/yuin/goldmark/ast.ThematicBreak).Dump                    input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/block.go:243:12
+  (*github.com/yuin/goldmark/extension/ast.DefinitionDescription).Dump  input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/definition_list.go:85:17
+  (*github.com/yuin/goldmark/extension/ast.DefinitionList).Dump         input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/definition_list.go:17:17
+  (*github.com/yuin/goldmark/extension/ast.DefinitionTerm).Dump         input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/definition_list.go:52:17
+  (*github.com/yuin/goldmark/extension/ast.Footnote).Dump               input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/footnote.go:92:17
+  (*github.com/yuin/goldmark/extension/ast.FootnoteBacklink).Dump       input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/footnote.go:59:17
+  (*github.com/yuin/goldmark/extension/ast.FootnoteLink).Dump           input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/footnote.go:24:17
+  (*github.com/yuin/goldmark/extension/ast.FootnoteList).Dump           input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/footnote.go:122:17
+  (*github.com/yuin/goldmark/extension/ast.Strikethrough).Dump          input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/strikethrough.go:15:17
+  (*github.com/yuin/goldmark/extension/ast.Table).Dump                  input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/table.go:51:17
+  (*github.com/yuin/goldmark/extension/ast.TableCell).Dump              input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/table.go:143:17
+  (*github.com/yuin/goldmark/extension/ast.TableHeader).Dump            input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/table.go:120:17
+  (*github.com/yuin/goldmark/extension/ast.TableRow).Dump               input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/table.go:88:17
+  (*github.com/yuin/goldmark/extension/ast.TaskCheckBox).Dump           input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/extension/ast/tasklist.go:20:17
+  (*github.com/yuin/goldmark/parser.linkParser).containsLink            input-derived index  yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/parser/link.go:226:20
+  (*github.com/yuin/goldmark/renderer/html.Renderer).renderTexts        input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/renderer/html/html.go:721:17
+  github.com/yuin/goldmark/ast.DumpHelper                               input buffer         yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/ast/ast.go:510:9
+  github.com/yuin/goldmark/testutil.simpleDiffAux                       input-derived index  yes        $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/testutil/testutil.go:301:24
+    resolves via (*github.com/yuin/goldmark/text.Segment).Value (slice index) at $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/text/segment.go:66:48
+    resolves via (*github.com/yuin/goldmark/text.Segments).At (slice index) at $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/text/segment.go:197:17
+    resolves via github.com/yuin/goldmark/util.ToRune (slice index) at $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/util/util.go:510:27
+    resolves via github.com/yuin/goldmark/testutil.simpleDiffAux (map lookup) at $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/testutil/testutil.go:260:22
+    resolves via github.com/yuin/goldmark/testutil.simpleDiffAux (map lookup) at $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/testutil/testutil.go:263:32
+    resolves via github.com/yuin/goldmark/testutil.simpleDiffAux (map lookup) at $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/testutil/testutil.go:272:22
+    resolves via github.com/yuin/goldmark/testutil.simpleDiffAux (map lookup) at $GOMODCACHE/github.com/yuin/goldmark@v1.8.5/testutil/testutil.go:275:32

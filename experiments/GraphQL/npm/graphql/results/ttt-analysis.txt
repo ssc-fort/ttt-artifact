@@ -1,0 +1,9 @@
+==================================================================
+TTT analysis report (Jelly backend): graphql
+time: 1.4 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [56]
+  collectFieldsImpl -> collectFieldsImpl [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  executeFields -> executeFields [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  executeField -> executeField [INFERRED] (

@@ -1,0 +1,706 @@
+==================================================================
+TTT analysis report: protobuf
+time: 7.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [81]
+  Descriptor -> Descriptor [COLLECTION] (field fields_by_number)   [descriptor.Descriptor <: descriptor.Descriptor]
+  Descriptor -> Descriptor [COLLECTION] (field fields_by_name)   [descriptor.Descriptor <: descriptor.Descriptor]
+  Descriptor -> Descriptor [COLLECTION] (field nested_types_by_name)   [descriptor.Descriptor <: descriptor.Descriptor]
+  Descriptor -> Descriptor [COLLECTION] (field enum_types_by_name)   [descriptor.Descriptor <: descriptor.Descriptor]
+  Descriptor -> Descriptor [COLLECTION] (field enum_values_by_name)   [descriptor.Descriptor <: descriptor.Descriptor]
+  Descriptor -> Descriptor [COLLECTION] (field extensions_by_name)   [descriptor.Descriptor <: descriptor.Descriptor]
+  Descriptor -> Descriptor [COLLECTION] (field oneofs_by_name)   [descriptor.Descriptor <: descriptor.Descriptor]
+  Descriptor -> Descriptor [COLLECTION] (field _fields_by_camelcase_name)   [descriptor.Descriptor <: descriptor.Descriptor]
+  EnumDescriptor -> EnumDescriptor [COLLECTION] (field values_by_name)   [descriptor.EnumDescriptor <: descriptor.EnumDescriptor]
+  EnumDescriptor -> EnumDescriptor [COLLECTION] (field values_by_number)   [descriptor.EnumDescriptor <: descriptor.EnumDescriptor]
+  ServiceDescriptor -> ServiceDescriptor [COLLECTION] (field methods_by_name)   [descriptor.ServiceDescriptor <: descriptor.ServiceDescriptor]
+  FileDescriptor -> FileDescriptor [COLLECTION] (field message_types_by_name)   [descriptor.FileDescriptor <: descriptor.FileDescriptor]
+  FileDescriptor -> FileDescriptor [COLLECTION] (field enum_types_by_name)   [descriptor.FileDescriptor <: descriptor.FileDescriptor]
+  FileDescriptor -> FileDescriptor [COLLECTION] (field extensions_by_name)   [descriptor.FileDescriptor <: descriptor.FileDescriptor]
+  FileDescriptor -> FileDescriptor [COLLECTION] (field services_by_name)   [descriptor.FileDescriptor <: descriptor.FileDescriptor]
+  DescriptorPool -> DescriptorPool [COLLECTION] (field _descriptors)   [descriptor_pool.DescriptorPool <: descriptor_pool.DescriptorPool]
+  DescriptorPool -> DescriptorPool [COLLECTION] (field _enum_descriptors)   [descriptor_pool.DescriptorPool <: descriptor_pool.DescriptorPool]
+  DescriptorPool -> DescriptorPool [COLLECTION] (field _service_descriptors)   [descriptor_pool.DescriptorPool <: descriptor_pool.DescriptorPool]
+  DescriptorPool -> DescriptorPool [COLLECTION] (field _file_descriptors)   [descriptor_pool.DescriptorPool <: descriptor_pool.DescriptorPool]
+  DescriptorPool -> DescriptorPool [COLLECTION] (field _toplevel_extensions)   [descriptor_pool.DescriptorPool <: descriptor_pool.DescriptorPool]
+  DescriptorPool -> DescriptorPool [COLLECTION] (field _top_enum_values)   [descriptor_pool.DescriptorPool <: descriptor_pool.DescriptorPool]
+  DescriptorPool -> DescriptorPool [COLLECTION] (field _feature_cache)   [descriptor_pool.DescriptorPool <: descriptor_pool.DescriptorPool]
+  BaseContainer -> BaseContainer [COLLECTION] (field _values)   [internal.containers.BaseContainer <: internal.containers.BaseContainer]
+  ScalarMap -> ScalarMap [COLLECTION] (field _values)   [internal.containers.ScalarMap <: internal.containers.ScalarMap]
+  MessageMap -> MessageMap [COLLECTION] (field _values)   [internal.containers.MessageMap <: internal.containers.MessageMap]
+  UnknownFieldSet -> UnknownFieldSet [COLLECTION] (field _values)   [internal.containers.UnknownFieldSet <: internal.containers.UnknownFieldSet]
+  _FieldMaskTree -> _FieldMaskTree [COLLECTION] (field _root)   [internal.field_mask._FieldMaskTree <: internal.field_mask._FieldMaskTree]
+  _Lock -> _Lock [INFERRED] (field (inferred: recursive self/param descent))   [descriptor._Lock <: descriptor._Lock]
+  _NestedDescriptorBase -> _NestedDescriptorBase [INFERRED] (field (inferred: recursive self/param descent))   [descriptor._NestedDescriptorBase <: descriptor._NestedDescriptorBase]
+  Descriptor -> Descriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.Descriptor <: descriptor.Descriptor]
+  FieldDescriptor -> FieldDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.FieldDescriptor <: descriptor.FieldDescriptor]
+  EnumDescriptor -> EnumDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.EnumDescriptor <: descriptor.EnumDescriptor]
+  EnumValueDescriptor -> EnumValueDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.EnumValueDescriptor <: descriptor.EnumValueDescriptor]
+  OneofDescriptor -> OneofDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.OneofDescriptor <: descriptor.OneofDescriptor]
+  ServiceDescriptor -> ServiceDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.ServiceDescriptor <: descriptor.ServiceDescriptor]
+  MethodDescriptor -> MethodDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.MethodDescriptor <: descriptor.MethodDescriptor]
+  FileDescriptor -> FileDescriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.FileDescriptor <: descriptor.FileDescriptor]
+  DescriptorMetaclass -> DescriptorMetaclass [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.DescriptorMetaclass <: descriptor.DescriptorMetaclass]
+  descriptor -> descriptor [INFERRED] (field (inferred: recursive self/param descent))   [descriptor <: descriptor]
+  descriptor_database -> descriptor_database [INFERRED] (field (inferred: recursive self/param descent))   [descriptor_database <: descriptor_database]
+  DescriptorPool -> DescriptorPool [INFERRED] (field (inferred: recursive self/param descent))   [descriptor_pool.DescriptorPool <: descriptor_pool.DescriptorPool]
+  BaseContainer -> BaseContainer [INFERRED] (field (inferred: recursive self/param descent))   [internal.containers.BaseContainer <: internal.containers.BaseContainer]
+  RepeatedScalarFieldContainer -> RepeatedScalarFieldContainer [INFERRED] (field (inferred: recursive self/param descent))   [internal.containers.RepeatedScalarFieldContainer <: internal.containers.RepeatedScalarFieldContainer]
+  RepeatedCompositeFieldContainer -> RepeatedCompositeFieldContainer [INFERRED] (field (inferred: recursive self/param descent))   [internal.containers.RepeatedCompositeFieldContainer <: internal.containers.RepeatedCompositeFieldContainer]
+  ScalarMap -> ScalarMap [INFERRED] (field (inferred: recursive self/param descent))   [internal.containers.ScalarMap <: internal.containers.ScalarMap]
+  MessageMap -> MessageMap [INFERRED] (field (inferred: recursive self/param descent))   [internal.containers.MessageMap <: internal.containers.MessageMap]
+  UnknownFieldSet -> UnknownFieldSet [INFERRED] (field (inferred: recursive self/param descent))   [internal.containers.UnknownFieldSet <: internal.containers.UnknownFieldSet]
+  FieldMask -> FieldMask [INFERRED] (field (inferred: recursive self/param descent))   [internal.field_mask.FieldMask <: internal.field_mask.FieldMask]
+  _FieldMaskTree -> _FieldMaskTree [INFERRED] (field (inferred: recursive self/param descent))   [internal.field_mask._FieldMaskTree <: internal.field_mask._FieldMaskTree]
+  field_mask -> field_mask [INFERRED] (field (inferred: recursive self/param descent))   [internal.field_mask <: internal.field_mask]
+  GeneratedProtocolMessageType -> GeneratedProtocolMessageType [INFERRED] (field (inferred: recursive self/param descent))   [internal.python_message.GeneratedProtocolMessageType <: internal.python_message.GeneratedProtocolMessageType]
+  _FieldProperty -> _FieldProperty [INFERRED] (field (inferred: recursive self/param descent))   [internal.python_message._FieldProperty <: internal.python_message._FieldProperty]
+  _OneofListener -> _OneofListener [INFERRED] (field (inferred: recursive self/param descent))   [internal.python_message._OneofListener <: internal.python_message._OneofListener]
+  LocalTestResult -> LocalTestResult [INFERRED] (field (inferred: recursive self/param descent))   [internal.testing_refleaks.LocalTestResult <: internal.testing_refleaks.LocalTestResult]
+  ReferenceLeakCheckerMixin -> ReferenceLeakCheckerMixin [INFERRED] (field (inferred: recursive self/param descent))   [internal.testing_refleaks.ReferenceLeakCheckerMixin <: internal.testing_refleaks.ReferenceLeakCheckerMixin]
+  TypeCheckerWithDefault -> TypeCheckerWithDefault [INFERRED] (field (inferred: recursive self/param descent))   [internal.type_checkers.TypeCheckerWithDefault <: internal.type_checkers.TypeCheckerWithDefault]
+  FloatValueChecker -> FloatValueChecker [INFERRED] (field (inferred: recursive self/param descent))   [internal.type_checkers.FloatValueChecker <: internal.type_checkers.FloatValueChecker]
+  Struct -> Struct [INFERRED] (field (inferred: recursive self/param descent))   [internal.well_known_types.Struct <: internal.well_known_types.Struct]
+  ListValue -> ListValue [INFERRED] (field (inferred: recursive self/param descent))   [internal.well_known_types.ListValue <: internal.well_known_types.ListValue]
+  Message -> Message [INFERRED] (field (inferred: recursive self/param descent))   [message.Message <: message.Message]
+  GeneratedServiceStubType -> GeneratedServiceStubType [INFERRED] (field (inferred: recursive self/param descent))   [service_reflection.GeneratedServiceStubType <: service_reflection.GeneratedServiceStubType]
+  ParseError -> ParseError [INFERRED] (field (inferred: recursive self/param descent))   [text_format.ParseError <: text_format.ParseError]
+  TextWriter -> TextWriter [INFERRED] (field (inferred: recursive self/param descent))   [text_format.TextWriter <: text_format.TextWriter]
+  _Printer -> _Printer [INFERRED] (field (inferred: recursive self/param descent))   [text_format._Printer <: text_format._Printer]
+  _Parser -> _Parser [INFERRED] (field (inferred: recursive self/param descent))   [text_format._Parser <: text_format._Parser]
+  Tokenizer -> Tokenizer [INFERRED] (field (inferred: recursive self/param descent))   [text_format.Tokenizer <: text_format.Tokenizer]
+  text_format -> text_format [INFERRED] (field (inferred: recursive self/param descent))   [text_format <: text_format]
+  EnumTypeWrapper -> EnumTypeWrapper [INFERRED] (field (inferred: recursive self/param descent))   [internal.enum_type_wrapper.EnumTypeWrapper <: internal.enum_type_wrapper.EnumTypeWrapper]
+  EnumValueChecker -> EnumValueChecker [INFERRED] (field (inferred: recursive self/param descent))   [internal.type_checkers.EnumValueChecker <: internal.type_checkers.EnumValueChecker]
+  TypeChecker -> TypeChecker [INFERRED] (field (inferred: recursive self/param descent))   [internal.type_checkers.TypeChecker <: internal.type_checkers.TypeChecker]
+  UnicodeValueChecker -> UnicodeValueChecker [INFERRED] (field (inferred: recursive self/param descent))   [internal.type_checkers.UnicodeValueChecker <: internal.type_checkers.UnicodeValueChecker]
+  DoubleValueChecker -> DoubleValueChecker [INFERRED] (field (inferred: recursive self/param descent))   [internal.type_checkers.DoubleValueChecker <: internal.type_checkers.DoubleValueChecker]
+  IntValueChecker -> IntValueChecker [INFERRED] (field (inferred: recursive self/param descent))   [internal.type_checkers.IntValueChecker <: internal.type_checkers.IntValueChecker]
+  DescriptorBase -> DescriptorBase [INFERRED] (field (inferred: recursive self/param descent))   [descriptor.DescriptorBase <: descriptor.DescriptorBase]
+  BoolValueChecker -> BoolValueChecker [INFERRED] (field (inferred: recursive self/param descent))   [internal.type_checkers.BoolValueChecker <: internal.type_checkers.BoolValueChecker]
+  well_known_types -> well_known_types [INFERRED] (field (inferred: recursive self/param descent))   [internal.well_known_types <: internal.well_known_types]
+  decoder -> decoder [INFERRED] (field (inferred: recursive self/param descent))   [internal.decoder <: internal.decoder]
+  python_message -> python_message [INFERRED] (field (inferred: recursive self/param descent))   [internal.python_message <: internal.python_message]
+  message_factory -> message_factory [INFERRED] (field (inferred: recursive self/param descent))   [message_factory <: message_factory]
+  _Printer -> _Printer [INFERRED] (field (inferred: recursive self/param descent))   [json_format._Printer <: json_format._Printer]
+  _Parser -> _Parser [INFERRED] (field (inferred: recursive self/param descent))   [json_format._Parser <: json_format._Parser]
+
+METHODS with a composite-typed parameter  [463]
+  descriptor._Lock.__new__
+  descriptor._Lock.__enter__
+  descriptor._Lock.__exit__
+  descriptor._NestedDescriptorBase.__init__
+  descriptor._NestedDescriptorBase.CopyToProto
+  descriptor.Descriptor.__init__
+  descriptor.Descriptor._parent
+  descriptor.Descriptor.fields_by_camelcase_name
+  descriptor.Descriptor.EnumValueName
+  descriptor.Descriptor.CopyToProto
+  descriptor.FieldDescriptor.__init__
+  descriptor.FieldDescriptor._parent
+  descriptor.FieldDescriptor._InferLegacyFeatures
+  descriptor.FieldDescriptor.type
+  descriptor.FieldDescriptor.label
+  descriptor.FieldDescriptor.is_required
+  descriptor.FieldDescriptor.is_repeated
+  descriptor.FieldDescriptor.camelcase_name
+  descriptor.FieldDescriptor.has_presence
+  descriptor.FieldDescriptor.is_packed
+  descriptor.FieldDescriptor.ProtoTypeToCppProtoType
+  descriptor.EnumDescriptor.__init__
+  descriptor.EnumDescriptor._parent
+  descriptor.EnumDescriptor.is_closed
+  descriptor.EnumDescriptor.CopyToProto
+  descriptor.EnumValueDescriptor.__init__
+  descriptor.EnumValueDescriptor._parent
+  descriptor.OneofDescriptor.__init__
+  descriptor.OneofDescriptor._parent
+  descriptor.ServiceDescriptor.__init__
+  descriptor.ServiceDescriptor._parent
+  descriptor.ServiceDescriptor.FindMethodByName
+  descriptor.ServiceDescriptor.CopyToProto
+  descriptor.MethodDescriptor.__init__
+  descriptor.MethodDescriptor._parent
+  descriptor.MethodDescriptor.CopyToProto
+  descriptor.FileDescriptor.__init__
+  descriptor.FileDescriptor.CopyToProto
+  descriptor.FileDescriptor._parent
+  descriptor.DescriptorMetaclass.__instancecheck__
+  descriptor._Deprecated
+  descriptor._ParseOptions
+  descriptor._ToCamelCase
+  descriptor._OptionsOrNone
+  descriptor._ToJsonName
+  descriptor.MakeDescriptor
+  descriptor_database._ExtractSymbols
+  descriptor_pool.DescriptorPool.__init__
+  descriptor_pool.DescriptorPool._CheckConflictRegister
+  descriptor_pool.DescriptorPool.Add
+  descriptor_pool.DescriptorPool.AddSerializedFile
+  descriptor_pool.DescriptorPool._AddDescriptor
+  descriptor_pool.DescriptorPool._AddEnumDescriptor
+  descriptor_pool.DescriptorPool._AddServiceDescriptor
+  descriptor_pool.DescriptorPool._AddExtensionDescriptor
+  descriptor_pool.DescriptorPool._InternalAddFileDescriptor
+  descriptor_pool.DescriptorPool._AddFileDescriptor
+  descriptor_pool.DescriptorPool.FindFileByName
+  descriptor_pool.DescriptorPool.FindFileContainingSymbol
+  descriptor_pool.DescriptorPool._InternalFindFileContainingSymbol
+  descriptor_pool.DescriptorPool.FindMessageTypeByName
+  descriptor_pool.DescriptorPool.FindEnumTypeByName
+  descriptor_pool.DescriptorPool.FindFieldByName
+  descriptor_pool.DescriptorPool.FindOneofByName
+  descriptor_pool.DescriptorPool.FindExtensionByName
+  descriptor_pool.DescriptorPool.FindExtensionByNumber
+  descriptor_pool.DescriptorPool.FindAllExtensions
+  descriptor_pool.DescriptorPool._TryLoadExtensionFromDB
+  descriptor_pool.DescriptorPool.FindServiceByName
+  descriptor_pool.DescriptorPool.FindMethodByName
+  descriptor_pool.DescriptorPool.SetFeatureSetDefaults
+  descriptor_pool.DescriptorPool._CreateDefaultFeatures
+  descriptor_pool.DescriptorPool._InternFeatures
+  descriptor_pool.DescriptorPool._FindFileContainingSymbolInDb
+  descriptor_pool.DescriptorPool._ConvertFileProtoToFileDescriptor
+  descriptor_pool.DescriptorPool._ConvertMessageDescriptor
+  descriptor_pool.DescriptorPool._ConvertEnumDescriptor
+  descriptor_pool.DescriptorPool._MakeFieldDescriptor
+  descriptor_pool.DescriptorPool._SetAllFieldTypes
+  descriptor_pool.DescriptorPool._SetFieldType
+  descriptor_pool.DescriptorPool._MakeEnumValueDescriptor
+  descriptor_pool.DescriptorPool._MakeServiceDescriptor
+  descriptor_pool.DescriptorPool._MakeMethodDescriptor
+  descriptor_pool.DescriptorPool._ExtractSymbols
+  descriptor_pool.DescriptorPool._GetDeps
+  descriptor_pool.DescriptorPool._GetTypeFromScope
+  internal.containers.BaseContainer.__init__
+  internal.containers.BaseContainer.__getitem__
+  internal.containers.BaseContainer.__len__
+  internal.containers.BaseContainer.__ne__
+  internal.containers.BaseContainer.__repr__
+  internal.containers.BaseContainer.sort
+  internal.containers.BaseContainer.reverse
+  internal.containers.RepeatedScalarFieldContainer.__init__
+  internal.containers.RepeatedScalarFieldContainer.append
+  internal.containers.RepeatedScalarFieldContainer.insert
+  internal.containers.RepeatedScalarFieldContainer.extend
+  internal.containers.RepeatedScalarFieldContainer.MergeFrom
+  internal.containers.RepeatedScalarFieldContainer.remove
+  internal.containers.RepeatedScalarFieldContainer.pop
+  internal.containers.RepeatedScalarFieldContainer.__setitem__
+  internal.containers.RepeatedScalarFieldContainer.__delitem__
+  internal.containers.RepeatedScalarFieldContainer.__eq__
+  internal.containers.RepeatedScalarFieldContainer.__deepcopy__
+  internal.containers.RepeatedScalarFieldContainer.__reduce__
+  internal.containers.RepeatedCompositeFieldContainer.__init__
+  internal.containers.RepeatedCompositeFieldContainer.add
+  internal.containers.RepeatedCompositeFieldContainer.append
+  internal.containers.RepeatedCompositeFieldContainer.insert
+  internal.containers.RepeatedCompositeFieldContainer.extend
+  internal.containers.RepeatedCompositeFieldContainer.MergeFrom
+  internal.containers.RepeatedCompositeFieldContainer.remove
+  internal.containers.RepeatedCompositeFieldContainer.pop
+  internal.containers.RepeatedCompositeFieldContainer.__setitem__
+  internal.containers.RepeatedCompositeFieldContainer.__delitem__
+  internal.containers.RepeatedCompositeFieldContainer.__eq__
+  internal.containers.ScalarMap.__init__
+  internal.containers.ScalarMap.__getitem__
+  internal.containers.ScalarMap.__contains__
+  internal.containers.ScalarMap.get
+  internal.containers.ScalarMap.__setitem__
+  internal.containers.ScalarMap.__delitem__
+  internal.containers.ScalarMap.__len__
+  internal.containers.ScalarMap.__iter__
+  internal.containers.ScalarMap.__repr__
+  internal.containers.ScalarMap.setdefault
+  internal.containers.ScalarMap.MergeFrom
+  internal.containers.ScalarMap.InvalidateIterators
+  internal.containers.ScalarMap.clear
+  internal.containers.ScalarMap.GetEntryClass
+  internal.containers.MessageMap.__init__
+  internal.containers.MessageMap.__getitem__
+  internal.containers.MessageMap.get_or_create
+  internal.containers.MessageMap.get
+  internal.containers.MessageMap.__contains__
+  internal.containers.MessageMap.__setitem__
+  internal.containers.MessageMap.__delitem__
+  internal.containers.MessageMap.__len__
+  internal.containers.MessageMap.__iter__
+  internal.containers.MessageMap.__repr__
+  internal.containers.MessageMap.setdefault
+  internal.containers.MessageMap.MergeFrom
+  internal.containers.MessageMap.InvalidateIterators
+  internal.containers.MessageMap.clear
+  internal.containers.MessageMap.GetEntryClass
+  internal.containers.UnknownFieldSet.__init__
+  internal.containers.UnknownFieldSet.__getitem__
+  internal.containers.UnknownFieldSet._internal_get
+  internal.containers.UnknownFieldSet.__len__
+  internal.containers.UnknownFieldSet._add
+  internal.containers.UnknownFieldSet.__iter__
+  internal.containers.UnknownFieldSet._extend
+  internal.containers.UnknownFieldSet.__eq__
+  internal.containers.UnknownFieldSet._clear
+  internal.field_mask.FieldMask.ToJsonString
+  internal.field_mask.FieldMask.FromJsonString
+  internal.field_mask.FieldMask.IsValidForDescriptor
+  internal.field_mask.FieldMask.AllFieldsFromDescriptor
+  internal.field_mask.FieldMask.CanonicalFormFromMask
+  internal.field_mask.FieldMask.Union
+  internal.field_mask.FieldMask.Intersect
+  internal.field_mask.FieldMask.MergeMessage
+  internal.field_mask._FieldMaskTree.__init__
+  internal.field_mask._FieldMaskTree.MergeFromFieldMask
+  internal.field_mask._FieldMaskTree.AddPath
+  internal.field_mask._FieldMaskTree.ToFieldMask
+  internal.field_mask._FieldMaskTree.IntersectPath
+  internal.field_mask._FieldMaskTree.AddLeafNodes
+  internal.field_mask._FieldMaskTree.MergeMessage
+  internal.field_mask._IsValidPath
+  internal.field_mask._CheckFieldMaskMessage
+  internal.field_mask._SnakeCaseToCamelCase
+  internal.field_mask._CamelCaseToSnakeCase
+  internal.field_mask._StrConvert
+  internal.field_mask._MergeMessage
+  internal.field_mask._AddFieldPaths
+  internal.python_message.GeneratedProtocolMessageType.__new__
+  internal.python_message.GeneratedProtocolMessageType.__init__
+  internal.python_message._FieldProperty.__init__
+  internal.python_message._OneofListener.__init__
+  internal.python_message._OneofListener.Modified
+  internal.testing_refleaks.LocalTestResult.__init__
+  internal.testing_refleaks.LocalTestResult.addError
+  internal.testing_refleaks.LocalTestResult.addFailure
+  internal.testing_refleaks.LocalTestResult.addSkip
+  internal.testing_refleaks.LocalTestResult.addDuration
+  internal.testing_refleaks.ReferenceLeakCheckerMixin.run
+  internal.testing_refleaks.ReferenceLeakCheckerMixin._getRefcounts
+  internal.type_checkers.TypeCheckerWithDefault.__init__
+  internal.type_checkers.TypeCheckerWithDefault.DefaultValue
+  internal.type_checkers.FloatValueChecker.CheckValue
+  internal.well_known_types.Struct.__getitem__
+  internal.well_known_types.Struct.__setitem__
+  internal.well_known_types.Struct.__delitem__
+  internal.well_known_types.Struct.__len__
+  internal.well_known_types.Struct.__iter__
+  internal.well_known_types.Struct._internal_assign
+  internal.well_known_types.Struct._internal_compare
+  internal.well_known_types.Struct.keys
+  internal.well_known_types.Struct.values
+  internal.well_known_types.Struct.items
+  internal.well_known_types.Struct.get_or_create_list
+  internal.well_known_types.Struct.get_or_create_struct
+  internal.well_known_types.Struct.update
+  internal.well_known_types.ListValue.__len__
+  internal.well_known_types.ListValue.append
+  internal.well_known_types.ListValue.extend
+  internal.well_known_types.ListValue.__getitem__
+  internal.well_known_types.ListValue.__setitem__
+  internal.well_known_types.ListValue.__delitem__
+  internal.well_known_types.ListValue._internal_assign
+  internal.well_known_types.ListValue._internal_compare
+  internal.well_known_types.ListValue.items
+  internal.well_known_types.ListValue.add_struct
+  internal.well_known_types.ListValue.add_list
+  message.Message.__deepcopy__
+  message.Message.__dir__
+  message.Message.__eq__
+  message.Message.__ne__
+  message.Message.__hash__
+  message.Message.__str__
+  message.Message.__unicode__
+  message.Message.__contains__
+  message.Message.MergeFrom
+  message.Message.CopyFrom
+  message.Message.Clear
+  message.Message.SetInParent
+  message.Message.IsInitialized
+  message.Message.MergeFromString
+  message.Message.ParseFromString
+  message.Message.SerializeToString
+  message.Message.SerializePartialToString
+  message.Message.ListFields
+  message.Message.HasField
+  message.Message.ClearField
+  message.Message.WhichOneof
+  message.Message.HasExtension
+  message.Message.ClearExtension
+  message.Message.UnknownFields
+  message.Message.DiscardUnknownFields
+  message.Message.ByteSize
+  message.Message.FromString
+  message.Message._SetListener
+  message.Message.__getstate__
+  message.Message.__setstate__
+  message.Message.__reduce__
+  service_reflection.GeneratedServiceStubType.__init__
+  text_format.ParseError.__init__
+  text_format.ParseError.GetLine
+  text_format.ParseError.GetColumn
+  text_format.TextWriter.__init__
+  text_format.TextWriter.write
+  text_format.TextWriter.close
+  text_format.TextWriter.getvalue
+  text_format._Printer.__init__
+  text_format._Printer._TryPrintAsAnyMessage
+  text_format._Printer._TryCustomFormatMessage
+  text_format._Printer.PrintMessage
+  text_format._Printer._PrintUnknownFields
+  text_format._Printer._PrintFieldName
+  text_format._Printer.PrintField
+  text_format._Printer._PrintShortRepeatedPrimitivesValue
+  text_format._Printer._PrintMessageFieldValue
+  text_format._Printer.PrintFieldValue
+  text_format._Parser.__init__
+  text_format._Parser.ParseLines
+  text_format._Parser.MergeLines
+  text_format._Parser._ParseOrMerge
+  text_format._Parser._MergeField
+  text_format._Parser._LogSilentMarker
+  text_format._Parser._DetectSilentMarker
+  text_format._Parser._ConsumeAnyTypeUrl
+  text_format._Parser._MergeMessageField
+  text_format._Parser._MergeScalarField
+  text_format._Parser._SkipFieldContents
+  text_format._Parser._SkipField
+  text_format._Parser._SkipFieldMessage
+  text_format._Parser._SkipFieldValue
+  text_format._Parser._SkipRepeatedFieldValue
+  text_format.Tokenizer.__init__
+  text_format.Tokenizer.LookingAt
+  text_format.Tokenizer.AtEnd
+  text_format.Tokenizer._PopLine
+  text_format.Tokenizer._SkipWhitespace
+  text_format.Tokenizer.TryConsume
+  text_format.Tokenizer.Consume
+  text_format.Tokenizer.ConsumeComment
+  text_format.Tokenizer.ConsumeCommentOrTrailingComment
+  text_format.Tokenizer.TryConsumeIdentifier
+  text_format.Tokenizer.ConsumeIdentifier
+  text_format.Tokenizer.TryConsumeIdentifierOrNumber
+  text_format.Tokenizer.ConsumeIdentifierOrNumber
+  text_format.Tokenizer.TryConsumeInteger
+  text_format.Tokenizer.ConsumeInteger
+  text_format.Tokenizer.TryConsumeFloat
+  text_format.Tokenizer.ConsumeFloat
+  text_format.Tokenizer.ConsumeBool
+  text_format.Tokenizer.TryConsumeByteString
+  text_format.Tokenizer.ConsumeString
+  text_format.Tokenizer.ConsumeByteString
+  text_format.Tokenizer._ConsumeSingleByteString
+  text_format.Tokenizer.ConsumeEnum
+  text_format.Tokenizer.ParseErrorPreviousToken
+  text_format.Tokenizer.ParseError
+  text_format.Tokenizer._StringParseError
+  text_format.Tokenizer.NextToken
+  text_format.MessageToString
+  text_format.MessageToBytes
+  text_format._IsMapEntry
+  text_format._IsGroupLike
+  text_format.PrintMessage
+  text_format.PrintField
+  text_format.PrintFieldValue
+  text_format._BuildMessageFromTypeName
+  text_format.Parse
+  text_format.Merge
+  text_format.ParseLines
+  text_format.MergeLines
+  text_format._ConsumeInt32
+  text_format._ConsumeUint32
+  text_format._TryConsumeInt64
+  text_format._ConsumeInt64
+  text_format._TryConsumeUint64
+  text_format._ConsumeUint64
+  text_format._ConsumeInteger
+  text_format.ParseInteger
+  text_format._ParseAbstractInteger
+  text_format.ParseFloat
+  text_format.ParseBool
+  text_format.ParseEnum
+  internal.enum_type_wrapper.EnumTypeWrapper.__init__
+  internal.enum_type_wrapper.EnumTypeWrapper.Name
+  internal.enum_type_wrapper.EnumTypeWrapper.Value
+  internal.enum_type_wrapper.EnumTypeWrapper.keys
+  internal.enum_type_wrapper.EnumTypeWrapper.values
+  internal.enum_type_wrapper.EnumTypeWrapper.items
+  internal.enum_type_wrapper.EnumTypeWrapper.__getattr__
+  internal.enum_type_wrapper.EnumTypeWrapper.__or__
+  internal.type_checkers.EnumValueChecker.__init__
+  internal.type_checkers.EnumValueChecker.CheckValue
+  internal.type_checkers.EnumValueChecker.DefaultValue
+  internal.type_checkers.TypeChecker.__init__
+  internal.type_checkers.TypeChecker.CheckValue
+  internal.type_checkers.UnicodeValueChecker.CheckValue
+  internal.type_checkers.UnicodeValueChecker.DefaultValue
+  internal.type_checkers.DoubleValueChecker.CheckValue
+  internal.type_checkers.DoubleValueChecker.DefaultValue
+  internal.type_checkers.IntValueChecker.CheckValue
+  internal.type_checkers.IntValueChecker.DefaultValue
+  descriptor.DescriptorBase.__init__
+  descriptor.DescriptorBase._parent
+  descriptor.DescriptorBase._InferLegacyFeatures
+  descriptor.DescriptorBase._GetFeatures
+  descriptor.DescriptorBase._ResolveFeatures
+  descriptor.DescriptorBase._LazyLoadOptions
+  descriptor.DescriptorBase.GetOptions
+  internal.type_checkers.BoolValueChecker.CheckValue
+  internal.type_checkers.BoolValueChecker.DefaultValue
+  internal.well_known_types._CheckTimestampValid
+  internal.well_known_types._CheckDurationValid
+  internal.well_known_types._RoundTowardZero
+  internal.well_known_types._SetStructValue
+  internal.well_known_types._GetStructValue
+  internal.decoder.IsDefaultScalarValue
+  internal.decoder._VarintDecoder
+  internal.decoder._SignedVarintDecoder
+  internal.decoder.ReadTag
+  internal.decoder.DecodeTag
+  internal.decoder._SimpleDecoder
+  internal.decoder._ModifiedDecoder
+  internal.decoder._StructPackDecoder
+  internal.decoder._FloatDecoder
+  internal.decoder._DoubleDecoder
+  internal.decoder.EnumDecoder
+  internal.decoder.StringDecoder
+  internal.decoder.BytesDecoder
+  internal.decoder.GroupDecoder
+  internal.decoder.MessageDecoder
+  internal.decoder.MessageSetItemDecoder
+  internal.decoder.UnknownMessageSetItemDecoder
+  internal.decoder.MapDecoder
+  internal.decoder._DecodeFixed64
+  internal.decoder._DecodeFixed32
+  internal.decoder.SetRecursionLimit
+  internal.decoder._DecodeUnknownFieldSet
+  internal.decoder._DecodeUnknownField
+  internal.python_message._PropertyName
+  internal.python_message._AddSlots
+  internal.python_message._IsMessageSetExtension
+  internal.python_message._IsMapField
+  internal.python_message._IsMessageMapField
+  internal.python_message._AttachFieldHelpers
+  internal.python_message._MaybeAddEncoder
+  internal.python_message._MaybeAddDecoder
+  internal.python_message._AddClassAttributesForNestedExtensions
+  internal.python_message._AddEnumValues
+  internal.python_message._GetInitializeDefaultForMap
+  internal.python_message._DefaultValueConstructorForField
+  internal.python_message._ReraiseTypeErrorWithFieldName
+  internal.python_message._AddInitMethod
+  internal.python_message._GetFieldByName
+  internal.python_message._AddPropertiesForFields
+  internal.python_message._AddPropertiesForField
+  internal.python_message._AddPropertiesForRepeatedField
+  internal.python_message._AddPropertiesForNonRepeatedScalarField
+  internal.python_message._AddPropertiesForNonRepeatedCompositeField
+  internal.python_message._AddPropertiesForExtensions
+  internal.python_message._AddStaticMethods
+  internal.python_message._IsPresent
+  internal.python_message._AddListFieldsMethod
+  internal.python_message._AddHasFieldMethod
+  internal.python_message._AddClearFieldMethod
+  internal.python_message._AddClearExtensionMethod
+  internal.python_message._AddHasExtensionMethod
+  internal.python_message._InternalUnpackAny
+  internal.python_message._AddEqualsMethod
+  internal.python_message._AddStrMethod
+  internal.python_message._AddReprMethod
+  internal.python_message._AddUnicodeMethod
+  internal.python_message._AddContainsMethod
+  internal.python_message._BytesForNonRepeatedElement
+  internal.python_message._AddByteSizeMethod
+  internal.python_message._AddSerializeToStringMethod
+  internal.python_message._AddSerializePartialToStringMethod
+  internal.python_message._AddMergeFromStringMethod
+  internal.python_message._AddIsInitializedMethod
+  internal.python_message._FullyQualifiedClassName
+  internal.python_message._AddMergeFromMethod
+  internal.python_message._AddWhichOneofMethod
+  internal.python_message._Clear
+  internal.python_message._UnknownFields
+  internal.python_message._DiscardUnknownFields
+  internal.python_message._SetListener
+  internal.python_message._AddMessageMethods
+  internal.python_message._AddPrivateHelperMethods
+  message_factory.GetMessageClass
+  message_factory.GetMessageClassesForFiles
+  message_factory._InternalCreateMessageClass
+  message_factory.GetMessages
+  json_format._Printer.__init__
+  json_format._Printer.ToJsonString
+  json_format._Printer._MessageToJsonObject
+  json_format._Printer._RegularMessageToJsonObject
+  json_format._Printer._FieldToJsonObject
+  json_format._Printer._AnyMessageToJsonObject
+  json_format._Printer._GenericMessageToJsonObject
+  json_format._Printer._ValueMessageToJsonObject
+  json_format._Printer._ListValueMessageToJsonObject
+  json_format._Printer._StructMessageToJsonObject
+  json_format._Printer._WrapperMessageToJsonObject
+  json_format._Parser.__init__
+  json_format._Parser.ConvertMessage
+  json_format._Parser._ConvertFieldValuePair
+  json_format._Parser._ConvertAnyMessage
+  json_format._Parser._ConvertGenericMessage
+  json_format._Parser._ConvertValueMessage
+  json_format._Parser._ConvertListOrTupleValueMessage
+  json_format._Parser._ConvertStructMessage
+  json_format._Parser._ConvertWrapperMessage
+  json_format._Parser._ConvertMapFieldValue
+  json_format._Parser._ConvertAndSetScalar
+  json_format._Parser._ConvertAndAppendScalar
+  json_format._Parser._ConvertAndSetScalarToMapKey
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [147]
+  descriptor._Lock.__new__   (component _Lock) [confirmed]
+  descriptor._NestedDescriptorBase.__init__   (component _NestedDescriptorBase) [confirmed]
+  descriptor.Descriptor.__init__   (component Descriptor) [confirmed]
+  descriptor.Descriptor.CopyToProto   (component Descriptor) [confirmed]
+  descriptor.FieldDescriptor.__init__   (component FieldDescriptor) [confirmed]
+  descriptor.EnumDescriptor.__init__   (component EnumDescriptor) [confirmed]
+  descriptor.EnumDescriptor.CopyToProto   (component EnumDescriptor) [confirmed]
+  descriptor.EnumValueDescriptor.__init__   (component EnumValueDescriptor) [confirmed]
+  descriptor.OneofDescriptor.__init__   (component OneofDescriptor) [confirmed]
+  descriptor.ServiceDescriptor.__init__   (component ServiceDescriptor) [confirmed]
+  descriptor.ServiceDescriptor.CopyToProto   (component ServiceDescriptor) [confirmed]
+  descriptor.MethodDescriptor.__init__   (component MethodDescriptor) [confirmed]
+  descriptor.MethodDescriptor.CopyToProto   (component MethodDescriptor) [confirmed]
+  descriptor.FileDescriptor.__init__   (component FileDescriptor) [confirmed]
+  descriptor.DescriptorMetaclass.__instancecheck__   (component DescriptorMetaclass) [confirmed]
+  descriptor.MakeDescriptor   (component descriptor) [confirmed]
+  descriptor_database._ExtractSymbols   (component descriptor_database) [confirmed]
+  descriptor_pool.DescriptorPool.Add   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool.FindFileByName   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool._ConvertMessageDescriptor   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool._SetAllFieldTypes   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool._ExtractSymbols   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool._GetDeps   (component DescriptorPool) [confirmed]
+  internal.containers.BaseContainer.sort   (component BaseContainer) [confirmed]
+  internal.containers.BaseContainer.reverse   (component BaseContainer) [confirmed]
+  internal.containers.RepeatedScalarFieldContainer.__init__   (component RepeatedScalarFieldContainer) [confirmed]
+  internal.containers.RepeatedScalarFieldContainer.append   (component RepeatedScalarFieldContainer) [confirmed]
+  internal.containers.RepeatedScalarFieldContainer.insert   (component RepeatedScalarFieldContainer) [confirmed]
+  internal.containers.RepeatedScalarFieldContainer.extend   (component RepeatedScalarFieldContainer) [confirmed]
+  internal.containers.RepeatedScalarFieldContainer.remove   (component RepeatedScalarFieldContainer) [confirmed]
+  internal.containers.RepeatedCompositeFieldContainer.__init__   (component RepeatedCompositeFieldContainer) [confirmed]
+  internal.containers.RepeatedCompositeFieldContainer.append   (component RepeatedCompositeFieldContainer) [confirmed]
+  internal.containers.RepeatedCompositeFieldContainer.insert   (component RepeatedCompositeFieldContainer) [confirmed]
+  internal.containers.RepeatedCompositeFieldContainer.remove   (component RepeatedCompositeFieldContainer) [confirmed]
+  internal.containers.ScalarMap.clear   (component ScalarMap) [confirmed]
+  internal.containers.MessageMap.clear   (component MessageMap) [confirmed]
+  internal.containers.UnknownFieldSet._clear   (component UnknownFieldSet) [confirmed]
+  internal.field_mask.FieldMask.MergeMessage   (component FieldMask) [confirmed]
+  internal.field_mask._FieldMaskTree.AddLeafNodes   (component _FieldMaskTree) [confirmed]
+  internal.field_mask._MergeMessage   (component field_mask) [confirmed]
+  internal.field_mask._AddFieldPaths   (component field_mask) [confirmed]
+  internal.python_message.GeneratedProtocolMessageType.__new__   (component GeneratedProtocolMessageType) [confirmed]
+  internal.python_message.GeneratedProtocolMessageType.__init__   (component GeneratedProtocolMessageType) [confirmed]
+  internal.python_message._FieldProperty.__init__   (component _FieldProperty) [confirmed]
+  internal.python_message._OneofListener.__init__   (component _OneofListener) [confirmed]
+  internal.python_message._OneofListener.Modified   (component _OneofListener) [confirmed]
+  internal.testing_refleaks.LocalTestResult.__init__   (component LocalTestResult) [confirmed]
+  internal.testing_refleaks.LocalTestResult.addError   (component LocalTestResult) [confirmed]
+  internal.testing_refleaks.LocalTestResult.addFailure   (component LocalTestResult) [confirmed]
+  internal.testing_refleaks.ReferenceLeakCheckerMixin.run   (component ReferenceLeakCheckerMixin) [confirmed]
+  internal.type_checkers.TypeCheckerWithDefault.__init__   (component TypeCheckerWithDefault) [confirmed]
+  internal.type_checkers.FloatValueChecker.CheckValue   (component FloatValueChecker) [confirmed]
+  internal.well_known_types.Struct._internal_compare   (component Struct) [confirmed]
+  internal.well_known_types.Struct.keys   (component Struct) [confirmed]
+  internal.well_known_types.ListValue.__getitem__   (component ListValue) [confirmed]
+  internal.well_known_types.ListValue._internal_compare   (component ListValue) [confirmed]
+  message.Message.__dir__   (component Message) [confirmed]
+  service_reflection.GeneratedServiceStubType.__init__   (component GeneratedServiceStubType) [confirmed]
+  text_format.ParseError.__init__   (component ParseError) [confirmed]
+  text_format.TextWriter.write   (component TextWriter) [confirmed]
+  text_format.TextWriter.close   (component TextWriter) [confirmed]
+  text_format.TextWriter.getvalue   (component TextWriter) [confirmed]
+  text_format._Printer._PrintUnknownFields   (component _Printer) [confirmed]
+  text_format._Parser._MergeField   (component _Parser) [confirmed]
+  text_format.Tokenizer.ParseError   (component Tokenizer) [confirmed]
+  text_format.PrintMessage   (component text_format) [confirmed]
+  text_format.PrintField   (component text_format) [confirmed]
+  text_format.PrintFieldValue   (component text_format) [confirmed]
+  text_format.ParseLines   (component text_format) [confirmed]
+  text_format.MergeLines   (component text_format) [confirmed]
+  internal.enum_type_wrapper.EnumTypeWrapper.Name   (component EnumTypeWrapper) [confirmed]
+  internal.containers.RepeatedScalarFieldContainer.MergeFrom   (component RepeatedScalarFieldContainer) [confirmed]
+  internal.type_checkers.EnumValueChecker.CheckValue   (component EnumValueChecker) [confirmed]
+  internal.type_checkers.TypeChecker.CheckValue   (component TypeChecker) [confirmed]
+  internal.type_checkers.UnicodeValueChecker.CheckValue   (component UnicodeValueChecker) [confirmed]
+  internal.type_checkers.DoubleValueChecker.CheckValue   (component DoubleValueChecker) [confirmed]
+  internal.type_checkers.IntValueChecker.CheckValue   (component IntValueChecker) [confirmed]
+  internal.containers.RepeatedCompositeFieldContainer.add   (component RepeatedCompositeFieldContainer) [confirmed]
+  internal.well_known_types.ListValue.append   (component ListValue) [confirmed]
+  internal.well_known_types.ListValue.extend   (component ListValue) [confirmed]
+  descriptor.DescriptorBase.GetOptions   (component DescriptorBase) [confirmed]
+  descriptor.FieldDescriptor.type   (component FieldDescriptor) [confirmed]
+  internal.type_checkers.BoolValueChecker.CheckValue   (component BoolValueChecker) [confirmed]
+  internal.well_known_types._SetStructValue   (component well_known_types) [confirmed]
+  internal.well_known_types.Struct.update   (component Struct) [confirmed]
+  internal.containers.ScalarMap.MergeFrom   (component ScalarMap) [confirmed]
+  internal.containers.RepeatedCompositeFieldContainer.extend   (component RepeatedCompositeFieldContainer) [confirmed]
+  internal.containers.RepeatedCompositeFieldContainer.MergeFrom   (component RepeatedCompositeFieldContainer) [confirmed]
+  descriptor_pool.DescriptorPool._CreateDefaultFeatures   (component DescriptorPool) [confirmed]
+  descriptor.DescriptorBase._ResolveFeatures   (component DescriptorBase) [confirmed]
+  descriptor.DescriptorBase._LazyLoadOptions   (component DescriptorBase) [confirmed]
+  descriptor.DescriptorBase._GetFeatures   (component DescriptorBase) [confirmed]
+  internal.decoder._DecodeUnknownFieldSet   (component decoder) [confirmed]
+  internal.decoder._DecodeUnknownField   (component decoder) [confirmed]
+  internal.python_message._AddInitMethod   (component python_message) [confirmed]
+  internal.python_message._AddUnicodeMethod   (component python_message) [confirmed]
+  internal.python_message._InternalUnpackAny   (component python_message) [confirmed]
+  internal.python_message._AddEqualsMethod   (component python_message) [confirmed]
+  internal.python_message._AddReprMethod   (component python_message) [confirmed]
+  text_format._BuildMessageFromTypeName   (component text_format) [confirmed]
+  text_format._Printer._TryPrintAsAnyMessage   (component _Printer) [confirmed]
+  text_format._Printer.PrintField   (component _Printer) [confirmed]
+  text_format._Printer._PrintMessageFieldValue   (component _Printer) [confirmed]
+  text_format._Printer.PrintFieldValue   (component _Printer) [confirmed]
+  text_format._Printer._PrintShortRepeatedPrimitivesValue   (component _Printer) [confirmed]
+  text_format._Printer.PrintMessage   (component _Printer) [confirmed]
+  text_format.MessageToString   (component text_format) [confirmed]
+  internal.python_message._AddStrMethod   (component python_message) [confirmed]
+  internal.python_message._AddMessageMethods   (component python_message) [confirmed]
+  descriptor_pool.DescriptorPool.FindAllExtensions   (component DescriptorPool) [confirmed]
+  internal.decoder.MessageSetItemDecoder   (component decoder) [confirmed]
+  internal.python_message._AddPropertiesForNonRepeatedCompositeField   (component python_message) [confirmed]
+  internal.python_message._AddPropertiesForRepeatedField   (component python_message) [confirmed]
+  descriptor_pool.DescriptorPool.FindFieldByName   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool._TryLoadExtensionFromDB   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool.FindExtensionByNumber   (component DescriptorPool) [confirmed]
+  message_factory._InternalCreateMessageClass   (component message_factory) [confirmed]
+  message_factory.GetMessageClass   (component message_factory) [confirmed]
+  internal.python_message._DefaultValueConstructorForField   (component python_message) [confirmed]
+  internal.python_message._AttachFieldHelpers   (component python_message) [confirmed]
+  descriptor_pool.DescriptorPool._AddExtensionDescriptor   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool._ConvertFileProtoToFileDescriptor   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool.FindMessageTypeByName   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool._InternalFindFileContainingSymbol   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool.FindFileContainingSymbol   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool._FindFileContainingSymbolInDb   (component DescriptorPool) [confirmed]
+  descriptor_pool.DescriptorPool.FindExtensionByName   (component DescriptorPool) [confirmed]
+  internal.python_message._AddPropertiesForNonRepeatedScalarField   (component python_message) [confirmed]
+  internal.python_message._AddPropertiesForField   (component python_message) [confirmed]
+  internal.python_message._AddPropertiesForFields   (component python_message) [confirmed]
+  json_format._Printer._RegularMessageToJsonObject   (component _Printer) [confirmed]
+  json_format._Printer._FieldToJsonObject   (component _Printer) [confirmed]
+  json_format._Printer._WrapperMessageToJsonObject   (component _Printer) [confirmed]
+  json_format._Printer._MessageToJsonObject   (component _Printer) [confirmed]
+  json_format._Printer._ListValueMessageToJsonObject   (component _Printer) [confirmed]
+  json_format._Printer._ValueMessageToJsonObject   (component _Printer) [confirmed]
+  json_format._Parser._ConvertMapFieldValue   (component _Parser) [confirmed]
+  json_format._Parser._ConvertFieldValuePair   (component _Parser) [confirmed]
+  json_format._Parser.ConvertMessage   (component _Parser) [confirmed]
+  json_format._Parser._ConvertStructMessage   (component _Parser) [confirmed]
+  json_format._Parser._ConvertListOrTupleValueMessage   (component _Parser) [confirmed]
+  json_format._Parser._ConvertValueMessage   (component _Parser) [confirmed]
+  text_format._Parser._SkipRepeatedFieldValue   (component _Parser) [confirmed]
+  text_format._Parser._SkipField   (component _Parser) [confirmed]
+  text_format._Parser._SkipFieldMessage   (component _Parser) [confirmed]
+  text_format._Parser._SkipFieldContents   (component _Parser) [confirmed]
+  text_format._Parser._MergeMessageField   (component _Parser) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [0]
+
+protobuf                 time=  7.2s  topology=81    methods(composite)=463   traversals=147  triggered=0  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Protobuf/pypi/protobuf/results/findings.json

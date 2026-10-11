@@ -1,0 +1,5 @@
+{
+  "kind": "manual",
+  "param": null,
+  "note": "traceable to json5's recursive-descent parser (parse -> internalize) traversal. Originally traced to the js-callgraph TTT analysis; that trace no longer holds \u2014 retained after the switch to the Jelly call-graph backend, which reports no triggered traversal for this library (results/findings.json triggered=0)."
+}

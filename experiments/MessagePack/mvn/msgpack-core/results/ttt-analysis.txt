@@ -1,0 +1,116 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/MessagePack/mvn/msgpack-core/lib/msgpack-core-0.9.12.jar
+time: 7.8 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [26]
+  Composite[cont=Variable, comp=Variable, field=nilAccessor via Variable$NilValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=booleanAccessor via Variable$BooleanValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=integerAccessor via Variable$IntegerValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=floatAccessor via Variable$FloatValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=binaryAccessor via Variable$BinaryValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=stringAccessor via Variable$StringValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=arrayAccessor via Variable$ArrayValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=mapAccessor via Variable$MapValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=extensionAccessor via Variable$ExtensionValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=timestampAccessor via Variable$TimestampValueAccessor, kind=INDIRECT]
+  Composite[cont=Variable, comp=Variable, field=accessor via Variable$AbstractValueAccessor, kind=INDIRECT]
+  Composite[cont=ImmutableMapValueImpl, comp=Value, field=kvs, kind=ARRAY]
+  Composite[cont=ImmutableArrayValueImpl, comp=Value, field=array, kind=ARRAY]
+  Composite[cont=Variable$NilValueAccessor, comp=Variable$NilValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$BooleanValueAccessor, comp=Variable$BooleanValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$IntegerValueAccessor, comp=Variable$IntegerValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$FloatValueAccessor, comp=Variable$FloatValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$BinaryValueAccessor, comp=Variable$BinaryValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$StringValueAccessor, comp=Variable$StringValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$ArrayValueAccessor, comp=Variable$ArrayValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$MapValueAccessor, comp=Variable$MapValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$ExtensionValueAccessor, comp=Variable$ExtensionValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$TimestampValueAccessor, comp=Variable$TimestampValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$AbstractValueAccessor, comp=Variable$AbstractValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$AbstractNumberValueAccessor, comp=Variable$AbstractValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+  Composite[cont=Variable$AbstractRawValueAccessor, comp=Variable$AbstractValueAccessor, field=this$0 via Variable, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [327]
+  <org.msgpack.value.Variable: void <init>()>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setNilValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setBooleanValue(boolean)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setIntegerValue(long)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setIntegerValue(java.math.BigInteger)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setFloatValue(double)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setFloatValue(float)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setBinaryValue(byte[])>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setStringValue(java.lang.String)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setStringValue(byte[])>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setArrayValue(java.util.List)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setArrayValue(org.msgpack.value.Value[])>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setMapValue(java.util.Map)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setMapValue(org.msgpack.value.Value[])>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setExtensionValue(byte,byte[])>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable setTimestampValue(java.time.Instant)>
+  <org.msgpack.value.Variable: org.msgpack.value.ImmutableValue immutableValue()>
+  <org.msgpack.value.Variable: void writeTo(org.msgpack.core.MessagePacker)>
+  <org.msgpack.value.Variable: int hashCode()>
+  <org.msgpack.value.Variable: boolean equals(java.lang.Object)>
+  <org.msgpack.value.Variable: java.lang.String toJson()>
+  <org.msgpack.value.Variable: java.lang.String toString()>
+  <org.msgpack.value.Variable: org.msgpack.value.ValueType getValueType()>
+  <org.msgpack.value.Variable: boolean isNilValue()>
+  <org.msgpack.value.Variable: boolean isBooleanValue()>
+  <org.msgpack.value.Variable: boolean isNumberValue()>
+  <org.msgpack.value.Variable: boolean isIntegerValue()>
+  <org.msgpack.value.Variable: boolean isFloatValue()>
+  <org.msgpack.value.Variable: boolean isRawValue()>
+  <org.msgpack.value.Variable: boolean isBinaryValue()>
+  <org.msgpack.value.Variable: boolean isStringValue()>
+  <org.msgpack.value.Variable: boolean isArrayValue()>
+  <org.msgpack.value.Variable: boolean isMapValue()>
+  <org.msgpack.value.Variable: boolean isExtensionValue()>
+  <org.msgpack.value.Variable: boolean isTimestampValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.NilValue asNilValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.BooleanValue asBooleanValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.NumberValue asNumberValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.IntegerValue asIntegerValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.FloatValue asFloatValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.RawValue asRawValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.BinaryValue asBinaryValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.StringValue asStringValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.ArrayValue asArrayValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.MapValue asMapValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.ExtensionValue asExtensionValue()>
+  <org.msgpack.value.Variable: org.msgpack.value.TimestampValue asTimestampValue()>
+  <org.msgpack.value.Variable: long access$1100(org.msgpack.value.Variable)>
+  <org.msgpack.value.Variable: org.msgpack.value.Variable$Type access$1200(org.msgpack.value.Variable)>
+  <org.msgpack.value.Variable: java.lang.Object access$1300(org.msgpack.value.Variable)>
+  ... (277 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [7]
+  Traversal[<org.msgpack.value.Variable$AbstractValueAccessor: java.lang.String toJson()>  on Variable$AbstractValueAccessor]
+  Traversal[<org.msgpack.value.Variable: java.lang.String toJson()>  on Variable (flow unconfirmed)]
+  Traversal[<org.msgpack.value.impl.ImmutableArrayValueImpl: java.lang.String toJson()>  on ImmutableArrayValueImpl (flow unconfirmed)]
+  Traversal[<org.msgpack.value.impl.ImmutableArrayValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>  on Value (flow unconfirmed)]
+  Traversal[<org.msgpack.value.impl.ImmutableMapValueImpl: java.lang.String toJson()>  on ImmutableMapValueImpl]
+  Traversal[<org.msgpack.value.impl.ImmutableMapValueImpl: void appendJsonKey(java.lang.StringBuilder,org.msgpack.value.Value)>  on Value (flow unconfirmed)]
+  Traversal[<org.msgpack.value.impl.ImmutableMapValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>  on Value (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [7]
+  TriggeredTraversal[<org.msgpack.value.Variable$AbstractValueAccessor: java.lang.String toJson()>  reachable from reset  (depth 6)]
+      path: reset -> checkNotNull -> valueOf -> toString -> appendString -> toJson
+  TriggeredTraversal[<org.msgpack.value.Variable: java.lang.String toJson()>  reachable from reset  (depth 6)]
+      path: reset -> checkNotNull -> valueOf -> toString -> appendString -> toJson
+  TriggeredTraversal[<org.msgpack.value.impl.ImmutableArrayValueImpl: java.lang.String toJson()>  reachable from reset  (depth 6)]
+      path: reset -> checkNotNull -> valueOf -> toString -> appendString -> toJson
+  TriggeredTraversal[<org.msgpack.value.impl.ImmutableArrayValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>  reachable from reset  (depth 5)]
+      path: reset -> checkNotNull -> valueOf -> toString -> appendString
+  TriggeredTraversal[<org.msgpack.value.impl.ImmutableMapValueImpl: java.lang.String toJson()>  reachable from reset  (depth 6)]
+      path: reset -> checkNotNull -> valueOf -> toString -> appendString -> toJson
+  TriggeredTraversal[<org.msgpack.value.impl.ImmutableMapValueImpl: void appendJsonKey(java.lang.StringBuilder,org.msgpack.value.Value)>  reachable from reset  (depth 7)]
+      path: reset -> checkNotNull -> valueOf -> toString -> appendString -> toJson -> appendJsonKey
+  TriggeredTraversal[<org.msgpack.value.impl.ImmutableMapValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>  reachable from reset  (depth 5)]
+      path: reset -> checkNotNull -> valueOf -> toString -> appendString
+
+$ARTIFACT_ROOT/experiments/MessagePack/mvn/msgpack-core/lib/msgpack-core-0.9.12.jar time=  7.8s  topology=26    methods(composite)=327   traversals=7    triggered=7  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/MessagePack/mvn/msgpack-core/results/findings.json

@@ -1,0 +1,28 @@
+{
+  "target": "$ARTIFACT_ROOT/experiments/ODF/mvn/sods/lib/SODS-1.10.1.jar",
+  "analysisMillis": 8912,
+  "composites": [
+    {"container": "com.github.miachm.sods.Cell", "component": "com.github.miachm.sods.Cell", "intermediate": "com.github.miachm.sods.GroupCell", "field": "group", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.Style", "component": "com.github.miachm.sods.Style", "intermediate": "com.github.miachm.sods.ConditionalFormat", "field": "conditionalFormats", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.GroupCell", "component": "com.github.miachm.sods.GroupCell", "intermediate": "com.github.miachm.sods.Cell", "field": "cell", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.Sheet", "component": "com.github.miachm.sods.Sheet", "intermediate": "com.github.miachm.sods.Chart", "field": "charts", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.ConditionalFormat", "component": "com.github.miachm.sods.ConditionalFormat", "intermediate": "com.github.miachm.sods.Style", "field": "apply", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.Chart", "component": "com.github.miachm.sods.Chart", "intermediate": "com.github.miachm.sods.ChartSeries", "field": "series", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.Chart", "component": "com.github.miachm.sods.Chart", "intermediate": "com.github.miachm.sods.Sheet", "field": "sheet", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.Sheet$LegacyRleCellStore", "component": "com.github.miachm.sods.CellStore", "intermediate": "com.github.miachm.sods.Sheet", "field": "sheet", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.ChartSeries", "component": "com.github.miachm.sods.ChartSeries", "intermediate": "com.github.miachm.sods.Chart", "field": "chart", "kind": "INDIRECT"},
+    {"container": "com.github.miachm.sods.Sheet$lambda_applyUniformWriteRects_3__34", "component": "com.github.miachm.sods.RangeIterator", "intermediate": null, "field": "cap0", "kind": "FIELD"}
+  ],
+  "traversals": [
+    {"method": "<com.github.miachm.sods.Sheet: void lambda$applyUniformWriteRects$3(com.github.miachm.sods.RangeIterator,int,int,int,int,com.github.miachm.sods.Cell,int,int)>", "componentType": "com.github.miachm.sods.RangeIterator", "flowConfirmed": false},
+    {"method": "<com.github.miachm.sods.StyleWriter: void writeCellStyle(javax.xml.stream.XMLStreamWriter,com.github.miachm.sods.Style)>", "componentType": "com.github.miachm.sods.Style", "flowConfirmed": true},
+    {"method": "<com.github.miachm.sods.StyleWriter: void writeCellStyle(javax.xml.stream.XMLStreamWriter,com.github.miachm.sods.Style,java.lang.String)>", "componentType": "com.github.miachm.sods.Style", "flowConfirmed": true},
+    {"method": "<com.github.miachm.sods.Sheet$lambda_applyUniformWriteRects_3__34: void call(com.github.miachm.sods.Cell,int,int)>", "componentType": "com.github.miachm.sods.Sheet$lambda_applyUniformWriteRects_3__34", "flowConfirmed": true}
+  ],
+  "triggeredTraversals": [
+    {"method": "<com.github.miachm.sods.Sheet: void lambda$applyUniformWriteRects$3(com.github.miachm.sods.RangeIterator,int,int,int,int,com.github.miachm.sods.Cell,int,int)>", "entryPoint": "<com.github.miachm.sods.SpreadSheet: void <init>(java.io.File)>", "callPathLength": 13},
+    {"method": "<com.github.miachm.sods.StyleWriter: void writeCellStyle(javax.xml.stream.XMLStreamWriter,com.github.miachm.sods.Style)>", "entryPoint": "<com.github.miachm.sods.SpreadSheet: void save(java.io.File)>", "callPathLength": 7},
+    {"method": "<com.github.miachm.sods.StyleWriter: void writeCellStyle(javax.xml.stream.XMLStreamWriter,com.github.miachm.sods.Style,java.lang.String)>", "entryPoint": "<com.github.miachm.sods.SpreadSheet: void save(java.io.File)>", "callPathLength": 6},
+    {"method": "<com.github.miachm.sods.Sheet$lambda_applyUniformWriteRects_3__34: void call(com.github.miachm.sods.Cell,int,int)>", "entryPoint": "<com.github.miachm.sods.SpreadSheet: void <init>(java.io.File)>", "callPathLength": 12}
+  ]
+}

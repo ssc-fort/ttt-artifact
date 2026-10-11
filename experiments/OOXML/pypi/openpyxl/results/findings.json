@@ -1,0 +1,4308 @@
+{
+  "target": "openpyxl",
+  "analysisMillis": 147,
+  "composites": [
+    {
+      "container": "chart._chart.ChartBase",
+      "component": "chart._chart.ChartBase",
+      "intermediate": null,
+      "field": "_charts",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "chartsheet.chartsheet.Chartsheet",
+      "component": "chartsheet.chartsheet.Chartsheet",
+      "intermediate": null,
+      "field": "_charts",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "packaging.custom.CustomPropertyList",
+      "component": "packaging.custom.CustomPropertyList",
+      "intermediate": null,
+      "field": "props",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "pivot.table.ConditionalFormatList",
+      "component": "pivot.table.ConditionalFormatList",
+      "intermediate": null,
+      "field": "conditionalFormat",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "utils.indexed_list.IndexedList",
+      "component": "utils.indexed_list.IndexedList",
+      "intermediate": null,
+      "field": "_dict",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "workbook.workbook.Workbook",
+      "component": "workbook.workbook.Workbook",
+      "intermediate": null,
+      "field": "_sheets",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "workbook.workbook.Workbook",
+      "component": "workbook.workbook.Workbook",
+      "intermediate": null,
+      "field": "_pivots",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "workbook.workbook.Workbook",
+      "component": "workbook.workbook.Workbook",
+      "intermediate": null,
+      "field": "_external_links",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "workbook.workbook.Workbook",
+      "component": "workbook.workbook.Workbook",
+      "intermediate": null,
+      "field": "views",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "workbook.workbook.Workbook",
+      "component": "workbook.workbook.Workbook",
+      "intermediate": null,
+      "field": "_date_formats",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "workbook.workbook.Workbook",
+      "component": "workbook.workbook.Workbook",
+      "intermediate": null,
+      "field": "_timedelta_formats",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet.cell_range.MultiCellRange",
+      "component": "worksheet.cell_range.MultiCellRange",
+      "intermediate": null,
+      "field": "ranges",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet.worksheet.Worksheet",
+      "component": "worksheet.worksheet.Worksheet",
+      "intermediate": null,
+      "field": "_cells",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet.worksheet.Worksheet",
+      "component": "worksheet.worksheet.Worksheet",
+      "intermediate": null,
+      "field": "_charts",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet.worksheet.Worksheet",
+      "component": "worksheet.worksheet.Worksheet",
+      "intermediate": null,
+      "field": "_images",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet.worksheet.Worksheet",
+      "component": "worksheet.worksheet.Worksheet",
+      "intermediate": null,
+      "field": "_comments",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet.worksheet.Worksheet",
+      "component": "worksheet.worksheet.Worksheet",
+      "intermediate": null,
+      "field": "_pivots",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet.worksheet.Worksheet",
+      "component": "worksheet.worksheet.Worksheet",
+      "intermediate": null,
+      "field": "_hyperlinks",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "formula.tokenizer.Tokenizer",
+      "component": "formula.tokenizer.Tokenizer",
+      "intermediate": null,
+      "field": "items",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "formula.tokenizer.Tokenizer",
+      "component": "formula.tokenizer.Tokenizer",
+      "intermediate": null,
+      "field": "token_stack",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "formula.tokenizer.Tokenizer",
+      "component": "formula.tokenizer.Tokenizer",
+      "intermediate": null,
+      "field": "token",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet._reader.WorkSheetParser",
+      "component": "worksheet._reader.WorkSheetParser",
+      "intermediate": null,
+      "field": "shared_formulae",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet._reader.WorkSheetParser",
+      "component": "worksheet._reader.WorkSheetParser",
+      "intermediate": null,
+      "field": "row_dimensions",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet._reader.WorkSheetParser",
+      "component": "worksheet._reader.WorkSheetParser",
+      "intermediate": null,
+      "field": "column_dimensions",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet._reader.WorkSheetParser",
+      "component": "worksheet._reader.WorkSheetParser",
+      "intermediate": null,
+      "field": "number_formats",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet._reader.WorkSheetParser",
+      "component": "worksheet._reader.WorkSheetParser",
+      "intermediate": null,
+      "field": "formatting",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "reader.workbook.WorkbookParser",
+      "component": "reader.workbook.WorkbookParser",
+      "intermediate": null,
+      "field": "sheets",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "formatting.formatting.ConditionalFormattingList",
+      "component": "formatting.formatting.ConditionalFormattingList",
+      "intermediate": null,
+      "field": "_cf_rules",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "reader.excel.ExcelReader",
+      "component": "reader.excel.ExcelReader",
+      "intermediate": null,
+      "field": "shared_strings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "worksheet._reader.WorksheetReader",
+      "component": "worksheet._reader.WorksheetReader",
+      "intermediate": null,
+      "field": "tables",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer.excel.ExcelWriter",
+      "component": "writer.excel.ExcelWriter",
+      "intermediate": null,
+      "field": "vba_modified",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer.excel.ExcelWriter",
+      "component": "writer.excel.ExcelWriter",
+      "intermediate": null,
+      "field": "_tables",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer.excel.ExcelWriter",
+      "component": "writer.excel.ExcelWriter",
+      "intermediate": null,
+      "field": "_charts",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer.excel.ExcelWriter",
+      "component": "writer.excel.ExcelWriter",
+      "intermediate": null,
+      "field": "_images",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer.excel.ExcelWriter",
+      "component": "writer.excel.ExcelWriter",
+      "intermediate": null,
+      "field": "_drawings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer.excel.ExcelWriter",
+      "component": "writer.excel.ExcelWriter",
+      "intermediate": null,
+      "field": "_comments",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "writer.excel.ExcelWriter",
+      "component": "writer.excel.ExcelWriter",
+      "intermediate": null,
+      "field": "_pivots",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "cell.cell.Cell",
+      "component": "cell.cell.Cell",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cell.cell.MergedCell",
+      "component": "cell.cell.MergedCell",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cell.rich_text.TextBlock",
+      "component": "cell.rich_text.TextBlock",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cell.rich_text.CellRichText",
+      "component": "cell.rich_text.CellRichText",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart._3d._3DBase",
+      "component": "chart._3d._3DBase",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart._chart.ChartBase",
+      "component": "chart._chart.ChartBase",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart._chart",
+      "component": "chart._chart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.area_chart._AreaChartBase",
+      "component": "chart.area_chart._AreaChartBase",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.area_chart.AreaChart",
+      "component": "chart.area_chart.AreaChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.area_chart.AreaChart3D",
+      "component": "chart.area_chart.AreaChart3D",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.axis.NumericAxis",
+      "component": "chart.axis.NumericAxis",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.axis.TextAxis",
+      "component": "chart.axis.TextAxis",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.axis.DateAxis",
+      "component": "chart.axis.DateAxis",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.axis.SeriesAxis",
+      "component": "chart.axis.SeriesAxis",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.bar_chart._BarChartBase",
+      "component": "chart.bar_chart._BarChartBase",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.bar_chart.BarChart",
+      "component": "chart.bar_chart.BarChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.bar_chart.BarChart3D",
+      "component": "chart.bar_chart.BarChart3D",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.bubble_chart.BubbleChart",
+      "component": "chart.bubble_chart.BubbleChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.chartspace.ChartSpace",
+      "component": "chart.chartspace.ChartSpace",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.data_source.NumberValueDescriptor",
+      "component": "chart.data_source.NumberValueDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.descriptors.NumberFormatDescriptor",
+      "component": "chart.descriptors.NumberFormatDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.label.DataLabel",
+      "component": "chart.label.DataLabel",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.label.DataLabelList",
+      "component": "chart.label.DataLabelList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.line_chart._LineChartBase",
+      "component": "chart.line_chart._LineChartBase",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.line_chart.LineChart",
+      "component": "chart.line_chart.LineChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.line_chart.LineChart3D",
+      "component": "chart.line_chart.LineChart3D",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.pie_chart._PieChartBase",
+      "component": "chart.pie_chart._PieChartBase",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.pie_chart.PieChart",
+      "component": "chart.pie_chart.PieChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.pie_chart.DoughnutChart",
+      "component": "chart.pie_chart.DoughnutChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.pie_chart.ProjectedPieChart",
+      "component": "chart.pie_chart.ProjectedPieChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.plotarea.PlotArea",
+      "component": "chart.plotarea.PlotArea",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.radar_chart.RadarChart",
+      "component": "chart.radar_chart.RadarChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.scatter_chart.ScatterChart",
+      "component": "chart.scatter_chart.ScatterChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.series.Series",
+      "component": "chart.series.Series",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.stock_chart.StockChart",
+      "component": "chart.stock_chart.StockChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.surface_chart._SurfaceChartBase",
+      "component": "chart.surface_chart._SurfaceChartBase",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.surface_chart.SurfaceChart3D",
+      "component": "chart.surface_chart.SurfaceChart3D",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.surface_chart.SurfaceChart",
+      "component": "chart.surface_chart.SurfaceChart",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.text.Text",
+      "component": "chart.text.Text",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.title.TitleDescriptor",
+      "component": "chart.title.TitleDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chartsheet.chartsheet.Chartsheet",
+      "component": "chartsheet.chartsheet.Chartsheet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "comments.comment_sheet.CommentSheet",
+      "component": "comments.comment_sheet.CommentSheet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "compat.singleton.Singleton",
+      "component": "compat.singleton.Singleton",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "compat.singleton.Cached",
+      "component": "compat.singleton.Cached",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.MetaStrict",
+      "component": "descriptors.MetaStrict",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.MetaSerialisable",
+      "component": "descriptors.MetaSerialisable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.Typed",
+      "component": "descriptors.base.Typed",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.Convertible",
+      "component": "descriptors.base.Convertible",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.Max",
+      "component": "descriptors.base.Max",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.Min",
+      "component": "descriptors.base.Min",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.Set",
+      "component": "descriptors.base.Set",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.NoneSet",
+      "component": "descriptors.base.NoneSet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.Bool",
+      "component": "descriptors.base.Bool",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.Length",
+      "component": "descriptors.base.Length",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.Default",
+      "component": "descriptors.base.Default",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.MatchPattern",
+      "component": "descriptors.base.MatchPattern",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.base.DateTime",
+      "component": "descriptors.base.DateTime",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.container.ElementList",
+      "component": "descriptors.container.ElementList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.excel.Percentage",
+      "component": "descriptors.excel.Percentage",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.excel.CellRange",
+      "component": "descriptors.excel.CellRange",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.nested.Nested",
+      "component": "descriptors.nested.Nested",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.sequence.Sequence",
+      "component": "descriptors.sequence.Sequence",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.sequence.NestedSequence",
+      "component": "descriptors.sequence.NestedSequence",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.sequence.MultiSequence",
+      "component": "descriptors.sequence.MultiSequence",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.serialisable.Serialisable",
+      "component": "descriptors.serialisable.Serialisable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.slots.AutoSlotProperties",
+      "component": "descriptors.slots.AutoSlotProperties",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.colors.ColorChoiceDescriptor",
+      "component": "drawing.colors.ColorChoiceDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.effect.GlowEffect",
+      "component": "drawing.effect.GlowEffect",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.effect.InnerShadowEffect",
+      "component": "drawing.effect.InnerShadowEffect",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.effect.OuterShadow",
+      "component": "drawing.effect.OuterShadow",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.effect.PresetShadowEffect",
+      "component": "drawing.effect.PresetShadowEffect",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.spreadsheet_drawing.AbsoluteAnchor",
+      "component": "drawing.spreadsheet_drawing.AbsoluteAnchor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.spreadsheet_drawing.OneCellAnchor",
+      "component": "drawing.spreadsheet_drawing.OneCellAnchor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.spreadsheet_drawing.TwoCellAnchor",
+      "component": "drawing.spreadsheet_drawing.TwoCellAnchor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "formatting.rule.ValueDescriptor",
+      "component": "formatting.rule.ValueDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "formula.translate.Translator",
+      "component": "formula.translate.Translator",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.core.QualifiedDateTime",
+      "component": "packaging.core.QualifiedDateTime",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.custom._CustomDocumentProperty",
+      "component": "packaging.custom._CustomDocumentProperty",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.custom._CustomDocumentPropertyList",
+      "component": "packaging.custom._CustomDocumentPropertyList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.custom.CustomPropertyList",
+      "component": "packaging.custom.CustomPropertyList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.extended.ExtendedProperties",
+      "component": "packaging.extended.ExtendedProperties",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.manifest.Manifest",
+      "component": "packaging.manifest.Manifest",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.relationship.RelationshipList",
+      "component": "packaging.relationship.RelationshipList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.workbook.WorkbookPackage",
+      "component": "packaging.workbook.WorkbookPackage",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "pivot.cache.CacheDefinition",
+      "component": "pivot.cache.CacheDefinition",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "pivot.record.RecordList",
+      "component": "pivot.record.RecordList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "pivot.table.ConditionalFormatList",
+      "component": "pivot.table.ConditionalFormatList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "pivot.table.TableDefinition",
+      "component": "pivot.table.TableDefinition",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.cell_style.StyleArray",
+      "component": "styles.cell_style.StyleArray",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.colors.RGB",
+      "component": "styles.colors.RGB",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.colors.Color",
+      "component": "styles.colors.Color",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.colors.ColorDescriptor",
+      "component": "styles.colors.ColorDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.differential.DifferentialStyleList",
+      "component": "styles.differential.DifferentialStyleList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.fills.Fill",
+      "component": "styles.fills.Fill",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.fills.PatternFill",
+      "component": "styles.fills.PatternFill",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.fills.StopList",
+      "component": "styles.fills.StopList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.fills.GradientFill",
+      "component": "styles.fills.GradientFill",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.fonts.Font",
+      "component": "styles.fonts.Font",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.named_styles.NamedStyle",
+      "component": "styles.named_styles.NamedStyle",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.named_styles.NamedStyleList",
+      "component": "styles.named_styles.NamedStyleList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.numbers.NumberFormatDescriptor",
+      "component": "styles.numbers.NumberFormatDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.proxy.StyleProxy",
+      "component": "styles.proxy.StyleProxy",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.stylesheet.Stylesheet",
+      "component": "styles.stylesheet.Stylesheet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "utils.bound_dictionary.BoundDictionary",
+      "component": "utils.bound_dictionary.BoundDictionary",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "utils.indexed_list.IndexedList",
+      "component": "utils.indexed_list.IndexedList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "workbook.defined_name.DefinedNameDict",
+      "component": "workbook.defined_name.DefinedNameDict",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "workbook.external_link.external.ExternalLink",
+      "component": "workbook.external_link.external.ExternalLink",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "workbook.protection.WorkbookProtection",
+      "component": "workbook.protection.WorkbookProtection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "workbook.workbook.Workbook",
+      "component": "workbook.workbook.Workbook",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet._write_only.WriteOnlyWorksheet",
+      "component": "worksheet._write_only.WriteOnlyWorksheet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet._writer.WorksheetWriter",
+      "component": "worksheet._writer.WorksheetWriter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.cell_range.MultiCellRange",
+      "component": "worksheet.cell_range.MultiCellRange",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.datavalidation.DataValidationList",
+      "component": "worksheet.datavalidation.DataValidationList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.dimensions.Dimension",
+      "component": "worksheet.dimensions.Dimension",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.dimensions.RowDimension",
+      "component": "worksheet.dimensions.RowDimension",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.dimensions.ColumnDimension",
+      "component": "worksheet.dimensions.ColumnDimension",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.dimensions.DimensionHolder",
+      "component": "worksheet.dimensions.DimensionHolder",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.filters.StringFilter",
+      "component": "worksheet.filters.StringFilter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.merge.MergeCell",
+      "component": "worksheet.merge.MergeCell",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.merge.MergedCellRange",
+      "component": "worksheet.merge.MergedCellRange",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.page.PrintPageSetup",
+      "component": "worksheet.page.PrintPageSetup",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.pagebreak.RowBreak",
+      "component": "worksheet.pagebreak.RowBreak",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.print_settings.PrintArea",
+      "component": "worksheet.print_settings.PrintArea",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.protection.SheetProtection",
+      "component": "worksheet.protection.SheetProtection",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.related.Related",
+      "component": "worksheet.related.Related",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.scenario.ScenarioList",
+      "component": "worksheet.scenario.ScenarioList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.table.TableColumn",
+      "component": "worksheet.table.TableColumn",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.table.TableNameDescriptor",
+      "component": "worksheet.table.TableNameDescriptor",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.table.Table",
+      "component": "worksheet.table.Table",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.table.TablePartList",
+      "component": "worksheet.table.TablePartList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.table.TableList",
+      "component": "worksheet.table.TableList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.worksheet.Worksheet",
+      "component": "worksheet.worksheet.Worksheet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "formula.tokenizer.Tokenizer",
+      "component": "formula.tokenizer.Tokenizer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.nested.NestedBool",
+      "component": "descriptors.nested.NestedBool",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "descriptors.sequence.ValueSequence",
+      "component": "descriptors.sequence.ValueSequence",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "xml.functions",
+      "component": "xml.functions",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "utils.escape",
+      "component": "utils.escape",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.header_footer.HeaderFooterItem",
+      "component": "worksheet.header_footer.HeaderFooterItem",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet._reader.WorkSheetParser",
+      "component": "worksheet._reader.WorkSheetParser",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet._read_only.ReadOnlyWorksheet",
+      "component": "worksheet._read_only.ReadOnlyWorksheet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "comments.shape_writer",
+      "component": "comments.shape_writer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "comments.shape_writer.ShapeWriter",
+      "component": "comments.shape_writer.ShapeWriter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "utils.cell",
+      "component": "utils.cell",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "workbook._writer.WorkbookWriter",
+      "component": "workbook._writer.WorkbookWriter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet._writer",
+      "component": "worksheet._writer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.cell_style.CellStyle",
+      "component": "styles.cell_style.CellStyle",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.cell_style.CellStyleList",
+      "component": "styles.cell_style.CellStyleList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.named_styles._NamedCellStyleList",
+      "component": "styles.named_styles._NamedCellStyleList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "chart.reference.Reference",
+      "component": "chart.reference.Reference",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "comments.comments.Comment",
+      "component": "comments.comments.Comment",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reader.workbook.WorkbookParser",
+      "component": "reader.workbook.WorkbookParser",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet.cell_range.CellRange",
+      "component": "worksheet.cell_range.CellRange",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "formatting.formatting.ConditionalFormattingList",
+      "component": "formatting.formatting.ConditionalFormattingList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "drawing.image.Image",
+      "component": "drawing.image.Image",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.styleable.StyleableObject",
+      "component": "styles.styleable.StyleableObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "compat",
+      "component": "compat",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.relationship.Relationship",
+      "component": "packaging.relationship.Relationship",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "cell.cell",
+      "component": "cell.cell",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "workbook.defined_name.DefinedName",
+      "component": "workbook.defined_name.DefinedName",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reader.excel.ExcelReader",
+      "component": "reader.excel.ExcelReader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "styles.stylesheet",
+      "component": "styles.stylesheet",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "worksheet._reader.WorksheetReader",
+      "component": "worksheet._reader.WorksheetReader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "packaging.relationship",
+      "component": "packaging.relationship",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reader.drawings",
+      "component": "reader.drawings",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "workbook.external_link.external",
+      "component": "workbook.external_link.external",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writer.excel",
+      "component": "writer.excel",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "writer.excel.ExcelWriter",
+      "component": "writer.excel.ExcelWriter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "cell.cell.Cell.__init__",
+      "componentType": "cell.cell.Cell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.cell.MergedCell.__init__",
+      "componentType": "cell.cell.MergedCell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.TextBlock.to_tree",
+      "componentType": "cell.rich_text.TextBlock",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.CellRichText.__init__",
+      "componentType": "cell.rich_text.CellRichText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.CellRichText.from_tree",
+      "componentType": "cell.rich_text.CellRichText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.CellRichText.__iadd__",
+      "componentType": "cell.rich_text.CellRichText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.CellRichText.__setitem__",
+      "componentType": "cell.rich_text.CellRichText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.CellRichText.append",
+      "componentType": "cell.rich_text.CellRichText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.CellRichText.extend",
+      "componentType": "cell.rich_text.CellRichText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.CellRichText.to_tree",
+      "componentType": "cell.rich_text.CellRichText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart._3d._3DBase.__init__",
+      "componentType": "chart._3d._3DBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart._chart.ChartBase.__init__",
+      "componentType": "chart._chart.ChartBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart._chart.ChartBase.to_tree",
+      "componentType": "chart._chart.ChartBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart._chart.ChartBase.append",
+      "componentType": "chart._chart.ChartBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart._chart.PlotArea",
+      "componentType": "chart._chart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.area_chart._AreaChartBase.__init__",
+      "componentType": "chart.area_chart._AreaChartBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.area_chart.AreaChart.__init__",
+      "componentType": "chart.area_chart.AreaChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.area_chart.AreaChart3D.__init__",
+      "componentType": "chart.area_chart.AreaChart3D",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.axis.NumericAxis.__init__",
+      "componentType": "chart.axis.NumericAxis",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.axis.NumericAxis.from_tree",
+      "componentType": "chart.axis.NumericAxis",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.axis.TextAxis.__init__",
+      "componentType": "chart.axis.TextAxis",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.axis.DateAxis.__init__",
+      "componentType": "chart.axis.DateAxis",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.axis.SeriesAxis.__init__",
+      "componentType": "chart.axis.SeriesAxis",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.bar_chart._BarChartBase.__init__",
+      "componentType": "chart.bar_chart._BarChartBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.bar_chart.BarChart.__init__",
+      "componentType": "chart.bar_chart.BarChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.bar_chart.BarChart3D.__init__",
+      "componentType": "chart.bar_chart.BarChart3D",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.bubble_chart.BubbleChart.__init__",
+      "componentType": "chart.bubble_chart.BubbleChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.chartspace.ChartSpace.to_tree",
+      "componentType": "chart.chartspace.ChartSpace",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.data_source.NumberValueDescriptor.__set__",
+      "componentType": "chart.data_source.NumberValueDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.descriptors.NumberFormatDescriptor.__set__",
+      "componentType": "chart.descriptors.NumberFormatDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.label.DataLabel.__init__",
+      "componentType": "chart.label.DataLabel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.label.DataLabelList.__init__",
+      "componentType": "chart.label.DataLabelList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.line_chart._LineChartBase.__init__",
+      "componentType": "chart.line_chart._LineChartBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.line_chart.LineChart.__init__",
+      "componentType": "chart.line_chart.LineChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.line_chart.LineChart3D.__init__",
+      "componentType": "chart.line_chart.LineChart3D",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.pie_chart._PieChartBase.__init__",
+      "componentType": "chart.pie_chart._PieChartBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.pie_chart.PieChart.__init__",
+      "componentType": "chart.pie_chart.PieChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.pie_chart.DoughnutChart.__init__",
+      "componentType": "chart.pie_chart.DoughnutChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.pie_chart.ProjectedPieChart.__init__",
+      "componentType": "chart.pie_chart.ProjectedPieChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.plotarea.PlotArea.to_tree",
+      "componentType": "chart.plotarea.PlotArea",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.plotarea.PlotArea.from_tree",
+      "componentType": "chart.plotarea.PlotArea",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.radar_chart.RadarChart.__init__",
+      "componentType": "chart.radar_chart.RadarChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.scatter_chart.ScatterChart.__init__",
+      "componentType": "chart.scatter_chart.ScatterChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.series.Series.to_tree",
+      "componentType": "chart.series.Series",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.stock_chart.StockChart.__init__",
+      "componentType": "chart.stock_chart.StockChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.surface_chart._SurfaceChartBase.__init__",
+      "componentType": "chart.surface_chart._SurfaceChartBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.surface_chart.SurfaceChart3D.__init__",
+      "componentType": "chart.surface_chart.SurfaceChart3D",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.surface_chart.SurfaceChart.__init__",
+      "componentType": "chart.surface_chart.SurfaceChart",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.text.Text.to_tree",
+      "componentType": "chart.text.Text",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.title.TitleDescriptor.__set__",
+      "componentType": "chart.title.TitleDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chartsheet.chartsheet.Chartsheet.__init__",
+      "componentType": "chartsheet.chartsheet.Chartsheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chartsheet.chartsheet.Chartsheet.to_tree",
+      "componentType": "chartsheet.chartsheet.Chartsheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "comments.comment_sheet.CommentSheet.to_tree",
+      "componentType": "comments.comment_sheet.CommentSheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "compat.singleton.Singleton.__init__",
+      "componentType": "compat.singleton.Singleton",
+      "flowConfirmed": true
+    },
+    {
+      "method": "compat.singleton.Singleton.__call__",
+      "componentType": "compat.singleton.Singleton",
+      "flowConfirmed": true
+    },
+    {
+      "method": "compat.singleton.Cached.__init__",
+      "componentType": "compat.singleton.Cached",
+      "flowConfirmed": true
+    },
+    {
+      "method": "compat.singleton.Cached.__call__",
+      "componentType": "compat.singleton.Cached",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.MetaStrict.__new__",
+      "componentType": "descriptors.MetaStrict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.MetaSerialisable.__new__",
+      "componentType": "descriptors.MetaSerialisable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Typed.__init__",
+      "componentType": "descriptors.base.Typed",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Typed.__set__",
+      "componentType": "descriptors.base.Typed",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Convertible.__set__",
+      "componentType": "descriptors.base.Convertible",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Max.__init__",
+      "componentType": "descriptors.base.Max",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Max.__set__",
+      "componentType": "descriptors.base.Max",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Min.__init__",
+      "componentType": "descriptors.base.Min",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Min.__set__",
+      "componentType": "descriptors.base.Min",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Set.__init__",
+      "componentType": "descriptors.base.Set",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Set.__set__",
+      "componentType": "descriptors.base.Set",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.NoneSet.__init__",
+      "componentType": "descriptors.base.NoneSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.NoneSet.__set__",
+      "componentType": "descriptors.base.NoneSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Bool.__set__",
+      "componentType": "descriptors.base.Bool",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Length.__init__",
+      "componentType": "descriptors.base.Length",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Length.__set__",
+      "componentType": "descriptors.base.Length",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.Default.__init__",
+      "componentType": "descriptors.base.Default",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.MatchPattern.__init__",
+      "componentType": "descriptors.base.MatchPattern",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.MatchPattern.__set__",
+      "componentType": "descriptors.base.MatchPattern",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.base.DateTime.__set__",
+      "componentType": "descriptors.base.DateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.container.ElementList.from_tree",
+      "componentType": "descriptors.container.ElementList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.container.ElementList.to_tree",
+      "componentType": "descriptors.container.ElementList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.container.ElementList.append",
+      "componentType": "descriptors.container.ElementList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.excel.Percentage.__set__",
+      "componentType": "descriptors.excel.Percentage",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.excel.CellRange.__set__",
+      "componentType": "descriptors.excel.CellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.nested.Nested.__set__",
+      "componentType": "descriptors.nested.Nested",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.sequence.Sequence.__set__",
+      "componentType": "descriptors.sequence.Sequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.sequence.Sequence.to_tree",
+      "componentType": "descriptors.sequence.Sequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.sequence.NestedSequence.to_tree",
+      "componentType": "descriptors.sequence.NestedSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.sequence.NestedSequence.from_tree",
+      "componentType": "descriptors.sequence.NestedSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.sequence.MultiSequence.__set__",
+      "componentType": "descriptors.sequence.MultiSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.sequence.MultiSequence.to_tree",
+      "componentType": "descriptors.sequence.MultiSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.serialisable.Serialisable.from_tree",
+      "componentType": "descriptors.serialisable.Serialisable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.serialisable.Serialisable.to_tree",
+      "componentType": "descriptors.serialisable.Serialisable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.slots.AutoSlotProperties.__new__",
+      "componentType": "descriptors.slots.AutoSlotProperties",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.colors.ColorChoiceDescriptor.__set__",
+      "componentType": "drawing.colors.ColorChoiceDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.effect.GlowEffect.__init__",
+      "componentType": "drawing.effect.GlowEffect",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.effect.InnerShadowEffect.__init__",
+      "componentType": "drawing.effect.InnerShadowEffect",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.effect.OuterShadow.__init__",
+      "componentType": "drawing.effect.OuterShadow",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.effect.PresetShadowEffect.__init__",
+      "componentType": "drawing.effect.PresetShadowEffect",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.spreadsheet_drawing.AbsoluteAnchor.__init__",
+      "componentType": "drawing.spreadsheet_drawing.AbsoluteAnchor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.spreadsheet_drawing.OneCellAnchor.__init__",
+      "componentType": "drawing.spreadsheet_drawing.OneCellAnchor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.spreadsheet_drawing.TwoCellAnchor.__init__",
+      "componentType": "drawing.spreadsheet_drawing.TwoCellAnchor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formatting.rule.ValueDescriptor.__set__",
+      "componentType": "formatting.rule.ValueDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formula.translate.Translator.translate_range",
+      "componentType": "formula.translate.Translator",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.core.QualifiedDateTime.to_tree",
+      "componentType": "packaging.core.QualifiedDateTime",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.custom._CustomDocumentProperty.to_tree",
+      "componentType": "packaging.custom._CustomDocumentProperty",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.custom._CustomDocumentPropertyList.to_tree",
+      "componentType": "packaging.custom._CustomDocumentPropertyList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.custom.CustomPropertyList.from_tree",
+      "componentType": "packaging.custom.CustomPropertyList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.custom.CustomPropertyList.append",
+      "componentType": "packaging.custom.CustomPropertyList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.custom.CustomPropertyList.to_tree",
+      "componentType": "packaging.custom.CustomPropertyList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.extended.ExtendedProperties.to_tree",
+      "componentType": "packaging.extended.ExtendedProperties",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.manifest.Manifest.to_tree",
+      "componentType": "packaging.manifest.Manifest",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.manifest.Manifest.append",
+      "componentType": "packaging.manifest.Manifest",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.relationship.RelationshipList.append",
+      "componentType": "packaging.relationship.RelationshipList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.relationship.RelationshipList.to_tree",
+      "componentType": "packaging.relationship.RelationshipList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.workbook.WorkbookPackage.to_tree",
+      "componentType": "packaging.workbook.WorkbookPackage",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.cache.CacheDefinition.to_tree",
+      "componentType": "pivot.cache.CacheDefinition",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.record.RecordList.to_tree",
+      "componentType": "pivot.record.RecordList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.table.ConditionalFormatList.to_tree",
+      "componentType": "pivot.table.ConditionalFormatList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.table.TableDefinition.to_tree",
+      "componentType": "pivot.table.TableDefinition",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.cell_style.StyleArray.__new__",
+      "componentType": "styles.cell_style.StyleArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.colors.RGB.__set__",
+      "componentType": "styles.colors.RGB",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.colors.Color.__add__",
+      "componentType": "styles.colors.Color",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.colors.ColorDescriptor.__set__",
+      "componentType": "styles.colors.ColorDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.differential.DifferentialStyleList.append",
+      "componentType": "styles.differential.DifferentialStyleList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.fills.Fill.from_tree",
+      "componentType": "styles.fills.Fill",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.fills.PatternFill.to_tree",
+      "componentType": "styles.fills.PatternFill",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.fills.StopList.__set__",
+      "componentType": "styles.fills.StopList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.fills.GradientFill.to_tree",
+      "componentType": "styles.fills.GradientFill",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.fonts.Font.from_tree",
+      "componentType": "styles.fonts.Font",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.named_styles.NamedStyle.__setattr__",
+      "componentType": "styles.named_styles.NamedStyle",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.named_styles.NamedStyleList.__init__",
+      "componentType": "styles.named_styles.NamedStyleList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.named_styles.NamedStyleList.__getitem__",
+      "componentType": "styles.named_styles.NamedStyleList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.named_styles.NamedStyleList.append",
+      "componentType": "styles.named_styles.NamedStyleList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.numbers.NumberFormatDescriptor.__set__",
+      "componentType": "styles.numbers.NumberFormatDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.proxy.StyleProxy.__setattr__",
+      "componentType": "styles.proxy.StyleProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.proxy.StyleProxy.copy",
+      "componentType": "styles.proxy.StyleProxy",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet.from_tree",
+      "componentType": "styles.stylesheet.Stylesheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet.to_tree",
+      "componentType": "styles.stylesheet.Stylesheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.bound_dictionary.BoundDictionary.__init__",
+      "componentType": "utils.bound_dictionary.BoundDictionary",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.bound_dictionary.BoundDictionary.__getitem__",
+      "componentType": "utils.bound_dictionary.BoundDictionary",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.indexed_list.IndexedList.append",
+      "componentType": "utils.indexed_list.IndexedList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.defined_name.DefinedNameDict.__setitem__",
+      "componentType": "workbook.defined_name.DefinedNameDict",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.external_link.external.ExternalLink.to_tree",
+      "componentType": "workbook.external_link.external.ExternalLink",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.protection.WorkbookProtection.from_tree",
+      "componentType": "workbook.protection.WorkbookProtection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.workbook.Workbook.remove",
+      "componentType": "workbook.workbook.Workbook",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.workbook.Workbook.index",
+      "componentType": "workbook.workbook.Workbook",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.workbook.Workbook.copy_worksheet",
+      "componentType": "workbook.workbook.Workbook",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.workbook.Workbook.close",
+      "componentType": "workbook.workbook.Workbook",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet.__init__",
+      "componentType": "worksheet._write_only.WriteOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet.close",
+      "componentType": "worksheet._write_only.WriteOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.close",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.read",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.cell_range.MultiCellRange.sorted",
+      "componentType": "worksheet.cell_range.MultiCellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.cell_range.MultiCellRange.add",
+      "componentType": "worksheet.cell_range.MultiCellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.cell_range.MultiCellRange.remove",
+      "componentType": "worksheet.cell_range.MultiCellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.datavalidation.DataValidationList.append",
+      "componentType": "worksheet.datavalidation.DataValidationList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.datavalidation.DataValidationList.to_tree",
+      "componentType": "worksheet.datavalidation.DataValidationList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.dimensions.Dimension.__init__",
+      "componentType": "worksheet.dimensions.Dimension",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.dimensions.RowDimension.__init__",
+      "componentType": "worksheet.dimensions.RowDimension",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.dimensions.ColumnDimension.__init__",
+      "componentType": "worksheet.dimensions.ColumnDimension",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.dimensions.DimensionHolder.__init__",
+      "componentType": "worksheet.dimensions.DimensionHolder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.dimensions.DimensionHolder.to_tree",
+      "componentType": "worksheet.dimensions.DimensionHolder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.filters.StringFilter.to_tree",
+      "componentType": "worksheet.filters.StringFilter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.merge.MergeCell.__init__",
+      "componentType": "worksheet.merge.MergeCell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.merge.MergedCellRange.__init__",
+      "componentType": "worksheet.merge.MergedCellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.page.PrintPageSetup.from_tree",
+      "componentType": "worksheet.page.PrintPageSetup",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.pagebreak.RowBreak.append",
+      "componentType": "worksheet.pagebreak.RowBreak",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.print_settings.PrintArea.__init__",
+      "componentType": "worksheet.print_settings.PrintArea",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.print_settings.PrintArea.__eq__",
+      "componentType": "worksheet.print_settings.PrintArea",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.protection.SheetProtection.set_password",
+      "componentType": "worksheet.protection.SheetProtection",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.related.Related.to_tree",
+      "componentType": "worksheet.related.Related",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.scenario.ScenarioList.append",
+      "componentType": "worksheet.scenario.ScenarioList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.table.TableColumn.__iter__",
+      "componentType": "worksheet.table.TableColumn",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.table.TableColumn.from_tree",
+      "componentType": "worksheet.table.TableColumn",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.table.TableNameDescriptor.__set__",
+      "componentType": "worksheet.table.TableNameDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.table.Table.to_tree",
+      "componentType": "worksheet.table.Table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.table.TablePartList.append",
+      "componentType": "worksheet.table.TablePartList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.table.TableList.get",
+      "componentType": "worksheet.table.TableList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.table.TableList.items",
+      "componentType": "worksheet.table.TableList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.__init__",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formula.tokenizer.Tokenizer.save_token",
+      "componentType": "formula.tokenizer.Tokenizer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formula.tokenizer.Tokenizer.check_scientific_notation",
+      "componentType": "formula.tokenizer.Tokenizer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet._invalid_row",
+      "componentType": "worksheet._write_only.WriteOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet._get_writer",
+      "componentType": "worksheet._write_only.WriteOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.fills.PatternFill._from_tree",
+      "componentType": "styles.fills.PatternFill",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.nested.NestedBool.from_tree",
+      "componentType": "descriptors.nested.NestedBool",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.sequence.ValueSequence.from_tree",
+      "componentType": "descriptors.sequence.ValueSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "descriptors.nested.Nested.from_tree",
+      "componentType": "descriptors.nested.Nested",
+      "flowConfirmed": true
+    },
+    {
+      "method": "xml.functions.localname",
+      "componentType": "xml.functions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.escape.unescape",
+      "componentType": "utils.escape",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.header_footer.HeaderFooterItem.from_tree",
+      "componentType": "worksheet.header_footer.HeaderFooterItem",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._reader.WorkSheetParser.parse_dimensions",
+      "componentType": "worksheet._reader.WorkSheetParser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._read_only.ReadOnlyWorksheet._get_size",
+      "componentType": "worksheet._read_only.ReadOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._read_only.ReadOnlyWorksheet.__init__",
+      "componentType": "worksheet._read_only.ReadOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_dimensions",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_properties",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_format",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_views",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_cols",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_top",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_row",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.rows",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_rows",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "comments.shape_writer._shape_factory",
+      "componentType": "comments.shape_writer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "comments.shape_writer.ShapeWriter.add_comment_shape",
+      "componentType": "comments.shape_writer.ShapeWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "comments.shape_writer.ShapeWriter.write",
+      "componentType": "comments.shape_writer.ShapeWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.cell.quote_sheetname",
+      "componentType": "utils.cell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write_names",
+      "componentType": "workbook._writer.WorkbookWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write_pivots",
+      "componentType": "workbook._writer.WorkbookWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write_refs",
+      "componentType": "workbook._writer.WorkbookWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write_worksheets",
+      "componentType": "workbook._writer.WorkbookWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write",
+      "componentType": "workbook._writer.WorkbookWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.get_stream",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.create_temporary_file",
+      "componentType": "worksheet._writer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.__init__",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet._normalise_numbers",
+      "componentType": "styles.stylesheet.Stylesheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.cell_style.CellStyle.to_array",
+      "componentType": "styles.cell_style.CellStyle",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.cell_style.CellStyleList._to_array",
+      "componentType": "styles.cell_style.CellStyleList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.named_styles._NamedCellStyleList.remove_duplicates",
+      "componentType": "styles.named_styles._NamedCellStyleList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.named_styles.NamedStyle.__init__",
+      "componentType": "styles.named_styles.NamedStyle",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet._expand_named_style",
+      "componentType": "styles.stylesheet.Stylesheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet._merge_named_styles",
+      "componentType": "styles.stylesheet.Stylesheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet.__init__",
+      "componentType": "styles.stylesheet.Stylesheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.reference.Reference.__init__",
+      "componentType": "chart.reference.Reference",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.merge.MergedCellRange._get_borders",
+      "componentType": "worksheet.merge.MergedCellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.named_styles.NamedStyle._recalculate",
+      "componentType": "styles.named_styles.NamedStyle",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.named_styles.NamedStyle.bind",
+      "componentType": "styles.named_styles.NamedStyle",
+      "flowConfirmed": true
+    },
+    {
+      "method": "comments.comments.Comment.bind",
+      "componentType": "comments.comments.Comment",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.workbook.Workbook.add_named_style",
+      "componentType": "workbook.workbook.Workbook",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.workbook.Workbook._setup_styles",
+      "componentType": "workbook.workbook.Workbook",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.workbook.Workbook.__init__",
+      "componentType": "workbook.workbook.Workbook",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.workbook.WorkbookParser.__init__",
+      "componentType": "reader.workbook.WorkbookParser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet._setup",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.indexed_list.IndexedList.__init__",
+      "componentType": "utils.indexed_list.IndexedList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formula.translate.Translator.__init__",
+      "componentType": "formula.translate.Translator",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.cell_range.MultiCellRange.__init__",
+      "componentType": "worksheet.cell_range.MultiCellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_merged_cells",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_formatting",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_legacy",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_page",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_hyperlinks",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_print",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_filter",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_header",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_validations",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.table.Table._initialise_columns",
+      "componentType": "worksheet.table.Table",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_tables",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_scenarios",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_drawings",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_breaks",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_margins",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.table.ConditionalFormatList._dedupe",
+      "componentType": "pivot.table.ConditionalFormatList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.cell.range_boundaries",
+      "componentType": "utils.cell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.cell.get_column_interval",
+      "componentType": "utils.cell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.dimensions.DimensionHolder.group",
+      "componentType": "worksheet.dimensions.DimensionHolder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.cell.range_to_tuple",
+      "componentType": "utils.cell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.cell_range.CellRange.__init__",
+      "componentType": "worksheet.cell_range.CellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.indexed_list.IndexedList.add",
+      "componentType": "utils.indexed_list.IndexedList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formatting.formatting.ConditionalFormattingList.add",
+      "componentType": "formatting.formatting.ConditionalFormattingList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.differential.DifferentialStyleList.add",
+      "componentType": "styles.differential.DifferentialStyleList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_protection",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_tail",
+      "componentType": "worksheet._writer.WorksheetWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.image.Image.__init__",
+      "componentType": "drawing.image.Image",
+      "flowConfirmed": true
+    },
+    {
+      "method": "chart.reference.Reference.pop",
+      "componentType": "chart.reference.Reference",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.styleable.StyleableObject.__init__",
+      "componentType": "styles.styleable.StyleableObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "utils.cell.get_column_letter",
+      "componentType": "utils.cell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.dimensions.ColumnDimension.range",
+      "componentType": "worksheet.dimensions.ColumnDimension",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet._get_cell",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.cell",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet._cells_by_row",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.iter_rows",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.values",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.relationship.RelationshipList.get",
+      "componentType": "packaging.relationship.RelationshipList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "compat.deprecated",
+      "componentType": "compat",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.merge.MergedCellRange.format",
+      "componentType": "worksheet.merge.MergedCellRange",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.relationship.Relationship.__init__",
+      "componentType": "packaging.relationship.Relationship",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.cell.WriteOnlyCell",
+      "componentType": "cell.cell",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet._values_to_row",
+      "componentType": "worksheet._write_only.WriteOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet._write_rows",
+      "componentType": "worksheet._write_only.WriteOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet.append",
+      "componentType": "worksheet._write_only.WriteOnlyWorksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formula.tokenizer.Tokenizer._parse",
+      "componentType": "formula.tokenizer.Tokenizer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "formula.tokenizer.Tokenizer.__init__",
+      "componentType": "formula.tokenizer.Tokenizer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.defined_name.DefinedName.type",
+      "componentType": "workbook.defined_name.DefinedName",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet._invalid_row",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.append",
+      "componentType": "worksheet.worksheet.Worksheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "cell.rich_text.CellRichText._opt",
+      "componentType": "cell.rich_text.CellRichText",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_theme",
+      "componentType": "reader.excel.ExcelReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_custom",
+      "componentType": "reader.excel.ExcelReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_manifest",
+      "componentType": "reader.excel.ExcelReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_properties",
+      "componentType": "reader.excel.ExcelReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "styles.stylesheet.apply_stylesheet",
+      "componentType": "styles.stylesheet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_chartsheet",
+      "componentType": "reader.excel.ExcelReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._reader.WorksheetReader.bind_cells",
+      "componentType": "worksheet._reader.WorksheetReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "worksheet._reader.WorksheetReader.bind_all",
+      "componentType": "worksheet._reader.WorksheetReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.relationship.get_rel",
+      "componentType": "packaging.relationship",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.drawings.find_images",
+      "componentType": "reader.drawings",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_worksheets",
+      "componentType": "reader.excel.ExcelReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "packaging.relationship.get_dependents",
+      "componentType": "packaging.relationship",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.external_link.external.read_external_link",
+      "componentType": "workbook.external_link.external",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.workbook.WorkbookParser.parse",
+      "componentType": "reader.workbook.WorkbookParser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_workbook",
+      "componentType": "reader.excel.ExcelReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reader.excel.ExcelReader.read",
+      "componentType": "reader.excel.ExcelReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.table.TableDefinition._write_rels",
+      "componentType": "pivot.table.TableDefinition",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.table.TableDefinition._write",
+      "componentType": "pivot.table.TableDefinition",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.cache.CacheDefinition._write_rels",
+      "componentType": "pivot.cache.CacheDefinition",
+      "flowConfirmed": true
+    },
+    {
+      "method": "pivot.cache.CacheDefinition._write",
+      "componentType": "pivot.cache.CacheDefinition",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writer.excel.save_workbook",
+      "componentType": "writer.excel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "workbook.workbook.Workbook.save",
+      "componentType": "workbook.workbook.Workbook",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writer.excel.ExcelWriter._write_images",
+      "componentType": "writer.excel.ExcelWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writer.excel.ExcelWriter.write_data",
+      "componentType": "writer.excel.ExcelWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "writer.excel.ExcelWriter.save",
+      "componentType": "writer.excel.ExcelWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "drawing.image.Image._data",
+      "componentType": "drawing.image.Image",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "workbook.workbook.Workbook.add_named_style",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.pagebreak.RowBreak.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "packaging.relationship.get_dependents",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet._get_cell",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "worksheet.dimensions.ColumnDimension.range",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.table.Table._initialise_columns",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "formula.tokenizer.Tokenizer.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.related.Related.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet._invalid_row",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "utils.escape.unescape",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "chart.pie_chart.PieChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet._cells_by_row",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "utils.cell.range_to_tuple",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "styles.named_styles.NamedStyle.bind",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart.chartspace.ChartSpace.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.stock_chart.StockChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.container.ElementList.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.sequence.MultiSequence.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "packaging.custom.CustomPropertyList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart.axis.DateAxis.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.fills.PatternFill._from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "drawing.effect.GlowEffect.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "pivot.record.RecordList.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet._normalise_numbers",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "packaging.manifest.Manifest.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.fills.GradientFill.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "utils.cell.range_boundaries",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "packaging.relationship.RelationshipList.get",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_tail",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_margins",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "compat.deprecated",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write_worksheets",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "worksheet.dimensions.Dimension.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.label.DataLabel.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_views",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.line_chart.LineChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "packaging.extended.ExtendedProperties.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._reader.WorksheetReader.bind_all",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "comments.comments.Comment.bind",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "styles.fills.Fill.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart.bar_chart.BarChart3D.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.pie_chart._PieChartBase.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chartsheet.chartsheet.Chartsheet.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "cell.cell.MergedCell.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "chart.plotarea.PlotArea.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.axis.NumericAxis.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart.bar_chart._BarChartBase.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.table.TableList.get",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart.surface_chart.SurfaceChart3D.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "cell.rich_text.CellRichText.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_validations",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "descriptors.MetaStrict.__new__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "styles.proxy.StyleProxy.copy",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "descriptors.slots.AutoSlotProperties.__new__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_format",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.dimensions.DimensionHolder.group",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet.cell_range.MultiCellRange.add",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "reader.excel.ExcelReader.read",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 1
+    },
+    {
+      "method": "chart.bar_chart.BarChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.datavalidation.DataValidationList.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_merged_cells",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.iter_rows",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "cell.rich_text.CellRichText.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "workbook.workbook.Workbook.index",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "xml.functions.localname",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_hyperlinks",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "packaging.relationship.Relationship.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "formula.translate.Translator.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.fonts.Font.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_tables",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "chart.area_chart.AreaChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "packaging.relationship.get_rel",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "styles.named_styles._NamedCellStyleList.remove_duplicates",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet.close",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet._values_to_row",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "utils.indexed_list.IndexedList.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "comments.comment_sheet.CommentSheet.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.fills.PatternFill.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.base.Typed.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.styleable.StyleableObject.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.line_chart._LineChartBase.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart._3d._3DBase.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "drawing.image.Image.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet.cell_range.MultiCellRange.sorted",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "packaging.custom.CustomPropertyList.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook.protection.WorkbookProtection.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.scenario.ScenarioList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.header_footer.HeaderFooterItem.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_properties",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook.workbook.Workbook._setup_styles",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "packaging.workbook.WorkbookPackage.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "cell.rich_text.CellRichText.extend",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 8
+    },
+    {
+      "method": "chart.pie_chart.ProjectedPieChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_print",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "chart.plotarea.PlotArea.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "pivot.table.ConditionalFormatList.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.axis.NumericAxis.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "packaging.relationship.RelationshipList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "descriptors.serialisable.Serialisable.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.scatter_chart.ScatterChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "drawing.spreadsheet_drawing.TwoCellAnchor.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_page",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet.print_settings.PrintArea.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.sequence.ValueSequence.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "packaging.custom.CustomPropertyList.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.page.PrintPageSetup.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart.surface_chart._SurfaceChartBase.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.base.MatchPattern.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart._chart.PlotArea",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_chartsheet",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.merge.MergedCellRange._get_borders",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "chart.text.Text.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write_pivots",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write_names",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "reader.workbook.WorkbookParser.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart.pie_chart.DoughnutChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.area_chart.AreaChart3D.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart._chart.ChartBase.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.series.Series.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.read",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 1
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet._invalid_row",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "chartsheet.chartsheet.Chartsheet.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.merge.MergedCellRange.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "reader.workbook.WorkbookParser.parse",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "styles.cell_style.CellStyleList._to_array",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "worksheet.datavalidation.DataValidationList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_protection",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "packaging.relationship.RelationshipList.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_drawings",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "packaging.core.QualifiedDateTime.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.get_stream",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.nested.Nested.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "compat.singleton.Cached.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "pivot.table.TableDefinition.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.dimensions.DimensionHolder.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.reference.Reference.pop",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.close",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_row",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "formula.tokenizer.Tokenizer._parse",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "utils.cell.get_column_letter",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook.external_link.external.read_external_link",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "drawing.effect.PresetShadowEffect.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "cell.rich_text.CellRichText.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "utils.indexed_list.IndexedList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet._setup",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.table.Table.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.stylesheet.apply_stylesheet",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_header",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet.dimensions.RowDimension.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.axis.SeriesAxis.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_cols",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.table.TableList.items",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "workbook._writer.WorkbookWriter.write_refs",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "cell.rich_text.TextBlock.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.base.Min.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.line_chart.LineChart3D.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_filter",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet._writer.create_temporary_file",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.sequence.NestedSequence.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "descriptors.MetaSerialisable.__new__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "compat.singleton.Singleton.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.serialisable.Serialisable.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_dimensions",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "comments.shape_writer.ShapeWriter.write",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_properties",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "styles.cell_style.StyleArray.__new__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "worksheet.merge.MergeCell.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "pivot.cache.CacheDefinition.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.label.DataLabelList.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_rows",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart.surface_chart.SurfaceChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.named_styles.NamedStyleList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "descriptors.base.Set.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "drawing.spreadsheet_drawing.AbsoluteAnchor.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "chart.reference.Reference.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_legacy",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.rows",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet._read_only.ReadOnlyWorksheet._get_size",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "packaging.manifest.Manifest.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "descriptors.base.NoneSet.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.named_styles.NamedStyleList.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.axis.TextAxis.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_worksheets",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet._merge_named_styles",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "chart._chart.ChartBase.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.area_chart._AreaChartBase.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.dimensions.DimensionHolder.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.filters.StringFilter.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.differential.DifferentialStyleList.add",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "formatting.formatting.ConditionalFormattingList.add",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "reader.drawings.find_images",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.cell_range.MultiCellRange.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_custom",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "worksheet.cell_range.MultiCellRange.remove",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "cell.cell.WriteOnlyCell",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "packaging.custom._CustomDocumentPropertyList.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "pivot.table.ConditionalFormatList._dedupe",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_breaks",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet._get_writer",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "workbook.workbook.Workbook.close",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_scenarios",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet.table.TablePartList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet._reader.WorksheetReader.bind_cells",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "formula.tokenizer.Tokenizer.save_token",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "drawing.effect.InnerShadowEffect.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "utils.cell.get_column_interval",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.nested.NestedBool.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "comments.shape_writer._shape_factory",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 8
+    },
+    {
+      "method": "drawing.spreadsheet_drawing.OneCellAnchor.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook.workbook.Workbook.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "formula.tokenizer.Tokenizer.check_scientific_notation",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "descriptors.container.ElementList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "chart._chart.ChartBase.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_theme",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "packaging.custom._CustomDocumentProperty.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._reader.WorkSheetParser.parse_dimensions",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "cell.rich_text.CellRichText.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "worksheet.table.TableColumn.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "styles.cell_style.CellStyle.to_array",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "worksheet.cell_range.CellRange.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook.external_link.external.ExternalLink.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "workbook.workbook.Workbook.remove",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_top",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "descriptors.base.Default.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "utils.bound_dictionary.BoundDictionary.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.cell",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "descriptors.base.Length.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "chart.radar_chart.RadarChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._write_only.WriteOnlyWorksheet._write_rows",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "styles.named_styles.NamedStyle._recalculate",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet._read_only.ReadOnlyWorksheet.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "descriptors.sequence.Sequence.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "styles.stylesheet.Stylesheet._expand_named_style",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "styles.named_styles.NamedStyle.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.dimensions.ColumnDimension.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.sequence.NestedSequence.to_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "descriptors.base.Max.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_workbook",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "utils.indexed_list.IndexedList.add",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "descriptors.container.ElementList.from_tree",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "utils.cell.quote_sheetname",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 8
+    },
+    {
+      "method": "cell.cell.Cell.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "workbook.defined_name.DefinedName.type",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "worksheet.worksheet.Worksheet.values",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "reader.excel.ExcelReader.read_manifest",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 2
+    },
+    {
+      "method": "comments.shape_writer.ShapeWriter.add_comment_shape",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 7
+    },
+    {
+      "method": "styles.differential.DifferentialStyleList.append",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    },
+    {
+      "method": "drawing.effect.OuterShadow.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 6
+    },
+    {
+      "method": "formula.translate.Translator.translate_range",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 8
+    },
+    {
+      "method": "worksheet._writer.WorksheetWriter.write_formatting",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 4
+    },
+    {
+      "method": "chart.bubble_chart.BubbleChart.__init__",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 5
+    },
+    {
+      "method": "worksheet.merge.MergedCellRange.format",
+      "entryPoint": "reader.excel.load_workbook",
+      "callPathLength": 3
+    }
+  ]
+}

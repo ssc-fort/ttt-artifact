@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/Pickle/pypi/pickle/instances/01-nested-list",
+  "note": "ported from the pypi pickle instance. gopickle HAS been analysed and reports nothing across 88 entry points: its unpickler is a stack machine rather than a recursive descent, which is itself the interesting contrast with CPython's C unpickler."
+}

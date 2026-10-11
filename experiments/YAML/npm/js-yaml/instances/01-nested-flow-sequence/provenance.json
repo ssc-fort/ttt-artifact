@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/YAML/npm/js-yaml/results/findings.json",
+  "match": "composeNode / readFlowCollection / readBlockSequence / readBlockMapping (recursive YAML compose), reachable from loadAll",
+  "note": "Jelly-TTT-informed (Jelly call-graph backend): payload originally ported from the js-callgraph-backed npm instance for this library, which was removed when the Jelly backend replaced it (see git history); the Jelly call graph confirms this recursive traversal is reachable from the package's public entry point."
+}

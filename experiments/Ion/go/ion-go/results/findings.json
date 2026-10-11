@@ -1,0 +1,460 @@
+{
+  "target": "github.com/amazon-ion/ion-go/...",
+  "analysisMillis": 671,
+  "composites": [
+    {
+      "container": "github.com/amazon-ion/ion-go/ion.datagram",
+      "component": "github.com/amazon-ion/ion-go/ion.bufnode",
+      "intermediate": null,
+      "field": "children",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: (*github.com/amazon-ion/ion-go/ion.datagram).Append (parameter) at $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:68:4"
+      ],
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:63:2"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeArray",
+      "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:343:19"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeMap",
+      "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:262:19"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodePtr",
+      "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:254:19"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeSlice",
+      "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:318:19"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeStruct",
+      "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:369:19"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeValue",
+      "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:195:19"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeWithAnnotation",
+      "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:463:19"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.container).EmitTo",
+      "componentType": "github.com/amazon-ion/ion-go/ion.container",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:98:21"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.datagram).EmitTo",
+      "componentType": "github.com/amazon-ion/ion-go/ion.datagram",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:75:20"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.lst).WriteTo",
+      "componentType": "github.com/amazon-ion/ion-go/ion.Writer",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/symboltable.go:421:15"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeArray",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeMap",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodePtr",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeSlice",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeStruct",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeValue",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeWithAnnotation",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.container).EmitTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.container).EmitTo",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.datagram).EmitTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.datagram).EmitTo",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.lst).WriteTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.lst).WriteTo",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decode",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).Decode",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeBoolTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeDecimalTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeFloatTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeIntTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeLobTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeMap",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSlice",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).Decode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSliceTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStringTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToMap",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToStruct",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSymbolTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeTimestampTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeTo",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeToStructWithAnnotation",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Decoder).DecodeTo",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeArray",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeMap",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodePtr",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeSlice",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeStruct",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeValue",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeWithAnnotation",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.Encoder).Encode",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/amazon-ion/ion-go/ion.textWriter).beginValue",
+      "entryPoint": "(*github.com/amazon-ion/ion-go/ion.textWriter).WriteBlob",
+      "callPathLength": 2,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decode",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:185:21"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeBoolTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:367:40"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeDecimalTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:498:40"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeFloatTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:471:40"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeIntTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:430:40"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeLobTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:622:40"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeMap",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:236:26"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSlice",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:260:25"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSliceTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:782:40"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStringTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:588:40"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:636:32"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToMap",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:746:24"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToStruct",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:679:25"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSymbolTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:563:40"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeTimestampTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:531:41"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeTo",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:320:24"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeToStructWithAnnotation",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:899:25"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeArray",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:357:26"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeMap",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:284:26"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodePtr",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:258:22"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeSlice",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:328:22"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeStruct",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:373:33"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeValue",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:233:21"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeWithAnnotation",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:484:22"
+    },
+    {
+      "func": "(*github.com/amazon-ion/ion-go/ion.textWriter).beginValue",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/amazon-ion/ion-go/ion.ctxstack).peek (slice index) at $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/ctx.go:66:14"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/textwriter.go:315:24"
+    }
+  ],
+  "entryPoints": 307
+}

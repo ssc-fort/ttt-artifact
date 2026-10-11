@@ -1,0 +1,50 @@
+{
+  "target": "$ARTIFACT_ROOT/experiments/MessagePack/mvn/msgpack-core/lib/msgpack-core-0.9.12.jar",
+  "analysisMillis": 7795,
+  "composites": [
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$NilValueAccessor", "field": "nilAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$BooleanValueAccessor", "field": "booleanAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$IntegerValueAccessor", "field": "integerAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$FloatValueAccessor", "field": "floatAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$BinaryValueAccessor", "field": "binaryAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$StringValueAccessor", "field": "stringAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$ArrayValueAccessor", "field": "arrayAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$MapValueAccessor", "field": "mapAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$ExtensionValueAccessor", "field": "extensionAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$TimestampValueAccessor", "field": "timestampAccessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable", "component": "org.msgpack.value.Variable", "intermediate": "org.msgpack.value.Variable$AbstractValueAccessor", "field": "accessor", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.impl.ImmutableMapValueImpl", "component": "org.msgpack.value.Value", "intermediate": null, "field": "kvs", "kind": "ARRAY"},
+    {"container": "org.msgpack.value.impl.ImmutableArrayValueImpl", "component": "org.msgpack.value.Value", "intermediate": null, "field": "array", "kind": "ARRAY"},
+    {"container": "org.msgpack.value.Variable$NilValueAccessor", "component": "org.msgpack.value.Variable$NilValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$BooleanValueAccessor", "component": "org.msgpack.value.Variable$BooleanValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$IntegerValueAccessor", "component": "org.msgpack.value.Variable$IntegerValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$FloatValueAccessor", "component": "org.msgpack.value.Variable$FloatValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$BinaryValueAccessor", "component": "org.msgpack.value.Variable$BinaryValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$StringValueAccessor", "component": "org.msgpack.value.Variable$StringValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$ArrayValueAccessor", "component": "org.msgpack.value.Variable$ArrayValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$MapValueAccessor", "component": "org.msgpack.value.Variable$MapValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$ExtensionValueAccessor", "component": "org.msgpack.value.Variable$ExtensionValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$TimestampValueAccessor", "component": "org.msgpack.value.Variable$TimestampValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$AbstractValueAccessor", "component": "org.msgpack.value.Variable$AbstractValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$AbstractNumberValueAccessor", "component": "org.msgpack.value.Variable$AbstractValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.msgpack.value.Variable$AbstractRawValueAccessor", "component": "org.msgpack.value.Variable$AbstractValueAccessor", "intermediate": "org.msgpack.value.Variable", "field": "this$0", "kind": "INDIRECT"}
+  ],
+  "traversals": [
+    {"method": "<org.msgpack.value.Variable$AbstractValueAccessor: java.lang.String toJson()>", "componentType": "org.msgpack.value.Variable$AbstractValueAccessor", "flowConfirmed": true},
+    {"method": "<org.msgpack.value.Variable: java.lang.String toJson()>", "componentType": "org.msgpack.value.Variable", "flowConfirmed": false},
+    {"method": "<org.msgpack.value.impl.ImmutableArrayValueImpl: java.lang.String toJson()>", "componentType": "org.msgpack.value.impl.ImmutableArrayValueImpl", "flowConfirmed": false},
+    {"method": "<org.msgpack.value.impl.ImmutableArrayValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>", "componentType": "org.msgpack.value.Value", "flowConfirmed": false},
+    {"method": "<org.msgpack.value.impl.ImmutableMapValueImpl: java.lang.String toJson()>", "componentType": "org.msgpack.value.impl.ImmutableMapValueImpl", "flowConfirmed": true},
+    {"method": "<org.msgpack.value.impl.ImmutableMapValueImpl: void appendJsonKey(java.lang.StringBuilder,org.msgpack.value.Value)>", "componentType": "org.msgpack.value.Value", "flowConfirmed": false},
+    {"method": "<org.msgpack.value.impl.ImmutableMapValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>", "componentType": "org.msgpack.value.Value", "flowConfirmed": false}
+  ],
+  "triggeredTraversals": [
+    {"method": "<org.msgpack.value.Variable$AbstractValueAccessor: java.lang.String toJson()>", "entryPoint": "<org.msgpack.core.MessageUnpacker: org.msgpack.core.buffer.MessageBufferInput reset(org.msgpack.core.buffer.MessageBufferInput)>", "callPathLength": 6},
+    {"method": "<org.msgpack.value.Variable: java.lang.String toJson()>", "entryPoint": "<org.msgpack.core.MessageUnpacker: org.msgpack.core.buffer.MessageBufferInput reset(org.msgpack.core.buffer.MessageBufferInput)>", "callPathLength": 6},
+    {"method": "<org.msgpack.value.impl.ImmutableArrayValueImpl: java.lang.String toJson()>", "entryPoint": "<org.msgpack.core.MessageUnpacker: org.msgpack.core.buffer.MessageBufferInput reset(org.msgpack.core.buffer.MessageBufferInput)>", "callPathLength": 6},
+    {"method": "<org.msgpack.value.impl.ImmutableArrayValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>", "entryPoint": "<org.msgpack.core.MessageUnpacker: org.msgpack.core.buffer.MessageBufferInput reset(org.msgpack.core.buffer.MessageBufferInput)>", "callPathLength": 5},
+    {"method": "<org.msgpack.value.impl.ImmutableMapValueImpl: java.lang.String toJson()>", "entryPoint": "<org.msgpack.core.MessageUnpacker: org.msgpack.core.buffer.MessageBufferInput reset(org.msgpack.core.buffer.MessageBufferInput)>", "callPathLength": 6},
+    {"method": "<org.msgpack.value.impl.ImmutableMapValueImpl: void appendJsonKey(java.lang.StringBuilder,org.msgpack.value.Value)>", "entryPoint": "<org.msgpack.core.MessageUnpacker: org.msgpack.core.buffer.MessageBufferInput reset(org.msgpack.core.buffer.MessageBufferInput)>", "callPathLength": 7},
+    {"method": "<org.msgpack.value.impl.ImmutableMapValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>", "entryPoint": "<org.msgpack.core.MessageUnpacker: org.msgpack.core.buffer.MessageBufferInput reset(org.msgpack.core.buffer.MessageBufferInput)>", "callPathLength": 5}
+  ]
+}

@@ -1,0 +1,12 @@
+# smol-toml 1.8.0, node v25.9.0, macOS (Darwin 25.6.0), measured 2026-09-22.
+# Geometric sweep, keys doubling. One toml.parse() per row, median of 3, --max-old-space-size=8192.
+# consumed_ms is REAL MILLISECONDS here (not the harness trace's mislabelled microseconds).
+# The escalating PoV run cannot reach this range: it adds one key per level and stops at ~10,700.
+levels_L,file_bytes,consumed_ms,result
+4096,51028,3.4,ok
+8192,104276,9.5,ok
+16384,223540,35.2,ok
+32768,469300,133.4,ok
+65536,960820,514.8,ok
+131072,2006004,2126.4,ok
+262144,4234228,8963.1,ok

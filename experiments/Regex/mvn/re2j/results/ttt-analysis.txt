@@ -1,0 +1,95 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/Regex/mvn/re2j/lib/re2j-1.8.jar
+time: 8.7 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [4]
+  Composite[cont=RE2, comp=RE2, field=pooled via Machine, kind=INDIRECT]
+  Composite[cont=Machine, comp=Machine, field=re2 via RE2, kind=INDIRECT]
+  Composite[cont=Machine, comp=Machine, field=next, kind=FIELD]
+  Composite[cont=Regexp, comp=Regexp, field=subs, kind=ARRAY]
+
+METHODS with a composite-typed parameter  [85]
+  <com.google.re2j.RE2: void <init>(java.lang.String)>
+  <com.google.re2j.RE2: void <init>(java.lang.String,com.google.re2j.Prog,int,boolean)>
+  <com.google.re2j.RE2: int numberOfCapturingGroups()>
+  <com.google.re2j.RE2: int numberOfInstructions()>
+  <com.google.re2j.RE2: com.google.re2j.Machine get()>
+  <com.google.re2j.RE2: void reset()>
+  <com.google.re2j.RE2: void put(com.google.re2j.Machine,boolean)>
+  <com.google.re2j.RE2: java.lang.String toString()>
+  <com.google.re2j.RE2: int[] doExecute(com.google.re2j.MachineInput,int,int,int)>
+  <com.google.re2j.RE2: boolean match(java.lang.CharSequence)>
+  <com.google.re2j.RE2: boolean match(java.lang.CharSequence,int,int,int,int[],int)>
+  <com.google.re2j.RE2: boolean match(com.google.re2j.MatcherInput,int,int,int,int[],int)>
+  <com.google.re2j.RE2: boolean matchUTF8(byte[])>
+  <com.google.re2j.RE2: java.lang.String replaceAll(java.lang.String,java.lang.String)>
+  <com.google.re2j.RE2: java.lang.String replaceFirst(java.lang.String,java.lang.String)>
+  <com.google.re2j.RE2: java.lang.String replaceAllFunc(java.lang.String,com.google.re2j.RE2$ReplaceFunc,int)>
+  <com.google.re2j.RE2: int[] pad(int[])>
+  <com.google.re2j.RE2: void allMatches(com.google.re2j.MachineInput,int,com.google.re2j.RE2$DeliverFunc)>
+  <com.google.re2j.RE2: byte[] findUTF8(byte[])>
+  <com.google.re2j.RE2: int[] findUTF8Index(byte[])>
+  <com.google.re2j.RE2: java.lang.String find(java.lang.String)>
+  <com.google.re2j.RE2: int[] findIndex(java.lang.String)>
+  <com.google.re2j.RE2: byte[][] findUTF8Submatch(byte[])>
+  <com.google.re2j.RE2: int[] findUTF8SubmatchIndex(byte[])>
+  <com.google.re2j.RE2: java.lang.String[] findSubmatch(java.lang.String)>
+  <com.google.re2j.RE2: int[] findSubmatchIndex(java.lang.String)>
+  <com.google.re2j.RE2: java.util.List findAllUTF8(byte[],int)>
+  <com.google.re2j.RE2: java.util.List findAllUTF8Index(byte[],int)>
+  <com.google.re2j.RE2: java.util.List findAll(java.lang.String,int)>
+  <com.google.re2j.RE2: java.util.List findAllIndex(java.lang.String,int)>
+  <com.google.re2j.RE2: java.util.List findAllUTF8Submatch(byte[],int)>
+  <com.google.re2j.RE2: java.util.List findAllUTF8SubmatchIndex(byte[],int)>
+  <com.google.re2j.RE2: java.util.List findAllSubmatch(java.lang.String,int)>
+  <com.google.re2j.RE2: java.util.List findAllSubmatchIndex(java.lang.String,int)>
+  <com.google.re2j.Machine: void <init>(com.google.re2j.RE2)>
+  <com.google.re2j.Machine: void <init>(com.google.re2j.Machine)>
+  <com.google.re2j.Machine: void init(int)>
+  <com.google.re2j.Machine: void resetCap(int)>
+  <com.google.re2j.Machine: void initNewCap(int)>
+  <com.google.re2j.Machine: int[] submatches()>
+  <com.google.re2j.Machine: com.google.re2j.Machine$Thread alloc(com.google.re2j.Inst)>
+  <com.google.re2j.Machine: void free(com.google.re2j.Machine$Queue)>
+  <com.google.re2j.Machine: void free(com.google.re2j.Machine$Queue,int)>
+  <com.google.re2j.Machine: void free(com.google.re2j.Machine$Thread)>
+  <com.google.re2j.Machine: boolean match(com.google.re2j.MachineInput,int,int)>
+  <com.google.re2j.Machine: void step(com.google.re2j.Machine$Queue,com.google.re2j.Machine$Queue,int,int,int,int,int,boolean)>
+  <com.google.re2j.Machine: com.google.re2j.Machine$Thread add(com.google.re2j.Machine$Queue,int,int,int[],int,com.google.re2j.Machine$Thread)>
+  <com.google.re2j.Regexp: void <init>(com.google.re2j.Regexp$Op)>
+  <com.google.re2j.Regexp: void <init>(com.google.re2j.Regexp)>
+  <com.google.re2j.Regexp: void reinit()>
+  ... (35 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [8]
+  Traversal[<com.google.re2j.Parser: com.google.re2j.Regexp collapse(com.google.re2j.Regexp[],com.google.re2j.Regexp$Op)>  on Regexp (flow unconfirmed)]
+  Traversal[<com.google.re2j.Parser: com.google.re2j.Regexp[] factor(com.google.re2j.Regexp[],int)>  on Regexp (flow unconfirmed)]
+  Traversal[<com.google.re2j.Parser: com.google.re2j.Regexp removeLeadingString(com.google.re2j.Regexp,int)>  on Regexp]
+  Traversal[<com.google.re2j.Machine: com.google.re2j.Machine$Thread add(com.google.re2j.Machine$Queue,int,int,int[],int,com.google.re2j.Machine$Thread)>  on Machine]
+  Traversal[<com.google.re2j.Regexp: void appendTo(java.lang.StringBuilder)>  on Regexp]
+  Traversal[<com.google.re2j.Regexp: int maxCap()>  on Regexp]
+  Traversal[<com.google.re2j.Compiler: com.google.re2j.Compiler$Frag compile(com.google.re2j.Regexp)>  on Regexp]
+  Traversal[<com.google.re2j.Simplify: com.google.re2j.Regexp simplify(com.google.re2j.Regexp)>  on Regexp]
+
+TRIGGER   — traversals reachable from the entry point  [7]
+  TriggeredTraversal[<com.google.re2j.Parser: com.google.re2j.Regexp collapse(com.google.re2j.Regexp[],com.google.re2j.Regexp$Op)>  reachable from compile  (depth 7)]
+      path: compile -> compile -> compileImpl -> parse -> parseInternal -> concat -> collapse
+  TriggeredTraversal[<com.google.re2j.Parser: com.google.re2j.Regexp[] factor(com.google.re2j.Regexp[],int)>  reachable from compile  (depth 8)]
+      path: compile -> compile -> compileImpl -> parse -> parseInternal -> concat -> collapse -> factor
+  TriggeredTraversal[<com.google.re2j.Parser: com.google.re2j.Regexp removeLeadingString(com.google.re2j.Regexp,int)>  reachable from compile  (depth 9)]
+      path: compile -> compile -> compileImpl -> parse -> parseInternal -> concat -> collapse -> factor -> removeLeadingString
+  TriggeredTraversal[<com.google.re2j.Machine: com.google.re2j.Machine$Thread add(com.google.re2j.Machine$Queue,int,int,int[],int,com.google.re2j.Machine$Thread)>  reachable from matches  (depth 7)]
+      path: matches -> matches -> genMatch -> match -> doExecute -> match -> add
+  TriggeredTraversal[<com.google.re2j.Regexp: int maxCap()>  reachable from compile  (depth 4)]
+      path: compile -> compile -> compileImpl -> maxCap
+  TriggeredTraversal[<com.google.re2j.Compiler: com.google.re2j.Compiler$Frag compile(com.google.re2j.Regexp)>  reachable from compile  (depth 5)]
+      path: compile -> compile -> compileImpl -> compileRegexp -> compile
+  TriggeredTraversal[<com.google.re2j.Simplify: com.google.re2j.Regexp simplify(com.google.re2j.Regexp)>  reachable from compile  (depth 4)]
+      path: compile -> compile -> compileImpl -> simplify
+
+$ARTIFACT_ROOT/experiments/Regex/mvn/re2j/lib/re2j-1.8.jar time=  8.7s  topology=4     methods(composite)=85    traversals=8    triggered=7  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Regex/mvn/re2j/results/findings.json

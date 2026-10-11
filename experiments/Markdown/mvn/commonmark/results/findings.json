@@ -1,0 +1,30 @@
+{
+  "target": "$ARTIFACT_ROOT/experiments/Markdown/mvn/commonmark/lib/commonmark-0.28.0.jar",
+  "analysisMillis": 1852,
+  "composites": [
+    {"container": "org.commonmark.node.Node", "component": "org.commonmark.node.Node", "intermediate": null, "field": "parent", "kind": "FIELD"},
+    {"container": "org.commonmark.node.Node", "component": "org.commonmark.node.Node", "intermediate": null, "field": "firstChild", "kind": "FIELD"},
+    {"container": "org.commonmark.node.Node", "component": "org.commonmark.node.Node", "intermediate": null, "field": "lastChild", "kind": "FIELD"},
+    {"container": "org.commonmark.node.Node", "component": "org.commonmark.node.Node", "intermediate": null, "field": "prev", "kind": "FIELD"},
+    {"container": "org.commonmark.node.Node", "component": "org.commonmark.node.Node", "intermediate": null, "field": "next", "kind": "FIELD"},
+    {"container": "org.commonmark.internal.Delimiter", "component": "org.commonmark.internal.Delimiter", "intermediate": null, "field": "previous", "kind": "FIELD"},
+    {"container": "org.commonmark.internal.Delimiter", "component": "org.commonmark.internal.Delimiter", "intermediate": null, "field": "next", "kind": "FIELD"},
+    {"container": "org.commonmark.internal.Bracket", "component": "org.commonmark.internal.Bracket", "intermediate": null, "field": "previous", "kind": "FIELD"},
+    {"container": "org.commonmark.internal.StaggeredDelimiterProcessor", "component": "org.commonmark.parser.delimiter.DelimiterProcessor", "intermediate": null, "field": "processors", "kind": "COLLECTION"},
+    {"container": "org.commonmark.renderer.markdown.MarkdownRenderer$1", "component": "org.commonmark.renderer.markdown.MarkdownNodeRendererFactory", "intermediate": "org.commonmark.renderer.markdown.MarkdownRenderer", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.commonmark.renderer.markdown.CoreMarkdownNodeRenderer$ListHolder", "component": "org.commonmark.renderer.markdown.CoreMarkdownNodeRenderer$ListHolder", "intermediate": null, "field": "parent", "kind": "FIELD"},
+    {"container": "org.commonmark.renderer.text.TextContentRenderer$1", "component": "org.commonmark.renderer.text.TextContentNodeRendererFactory", "intermediate": "org.commonmark.renderer.text.TextContentRenderer", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "org.commonmark.renderer.text.CoreTextContentNodeRenderer$ListHolder", "component": "org.commonmark.renderer.text.CoreTextContentNodeRenderer$ListHolder", "intermediate": null, "field": "parent", "kind": "FIELD"},
+    {"container": "org.commonmark.renderer.html.HtmlRenderer$1", "component": "org.commonmark.renderer.html.HtmlNodeRendererFactory", "intermediate": "org.commonmark.renderer.html.HtmlRenderer", "field": "this$0", "kind": "INDIRECT"}
+  ],
+  "traversals": [
+    {"method": "<org.commonmark.internal.StaggeredDelimiterProcessor: int process(org.commonmark.parser.delimiter.DelimiterRun,org.commonmark.parser.delimiter.DelimiterRun)>", "componentType": "org.commonmark.internal.StaggeredDelimiterProcessor", "flowConfirmed": false},
+    {"method": "<org.commonmark.internal.InlineParserImpl: void mergeChildTextNodes(org.commonmark.node.Node)>", "componentType": "org.commonmark.node.Node", "flowConfirmed": true},
+    {"method": "<org.commonmark.internal.InlineParserImpl: void mergeTextNodesInclusive(org.commonmark.node.Node,org.commonmark.node.Node)>", "componentType": "org.commonmark.node.Node", "flowConfirmed": true}
+  ],
+  "triggeredTraversals": [
+    {"method": "<org.commonmark.internal.StaggeredDelimiterProcessor: int process(org.commonmark.parser.delimiter.DelimiterRun,org.commonmark.parser.delimiter.DelimiterRun)>", "entryPoint": "<org.commonmark.parser.Parser: org.commonmark.node.Node parse(java.lang.String)>", "callPathLength": 8},
+    {"method": "<org.commonmark.internal.InlineParserImpl: void mergeChildTextNodes(org.commonmark.node.Node)>", "entryPoint": "<org.commonmark.parser.Parser: org.commonmark.node.Node parse(java.lang.String)>", "callPathLength": 7},
+    {"method": "<org.commonmark.internal.InlineParserImpl: void mergeTextNodesInclusive(org.commonmark.node.Node,org.commonmark.node.Node)>", "entryPoint": "<org.commonmark.parser.Parser: org.commonmark.node.Node parse(java.lang.String)>", "callPathLength": 8}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "target": "$ARTIFACT_ROOT/experiments/json-ld/mvn/titanium-json-ld/lib/titanium-json-ld-1.7.0.jar",
+  "analysisMillis": 9180,
+  "composites": [
+    {"container": "com.apicatalog.jsonld.loader.SchemeRouter", "component": "com.apicatalog.jsonld.loader.DocumentLoader", "intermediate": null, "field": "loaders", "kind": "COLLECTION"},
+    {"container": "com.apicatalog.jsonld.context.ActiveContext", "component": "com.apicatalog.jsonld.context.ActiveContext", "intermediate": null, "field": "previousContext", "kind": "FIELD"},
+    {"container": "com.apicatalog.jsonld.context.cache.LruCache$1", "component": "java.util.Map", "intermediate": "com.apicatalog.jsonld.context.cache.LruCache", "field": "this$0", "kind": "INDIRECT"},
+    {"container": "com.apicatalog.jsonld.serialization.RefJsonObject", "component": "jakarta.json.JsonObject", "intermediate": null, "field": "jsonObject", "kind": "COLLECTION"},
+    {"container": "com.apicatalog.jsonld.loader.LRUDocumentCache", "component": "com.apicatalog.jsonld.loader.DocumentLoader", "intermediate": null, "field": "documentLoader", "kind": "FIELD"}
+  ],
+  "traversals": [
+    {"method": "<com.apicatalog.jsonld.serialization.RefJsonObject: java.util.Set entrySet()>", "componentType": "com.apicatalog.jsonld.serialization.RefJsonObject", "flowConfirmed": false},
+    {"method": "<com.apicatalog.jsonld.serialization.RefJsonObject: jakarta.json.JsonValue get(java.lang.Object)>", "componentType": "com.apicatalog.jsonld.serialization.RefJsonObject", "flowConfirmed": false},
+    {"method": "<com.apicatalog.jsonld.serialization.RefJsonObject: boolean containsKey(java.lang.Object)>", "componentType": "com.apicatalog.jsonld.serialization.RefJsonObject", "flowConfirmed": false}
+  ],
+  "triggeredTraversals": [
+    {"method": "<com.apicatalog.jsonld.serialization.RefJsonObject: java.util.Set entrySet()>", "entryPoint": "<com.apicatalog.jsonld.JsonLd: com.apicatalog.jsonld.api.ExpansionApi expand(java.lang.String)>", "callPathLength": 10},
+    {"method": "<com.apicatalog.jsonld.serialization.RefJsonObject: jakarta.json.JsonValue get(java.lang.Object)>", "entryPoint": "<com.apicatalog.jsonld.JsonLd: com.apicatalog.jsonld.api.ExpansionApi expand(java.lang.String)>", "callPathLength": 8}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/MessagePack/pypi/msgpack/instances/02-nested-map",
+  "note": "ported from the msgpack (pypi) instance. vmihailenco/msgpack HAS been analysed and reports ZERO composites, traversals and triggers across 113 entry points \u2014 it decodes through reflect, which source-based static analysis cannot follow. Treat that as not-analysable rather than clean."
+}

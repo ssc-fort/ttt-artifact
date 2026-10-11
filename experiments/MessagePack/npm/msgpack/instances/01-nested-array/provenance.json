@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/MessagePack/npm/msgpack/results/findings.json",
+  "match": "Decoder.decode / pushArrayState / pushMapState (recursive MessagePack decode), reachable from decode",
+  "note": "Jelly-TTT-informed (Jelly call-graph backend): payload originally ported from the js-callgraph-backed npm instance for this library, which was removed when the Jelly backend replaced it (see git history); the Jelly call graph confirms this recursive traversal is reachable from the package's public entry point."
+}

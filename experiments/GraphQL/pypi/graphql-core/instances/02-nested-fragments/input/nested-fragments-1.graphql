@@ -1,0 +1,1 @@
+query{...F1} fragment F0 on Query{b} fragment F1 on Query{...F0 ...F0}

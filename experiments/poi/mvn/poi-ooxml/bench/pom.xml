@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  POI experiment bench. Depends on the vulnerable/target library (poi-ooxml) and on the
+  ttt-analysis artifact for the harness classes (BoundedRunner / GrowthClassifier / ...).
+
+  Prerequisite: install the analyzer into the local repo first so the harness classes resolve:
+      mvn -q -DskipTests install         (run from the repo root)
+
+  Run the sweep:
+      mvn -f experiments/poi/mvn/poi-ooxml/bench/pom.xml -q compile exec:java -Dexec.args="20 8000 3"
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>anon.experiments</groupId>
+    <artifactId>poi-experiment</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <properties>
+        <maven.compiler.release>11</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <poi.version>5.5.1</poi.version>
+    </properties>
+
+    <dependencies>
+        <!-- the target library under experiment -->
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>${poi.version}</version>
+        </dependency>
+        <!-- full OOXML schemas: needed to build/parse PresentationML (XSLF group shapes) -->
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml-full</artifactId>
+            <version>${poi.version}</version>
+        </dependency>
+
+        <!-- harness classes (BoundedRunner, GrowthClassifier, Trial, MetamorphicOracle) -->
+        <dependency>
+            <groupId>anon</groupId>
+            <artifactId>ttt-analysis</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.2.0</version>
+                <configuration>
+                    <mainClass>anon.experiments.poi.Bench</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "disclosures/fontbox/01-composite-glyph-dag",
+  "note": "payloads ported byte-identical from the fontbox disclosure (dag_N20_L4, dag_N50_L4, dag_N50_L5); deep_N2_L19.ttf is specific to this instance and targets the depth-only guard. Sibling instances of the same format-level DAG: experiments/TTF/go/sfnt (which rejects the payloads this library accepts) and experiments/TTF/go/textlayout, whose guard this one descends from. The library has since been run through go-ttt (results/ttt-analysis.txt), and the recursion this instance drives — (*font.Face).getPointsForGlyphRec, font/glyphs.go:59 — is NOT among the findings: typesetting parses the glyf table up front into []tables.Glyph and a composite component is a GlyphID index into it, not a pointer, so there is no composite edge to carry a heap traversal and no raw-buffer index to carry a buffer traversal. This instance is therefore still not traceable to a static finding, in contrast to its sibling experiments/TTF/go/textlayout, where the analogous recursion is reported."
+}

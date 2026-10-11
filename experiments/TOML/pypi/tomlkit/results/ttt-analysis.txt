@@ -1,0 +1,767 @@
+==================================================================
+TTT analysis report: tomlkit
+time: 0.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [46]
+  DottedKey -> DottedKey [COLLECTION] (field _keys)   [items.DottedKey <: items.DottedKey]
+  SingleKey -> SingleKey [COLLECTION] (field _keys)   [items.SingleKey <: items.SingleKey]
+  _compat -> _compat [INFERRED] (field (inferred: recursive self/param descent))   [_compat <: _compat]
+  _utils -> _utils [INFERRED] (field (inferred: recursive self/param descent))   [_utils <: _utils]
+  api -> api [INFERRED] (field (inferred: recursive self/param descent))   [api <: api]
+  Container -> Container [INFERRED] (field (inferred: recursive self/param descent))   [container.Container <: container.Container]
+  OutOfOrderTableProxy -> OutOfOrderTableProxy [INFERRED] (field (inferred: recursive self/param descent))   [container.OutOfOrderTableProxy <: container.OutOfOrderTableProxy]
+  container -> container [INFERRED] (field (inferred: recursive self/param descent))   [container <: container]
+  ParseError -> ParseError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.ParseError <: exceptions.ParseError]
+  MixedArrayTypesError -> MixedArrayTypesError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.MixedArrayTypesError <: exceptions.MixedArrayTypesError]
+  InvalidNumberError -> InvalidNumberError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidNumberError <: exceptions.InvalidNumberError]
+  InvalidDateTimeError -> InvalidDateTimeError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidDateTimeError <: exceptions.InvalidDateTimeError]
+  InvalidDateError -> InvalidDateError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidDateError <: exceptions.InvalidDateError]
+  InvalidTimeError -> InvalidTimeError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidTimeError <: exceptions.InvalidTimeError]
+  InvalidNumberOrDateError -> InvalidNumberOrDateError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidNumberOrDateError <: exceptions.InvalidNumberOrDateError]
+  InvalidUnicodeValueError -> InvalidUnicodeValueError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidUnicodeValueError <: exceptions.InvalidUnicodeValueError]
+  UnexpectedCharError -> UnexpectedCharError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.UnexpectedCharError <: exceptions.UnexpectedCharError]
+  EmptyKeyError -> EmptyKeyError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.EmptyKeyError <: exceptions.EmptyKeyError]
+  EmptyTableNameError -> EmptyTableNameError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.EmptyTableNameError <: exceptions.EmptyTableNameError]
+  InvalidCharInStringError -> InvalidCharInStringError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidCharInStringError <: exceptions.InvalidCharInStringError]
+  UnexpectedEofError -> UnexpectedEofError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.UnexpectedEofError <: exceptions.UnexpectedEofError]
+  InternalParserError -> InternalParserError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InternalParserError <: exceptions.InternalParserError]
+  NonExistentKey -> NonExistentKey [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.NonExistentKey <: exceptions.NonExistentKey]
+  KeyAlreadyPresent -> KeyAlreadyPresent [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.KeyAlreadyPresent <: exceptions.KeyAlreadyPresent]
+  InvalidControlChar -> InvalidControlChar [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidControlChar <: exceptions.InvalidControlChar]
+  InvalidStringError -> InvalidStringError [INFERRED] (field (inferred: recursive self/param descent))   [exceptions.InvalidStringError <: exceptions.InvalidStringError]
+  Integer -> Integer [INFERRED] (field (inferred: recursive self/param descent))   [items.Integer <: items.Integer]
+  Float -> Float [INFERRED] (field (inferred: recursive self/param descent))   [items.Float <: items.Float]
+  Bool -> Bool [INFERRED] (field (inferred: recursive self/param descent))   [items.Bool <: items.Bool]
+  DateTime -> DateTime [INFERRED] (field (inferred: recursive self/param descent))   [items.DateTime <: items.DateTime]
+  Date -> Date [INFERRED] (field (inferred: recursive self/param descent))   [items.Date <: items.Date]
+  Time -> Time [INFERRED] (field (inferred: recursive self/param descent))   [items.Time <: items.Time]
+  Array -> Array [INFERRED] (field (inferred: recursive self/param descent))   [items.Array <: items.Array]
+  AbstractTable -> AbstractTable [INFERRED] (field (inferred: recursive self/param descent))   [items.AbstractTable <: items.AbstractTable]
+  Table -> Table [INFERRED] (field (inferred: recursive self/param descent))   [items.Table <: items.Table]
+  InlineTable -> InlineTable [INFERRED] (field (inferred: recursive self/param descent))   [items.InlineTable <: items.InlineTable]
+  String -> String [INFERRED] (field (inferred: recursive self/param descent))   [items.String <: items.String]
+  AoT -> AoT [INFERRED] (field (inferred: recursive self/param descent))   [items.AoT <: items.AoT]
+  Null -> Null [INFERRED] (field (inferred: recursive self/param descent))   [items.Null <: items.Null]
+  items -> items [INFERRED] (field (inferred: recursive self/param descent))   [items <: items]
+  Parser -> Parser [INFERRED] (field (inferred: recursive self/param descent))   [parser.Parser <: parser.Parser]
+  _StateHandler -> _StateHandler [INFERRED] (field (inferred: recursive self/param descent))   [source._StateHandler <: source._StateHandler]
+  Source -> Source [INFERRED] (field (inferred: recursive self/param descent))   [source.Source <: source.Source]
+  TOMLFile -> TOMLFile [INFERRED] (field (inferred: recursive self/param descent))   [toml_file.TOMLFile <: toml_file.TOMLFile]
+  DottedKey -> DottedKey [INFERRED] (field (inferred: recursive self/param descent))   [items.DottedKey <: items.DottedKey]
+  SingleKey -> SingleKey [INFERRED] (field (inferred: recursive self/param descent))   [items.SingleKey <: items.SingleKey]
+
+METHODS with a composite-typed parameter  [379]
+  _compat.decode
+  _utils.parse_rfc3339
+  _utils._unicode_escape
+  _utils.escape_string
+  _utils.merge_dicts
+  api.loads
+  api.dumps
+  api.load
+  api.dump
+  api.parse
+  api.document
+  api.integer
+  api.float_
+  api.boolean
+  api.string
+  api.date
+  api.time
+  api.datetime
+  api.array
+  api.table
+  api.inline_table
+  api.aot
+  api.key
+  api.value
+  api.key_value
+  api.ws
+  api.nl
+  api.comment
+  api.register_encoder
+  api.unregister_encoder
+  container.Container.__init__
+  container.Container.body
+  container.Container.unwrap
+  container.Container.value
+  container.Container.parsing
+  container.Container.add
+  container.Container._handle_dotted_key
+  container.Container._get_last_index_before_table
+  container.Container._renders_table_header
+  container.Container._validate_out_of_order_table
+  container.Container.append
+  container.Container._validate_table_candidate
+  container.Container._raw_append
+  container.Container._remove_at
+  container.Container.remove
+  container.Container._insert_after
+  container.Container._insert_at
+  container.Container.item
+  container.Container.last_item
+  container.Container.as_string
+  container.Container._render_table
+  container.Container._render_aot
+  container.Container._render_aot_table
+  container.Container._render_simple_item
+  container.Container.__len__
+  container.Container.__iter__
+  container.Container.__getitem__
+  container.Container.__contains__
+  container.Container.__setitem__
+  container.Container.__delitem__
+  container.Container.setdefault
+  container.Container._replace
+  container.Container._replace_at
+  container.Container.__str__
+  container.Container.__repr__
+  container.Container.__eq__
+  container.Container._getstate
+  container.Container.__reduce__
+  container.Container.__reduce_ex__
+  container.Container.__setstate__
+  container.Container.copy
+  container.Container.__copy__
+  container.Container._previous_item_with_index
+  container.Container._previous_item
+  container.OutOfOrderTableProxy.validate
+  container.OutOfOrderTableProxy.__init__
+  container.OutOfOrderTableProxy._merge_aot_fragment
+  container.OutOfOrderTableProxy.unwrap
+  container.OutOfOrderTableProxy.value
+  container.OutOfOrderTableProxy.__str__
+  container.OutOfOrderTableProxy.__repr__
+  container.OutOfOrderTableProxy.__contains__
+  container.OutOfOrderTableProxy.__getitem__
+  container.OutOfOrderTableProxy.__setitem__
+  container.OutOfOrderTableProxy._remove_table
+  container.OutOfOrderTableProxy.__delitem__
+  container.OutOfOrderTableProxy.__iter__
+  container.OutOfOrderTableProxy.__len__
+  container.OutOfOrderTableProxy.setdefault
+  container.ends_with_whitespace
+  container._equal_with_nan
+  exceptions.ParseError.__init__
+  exceptions.ParseError.line
+  exceptions.ParseError.col
+  exceptions.MixedArrayTypesError.__init__
+  exceptions.InvalidNumberError.__init__
+  exceptions.InvalidDateTimeError.__init__
+  exceptions.InvalidDateError.__init__
+  exceptions.InvalidTimeError.__init__
+  exceptions.InvalidNumberOrDateError.__init__
+  exceptions.InvalidUnicodeValueError.__init__
+  exceptions.UnexpectedCharError.__init__
+  exceptions.EmptyKeyError.__init__
+  exceptions.EmptyTableNameError.__init__
+  exceptions.InvalidCharInStringError.__init__
+  exceptions.UnexpectedEofError.__init__
+  exceptions.InternalParserError.__init__
+  exceptions.NonExistentKey.__init__
+  exceptions.KeyAlreadyPresent.__init__
+  exceptions.InvalidControlChar.__init__
+  exceptions.InvalidStringError.__init__
+  items.Integer.__new__
+  items.Integer.__init__
+  items.Integer.unwrap
+  items.Integer.__hash__
+  items.Integer.discriminant
+  items.Integer.value
+  items.Integer.as_string
+  items.Integer._new
+  items.Integer._getstate
+  items.Integer.__abs__
+  items.Integer.__add__
+  items.Integer.__and__
+  items.Integer.__ceil__
+  items.Integer.__floor__
+  items.Integer.__floordiv__
+  items.Integer.__invert__
+  items.Integer.__lshift__
+  items.Integer.__mod__
+  items.Integer.__mul__
+  items.Integer.__neg__
+  items.Integer.__or__
+  items.Integer.__pos__
+  items.Integer.__pow__
+  items.Integer.__radd__
+  items.Integer.__rand__
+  items.Integer.__rfloordiv__
+  items.Integer.__rlshift__
+  items.Integer.__rmod__
+  items.Integer.__rmul__
+  items.Integer.__ror__
+  items.Integer.__round__
+  items.Integer.__rpow__
+  items.Integer.__rrshift__
+  items.Integer.__rshift__
+  items.Integer.__rxor__
+  items.Integer.__sub__
+  items.Integer.__rsub__
+  items.Integer.__trunc__
+  items.Integer.__xor__
+  items.Integer.__rtruediv__
+  items.Integer.__truediv__
+  items.Float.__new__
+  items.Float.__init__
+  items.Float.unwrap
+  items.Float.__hash__
+  items.Float.discriminant
+  items.Float.value
+  items.Float.as_string
+  items.Float._new
+  items.Float._getstate
+  items.Float.__abs__
+  items.Float.__add__
+  items.Float.__floordiv__
+  items.Float.__mod__
+  items.Float.__mul__
+  items.Float.__neg__
+  items.Float.__pos__
+  items.Float.__pow__
+  items.Float.__radd__
+  items.Float.__rfloordiv__
+  items.Float.__rmod__
+  items.Float.__rmul__
+  items.Float.__round__
+  items.Float.__rpow__
+  items.Float.__rtruediv__
+  items.Float.__truediv__
+  items.Float.__sub__
+  items.Float.__rsub__
+  items.Bool.__init__
+  items.Bool.unwrap
+  items.Bool.discriminant
+  items.Bool.value
+  items.Bool.as_string
+  items.Bool._getstate
+  items.Bool.__bool__
+  items.Bool.__eq__
+  items.Bool.__hash__
+  items.Bool.__repr__
+  items.DateTime.__new__
+  items.DateTime.__init__
+  items.DateTime.unwrap
+  items.DateTime.discriminant
+  items.DateTime.value
+  items.DateTime.as_string
+  items.DateTime.__add__
+  items.DateTime.__sub__
+  items.DateTime.replace
+  items.DateTime.astimezone
+  items.DateTime._new
+  items.DateTime._getstate
+  items.Date.__new__
+  items.Date.__init__
+  items.Date.unwrap
+  items.Date.discriminant
+  items.Date.value
+  items.Date.as_string
+  items.Date.__add__
+  items.Date.__sub__
+  items.Date.replace
+  items.Date._new
+  items.Date._getstate
+  items.Time.__new__
+  items.Time.__init__
+  items.Time.unwrap
+  items.Time.discriminant
+  items.Time.value
+  items.Time.as_string
+  items.Time.replace
+  items.Time._new
+  items.Time._getstate
+  items.Array.__init__
+  items.Array._group_values
+  items.Array.unwrap
+  items.Array.discriminant
+  items.Array.value
+  items.Array._iter_items
+  items.Array.multiline
+  items.Array.as_string
+  items.Array._reindex
+  items.Array.add_line
+  items.Array.clear
+  items.Array.__len__
+  items.Array.item
+  items.Array.__getitem__
+  items.Array.__setitem__
+  items.Array.insert
+  items.Array.__delitem__
+  items.Array._getstate
+  items.AbstractTable.__init__
+  items.AbstractTable.unwrap
+  items.AbstractTable.value
+  items.AbstractTable.append
+  items.AbstractTable.add
+  items.AbstractTable.remove
+  items.AbstractTable.item
+  items.AbstractTable.setdefault
+  items.AbstractTable.__str__
+  items.AbstractTable.copy
+  items.AbstractTable.__repr__
+  items.AbstractTable.__iter__
+  items.AbstractTable.__len__
+  items.AbstractTable.__delitem__
+  items.AbstractTable.__getitem__
+  items.AbstractTable.__contains__
+  items.AbstractTable.__setitem__
+  items.Table.__init__
+  items.Table.discriminant
+  items.Table.__copy__
+  items.Table.append
+  items.Table.raw_append
+  items.Table.is_aot_element
+  items.Table.is_super_table
+  items.Table.as_string
+  items.Table.indent
+  items.Table.invalidate_display_name
+  items.Table._getstate
+  items.InlineTable.__init__
+  items.InlineTable.discriminant
+  items.InlineTable.append
+  items.InlineTable._validate_child
+  items.InlineTable.as_string
+  items.InlineTable._render_dotted
+  items.InlineTable.__setitem__
+  items.InlineTable.__copy__
+  items.InlineTable._getstate
+  items.String.__new__
+  items.String.__init__
+  items.String.unwrap
+  items.String.discriminant
+  items.String.value
+  items.String.as_string
+  items.String.type
+  items.String.__add__
+  items.String._new
+  items.String._getstate
+  items.String.from_raw
+  items.AoT.__init__
+  items.AoT.unwrap
+  items.AoT.body
+  items.AoT.discriminant
+  items.AoT.value
+  items.AoT.__len__
+  items.AoT.__getitem__
+  items.AoT.__setitem__
+  items.AoT.__delitem__
+  items.AoT.insert
+  items.AoT.invalidate_display_name
+  items.AoT.as_string
+  items.AoT.__repr__
+  items.AoT._getstate
+  items.Null.__init__
+  items.Null.unwrap
+  items.Null.discriminant
+  items.Null.value
+  items.Null.as_string
+  items.Null._getstate
+  items.item
+  parser.Parser.__init__
+  parser.Parser._state
+  parser.Parser._idx
+  parser.Parser._current
+  parser.Parser._marker
+  parser.Parser.extract
+  parser.Parser.inc
+  parser.Parser.inc_n
+  parser.Parser.consume
+  parser.Parser.end
+  parser.Parser.mark
+  parser.Parser.parse_error
+  parser.Parser.parse
+  parser.Parser._merge_ws
+  parser.Parser._is_child
+  parser.Parser._parse_item
+  parser.Parser._parse_comment_trail
+  parser.Parser._parse_key_value
+  parser.Parser._parse_key
+  parser.Parser._parse_simple_key
+  parser.Parser._parse_quoted_key
+  parser.Parser._parse_bare_key
+  parser.Parser._parse_value
+  parser.Parser._parse_true
+  parser.Parser._parse_false
+  parser.Parser._parse_bool
+  parser.Parser._parse_nested
+  parser.Parser._parse_array
+  parser.Parser._parse_inline_table
+  parser.Parser._parse_number
+  parser.Parser._parse_literal_string
+  parser.Parser._parse_basic_string
+  parser.Parser._parse_escaped_char
+  parser.Parser._parse_string
+  parser.Parser._parse_table
+  parser.Parser._peek_table
+  parser.Parser._parse_aot
+  parser.Parser._peek
+  parser.Parser._peek_unicode
+  parser.Parser._peek_hex
+  source._StateHandler.__init__
+  source._StateHandler.__call__
+  source._StateHandler.__enter__
+  source._StateHandler.__exit__
+  source.Source.__init__
+  source.Source.reset
+  source.Source.state
+  source.Source.idx
+  source.Source.current
+  source.Source.marker
+  source.Source.extract
+  source.Source.inc
+  source.Source.advance_while
+  source.Source.advance_until
+  source.Source.inc_n
+  source.Source.consume
+  source.Source.end
+  source.Source.mark
+  source.Source.parse_error
+  source.Source._to_linecol
+  toml_file.TOMLFile.__init__
+  toml_file.TOMLFile.read
+  toml_file.TOMLFile.write
+  items.DottedKey.__init__
+  items.DottedKey.__hash__
+  items.DottedKey.__eq__
+  items.SingleKey.__init__
+  items.SingleKey.delimiter
+  items.SingleKey.is_bare
+  items.SingleKey.__hash__
+  items.SingleKey.__eq__
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [200]
+  _compat.decode   (component _compat) [confirmed]
+  _utils.merge_dicts   (component _utils) [confirmed]
+  api.parse   (component api) [confirmed]
+  container.Container.unwrap   (component Container) [confirmed]
+  container.Container.parsing   (component Container) [confirmed]
+  container.Container._renders_table_header   (component Container) [confirmed]
+  container.Container._validate_out_of_order_table   (component Container) [confirmed]
+  container.Container.append   (component Container) [confirmed]
+  container.Container._validate_table_candidate   (component Container) [confirmed]
+  container.Container._render_table   (component Container) [confirmed]
+  container.Container.__len__   (component Container) [confirmed]
+  container.Container.copy   (component Container) [confirmed]
+  container.OutOfOrderTableProxy.unwrap   (component OutOfOrderTableProxy) [confirmed]
+  container.OutOfOrderTableProxy.__setitem__   (component OutOfOrderTableProxy) [confirmed]
+  container.OutOfOrderTableProxy.__delitem__   (component OutOfOrderTableProxy) [confirmed]
+  container.OutOfOrderTableProxy.__len__   (component OutOfOrderTableProxy) [confirmed]
+  container.ends_with_whitespace   (component container) [confirmed]
+  container._equal_with_nan   (component container) [confirmed]
+  exceptions.ParseError.__init__   (component ParseError) [confirmed]
+  exceptions.MixedArrayTypesError.__init__   (component MixedArrayTypesError) [confirmed]
+  exceptions.InvalidNumberError.__init__   (component InvalidNumberError) [confirmed]
+  exceptions.InvalidDateTimeError.__init__   (component InvalidDateTimeError) [confirmed]
+  exceptions.InvalidDateError.__init__   (component InvalidDateError) [confirmed]
+  exceptions.InvalidTimeError.__init__   (component InvalidTimeError) [confirmed]
+  exceptions.InvalidNumberOrDateError.__init__   (component InvalidNumberOrDateError) [confirmed]
+  exceptions.InvalidUnicodeValueError.__init__   (component InvalidUnicodeValueError) [confirmed]
+  exceptions.UnexpectedCharError.__init__   (component UnexpectedCharError) [confirmed]
+  exceptions.EmptyKeyError.__init__   (component EmptyKeyError) [confirmed]
+  exceptions.EmptyTableNameError.__init__   (component EmptyTableNameError) [confirmed]
+  exceptions.InvalidCharInStringError.__init__   (component InvalidCharInStringError) [confirmed]
+  exceptions.UnexpectedEofError.__init__   (component UnexpectedEofError) [confirmed]
+  exceptions.InternalParserError.__init__   (component InternalParserError) [confirmed]
+  exceptions.NonExistentKey.__init__   (component NonExistentKey) [confirmed]
+  exceptions.KeyAlreadyPresent.__init__   (component KeyAlreadyPresent) [confirmed]
+  exceptions.InvalidControlChar.__init__   (component InvalidControlChar) [confirmed]
+  exceptions.InvalidStringError.__init__   (component InvalidStringError) [confirmed]
+  items.Integer.__new__   (component Integer) [confirmed]
+  items.Integer.__init__   (component Integer) [confirmed]
+  items.Integer.__abs__   (component Integer) [confirmed]
+  items.Integer.__add__   (component Integer) [confirmed]
+  items.Integer.__and__   (component Integer) [confirmed]
+  items.Integer.__ceil__   (component Integer) [confirmed]
+  items.Integer.__floor__   (component Integer) [confirmed]
+  items.Integer.__floordiv__   (component Integer) [confirmed]
+  items.Integer.__invert__   (component Integer) [confirmed]
+  items.Integer.__lshift__   (component Integer) [confirmed]
+  items.Integer.__mod__   (component Integer) [confirmed]
+  items.Integer.__mul__   (component Integer) [confirmed]
+  items.Integer.__neg__   (component Integer) [confirmed]
+  items.Integer.__or__   (component Integer) [confirmed]
+  items.Integer.__pos__   (component Integer) [confirmed]
+  items.Integer.__pow__   (component Integer) [confirmed]
+  items.Integer.__radd__   (component Integer) [confirmed]
+  items.Integer.__rand__   (component Integer) [confirmed]
+  items.Integer.__rfloordiv__   (component Integer) [confirmed]
+  items.Integer.__rlshift__   (component Integer) [confirmed]
+  items.Integer.__rmod__   (component Integer) [confirmed]
+  items.Integer.__rmul__   (component Integer) [confirmed]
+  items.Integer.__ror__   (component Integer) [confirmed]
+  items.Integer.__round__   (component Integer) [confirmed]
+  items.Integer.__rpow__   (component Integer) [confirmed]
+  items.Integer.__rrshift__   (component Integer) [confirmed]
+  items.Integer.__rshift__   (component Integer) [confirmed]
+  items.Integer.__rxor__   (component Integer) [confirmed]
+  items.Integer.__sub__   (component Integer) [confirmed]
+  items.Integer.__rsub__   (component Integer) [confirmed]
+  items.Integer.__trunc__   (component Integer) [confirmed]
+  items.Integer.__xor__   (component Integer) [confirmed]
+  items.Integer.__rtruediv__   (component Integer) [confirmed]
+  items.Integer.__truediv__   (component Integer) [confirmed]
+  items.Float.__new__   (component Float) [confirmed]
+  items.Float.__init__   (component Float) [confirmed]
+  items.Float.__abs__   (component Float) [confirmed]
+  items.Float.__add__   (component Float) [confirmed]
+  items.Float.__floordiv__   (component Float) [confirmed]
+  items.Float.__mod__   (component Float) [confirmed]
+  items.Float.__mul__   (component Float) [confirmed]
+  items.Float.__neg__   (component Float) [confirmed]
+  items.Float.__pos__   (component Float) [confirmed]
+  items.Float.__pow__   (component Float) [confirmed]
+  items.Float.__radd__   (component Float) [confirmed]
+  items.Float.__rfloordiv__   (component Float) [confirmed]
+  items.Float.__rmod__   (component Float) [confirmed]
+  items.Float.__rmul__   (component Float) [confirmed]
+  items.Float.__round__   (component Float) [confirmed]
+  items.Float.__rpow__   (component Float) [confirmed]
+  items.Float.__rtruediv__   (component Float) [confirmed]
+  items.Float.__truediv__   (component Float) [confirmed]
+  items.Float.__sub__   (component Float) [confirmed]
+  items.Float.__rsub__   (component Float) [confirmed]
+  items.Bool.__init__   (component Bool) [confirmed]
+  items.DateTime.__new__   (component DateTime) [confirmed]
+  items.DateTime.__init__   (component DateTime) [confirmed]
+  items.DateTime.__add__   (component DateTime) [confirmed]
+  items.DateTime.__sub__   (component DateTime) [confirmed]
+  items.DateTime.replace   (component DateTime) [confirmed]
+  items.DateTime.astimezone   (component DateTime) [confirmed]
+  items.Date.__new__   (component Date) [confirmed]
+  items.Date.__init__   (component Date) [confirmed]
+  items.Date.__add__   (component Date) [confirmed]
+  items.Date.__sub__   (component Date) [confirmed]
+  items.Date.replace   (component Date) [confirmed]
+  items.Time.__new__   (component Time) [confirmed]
+  items.Time.__init__   (component Time) [confirmed]
+  items.Time.replace   (component Time) [confirmed]
+  items.Array.__init__   (component Array) [confirmed]
+  items.Array.unwrap   (component Array) [confirmed]
+  items.Array.as_string   (component Array) [confirmed]
+  items.Array.clear   (component Array) [confirmed]
+  items.Array.__len__   (component Array) [confirmed]
+  items.Array.__getitem__   (component Array) [confirmed]
+  items.Array.__setitem__   (component Array) [confirmed]
+  items.Array.insert   (component Array) [confirmed]
+  items.Array.__delitem__   (component Array) [confirmed]
+  items.AbstractTable.__init__   (component AbstractTable) [confirmed]
+  items.AbstractTable.unwrap   (component AbstractTable) [confirmed]
+  items.AbstractTable.remove   (component AbstractTable) [confirmed]
+  items.AbstractTable.item   (component AbstractTable) [confirmed]
+  items.AbstractTable.setdefault   (component AbstractTable) [confirmed]
+  items.AbstractTable.copy   (component AbstractTable) [confirmed]
+  items.AbstractTable.__setitem__   (component AbstractTable) [confirmed]
+  items.Table.__init__   (component Table) [confirmed]
+  items.Table.append   (component Table) [confirmed]
+  items.Table.as_string   (component Table) [confirmed]
+  items.Table.indent   (component Table) [confirmed]
+  items.Table.invalidate_display_name   (component Table) [confirmed]
+  items.InlineTable.__init__   (component InlineTable) [confirmed]
+  items.InlineTable.append   (component InlineTable) [confirmed]
+  items.InlineTable.as_string   (component InlineTable) [confirmed]
+  items.InlineTable._render_dotted   (component InlineTable) [confirmed]
+  items.InlineTable.__setitem__   (component InlineTable) [confirmed]
+  items.String.__new__   (component String) [confirmed]
+  items.String.__init__   (component String) [confirmed]
+  items.String.__add__   (component String) [confirmed]
+  items.AoT.__init__   (component AoT) [confirmed]
+  items.AoT.unwrap   (component AoT) [confirmed]
+  items.AoT.__delitem__   (component AoT) [confirmed]
+  items.AoT.insert   (component AoT) [confirmed]
+  items.AoT.invalidate_display_name   (component AoT) [confirmed]
+  items.AoT.as_string   (component AoT) [confirmed]
+  items.Null.__init__   (component Null) [confirmed]
+  items.item   (component items) [confirmed]
+  parser.Parser.extract   (component Parser) [confirmed]
+  parser.Parser.inc   (component Parser) [confirmed]
+  parser.Parser.inc_n   (component Parser) [confirmed]
+  parser.Parser.consume   (component Parser) [confirmed]
+  parser.Parser.end   (component Parser) [confirmed]
+  parser.Parser.mark   (component Parser) [confirmed]
+  parser.Parser.parse_error   (component Parser) [confirmed]
+  parser.Parser._parse_table   (component Parser) [confirmed]
+  source._StateHandler.__enter__   (component _StateHandler) [confirmed]
+  source._StateHandler.__exit__   (component _StateHandler) [confirmed]
+  source.Source.__init__   (component Source) [confirmed]
+  toml_file.TOMLFile.read   (component TOMLFile) [confirmed]
+  toml_file.TOMLFile.write   (component TOMLFile) [confirmed]
+  items.Date._new   (component Date) [confirmed]
+  items.DateTime._new   (component DateTime) [confirmed]
+  container.Container._remove_at   (component Container) [confirmed]
+  container.OutOfOrderTableProxy._remove_table   (component OutOfOrderTableProxy) [confirmed]
+  container.Container._handle_dotted_key   (component Container) [confirmed]
+  container.Container._insert_at   (component Container) [confirmed]
+  container.Container._get_last_index_before_table   (component Container) [confirmed]
+  container.Container.add   (component Container) [confirmed]
+  container.Container._raw_append   (component Container) [confirmed]
+  container.OutOfOrderTableProxy._merge_aot_fragment   (component OutOfOrderTableProxy) [confirmed]
+  parser.Parser.__init__   (component Parser) [confirmed]
+  items.Array._group_values   (component Array) [confirmed]
+  container.Container._render_aot_table   (component Container) [confirmed]
+  container.Container._render_aot   (component Container) [confirmed]
+  items.Table.is_super_table   (component Table) [confirmed]
+  container.Container._render_simple_item   (component Container) [confirmed]
+  container.Container.as_string   (component Container) [confirmed]
+  items.DottedKey.__init__   (component DottedKey) [confirmed]
+  items.String.from_raw   (component String) [confirmed]
+  items.AoT.__setitem__   (component AoT) [confirmed]
+  container.OutOfOrderTableProxy.validate   (component OutOfOrderTableProxy) [confirmed]
+  container.OutOfOrderTableProxy.__init__   (component OutOfOrderTableProxy) [confirmed]
+  container.Container.item   (component Container) [confirmed]
+  container.Container.__getitem__   (component Container) [confirmed]
+  container.OutOfOrderTableProxy.__getitem__   (component OutOfOrderTableProxy) [confirmed]
+  items.Array.item   (component Array) [confirmed]
+  _utils.escape_string   (component _utils) [confirmed]
+  items.SingleKey.__init__   (component SingleKey) [confirmed]
+  items.AbstractTable.__delitem__   (component AbstractTable) [confirmed]
+  container.Container.remove   (component Container) [confirmed]
+  container.Container.__delitem__   (component Container) [confirmed]
+  container.Container._replace_at   (component Container) [confirmed]
+  container.Container._replace   (component Container) [confirmed]
+  container.Container.__setitem__   (component Container) [confirmed]
+  items.Time._new   (component Time) [confirmed]
+  api.time   (component api) [confirmed]
+  api.datetime   (component api) [confirmed]
+  api.date   (component api) [confirmed]
+  _utils.parse_rfc3339   (component _utils) [confirmed]
+  parser.Parser._parse_aot   (component Parser) [confirmed]
+  parser.Parser._parse_nested   (component Parser) [confirmed]
+  parser.Parser._parse_value   (component Parser) [confirmed]
+  parser.Parser._parse_key_value   (component Parser) [confirmed]
+  parser.Parser._parse_item   (component Parser) [confirmed]
+  parser.Parser.parse   (component Parser) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [127]
+  parser.Parser._parse_table   reachable from parse  (call path 1)
+  parser.Parser.inc_n   reachable from _parse_value  (call path 3)
+  container.Container.__getitem__   reachable from _parse_value  (call path 4)
+  container.Container.__setitem__   reachable from parse  (call path 2)
+  exceptions.InvalidUnicodeValueError.__init__   reachable from _parse_value  (call path 2)
+  items.Table.__init__   reachable from _parse_value  (call path 2)
+  items.Date.__init__   reachable from _parse_value  (call path 1)
+  exceptions.InvalidNumberOrDateError.__init__   reachable from _parse_value  (call path 2)
+  container.OutOfOrderTableProxy._remove_table   reachable from parse  (call path 3)
+  items.DateTime._new   reachable from parse  (call path 4)
+  container.Container._validate_out_of_order_table   reachable from parse  (call path 2)
+  items.InlineTable.__setitem__   reachable from parse  (call path 2)
+  exceptions.InvalidCharInStringError.__init__   reachable from _parse_value  (call path 2)
+  items.Time._new   reachable from parse  (call path 4)
+  container.OutOfOrderTableProxy._merge_aot_fragment   reachable from _parse_value  (call path 3)
+  items.Array.__setitem__   reachable from parse  (call path 2)
+  items.Table.append   reachable from parse  (call path 1)
+  items.DateTime.replace   reachable from parse  (call path 3)
+  parser.Parser.parse   reachable from parse  (call path 0)
+  container.Container._render_simple_item   reachable from parse  (call path 3)
+  items.Integer.__new__   reachable from _parse_value  (call path 2)
+  items.AoT.insert   reachable from parse  (call path 3)
+  items.InlineTable._render_dotted   reachable from parse  (call path 3)
+  items.Date.__new__   reachable from _parse_value  (call path 1)
+  exceptions.MixedArrayTypesError.__init__   reachable from _parse_value  (call path 2)
+  items.AoT.__delitem__   reachable from parse  (call path 4)
+  container.Container._get_last_index_before_table   reachable from parse  (call path 2)
+  items.String.__new__   reachable from _parse_value  (call path 2)
+  items.AoT.as_string   reachable from parse  (call path 2)
+  items.Time.replace   reachable from parse  (call path 3)
+  items.Array.clear   reachable from parse  (call path 2)
+  items.AbstractTable.item   reachable from _parse_value  (call path 3)
+  items.String.__init__   reachable from _parse_value  (call path 2)
+  container.Container.item   reachable from _parse_value  (call path 3)
+  parser.Parser.end   reachable from parse  (call path 1)
+  items.AoT.__setitem__   reachable from parse  (call path 2)
+  items.DateTime.__new__   reachable from _parse_value  (call path 1)
+  items.Table.as_string   reachable from parse  (call path 2)
+  items.Array.insert   reachable from parse  (call path 3)
+  api.datetime   reachable from _parse_value  (call path 2)
+  parser.Parser._parse_aot   reachable from parse  (call path 1)
+  exceptions.InternalParserError.__init__   reachable from _parse_value  (call path 2)
+  items.AbstractTable.__delitem__   reachable from parse  (call path 4)
+  parser.Parser._parse_item   reachable from parse  (call path 1)
+  parser.Parser.inc   reachable from _parse_value  (call path 2)
+  container.Container._renders_table_header   reachable from parse  (call path 3)
+  source.Source.__init__   reachable from _parse_value  (call path 2)
+  items.DottedKey.__init__   reachable from _parse_value  (call path 2)
+  items.DateTime.__init__   reachable from _parse_value  (call path 1)
+  items.Array.__getitem__   reachable from _parse_value  (call path 4)
+  exceptions.EmptyTableNameError.__init__   reachable from _parse_value  (call path 2)
+  items.Date._new   reachable from parse  (call path 4)
+  exceptions.InvalidTimeError.__init__   reachable from _parse_value  (call path 2)
+  container.Container._validate_table_candidate   reachable from parse  (call path 2)
+  items.AbstractTable.__init__   reachable from _parse_value  (call path 2)
+  parser.Parser.parse_error   reachable from _parse_value  (call path 1)
+  items.InlineTable.__init__   reachable from _parse_value  (call path 2)
+  items.Integer.__init__   reachable from _parse_value  (call path 2)
+  items.AbstractTable.remove   reachable from parse  (call path 4)
+  container.OutOfOrderTableProxy.__getitem__   reachable from _parse_value  (call path 4)
+  items.Date.replace   reachable from parse  (call path 3)
+  items.Float.__new__   reachable from _parse_value  (call path 2)
+  container.Container.parsing   reachable from parse  (call path 1)
+  _compat.decode   reachable from parse  (call path 2)
+  container.OutOfOrderTableProxy.validate   reachable from parse  (call path 3)
+  items.AbstractTable.__setitem__   reachable from parse  (call path 2)
+  parser.Parser.mark   reachable from _parse_value  (call path 1)
+  container.ends_with_whitespace   reachable from parse  (call path 2)
+  api.time   reachable from _parse_value  (call path 2)
+  parser.Parser._parse_nested   reachable from _parse_value  (call path 1)
+  parser.Parser.extract   reachable from _parse_value  (call path 1)
+  items.item   reachable from parse  (call path 2)
+  container.Container._handle_dotted_key   reachable from parse  (call path 2)
+  exceptions.ParseError.__init__   reachable from _parse_value  (call path 2)
+  container.Container.__delitem__   reachable from parse  (call path 4)
+  items.Time.__new__   reachable from _parse_value  (call path 1)
+  exceptions.InvalidDateError.__init__   reachable from _parse_value  (call path 2)
+  items.Bool.__init__   reachable from _parse_value  (call path 2)
+  exceptions.KeyAlreadyPresent.__init__   reachable from _parse_value  (call path 2)
+  container.Container._replace_at   reachable from parse  (call path 3)
+  exceptions.InvalidStringError.__init__   reachable from _parse_value  (call path 2)
+  exceptions.UnexpectedCharError.__init__   reachable from _parse_value  (call path 2)
+  items.SingleKey.__init__   reachable from _parse_value  (call path 2)
+  container.OutOfOrderTableProxy.__init__   reachable from _parse_value  (call path 2)
+  container.Container._render_table   reachable from parse  (call path 3)
+  items.Array.item   reachable from _parse_value  (call path 3)
+  exceptions.NonExistentKey.__init__   reachable from _parse_value  (call path 2)
+  items.Array.__init__   reachable from _parse_value  (call path 2)
+  parser.Parser.__init__   reachable from parse  (call path 1)
+  items.Array.__delitem__   reachable from parse  (call path 4)
+  parser.Parser._parse_key_value   reachable from parse  (call path 2)
+  exceptions.InvalidNumberError.__init__   reachable from _parse_value  (call path 2)
+  items.Table.invalidate_display_name   reachable from parse  (call path 2)
+  exceptions.InvalidControlChar.__init__   reachable from _parse_value  (call path 2)
+  container.OutOfOrderTableProxy.__delitem__   reachable from parse  (call path 4)
+  items.InlineTable.append   reachable from parse  (call path 1)
+  container.Container._replace   reachable from parse  (call path 2)
+  exceptions.InvalidDateTimeError.__init__   reachable from _parse_value  (call path 2)
+  items.AoT.invalidate_display_name   reachable from parse  (call path 2)
+  items.Array.as_string   reachable from parse  (call path 2)
+  items.Float.__init__   reachable from _parse_value  (call path 2)
+  items.Null.__init__   reachable from _parse_value  (call path 2)
+  items.Table.is_super_table   reachable from parse  (call path 2)
+  items.String.from_raw   reachable from parse  (call path 3)
+  parser.Parser.consume   reachable from _parse_value  (call path 3)
+  items.AoT.__init__   reachable from _parse_value  (call path 2)
+  api.date   reachable from _parse_value  (call path 2)
+  container.Container.as_string   reachable from parse  (call path 2)
+  container.Container._insert_at   reachable from parse  (call path 2)
+  items.AbstractTable.setdefault   reachable from _parse_value  (call path 3)
+  items.Time.__init__   reachable from _parse_value  (call path 1)
+  items.Array._group_values   reachable from _parse_value  (call path 3)
+  _utils.escape_string   reachable from _parse_value  (call path 3)
+  items.InlineTable.as_string   reachable from parse  (call path 2)
+  container.Container._render_aot   reachable from parse  (call path 3)
+  container.Container._raw_append   reachable from parse  (call path 2)
+  exceptions.EmptyKeyError.__init__   reachable from _parse_value  (call path 2)
+  container.Container.remove   reachable from parse  (call path 4)
+  parser.Parser._parse_value   reachable from _parse_value  (call path 0)
+  _utils.parse_rfc3339   reachable from _parse_value  (call path 1)
+  container.OutOfOrderTableProxy.__setitem__   reachable from parse  (call path 2)
+  api.parse   reachable from parse  (call path 0)
+  container.Container._remove_at   reachable from parse  (call path 4)
+  container.Container.add   reachable from parse  (call path 3)
+  container.Container._render_aot_table   reachable from parse  (call path 4)
+  container.Container.append   reachable from parse  (call path 1)
+  exceptions.UnexpectedEofError.__init__   reachable from _parse_value  (call path 2)
+
+tomlkit                  time=  0.1s  topology=46    methods(composite)=379   traversals=200  triggered=127  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/TOML/pypi/tomlkit/results/findings.json

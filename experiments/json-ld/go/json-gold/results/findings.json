@@ -1,0 +1,154 @@
+{
+  "target": "github.com/piprate/json-gold/ld",
+  "analysisMillis": 410,
+  "composites": [],
+  "traversals": [
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).AsMap",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/context.go:157:19"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).CompactIri",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/context.go:1207:19"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).ExpandIri",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/context.go:1117:19"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).createTermDefinition",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/context.go:639:19"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).parse",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/context.go:212:19"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.JsonLdApi).Compact",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/api_compact.go:29:23"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.JsonLdApi).Expand",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/api_expand.go:30:23"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.JsonLdApi).expandIndexMap",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/api_expand.go:907:23"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.JsonLdApi).expandObject",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/api_expand.go:322:23"
+    },
+    {
+      "method": "github.com/piprate/json-gold/ld.CopyContext",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/context.go:172:6"
+    },
+    {
+      "method": "github.com/piprate/json-gold/ld.RemovePreserve",
+      "componentType": "github.com/piprate/json-gold/ld.Context",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/piprate/json-gold@v0.8.0/ld/utils.go:320:6"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).AsMap",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.Context).AsMap",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).CompactIri",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.Context).CompactIri",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).ExpandIri",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.Context).ExpandIri",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).createTermDefinition",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.Context).ExpandIri",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.Context).parse",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.Context).Parse",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.JsonLdApi).Compact",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.JsonLdApi).Compact",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.JsonLdApi).Expand",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.JsonLdApi).Expand",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.JsonLdApi).expandIndexMap",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.JsonLdApi).Expand",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/piprate/json-gold/ld.JsonLdApi).expandObject",
+      "entryPoint": "(*github.com/piprate/json-gold/ld.JsonLdApi).Expand",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/piprate/json-gold/ld.CopyContext",
+      "entryPoint": "github.com/piprate/json-gold/ld.CopyContext",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/piprate/json-gold/ld.RemovePreserve",
+      "entryPoint": "github.com/piprate/json-gold/ld.RemovePreserve",
+      "callPathLength": 1,
+      "kind": "heap"
+    }
+  ],
+  "bufferTraversals": [],
+  "entryPoints": 144
+}

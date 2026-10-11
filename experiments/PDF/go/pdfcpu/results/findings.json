@@ -1,0 +1,4160 @@
+{
+  "target": "github.com/pdfcpu/pdfcpu/pkg/...",
+  "analysisMillis": 1088,
+  "composites": [
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.Bookmark",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.Bookmark",
+      "intermediate": null,
+      "field": "Kids",
+      "kind": "COLLECTION",
+      "topology": "SELF",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bookmarksForOutlineItem (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/bookmark.go:329:7"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/bookmark.go:86:2"
+    },
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node",
+      "intermediate": null,
+      "field": "Kids",
+      "kind": "COLLECTION",
+      "topology": "SELF",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeKid (load) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:496:5",
+        "ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeKid (load) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:502:5",
+        "ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeKid (load) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:508:5"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:39:2"
+    },
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.asn1Structured",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.asn1Object",
+      "intermediate": null,
+      "field": "content",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readObject (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:188:63"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:22:2"
+    },
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF",
+      "intermediate": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Border",
+      "field": "Borders",
+      "kind": "INDIRECT",
+      "topology": "INDIRECT",
+      "edge": "MAP",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).validateBorders (load) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:290:14"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:97:2"
+    },
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF",
+      "intermediate": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.FormFont",
+      "field": "FormFonts",
+      "kind": "INDIRECT",
+      "topology": "INDIRECT",
+      "edge": "MAP",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).ensureFormFont (parameter) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:747:15"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:85:2"
+    },
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF",
+      "intermediate": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDFPage",
+      "field": "pages",
+      "kind": "INDIRECT",
+      "topology": "INDIRECT",
+      "edge": "SLICE",
+      "aliasing": "UNKNOWN",
+      "evidence": [
+        "UNKNOWN: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).Validate (phi/dynamic call result) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:492:6"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:92:2"
+    },
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.ObjectStreamDict",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "intermediate": null,
+      "field": "ObjArray",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parseObjectStream (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:626:6"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:209:2"
+    },
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "intermediate": null,
+      "field": "Dict",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "MAP",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu.migrateObject (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/migrate.go:75:13",
+        "ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu.resolveWidth (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1684:10",
+        "ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.NewStreamDict (parameter) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:53:3"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:38:2"
+    },
+    {
+      "container": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "component": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "intermediate": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.PDFFilter",
+      "field": "FilterPipeline",
+      "kind": "INDIRECT",
+      "topology": "INDIRECT",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.NewStreamDict (parameter) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:57:3"
+      ],
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:42:2"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/api.UnsupportedResourceError).Error",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/api.UnsupportedResourceError",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/api/extract.go:46:36"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:1021:39"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:1038:39"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Remove",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:584:16"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeFromKids",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:541:16"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).DeleteObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:598:29"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcBorder",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:722:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcFieldGroups",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:876:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcFont",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:596:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcImageBoxes",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:832:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcMargin",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:744:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcPadding",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:766:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcSimpleBoxes",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:788:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcTables",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:854:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcTextBoxes",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:810:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedBorder",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:511:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFieldGroup",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:585:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFont",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:485:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedImageBox",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:552:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedMargin",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:496:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedPadding",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:526:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedSimpleBox",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:541:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedTable",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:574:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedTextBox",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:563:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).render",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:1292:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).validate",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:443:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).validateRegions",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:194:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Regions).render",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Regions",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/regions.go:112:19"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Regions).validate",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Regions",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/regions.go:53:19"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).Clone",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:91:16"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).PDFString",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:150:16"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:145:16"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).indentedString",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:102:16"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Clone",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:42:15"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).PDFString",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:483:15"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).String",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:532:15"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).indentedString",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:442:15"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFArray",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:64:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:88:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDictEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:109:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:27:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.colorSpaceArrayComponents",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/extract.go:248:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDeepObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1864:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1838:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encrypt",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1668:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDeepObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1786:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1681:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepArray",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1499:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1485:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1592:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDirectObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1513:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.indexedColorSpaceComponents",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/extract.go:190:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.migrateObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/migrate.go:47:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResources",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:686:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResourcesDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:757:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeForm",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:650:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeFormResources",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:613:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeResources",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:930:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeSMaskResources",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:710:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResource",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:804:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResourcesDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:831:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parsePagesDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1049:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parseTrailerDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:1138:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchArray",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:970:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:953:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:912:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.pdfFilterPipeline",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2313:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processExtGStateResources",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:913:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processXObjectResources",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:897:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.resolveObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2504:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamDictForObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2378:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverse",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1083:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverseObjectGraphAndMarkDuplicates",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1114:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepArray",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:704:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:656:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:810:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepStreamDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:684:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDirectObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:606:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeKids",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writePages.go:153:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeObjectGeneric",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:730:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.fullyQualifiedFieldNameDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/form/form.go:152:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.inheritedDV",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/form/form.go:617:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.inheritedV",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/form/form.go:584:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:50:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalArrays",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:114:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:184:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalStreamDicts",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:133:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processArrayRefCounts",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:52:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processDictRefCounts",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:31:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processRefCounts",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:73:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate._validateFontDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/font.go:1066:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunction",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:250:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunctionDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:205:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processPagesKids",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:1189:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:934:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictCore",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:823:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:870:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObjectDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:874:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionOrDestination",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:262:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAdditionalActions",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:982:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateColorSpaceEntryForICC",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:146:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateImageStreamDicts",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:393:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:1757:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictConcrete",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:1676:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictLink",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:315:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictScreen",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:991:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictWidget",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:943:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateCMapStreamDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/font.go:919:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpace",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:639:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceArray",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:584:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:669:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpace",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:487:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceAttributesDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:430:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceColorantsDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:344:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceProcessDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:364:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/extGState.go:930:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateDictPart3",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/extGState.go:869:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateResourceDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/extGState.go:977:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFontObject",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/font.go:1178:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFontResourceDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/font.go:1211:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldDictDepth",
+      "componentType": "error",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/form.go:564:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldKids",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/form.go:470:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:728:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDictPart1",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:605:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunction",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:276:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunctionArrayEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/object.go:389:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateGoTo3DViewActionDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:802:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateHalfToneDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/extGState.go:490:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateHalfToneEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/extGState.go:555:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateICCBasedColorSpace",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:172:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIRTEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:1285:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:533:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDictPart2",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:480:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIndexedColorSpace",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:261:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotation",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:1393:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotationPart1",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:1300:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotationPart2",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:1341:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMaskStreamDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:348:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMediaClipDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/media.go:574:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMediaClipSectionDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/media.go:528:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNameTreeDepthWithViolations",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/nameTree.go:776:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNameTreeKids",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/nameTree.go:711:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNextAction",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:898:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNumberTreeDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/numberTree.go:203:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesAnnotations",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:1934:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesDictDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:1256:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePattern",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/pattern.go:132:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternColorSpace",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:292:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternResourceDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/pattern.go:161:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePopupEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:1261:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePropertiesDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/property.go:27:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePropertiesResourceDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/property.go:106:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateRenditionDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/media.go:1002:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateResourceDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:29:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSelectorRenditionDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/media.go:919:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSeparationColorSpace",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:313:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateShadingPatternDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/pattern.go:86:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSoftMaskDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/extGState.go:649:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSoftMaskEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/extGState.go:697:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStitchingFunctionDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:65:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/structTree.go:685:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKArrayDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/structTree.go:229:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKArrayElement",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/structTree.go:188:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/structTree.go:270:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictPart1",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/structTree.go:549:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementKArrayElement",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/structTree.go:152:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTargetDictEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:60:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTilingPatternDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/pattern.go:27:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateType3FontDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/font.go:985:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateType5HalftoneDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/extGState.go:399:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectResourceDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:887:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDict",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:805:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDictMissingSubtype",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:760:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDictSubtype",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:785:6"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).appendBlankPagesForKid",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2908:29"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTreeKids",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2582:29"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).consolidatePageResourcesForKid",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2259:29"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.CertificateDetails).string",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.CertificateDetails",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/sign.go:357:30"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).String",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:641:15"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Value",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:72:15"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.asn1Structured).EncodeTo",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.asn1Structured",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:25:25"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict).Clone",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:67:22"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bookmarkList",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.Bookmark",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/bookmark.go:408:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bookmarksForOutlineItem",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.Bookmark",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/bookmark.go:263:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.buildFilterPipeline",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2220:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bypassXrefSection",
+      "componentType": "error",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:1684:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.createOutlineItemDictDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.Bookmark",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/bookmark.go:542:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.detectMigratedAnnot",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/migrate.go:282:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.detectPageTreeChildWatermarks",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/stamp.go:2665:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fieldWidgetObjNrs",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:653:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parsePageTreeKid",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1008:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.removeNamedDestForOutlineItem",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/bookmark.go:655:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.singleFilter",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2254:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.annotIndRefForFieldDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/form/form.go:1190:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.annotIndRefsDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/form/form.go:1111:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.removeFormFieldsDepth",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/form/form.go:1285:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMaskEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:363:6"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateUseCMapEntry",
+      "componentType": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Object",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/font.go:871:6"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/api.UnsupportedResourceError).Error",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/api.UnsupportedResourceError).Error",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.RemoveAnnotationsFromPageDict",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.RemoveAnnotationsFromPageDict",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Remove",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Remove",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeFromKids",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Remove",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).DeleteObject",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).DeleteObject",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).appendBlankPagesForKid",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).InsertBlankPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTreeKids",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).PageBoundaries",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).consolidatePageResourcesForKid",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).ConsolidatePageResources",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcBorder",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcFieldGroups",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcFont",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcImageBoxes",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcMargin",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcPadding",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcSimpleBoxes",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcTables",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcTextBoxes",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedBorder",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).BorderRect",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFieldGroup",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFont",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedImageBox",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedMargin",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).BorderRect",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedPadding",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).Box",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedSimpleBox",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedTable",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedTextBox",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).render",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).validate",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).Validate",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).validateRegions",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).Validate",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Regions).render",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Regions).validate",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).Validate",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.CertificateDetails).string",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.CertificateDetails).String",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).String",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Value",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Value",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.asn1Structured).EncodeTo",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.asn1Structured).EncodeTo",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).Clone",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).PDFString",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).PDFString",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).indentedString",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Clone",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).PDFString",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).PDFString",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).String",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).indentedString",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).String",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict).Clone",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFArray",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDictEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bookmarkList",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.BookmarkList",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bookmarksForOutlineItem",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.BookmarksForOutlineItem",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.buildFilterPipeline",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bypassXrefSection",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ReadWithContext",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.colorSpaceArrayComponents",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ColorSpaceComponents",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.createOutlineItemDictDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.AddBookmarks",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDeepObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.detectMigratedAnnot",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.AddPages",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.detectPageTreeChildWatermarks",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.DetectPageTreeWatermarks",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encrypt",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDeepObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fieldWidgetObjNrs",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.MergeXRefTables",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepArray",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDirectObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.indexedColorSpaceComponents",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ColorSpaceComponents",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.migrateObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.AddPages",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResourcesDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeForm",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeFormResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeSMaskResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResource",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResourcesDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parsePageTreeKid",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parsePagesDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parseTrailerDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ReadWithContext",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchArray",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Process",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchDict",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Process",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchObject",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Process",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.pdfFilterPipeline",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processExtGStateResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processXObjectResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.removeNamedDestForOutlineItem",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.RemoveBookmarks",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.resolveObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.singleFilter",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamDictForObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverse",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverseObjectGraphAndMarkDuplicates",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepArray",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDirectObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeKids",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeObjectGeneric",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.annotIndRefForFieldDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.RemoveFormFields",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.annotIndRefsDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.RemoveFormFields",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.fullyQualifiedFieldNameDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.ExportForm",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.inheritedDV",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.ExportForm",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.inheritedV",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.FillForm",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.removeFormFieldsDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.RemoveFormFields",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalArrays",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalStreamDicts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processArrayRefCounts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ProcessRefCountsWithError",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processDictRefCounts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ProcessRefCountsWithError",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processRefCounts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ProcessRefCountsWithError",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate._validateFontDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunction",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunctionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 13,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processPagesKids",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictCore",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObjectDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionOrDestination",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAdditionalActions",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateColorSpaceEntryForICC",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateImageStreamDicts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictConcrete",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictLink",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictScreen",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictWidget",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateCMapStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceArray",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceAttributesDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceColorantsDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceProcessDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateDictPart3",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateResourceDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFontObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFontResourceDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldDictDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldKids",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDictPart1",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunction",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunctionArrayEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 15,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateGoTo3DViewActionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateHalfToneDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateHalfToneEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateICCBasedColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIRTEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDictPart2",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIndexedColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotation",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotationPart1",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotationPart2",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMaskEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMaskStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 13,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMediaClipDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMediaClipSectionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNameTreeDepthWithViolations",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNameTreeKids",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNextAction",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNumberTreeDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesAnnotations",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesDictDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePattern",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternResourceDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePopupEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePropertiesDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePropertiesResourceDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateRenditionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateResourceDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSelectorRenditionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSeparationColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateShadingPatternDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSoftMaskDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSoftMaskEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStitchingFunctionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 14,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKArrayDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKArrayElement",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictPart1",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementKArrayElement",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTargetDictEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTilingPatternDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateType3FontDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateType5HalftoneDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateUseCMapEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 13,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectResourceDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDictMissingSubtype",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDictSubtype",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.RemoveAnnotationsFromPageDict",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.RemoveAnnotationsFromPageDict",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).DeleteObject",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).DeleteObject",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTree",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).PageBoundaries",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTreeKids",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).PageBoundaries",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).processPageTreeForPageNumberDepth",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).PageNumber",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFont",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).RenderPages",
+      "callPathLength": 9,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Value",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Value",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).PDFString",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).PDFString",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).indentedString",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).PDFString",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).PDFString",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).indentedString",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).String",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict).Clone",
+      "entryPoint": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict).Clone",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/font.resolveCompoundGlyph",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/font.Subset",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFArray",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 7,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 7,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDictEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 8,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.buildFilterPipeline",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.colorSpaceArrayComponents",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ColorSpaceComponents",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDeepObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.dereferencedDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ReadWithContext",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.dereferencedObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encrypt",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDeepObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepArray",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDirectObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.indexedColorSpaceComponents",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ColorSpaceComponents",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 9,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResourcesDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 8,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeForm",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeFormResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 11,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeSMaskResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResource",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 9,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResourcesDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 8,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchArray",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Process",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchDict",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Process",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchObject",
+      "entryPoint": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Process",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.pdfFilterPipeline",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processExtGStateResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 7,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processXObjectResources",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 7,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.resolveObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.singleFilter",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamDictForObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverseObjectGraphAndMarkDuplicates",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.OptimizeXRefTable",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteIncrement",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDirectObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeIndirectObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeObjectGeneric",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.WriteContext",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "callPathLength": 1,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalArrays",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalStreamDicts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processArrayRefCounts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ProcessRefCountsWithError",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processDictRefCounts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ProcessRefCountsWithError",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processRefCounts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ProcessRefCountsWithError",
+      "callPathLength": 2,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.Parse",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readStructuredContent",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.Parse",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunction",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunctionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 13,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processPagesKids",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictCore",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObject",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObjectDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionOrDestination",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAdditionalActions",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateColorSpaceEntryForICC",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateImageStreamDicts",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateCMapStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 8,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceArray",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceAttributesDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceColorantsDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceProcessDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 12,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldDictDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldKids",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDictPart1",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunction",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunctionArrayEntry",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 15,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateICCBasedColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDictPart2",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 11,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIndexedColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNextAction",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 7,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateOutlineTreeDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesDictDepth",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateResourceDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 6,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSeparationColorSpace",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 10,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStitchingFunctionDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 14,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTilingPatternDict",
+      "entryPoint": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.XRefTable",
+      "callPathLength": 9,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateDict",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateIndirectRef (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:994:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:1031:29"
+    },
+    {
+      "func": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateIndirectRef (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:994:22",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).remainingRefCount (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:986:36"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:1041:31"
+    },
+    {
+      "func": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).DeleteObject",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:616:33"
+    },
+    {
+      "func": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTree",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:88:16",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:91:11"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2740:55"
+    },
+    {
+      "func": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTreeKids",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:88:16",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:91:11"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2621:55"
+    },
+    {
+      "func": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).processPageTreeForPageNumberDepth",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:88:16",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:91:11",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2427:62"
+    },
+    {
+      "func": "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFont",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFont (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:486:14",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDFPage).namedFont (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/page.go:308:17",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDFPage).namedFont (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/page.go:312:23"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:491:28"
+    },
+    {
+      "func": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Value",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:99:18"
+    },
+    {
+      "func": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).PDFString",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:170:43"
+    },
+    {
+      "func": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:146:25"
+    },
+    {
+      "func": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).indentedString",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:120:35"
+    },
+    {
+      "func": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).PDFString",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:503:69"
+    },
+    {
+      "func": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).indentedString",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:459:31"
+    },
+    {
+      "func": "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict).Clone",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:69:26"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/font.resolveCompoundGlyph",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/font.resolveCompoundGlyph (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/font/install.go:1979:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/font/install.go:1990:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2565:22"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFArray",
+      "via": "input buffer",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:92:44"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:71:29"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict",
+      "via": "input buffer",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:92:44"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:92:32"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDictEntry",
+      "via": "input buffer",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:92:44"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:115:24"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFObject",
+      "via": "input buffer",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:92:44"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:32:23"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.buildFilterPipeline",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamFilterName (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2178:51"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2241:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.colorSpaceArrayComponents",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/extract.go:266:37"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDeepObject",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1873:24"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1853:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.dereferencedDict",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:318:29"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2630:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.dereferencedObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:318:29",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.ObjectStreamDict).IndexedObject (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:482:21"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2590:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encrypt",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1669:29"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDeepObject",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1795:21"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1696:17"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepArray",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1543:23"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1501:27"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepDict",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1543:23"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1487:27"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1543:23",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:318:29"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1595:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDirectObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1543:23"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1517:28"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1543:23",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:318:29"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1576:20"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.indexedColorSpaceComponents",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/extract.go:210:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResources",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:697:36"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResourcesDict",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:791:39"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeForm",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectForm (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:581:6",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.formResourcesVisited (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:643:10",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:683:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeFormResources",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:620:29"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeResources",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeFontResourcesDict (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:382:42"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:953:36"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeSMaskResources",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:469:51",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:488:49",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:496:40"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:749:25"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResource",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:469:51",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:488:49",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:496:40",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:533:37"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:823:25"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResourcesDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:867:36"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchArray",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchIndRef (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:905:17"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:979:19"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchDict",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchIndRef (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:905:17"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:959:19"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchIndRef (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:905:17"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:926:12"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.pdfFilterPipeline",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:318:29",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamFilterName (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2178:51"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2331:33"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processExtGStateResources",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:923:42"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processXObjectResources",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:907:40"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.resolveObject",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2514:29"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.singleFilter",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamFilterName (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2178:51",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:318:29"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2268:32"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamDictForObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2385:42"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverseObjectGraphAndMarkDuplicates",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1126:22"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.WriteContext).HasWriteOffset (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/context.go:626:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:817:43"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepStreamDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:696:34"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDirectObject",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:614:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeIndirectObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.WriteContext).HasWriteOffset (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/context.go:626:22"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:803:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeObjectGeneric",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:734:22"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:194:18"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:97:23"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalArrays",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:194:18"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:120:26"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:194:18"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:213:26"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalStreamDicts",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:194:18"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:134:23"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processArrayRefCounts",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:61:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processDictRefCounts",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:40:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processRefCounts",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:76:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readObject",
+      "via": "input buffer",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readObject (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:166:32",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readTag (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:196:14",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readTag (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:206:17",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readLength (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:222:14"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:184:51"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readStructuredContent",
+      "via": "input buffer",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.isIndefiniteTermination (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:289:12",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.isIndefiniteTermination (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:289:32",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readObject (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:166:32",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readTag (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:196:14"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:268:31"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunction",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:262:28"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunctionDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:219:41"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processPagesKids",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:88:16",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:91:11"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:1228:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDict",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:959:31"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictCore",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:860:24"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObject",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ActionVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:199:16"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:871:38"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObjectDepth",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ActionVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:199:16",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:892:30"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionOrDestination",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.NameMap).Add (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:134:13",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:269:38"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAdditionalActions",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:1031:33"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateColorSpaceEntryForICC",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:160:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateImageStreamDicts",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:416:32"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateCMapStreamDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/font.go:958:29"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpace",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:657:32"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceArray",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:606:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceEntry",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:689:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpace",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:507:26"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceAttributesDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:457:47"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceColorantsDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:353:38"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceProcessDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:367:32"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldDictDepth",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.FormFieldVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:124:16",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.FormFieldVisit).Check (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:136:16"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/form.go:605:31"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldKids",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.FormFieldVisit).Check (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:136:16",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.FormFieldVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:124:16",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/form.go:530:39"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDictPart1",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:628:32"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunction",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:285:24"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunctionArrayEntry",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/object.go:400:28"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateICCBasedColorSpace",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:219:46"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:542:36"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDictPart2",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:507:26"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIndexedColorSpace",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:274:26"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNextAction",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ActionVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:199:16"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:904:42"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateOutlineTreeDepth",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.scanAndFixOutlineItems (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/outlineTree.go:397:13",
+        "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.scanAndFixOutlineItems (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/outlineTree.go:418:10",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/outlineTree.go:241:43"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesDictDepth",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:88:16",
+        "(*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:91:11",
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:1290:35"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternColorSpace",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:304:28"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateResourceDict",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:48:20"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSeparationColorSpace",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:332:26"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStitchingFunctionDict",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:83:37"
+    },
+    {
+      "func": "github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTilingPatternDict",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/pattern.go:79:31"
+    }
+  ],
+  "entryPoints": 1578
+}

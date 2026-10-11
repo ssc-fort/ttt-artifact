@@ -1,0 +1,5 @@
+{
+  "kind": "manual",
+  "param": null,
+  "note": "Hand-designed; the mechanism it demonstrates is not a finding of the static TTT analysis. The composite itself IS reported -- YAMLMap, Collection and Pair all appear as composites with triggered traversals, and resolveBlockMap, the function containing the quadratic scan, is reported as a recursive traversal reachable from the public parse entry point. What is absent is the cost site: mapIncludes is items.some(...), a flat non-recursive membership test called once per new key from resolve-block-map.js:63 against map.items, so it is a linear scan nested in a per-element loop at a single level of the structure. The recursion clause is what fails, not the composite clause; cost is quadratic in the width of one node rather than exponential in depth. Payload shape taken from disclosures/yaml/03-duplicate-key-scan/poc/poc.js. The sibling 02-nested-flow-mapping already reaches the same call site but with one key per map, so it demonstrates reachability without exposing the cost; this instance supplies the width."
+}

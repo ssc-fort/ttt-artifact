@@ -1,0 +1,1430 @@
+{
+  "target": "github.com/antchfx/xpath",
+  "analysisMillis": 627,
+  "composites": [
+    {
+      "container": "github.com/antchfx/xpath.functionNode",
+      "component": "github.com/antchfx/xpath.node",
+      "intermediate": null,
+      "field": "Args",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/antchfx/xpath.newFunctionNode (parameter) at $GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:126:83"
+      ],
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:670:2"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "(*github.com/antchfx/xpath.ancestorQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.ancestorQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:213:25"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.ancestorQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.ancestorQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:201:25"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.attributeQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.attributeQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:279:26"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.attributeQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.attributeQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:269:26"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.booleanQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.booleanQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1133:24"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.booleanQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.booleanQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1117:24"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.booleanQuery).Select",
+      "componentType": "github.com/antchfx/xpath.booleanQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1053:24"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processAxis",
+      "componentType": "github.com/antchfx/xpath.axisNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/build.go:72:19"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processFilter",
+      "componentType": "github.com/antchfx/xpath.filterNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/build.go:174:19"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processFunction",
+      "componentType": "github.com/antchfx/xpath.functionNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/build.go:301:19"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processNode",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/build.go:666:19"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processOperator",
+      "componentType": "github.com/antchfx/xpath.operatorNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/build.go:603:19"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.cachedChildQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.cachedChildQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:413:28"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.cachedChildQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.cachedChildQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:399:28"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.childQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.childQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:342:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.childQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.childQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:332:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.descendantOverDescendantQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1308:41"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.descendantOverDescendantQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1303:41"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Select",
+      "componentType": "github.com/antchfx/xpath.descendantOverDescendantQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1277:41"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.descendantQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:505:27"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.descendantQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:486:27"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.filterQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:839:23"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.filterQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:832:23"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).Properties",
+      "componentType": "github.com/antchfx/xpath.filterQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:847:23"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).Select",
+      "componentType": "github.com/antchfx/xpath.filterQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:808:23"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).do",
+      "componentType": "github.com/antchfx/xpath.filterQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:786:23"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.followingQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.followingQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:591:26"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.followingQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.followingQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:582:26"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.functionQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.functionQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:869:25"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.functionQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:865:25"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.groupQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.groupQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:964:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.groupQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.groupQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:960:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.groupQuery).Select",
+      "componentType": "github.com/antchfx/xpath.groupQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:951:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.groupQuery).ValueType",
+      "componentType": "github.com/antchfx/xpath.groupQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:968:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.lastFuncQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.lastFuncQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1235:25"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.lastFuncQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.lastFuncQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1221:25"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.logicalQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.logicalQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:997:24"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.logicalQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.logicalQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:991:24"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.mergeQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.mergeQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1369:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.mergeQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.mergeQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1363:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.mergeQuery).Select",
+      "componentType": "github.com/antchfx/xpath.mergeQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1331:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.numericQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.numericQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1035:24"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.numericQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.numericQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1020:24"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parentQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.parentQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:720:23"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parentQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.parentQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:715:23"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parentQuery).Select",
+      "componentType": "github.com/antchfx/xpath.parentQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:702:23"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseAdditiveExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:260:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseAndExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:200:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseEqualityExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:213:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseExpression",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:167:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseFilterExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:351:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseLocationPath",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:368:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseMethod",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:546:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseMultiplicativeExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:282:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseOrExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:187:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parsePathExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:332:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parsePredicate",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:360:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parsePrimaryExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:517:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseRelationalExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:236:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseRelativeLocationPath",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:387:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseSequence",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:442:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseStep",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:406:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseUnaryExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:301:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseUnionExpr",
+      "componentType": "github.com/antchfx/xpath.node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:316:18"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.precedingQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.precedingQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:680:26"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.precedingQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.precedingQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:671:26"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.selfQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.selfQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:764:21"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.selfQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.selfQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:755:21"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.selfQuery).Select",
+      "componentType": "github.com/antchfx/xpath.selfQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:742:21"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.transformFunctionQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.transformFunctionQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:908:34"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.transformFunctionQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.transformFunctionQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:902:34"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.transformFunctionQuery).Select",
+      "componentType": "github.com/antchfx/xpath.transformFunctionQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:895:34"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.unionQuery).Clone",
+      "componentType": "github.com/antchfx/xpath.unionQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1198:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.unionQuery).Evaluate",
+      "componentType": "github.com/antchfx/xpath.unionQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1191:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.unionQuery).Select",
+      "componentType": "github.com/antchfx/xpath.unionQuery",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:1150:22"
+    },
+    {
+      "method": "github.com/antchfx/xpath.reverseFunc",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:683:6"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.ancestorQuery).Select",
+      "componentType": "github.com/antchfx/xpath.ancestorQuery",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:157:25"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.attributeQuery).Select",
+      "componentType": "github.com/antchfx/xpath.attributeQuery",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:241:26"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.cachedChildQuery).Select",
+      "componentType": "github.com/antchfx/xpath.cachedChildQuery",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:368:28"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.childQuery).Select",
+      "componentType": "github.com/antchfx/xpath.childQuery",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:301:22"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantQuery).Select",
+      "componentType": "github.com/antchfx/xpath.descendantQuery",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:437:27"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.followingQuery).Select",
+      "componentType": "github.com/antchfx/xpath.followingQuery",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:527:26"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.precedingQuery).Select",
+      "componentType": "github.com/antchfx/xpath.precedingQuery",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/query.go:616:26"
+    },
+    {
+      "method": "github.com/antchfx/xpath.booleanFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:315:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.ceilingFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:142:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.concatFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:661:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.containsFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:396:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.countFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:79:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.endwithFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:369:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.floorFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:153:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.localNameFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:205:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.lowerCaseFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:736:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.matchesFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:427:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.nameFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:185:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.namespaceFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:221:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.normalizespaceFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:454:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.notFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:644:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.numberFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:323:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.replaceFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:624:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.roundFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:177:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.startwithFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:342:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.stringFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:331:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.stringJoinFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:705:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.stringLengthFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:588:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.substringFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:491:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.substringIndFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:547:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.sumFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:97:9"
+    },
+    {
+      "method": "github.com/antchfx/xpath.translateFunc$1",
+      "componentType": "github.com/antchfx/xpath.query",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/antchfx/xpath@v1.3.8/func.go:605:9"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/antchfx/xpath.ancestorQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.ancestorQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.ancestorQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.ancestorQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.ancestorQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.ancestorQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.attributeQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.attributeQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.attributeQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.attributeQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.attributeQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.attributeQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.booleanQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.booleanQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.booleanQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.booleanQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.booleanQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.booleanQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processAxis",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processFilter",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processFunction",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processNode",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.builder).processOperator",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.cachedChildQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.cachedChildQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.cachedChildQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.cachedChildQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.cachedChildQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.cachedChildQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.childQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.childQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.childQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.childQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.childQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.childQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.descendantOverDescendantQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.descendantQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.descendantQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.descendantQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.descendantQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.filterQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.filterQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).Properties",
+      "entryPoint": "(*github.com/antchfx/xpath.filterQuery).Properties",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.filterQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.filterQuery).do",
+      "entryPoint": "(*github.com/antchfx/xpath.filterQuery).Select",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.followingQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.followingQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.followingQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.followingQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.followingQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.followingQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.functionQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.groupQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.groupQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.groupQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.groupQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.groupQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.groupQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.groupQuery).ValueType",
+      "entryPoint": "(*github.com/antchfx/xpath.groupQuery).ValueType",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.lastFuncQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.lastFuncQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.lastFuncQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.lastFuncQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.logicalQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.logicalQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.logicalQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.logicalQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.mergeQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.mergeQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.mergeQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.mergeQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.mergeQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.mergeQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.numericQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.numericQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.numericQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.numericQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parentQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.parentQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parentQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.parentQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parentQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.parentQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseAdditiveExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 9,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseAndExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseEqualityExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 7,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseExpression",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseFilterExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 14,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseLocationPath",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 14,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseMethod",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 16,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseMultiplicativeExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 10,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseOrExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parsePathExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 13,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parsePredicate",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 15,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parsePrimaryExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 15,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseRelationalExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 8,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseRelativeLocationPath",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 14,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseSequence",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 16,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseStep",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 15,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseUnaryExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 11,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.parser).parseUnionExpr",
+      "entryPoint": "github.com/antchfx/xpath.Compile",
+      "callPathLength": 12,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.precedingQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.precedingQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.precedingQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.precedingQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.precedingQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.precedingQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.selfQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.selfQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.selfQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.selfQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.selfQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.selfQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.transformFunctionQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.transformFunctionQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.transformFunctionQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.transformFunctionQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.transformFunctionQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.transformFunctionQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.unionQuery).Clone",
+      "entryPoint": "(*github.com/antchfx/xpath.unionQuery).Clone",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.unionQuery).Evaluate",
+      "entryPoint": "(*github.com/antchfx/xpath.unionQuery).Evaluate",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/antchfx/xpath.unionQuery).Select",
+      "entryPoint": "(*github.com/antchfx/xpath.unionQuery).Select",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.booleanFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.ceilingFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.concatFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.containsFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.countFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.endwithFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.floorFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.localNameFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.lowerCaseFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.matchesFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.nameFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.namespaceFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.normalizespaceFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.notFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.numberFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.replaceFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.reverseFunc",
+      "entryPoint": "(*github.com/antchfx/xpath.transformFunctionQuery).Select",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.roundFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.startwithFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.stringFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.stringJoinFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.stringLengthFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.substringFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.substringIndFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.sumFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/antchfx/xpath.translateFunc$1",
+      "entryPoint": "(*github.com/antchfx/xpath.functionQuery).Evaluate",
+      "callPathLength": 2,
+      "kind": "heap"
+    }
+  ],
+  "bufferTraversals": [],
+  "entryPoints": 162
+}

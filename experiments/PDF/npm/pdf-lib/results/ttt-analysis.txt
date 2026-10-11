@@ -1,0 +1,15 @@
+==================================================================
+TTT analysis report (Jelly backend): cjs
+time: 1.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [1]
+  ascend -> ascend [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [1]
+  ascend   (component ascend) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [0]
+
+cjs                      time=1.2s  jelly_functions=1735  edges=2029  topology=1  traversals=1  triggered=0
+wrote findings JSON to $ARTIFACT_ROOT/experiments/PDF/npm/pdf-lib/results/findings.json

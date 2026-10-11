@@ -1,0 +1,156 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/antlr4-runtime-4.11.1.jar,$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/checker-qual-3.21.2.jar,$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/tomlj-1.1.1.jar
+time: 14.9 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [30]
+  Composite[cont=Parser, comp=Parser, field=_tracer via Parser$TraceListener, kind=INDIRECT]
+  Composite[cont=ParserRuleContext, comp=ParseTree, field=children, kind=COLLECTION]
+  Composite[cont=ParserRuleContext, comp=RuleContext, field=exception via RecognitionException, kind=INDIRECT]
+  Composite[cont=ATNState, comp=ATNState, field=atn via ATN, kind=INDIRECT]
+  Composite[cont=ATNState, comp=ATNState, field=transitions via Transition, kind=INDIRECT]
+  Composite[cont=RuleTransition, comp=Transition, field=followState via ATNState, kind=INDIRECT]
+  Composite[cont=RuleContext, comp=RuleContext, field=parent, kind=FIELD]
+  Composite[cont=Transition, comp=Transition, field=target via ATNState, kind=INDIRECT]
+  Composite[cont=ATN, comp=ATN, field=states via ATNState, kind=INDIRECT]
+  Composite[cont=Parser$TraceListener, comp=Parser$TraceListener, field=this$0 via Parser, kind=INDIRECT]
+  Composite[cont=Lexer, comp=TokenSource, field=_tokenFactorySourcePair, kind=FIELD]
+  Composite[cont=TerminalNodeImpl, comp=ParseTree, field=parent, kind=FIELD]
+  Composite[cont=DFAState, comp=DFAState, field=edges, kind=ARRAY]
+  Composite[cont=SingletonPredictionContext, comp=PredictionContext, field=parent, kind=FIELD]
+  Composite[cont=BlockEndState, comp=BlockEndState, field=startState via BlockStartState, kind=INDIRECT]
+  Composite[cont=BlockStartState, comp=BlockStartState, field=endState via BlockEndState, kind=INDIRECT]
+  Composite[cont=ProxyErrorListener, comp=ANTLRErrorListener, field=delegates, kind=COLLECTION]
+  Composite[cont=Recognizer$1, comp=List, field=this$0 via Recognizer, kind=INDIRECT]
+  Composite[cont=LoopEndState, comp=ATNState, field=loopBackState, kind=FIELD]
+  Composite[cont=ArrayPredictionContext, comp=PredictionContext, field=parents, kind=ARRAY]
+  Composite[cont=SemanticContext$OR, comp=SemanticContext, field=opnds, kind=ARRAY]
+  Composite[cont=SemanticContext$AND, comp=SemanticContext, field=opnds, kind=ARRAY]
+  Composite[cont=LexerIndexedCustomAction, comp=LexerAction, field=action, kind=FIELD]
+  Composite[cont=TokenStreamRewriter, comp=TokenStreamRewriter, field=programs via TokenStreamRewriter$RewriteOperation, kind=INDIRECT]
+  Composite[cont=TokenStreamRewriter$ReplaceOp, comp=TokenStreamRewriter$RewriteOperation, field=this$0 via TokenStreamRewriter, kind=INDIRECT]
+  Composite[cont=TokenStreamRewriter$InsertAfterOp, comp=TokenStreamRewriter$RewriteOperation, field=this$0 via TokenStreamRewriter, kind=INDIRECT]
+  Composite[cont=TokenStreamRewriter$InsertBeforeOp, comp=TokenStreamRewriter$RewriteOperation, field=this$0 via TokenStreamRewriter, kind=INDIRECT]
+  Composite[cont=TokenStreamRewriter$RewriteOperation, comp=TokenStreamRewriter$RewriteOperation, field=this$0 via TokenStreamRewriter, kind=INDIRECT]
+  Composite[cont=TomlVersion, comp=TomlVersion, field=canonical, kind=FIELD]
+  Composite[cont=Parser$1, comp=TomlTable, field=val$table, kind=FIELD]
+
+METHODS with a composite-typed parameter  [864]
+  <org.antlr.v4.runtime.Parser: void <init>(org.antlr.v4.runtime.TokenStream)>
+  <org.antlr.v4.runtime.Parser: void reset()>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.Token match(int)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.Token matchWildcard()>
+  <org.antlr.v4.runtime.Parser: void setBuildParseTree(boolean)>
+  <org.antlr.v4.runtime.Parser: boolean getBuildParseTree()>
+  <org.antlr.v4.runtime.Parser: void setTrimParseTree(boolean)>
+  <org.antlr.v4.runtime.Parser: boolean getTrimParseTree()>
+  <org.antlr.v4.runtime.Parser: java.util.List getParseListeners()>
+  <org.antlr.v4.runtime.Parser: void addParseListener(org.antlr.v4.runtime.tree.ParseTreeListener)>
+  <org.antlr.v4.runtime.Parser: void removeParseListener(org.antlr.v4.runtime.tree.ParseTreeListener)>
+  <org.antlr.v4.runtime.Parser: void removeParseListeners()>
+  <org.antlr.v4.runtime.Parser: void triggerEnterRuleEvent()>
+  <org.antlr.v4.runtime.Parser: void triggerExitRuleEvent()>
+  <org.antlr.v4.runtime.Parser: int getNumberOfSyntaxErrors()>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.TokenFactory getTokenFactory()>
+  <org.antlr.v4.runtime.Parser: void setTokenFactory(org.antlr.v4.runtime.TokenFactory)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.atn.ATN getATNWithBypassAlts()>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.tree.pattern.ParseTreePattern compileParseTreePattern(java.lang.String,int)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.tree.pattern.ParseTreePattern compileParseTreePattern(java.lang.String,int,org.antlr.v4.runtime.Lexer)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.ANTLRErrorStrategy getErrorHandler()>
+  <org.antlr.v4.runtime.Parser: void setErrorHandler(org.antlr.v4.runtime.ANTLRErrorStrategy)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.TokenStream getInputStream()>
+  <org.antlr.v4.runtime.Parser: void setInputStream(org.antlr.v4.runtime.IntStream)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.TokenStream getTokenStream()>
+  <org.antlr.v4.runtime.Parser: void setTokenStream(org.antlr.v4.runtime.TokenStream)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.Token getCurrentToken()>
+  <org.antlr.v4.runtime.Parser: void notifyErrorListeners(java.lang.String)>
+  <org.antlr.v4.runtime.Parser: void notifyErrorListeners(org.antlr.v4.runtime.Token,java.lang.String,org.antlr.v4.runtime.RecognitionException)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.Token consume()>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.tree.TerminalNode createTerminalNode(org.antlr.v4.runtime.ParserRuleContext,org.antlr.v4.runtime.Token)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.tree.ErrorNode createErrorNode(org.antlr.v4.runtime.ParserRuleContext,org.antlr.v4.runtime.Token)>
+  <org.antlr.v4.runtime.Parser: void addContextToParseTree()>
+  <org.antlr.v4.runtime.Parser: void enterRule(org.antlr.v4.runtime.ParserRuleContext,int,int)>
+  <org.antlr.v4.runtime.Parser: void exitRule()>
+  <org.antlr.v4.runtime.Parser: void enterOuterAlt(org.antlr.v4.runtime.ParserRuleContext,int)>
+  <org.antlr.v4.runtime.Parser: int getPrecedence()>
+  <org.antlr.v4.runtime.Parser: void enterRecursionRule(org.antlr.v4.runtime.ParserRuleContext,int)>
+  <org.antlr.v4.runtime.Parser: void enterRecursionRule(org.antlr.v4.runtime.ParserRuleContext,int,int,int)>
+  <org.antlr.v4.runtime.Parser: void pushNewRecursionContext(org.antlr.v4.runtime.ParserRuleContext,int,int)>
+  <org.antlr.v4.runtime.Parser: void unrollRecursionContexts(org.antlr.v4.runtime.ParserRuleContext)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.ParserRuleContext getInvokingContext(int)>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.ParserRuleContext getContext()>
+  <org.antlr.v4.runtime.Parser: void setContext(org.antlr.v4.runtime.ParserRuleContext)>
+  <org.antlr.v4.runtime.Parser: boolean precpred(org.antlr.v4.runtime.RuleContext,int)>
+  <org.antlr.v4.runtime.Parser: boolean inContext(java.lang.String)>
+  <org.antlr.v4.runtime.Parser: boolean isExpectedToken(int)>
+  <org.antlr.v4.runtime.Parser: boolean isMatchedEOF()>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.misc.IntervalSet getExpectedTokens()>
+  <org.antlr.v4.runtime.Parser: org.antlr.v4.runtime.misc.IntervalSet getExpectedTokensWithinCurrentRule()>
+  ... (814 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [19]
+  Traversal[<org.antlr.v4.runtime.ProxyErrorListener: void syntaxError(org.antlr.v4.runtime.Recognizer,java.lang.Object,int,int,java.lang.String,org.antlr.v4.runtime.RecognitionException)>  on ProxyErrorListener (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.ProxyErrorListener: void reportAmbiguity(org.antlr.v4.runtime.Parser,org.antlr.v4.runtime.dfa.DFA,int,int,boolean,java.util.BitSet,org.antlr.v4.runtime.atn.ATNConfigSet)>  on ProxyErrorListener (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.ProxyErrorListener: void reportAttemptingFullContext(org.antlr.v4.runtime.Parser,org.antlr.v4.runtime.dfa.DFA,int,int,java.util.BitSet,org.antlr.v4.runtime.atn.ATNConfigSet)>  on ProxyErrorListener (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.ProxyErrorListener: void reportContextSensitivity(org.antlr.v4.runtime.Parser,org.antlr.v4.runtime.dfa.DFA,int,int,int,org.antlr.v4.runtime.atn.ATNConfigSet)>  on ProxyErrorListener (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.RuleContext: java.lang.String getText()>  on RuleContext (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.RuleContext: java.lang.Object accept(org.antlr.v4.runtime.tree.ParseTreeVisitor)>  on RuleContext (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext fromRuleContext(org.antlr.v4.runtime.atn.ATN,org.antlr.v4.runtime.RuleContext)>  on ATN]
+  Traversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext merge(org.antlr.v4.runtime.atn.PredictionContext,org.antlr.v4.runtime.atn.PredictionContext,boolean,org.antlr.v4.runtime.misc.DoubleKeyMap)>  on PredictionContext]
+  Traversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext mergeSingletons(org.antlr.v4.runtime.atn.SingletonPredictionContext,org.antlr.v4.runtime.atn.SingletonPredictionContext,boolean,org.antlr.v4.runtime.misc.DoubleKeyMap)>  on SingletonPredictionContext]
+  Traversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext mergeArrays(org.antlr.v4.runtime.atn.ArrayPredictionContext,org.antlr.v4.runtime.atn.ArrayPredictionContext,boolean,org.antlr.v4.runtime.misc.DoubleKeyMap)>  on ArrayPredictionContext]
+  Traversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext getCachedContext(org.antlr.v4.runtime.atn.PredictionContext,org.antlr.v4.runtime.atn.PredictionContextCache,java.util.IdentityHashMap)>  on PredictionContext]
+  Traversal[<org.antlr.v4.runtime.atn.LexerIndexedCustomAction: void execute(org.antlr.v4.runtime.Lexer)>  on LexerIndexedCustomAction (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.atn.SemanticContext$OR: boolean eval(org.antlr.v4.runtime.Recognizer,org.antlr.v4.runtime.RuleContext)>  on SemanticContext$OR (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.atn.SemanticContext$OR: org.antlr.v4.runtime.atn.SemanticContext evalPrecedence(org.antlr.v4.runtime.Recognizer,org.antlr.v4.runtime.RuleContext)>  on SemanticContext$OR (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.atn.LL1Analyzer: void _LOOK(org.antlr.v4.runtime.atn.ATNState,org.antlr.v4.runtime.atn.ATNState,org.antlr.v4.runtime.atn.PredictionContext,org.antlr.v4.runtime.misc.IntervalSet,java.util.Set,java.util.BitSet,boolean,boolean)>  on ATNState]
+  Traversal[<org.antlr.v4.runtime.atn.SemanticContext$AND: boolean eval(org.antlr.v4.runtime.Recognizer,org.antlr.v4.runtime.RuleContext)>  on SemanticContext$AND (flow unconfirmed)]
+  Traversal[<org.antlr.v4.runtime.atn.SemanticContext$AND: org.antlr.v4.runtime.atn.SemanticContext evalPrecedence(org.antlr.v4.runtime.Recognizer,org.antlr.v4.runtime.RuleContext)>  on SemanticContext$AND (flow unconfirmed)]
+  Traversal[<org.tomlj.Parser$1: java.util.Set keySet()>  on Parser$1 (flow unconfirmed)]
+  Traversal[<org.tomlj.Parser$1: java.util.Set entrySet()>  on Parser$1 (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [19]
+  TriggeredTraversal[<org.antlr.v4.runtime.ProxyErrorListener: void syntaxError(org.antlr.v4.runtime.Recognizer,java.lang.Object,int,int,java.lang.String,org.antlr.v4.runtime.RecognitionException)>  reachable from parse  (depth 7)]
+      path: parse -> parse -> parse -> toml -> reportError -> notifyErrorListeners -> syntaxError
+  TriggeredTraversal[<org.antlr.v4.runtime.ProxyErrorListener: void reportAmbiguity(org.antlr.v4.runtime.Parser,org.antlr.v4.runtime.dfa.DFA,int,int,boolean,java.util.BitSet,org.antlr.v4.runtime.atn.ATNConfigSet)>  reachable from parse  (depth 8)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> execATN -> reportAmbiguity -> reportAmbiguity
+  TriggeredTraversal[<org.antlr.v4.runtime.ProxyErrorListener: void reportAttemptingFullContext(org.antlr.v4.runtime.Parser,org.antlr.v4.runtime.dfa.DFA,int,int,java.util.BitSet,org.antlr.v4.runtime.atn.ATNConfigSet)>  reachable from parse  (depth 8)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> execATN -> reportAttemptingFullContext -> reportAttemptingFullContext
+  TriggeredTraversal[<org.antlr.v4.runtime.ProxyErrorListener: void reportContextSensitivity(org.antlr.v4.runtime.Parser,org.antlr.v4.runtime.dfa.DFA,int,int,int,org.antlr.v4.runtime.atn.ATNConfigSet)>  reachable from parse  (depth 9)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> execATN -> execATNWithFullContext -> reportContextSensitivity -> reportContextSensitivity
+  TriggeredTraversal[<org.antlr.v4.runtime.RuleContext: java.lang.String getText()>  reachable from parse  (depth 8)]
+      path: parse -> parse -> parse -> accept -> visitChildren -> accept -> visitRegularFloatInf -> getText
+  TriggeredTraversal[<org.antlr.v4.runtime.RuleContext: java.lang.Object accept(org.antlr.v4.runtime.tree.ParseTreeVisitor)>  reachable from parse  (depth 6)]
+      path: parse -> parse -> parse -> accept -> visitChildren -> accept
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext fromRuleContext(org.antlr.v4.runtime.atn.ATN,org.antlr.v4.runtime.RuleContext)>  reachable from parse  (depth 7)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> computeStartState -> fromRuleContext
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext merge(org.antlr.v4.runtime.atn.PredictionContext,org.antlr.v4.runtime.atn.PredictionContext,boolean,org.antlr.v4.runtime.misc.DoubleKeyMap)>  reachable from parse  (depth 8)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> applyPrecedenceFilter -> add -> merge
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext mergeSingletons(org.antlr.v4.runtime.atn.SingletonPredictionContext,org.antlr.v4.runtime.atn.SingletonPredictionContext,boolean,org.antlr.v4.runtime.misc.DoubleKeyMap)>  reachable from parse  (depth 9)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> applyPrecedenceFilter -> add -> merge -> mergeSingletons
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext mergeArrays(org.antlr.v4.runtime.atn.ArrayPredictionContext,org.antlr.v4.runtime.atn.ArrayPredictionContext,boolean,org.antlr.v4.runtime.misc.DoubleKeyMap)>  reachable from parse  (depth 9)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> applyPrecedenceFilter -> add -> merge -> mergeArrays
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.PredictionContext: org.antlr.v4.runtime.atn.PredictionContext getCachedContext(org.antlr.v4.runtime.atn.PredictionContext,org.antlr.v4.runtime.atn.PredictionContextCache,java.util.IdentityHashMap)>  reachable from parse  (depth 9)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> addDFAState -> optimizeConfigs -> getCachedContext -> getCachedContext
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.LexerIndexedCustomAction: void execute(org.antlr.v4.runtime.Lexer)>  reachable from parse  (depth 15)]
+      path: parse -> parse -> parse -> toml -> LA -> LT -> sync -> fetch -> nextToken -> match -> execATN -> failOrAccept -> accept -> execute -> execute
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.SemanticContext$OR: boolean eval(org.antlr.v4.runtime.Recognizer,org.antlr.v4.runtime.RuleContext)>  reachable from parse  (depth 9)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> execATN -> evalSemanticContext -> evalSemanticContext -> eval
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.SemanticContext$OR: org.antlr.v4.runtime.atn.SemanticContext evalPrecedence(org.antlr.v4.runtime.Recognizer,org.antlr.v4.runtime.RuleContext)>  reachable from parse  (depth 7)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> applyPrecedenceFilter -> evalPrecedence
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.LL1Analyzer: void _LOOK(org.antlr.v4.runtime.atn.ATNState,org.antlr.v4.runtime.atn.ATNState,org.antlr.v4.runtime.atn.PredictionContext,org.antlr.v4.runtime.misc.IntervalSet,java.util.Set,java.util.BitSet,boolean,boolean)>  reachable from parse  (depth 10)]
+      path: parse -> parse -> parse -> toml -> sync -> nextTokens -> nextTokens -> LOOK -> LOOK -> _LOOK
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.SemanticContext$AND: boolean eval(org.antlr.v4.runtime.Recognizer,org.antlr.v4.runtime.RuleContext)>  reachable from parse  (depth 9)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> execATN -> evalSemanticContext -> evalSemanticContext -> eval
+  TriggeredTraversal[<org.antlr.v4.runtime.atn.SemanticContext$AND: org.antlr.v4.runtime.atn.SemanticContext evalPrecedence(org.antlr.v4.runtime.Recognizer,org.antlr.v4.runtime.RuleContext)>  reachable from parse  (depth 7)]
+      path: parse -> parse -> parse -> toml -> adaptivePredict -> applyPrecedenceFilter -> evalPrecedence
+  TriggeredTraversal[<org.tomlj.Parser$1: java.util.Set keySet()>  reachable from equals  (depth 3)]
+      path: equals -> equals -> keySet
+  TriggeredTraversal[<org.tomlj.Parser$1: java.util.Set entrySet()>  reachable from equals  (depth 3)]
+      path: equals -> equals -> entrySet
+
+$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/antlr4-runtime-4.11.1.jar,$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/checker-qual-3.21.2.jar,$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/tomlj-1.1.1.jar time= 14.9s  topology=30    methods(composite)=864   traversals=19   triggered=19 
+wrote findings JSON to $ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/results/findings.json

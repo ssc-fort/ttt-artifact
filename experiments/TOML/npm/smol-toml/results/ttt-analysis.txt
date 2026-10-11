@@ -1,0 +1,49 @@
+==================================================================
+TTT analysis report (Jelly backend): dist
+time: 0.4 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [8]
+  extractValue -> extractValue [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  parseInlineTable -> parseInlineTable [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  parseArray -> parseArray [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyValue -> stringifyValue [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyInlineTable -> stringifyInlineTable [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyArray -> stringifyArray [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyArrayTable -> stringifyArrayTable [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyTable -> stringifyTable [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [16]
+  extractValue   (component extractValue) [confirmed]
+  extractValue   (component extractValue) [confirmed]
+  parseInlineTable   (component parseInlineTable) [confirmed]
+  parseArray   (component parseArray) [confirmed]
+  stringifyValue   (component stringifyValue) [confirmed]
+  stringifyInlineTable   (component stringifyInlineTable) [confirmed]
+  stringifyArray   (component stringifyArray) [confirmed]
+  stringifyArrayTable   (component stringifyArrayTable) [confirmed]
+  stringifyTable   (component stringifyTable) [confirmed]
+  stringifyValue   (component stringifyValue) [confirmed]
+  stringifyInlineTable   (component stringifyInlineTable) [confirmed]
+  stringifyArray   (component stringifyArray) [confirmed]
+  stringifyArrayTable   (component stringifyArrayTable) [confirmed]
+  stringifyTable   (component stringifyTable) [confirmed]
+  parseInlineTable   (component parseInlineTable) [confirmed]
+  parseArray   (component parseArray) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [6]
+  extractValue   <- entry parse
+      path: parse -> extractValue
+  extractValue   <- entry parse
+      path: parse -> extractValue
+  parseInlineTable   <- entry parse
+      path: parse -> extractValue -> parseInlineTable
+  parseArray   <- entry parse
+      path: parse -> extractValue -> parseArray
+  parseInlineTable   <- entry parse
+      path: parse -> extractValue -> parseInlineTable
+  parseArray   <- entry parse
+      path: parse -> extractValue -> parseArray
+
+dist                     time=0.4s  jelly_functions=84  edges=139  topology=8  traversals=16  triggered=6
+wrote findings JSON to $ARTIFACT_ROOT/experiments/TOML/npm/smol-toml/results/findings.json

@@ -1,0 +1,6 @@
+# Per-instance RUN artifacts (machine-specific) live in analysis/ — ignore them.
+# The committed INPUT corpus (input/) and result-summary.md / pov/ are kept.
+*/analysis/harness.csv
+*/analysis/verdict.txt
+*/analysis/sample-*
+_controls/

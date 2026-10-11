@@ -1,0 +1,38 @@
+go-ttt — github.com/tdewolff/canvas  (576 entry points, 716 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                       ON                HEAP-FLOW  TRIGGERED
+  (*github.com/tdewolff/canvas.SweepNode).print  canvas.SweepNode  yes        yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                               VIA                  TRIGGERED  SITE
+  (*github.com/tdewolff/canvas.Path).Flatten             input-derived index  yes        $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:1459:18
+  (*github.com/tdewolff/canvas.Path).replace             input-derived index  yes        $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:1520:12
+  (*github.com/tdewolff/canvas.SweepNode).print          input-derived index  yes        $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path_intersection.go:685:16
+  (*github.com/tdewolff/canvas.mdRenderer).renderBlock   input buffer         yes        $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/markdown.go:117:30
+  (*github.com/tdewolff/canvas.mdRenderer).renderInline  input buffer         yes        $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/markdown.go:48:18
+  (github.com/tdewolff/canvas.Paths).Settle              input-derived index  yes        $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path_intersection.go:141:23
+  github.com/tdewolff/canvas.bentleyOttmann              input-derived index  yes        $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path_intersection.go:1937:19
+  github.com/tdewolff/canvas.flattenEllipticArc          input-derived index  yes        $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path_util.go:384:65
+    resolves via (*github.com/tdewolff/canvas.Path).replace (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:1492:13
+    resolves via (*github.com/tdewolff/canvas.Path).replace (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:1496:20
+    resolves via (*github.com/tdewolff/canvas.Path).replace (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:1496:30
+    resolves via (*github.com/tdewolff/canvas.Path).replace (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:1504:20
+    resolves via (*github.com/tdewolff/canvas.RichText).ToText (map lookup) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/text.go:698:28
+    resolves via (*github.com/tdewolff/canvas.RichText).ToText (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/text.go:727:56
+    resolves via (*github.com/tdewolff/canvas.RichText).ToText (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/text.go:727:26
+    resolves via (*github.com/tdewolff/canvas.RichText).ToText (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/text.go:851:22
+    resolves via github.com/tdewolff/canvas.bentleyOttmann (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path_intersection.go:2343:21
+    resolves via github.com/tdewolff/canvas.bentleyOttmann (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path_intersection.go:2421:22
+    resolves via github.com/tdewolff/canvas.bentleyOttmann (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path_intersection.go:2421:8
+    resolves via (*github.com/tdewolff/canvas.Path).Split (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:1581:13
+    resolves via (*github.com/tdewolff/canvas.Path).MoveTo (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:404:6
+    resolves via (*github.com/tdewolff/canvas.Path).MoveTo (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:405:6
+    resolves via (*github.com/tdewolff/canvas.Path).MoveTo (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:403:24
+    resolves via (*github.com/tdewolff/canvas.Path).LineTo (slice index) at $GOMODCACHE/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72/path.go:417:48

@@ -1,0 +1,41 @@
+{
+  "target": "regexp",
+  "analysisMillis": 167,
+  "composites": [],
+  "traversals": [],
+  "triggeredTraversals": [
+    {
+      "method": "(*regexp.machine).add",
+      "entryPoint": "(*regexp.Regexp).Find",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "regexp.minInputLen",
+      "entryPoint": "regexp.Compile",
+      "callPathLength": 3,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*regexp.machine).add",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*regexp.machine).add (slice index) at /usr/local/go/src/regexp/exec.go:322:18",
+        "(*regexp.machine).add (slice index) at /usr/local/go/src/regexp/exec.go:331:10",
+        "(*regexp.machine).add (slice index) at /usr/local/go/src/regexp/exec.go:333:16",
+        "(*regexp.machine).add (slice index) at /usr/local/go/src/regexp/exec.go:353:15"
+      ],
+      "triggered": true,
+      "pos": "/usr/local/go/src/regexp/exec.go:340:12"
+    },
+    {
+      "func": "regexp.minInputLen",
+      "via": "input-derived index",
+      "triggered": true,
+      "pos": "/usr/local/go/src/regexp/regexp.go:285:21"
+    }
+  ],
+  "entryPoints": 62
+}

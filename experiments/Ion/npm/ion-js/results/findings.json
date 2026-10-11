@@ -1,0 +1,451 @@
+{
+  "target": "es6",
+  "backend": "jelly",
+  "analysisMillis": 689,
+  "jelly": {
+    "functions": 878,
+    "funEdges": 2071,
+    "files": 59
+  },
+  "composites": [
+    {
+      "container": "AbstractWriter",
+      "component": "AbstractWriter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "BinaryReader",
+      "component": "BinaryReader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "BinaryWriter",
+      "component": "BinaryWriter",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "SequenceNode",
+      "component": "SequenceNode",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Decimal",
+      "component": "Decimal",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Import",
+      "component": "Import",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "ParserTextRaw",
+      "component": "ParserTextRaw",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "load_imports",
+      "component": "load_imports",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "load_symbols",
+      "component": "load_symbols",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "makeSymbolTable",
+      "component": "makeSymbolTable",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "TextReader",
+      "component": "TextReader",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Timestamp",
+      "component": "Timestamp",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_loadValue",
+      "component": "_loadValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_loadStruct",
+      "component": "_loadStruct",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_loadList",
+      "component": "_loadList",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_loadSExpression",
+      "component": "_loadSExpression",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_loadSequence",
+      "component": "_loadSequence",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "Integer",
+      "component": "Integer",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_ionValueFromJsValue",
+      "component": "_ionValueFromJsValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "_fromJsValue",
+      "component": "_fromJsValue",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "equals",
+      "component": "equals",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "from",
+      "component": "from",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "AbstractIonEvent",
+      "component": "AbstractIonEvent",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "IonDecimalEvent",
+      "component": "IonDecimalEvent",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "IonStructEvent",
+      "component": "IonStructEvent",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "AbstractWriter._writeValues",
+      "componentType": "AbstractWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "AbstractWriter._writeValue",
+      "componentType": "AbstractWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "BinaryReader.next",
+      "componentType": "BinaryReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "BinaryWriter.writeImport",
+      "componentType": "BinaryWriter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "SequenceNode.write",
+      "componentType": "SequenceNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "SequenceNode.getValueLength",
+      "componentType": "SequenceNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decimal.toString",
+      "componentType": "Decimal",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Import.getSymbolText",
+      "componentType": "Import",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Import.getSymbolId",
+      "componentType": "Import",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ParserTextRaw._read_value",
+      "componentType": "ParserTextRaw",
+      "flowConfirmed": true
+    },
+    {
+      "method": "ParserTextRaw._read_sexp_value",
+      "componentType": "ParserTextRaw",
+      "flowConfirmed": true
+    },
+    {
+      "method": "load_imports",
+      "componentType": "load_imports",
+      "flowConfirmed": true
+    },
+    {
+      "method": "load_symbols",
+      "componentType": "load_symbols",
+      "flowConfirmed": true
+    },
+    {
+      "method": "makeSymbolTable",
+      "componentType": "makeSymbolTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "TextReader.next",
+      "componentType": "TextReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Timestamp._splitSecondsDecimal",
+      "componentType": "Timestamp",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Timestamp.toString",
+      "componentType": "Timestamp",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decimal.toString",
+      "componentType": "Decimal",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Decimal._valueEquals",
+      "componentType": "Decimal",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_loadValue",
+      "componentType": "_loadValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_loadStruct",
+      "componentType": "_loadStruct",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_loadList",
+      "componentType": "_loadList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_loadSExpression",
+      "componentType": "_loadSExpression",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_loadSequence",
+      "componentType": "_loadSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Integer.toString",
+      "componentType": "Integer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_ionValueFromJsValue",
+      "componentType": "_ionValueFromJsValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "_fromJsValue",
+      "componentType": "_fromJsValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "Timestamp._valueEquals",
+      "componentType": "Timestamp",
+      "flowConfirmed": true
+    },
+    {
+      "method": "equals",
+      "componentType": "equals",
+      "flowConfirmed": true
+    },
+    {
+      "method": "from",
+      "componentType": "from",
+      "flowConfirmed": true
+    },
+    {
+      "method": "AbstractIonEvent.compare",
+      "componentType": "AbstractIonEvent",
+      "flowConfirmed": true
+    },
+    {
+      "method": "IonDecimalEvent.valueCompare",
+      "componentType": "IonDecimalEvent",
+      "flowConfirmed": true
+    },
+    {
+      "method": "IonStructEvent.structsCompare",
+      "componentType": "IonStructEvent",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "BinaryReader.next",
+      "entryPoint": "loadAll",
+      "callPathLength": 2
+    },
+    {
+      "method": "Decimal.toString",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "Import.getSymbolText",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "Import.getSymbolId",
+      "entryPoint": "makeReader",
+      "callPathLength": 7
+    },
+    {
+      "method": "ParserTextRaw._read_value",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "ParserTextRaw._read_sexp_value",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "load_imports",
+      "entryPoint": "loadAll",
+      "callPathLength": 4
+    },
+    {
+      "method": "load_symbols",
+      "entryPoint": "loadAll",
+      "callPathLength": 4
+    },
+    {
+      "method": "makeSymbolTable",
+      "entryPoint": "loadAll",
+      "callPathLength": 3
+    },
+    {
+      "method": "TextReader.next",
+      "entryPoint": "loadAll",
+      "callPathLength": 2
+    },
+    {
+      "method": "Timestamp._splitSecondsDecimal",
+      "entryPoint": "loadAll",
+      "callPathLength": 6
+    },
+    {
+      "method": "Timestamp.toString",
+      "entryPoint": "loadAll",
+      "callPathLength": 5
+    },
+    {
+      "method": "Decimal.toString",
+      "entryPoint": "loadAll",
+      "callPathLength": 6
+    },
+    {
+      "method": "_loadValue",
+      "entryPoint": "loadAll",
+      "callPathLength": 2
+    },
+    {
+      "method": "_loadStruct",
+      "entryPoint": "loadAll",
+      "callPathLength": 3
+    },
+    {
+      "method": "_loadList",
+      "entryPoint": "loadAll",
+      "callPathLength": 3
+    },
+    {
+      "method": "_loadSExpression",
+      "entryPoint": "loadAll",
+      "callPathLength": 3
+    },
+    {
+      "method": "_loadSequence",
+      "entryPoint": "loadAll",
+      "callPathLength": 4
+    },
+    {
+      "method": "Integer.toString",
+      "entryPoint": "loadAll",
+      "callPathLength": 6
+    }
+  ]
+}

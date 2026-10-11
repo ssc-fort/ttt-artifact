@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "disclosures/fontbox/01-composite-glyph-dag",
+  "note": "payloads ported byte-identical from the fontbox disclosure (dag_N20_L4, dag_N50_L4, dag_N50_L5); deep_N2_L19.ttf is specific to this instance and targets the depth-only guard. Sibling instances of the same format-level DAG: experiments/TTF/go/sfnt (which rejects the payloads this library accepts) and experiments/TTF/go/typesetting (same inherited guard). The library has since been run through go-ttt (results/ttt-analysis.txt): (*truetype.Font).getPointsForGlyph is reported as a triggered traversal with heap flow, and again as a triggered buffer traversal at fonts/truetype/metrics.go:238 — the recursion this instance drives. The kind stays 'ported' because that is how the payloads were obtained, not because the behaviour is untraceable."
+}

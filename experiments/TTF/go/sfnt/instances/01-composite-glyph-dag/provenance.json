@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "go-ttt/pov/sfnt-compound-dag/results/ttt-analysis.txt",
+  "note": "traceable to the buffer traversals sfnt.loadGlyf / sfnt.loadCompoundGlyf, both reported triggered from (*Font).LoadGlyph — the same API this PoV calls. The analysis reports no composite: the DAG is in the file format, not the heap."
+}

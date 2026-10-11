@@ -1,0 +1,231 @@
+==================================================================
+TTT analysis report (Jelly backend): dist
+time: 0.8 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [39]
+  addEvents -> addEvents [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  visit_ -> visit_ [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  visitAsync_ -> visitAsync_ [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  resolveCollection -> resolveCollection [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  composeCollection -> composeCollection [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  composeNode -> composeNode [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  resolveBlockMap -> resolveBlockMap [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  resolveBlockSeq -> resolveBlockSeq [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  resolveFlowCollection -> resolveFlowCollection [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  containsNewline -> containsNewline [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  applyReviver -> applyReviver [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  createNode -> createNode [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Document -> Document [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  addPairToJSMap -> addPairToJSMap [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyKey -> stringifyKey [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Alias -> Alias [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  getAliasCount -> getAliasCount [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  collectionFromPath -> collectionFromPath [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Collection -> Collection [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  createPair -> createPair [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Pair -> Pair [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Scalar -> Scalar [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  toJS -> toJS [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  YAMLMap -> YAMLMap [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  add -> add [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  YAMLSeq -> YAMLSeq [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyToken -> stringifyToken [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _visit -> _visit [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Parser -> Parser [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  intStringify -> intStringify [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  addMergeToJSMap -> addMergeToJSMap [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  mergeValue -> mergeValue [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  YAMLOMap -> YAMLOMap [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  createPairs -> createPairs [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  YAMLSet -> YAMLSet [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringify -> stringify [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyCollection -> stringifyCollection [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyDocument -> stringifyDocument [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  stringifyPair -> stringifyPair [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [71]
+  addEvents   (component addEvents) [confirmed]
+  visit_   (component visit_) [confirmed]
+  visitAsync_   (component visitAsync_) [confirmed]
+  resolveCollection   (component resolveCollection) [confirmed]
+  composeCollection   (component composeCollection) [confirmed]
+  composeNode   (component composeNode) [confirmed]
+  resolveBlockMap   (component resolveBlockMap) [confirmed]
+  resolveBlockSeq   (component resolveBlockSeq) [confirmed]
+  resolveFlowCollection   (component resolveFlowCollection) [confirmed]
+  containsNewline   (component containsNewline) [confirmed]
+  applyReviver   (component applyReviver) [confirmed]
+  createNode   (component createNode) [confirmed]
+  Document.clone   (component Document) [confirmed]
+  Document.add   (component Document) [confirmed]
+  Document.addIn   (component Document) [confirmed]
+  Document.createNode   (component Document) [confirmed]
+  Document.delete   (component Document) [confirmed]
+  Document.deleteIn   (component Document) [confirmed]
+  Document.get   (component Document) [confirmed]
+  Document.getIn   (component Document) [confirmed]
+  Document.has   (component Document) [confirmed]
+  Document.hasIn   (component Document) [confirmed]
+  Document.set   (component Document) [confirmed]
+  Document.setIn   (component Document) [confirmed]
+  Document.toJS   (component Document) [confirmed]
+  Document.toString   (component Document) [confirmed]
+  addPairToJSMap   (component addPairToJSMap) [confirmed]
+  stringifyKey   (component stringifyKey) [confirmed]
+  Alias.toJSON   (component Alias) [confirmed]
+  getAliasCount   (component getAliasCount) [confirmed]
+  collectionFromPath   (component collectionFromPath) [confirmed]
+  Collection.addIn   (component Collection) [confirmed]
+  Collection.deleteIn   (component Collection) [confirmed]
+  Collection.getIn   (component Collection) [confirmed]
+  Collection.hasIn   (component Collection) [confirmed]
+  Collection.setIn   (component Collection) [confirmed]
+  createPair   (component createPair) [confirmed]
+  Pair.clone   (component Pair) [confirmed]
+  Pair.toJSON   (component Pair) [confirmed]
+  Pair.toString   (component Pair) [confirmed]
+  Scalar.toJSON   (component Scalar) [confirmed]
+  toJS   (component toJS) [confirmed]
+  YAMLMap.from   (component YAMLMap) [confirmed]
+  add   (component add) [confirmed]
+  YAMLMap.toJSON   (component YAMLMap) [confirmed]
+  YAMLMap.toString   (component YAMLMap) [confirmed]
+  YAMLSeq.toJSON   (component YAMLSeq) [confirmed]
+  YAMLSeq.toString   (component YAMLSeq) [confirmed]
+  YAMLSeq.from   (component YAMLSeq) [confirmed]
+  stringifyToken   (component stringifyToken) [confirmed]
+  _visit   (component _visit) [confirmed]
+  Parser.step   (component Parser) [confirmed]
+  Parser.pop   (component Parser) [confirmed]
+  Parser.document   (component Parser) [confirmed]
+  Parser.scalar   (component Parser) [confirmed]
+  Parser.blockMap   (component Parser) [confirmed]
+  Parser.blockSequence   (component Parser) [confirmed]
+  Parser.flowCollection   (component Parser) [confirmed]
+  intStringify   (component intStringify) [confirmed]
+  addMergeToJSMap   (component addMergeToJSMap) [confirmed]
+  mergeValue   (component mergeValue) [confirmed]
+  YAMLOMap.toJSON   (component YAMLOMap) [confirmed]
+  YAMLOMap.from   (component YAMLOMap) [confirmed]
+  createPairs   (component createPairs) [confirmed]
+  YAMLSet.toJSON   (component YAMLSet) [confirmed]
+  YAMLSet.toString   (component YAMLSet) [confirmed]
+  YAMLSet.from   (component YAMLSet) [confirmed]
+  stringify   (component stringify) [confirmed]
+  stringifyCollection   (component stringifyCollection) [confirmed]
+  stringifyDocument   (component stringifyDocument) [confirmed]
+  stringifyPair   (component stringifyPair) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [54]
+  visit_   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> #93 -> anchorNames -> visit -> visit_
+  resolveCollection   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> next -> composeDoc -> composeNode -> composeCollection -> resolveCollection
+  composeCollection   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> next -> composeDoc -> composeNode -> composeCollection
+  composeNode   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> next -> composeDoc -> composeNode
+  resolveBlockMap   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> next -> composeDoc -> composeNode -> composeCollection -> resolveCollection -> resolveBlockMap
+  resolveBlockSeq   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> next -> composeDoc -> composeNode -> composeCollection -> resolveCollection -> resolveBlockSeq
+  resolveFlowCollection   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> next -> composeDoc -> composeNode -> composeCollection -> resolveCollection -> resolveFlowCollection
+  containsNewline   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> next -> composeDoc -> composeNode -> composeCollection -> resolveCollection -> resolveFlowCollection -> containsNewline
+  applyReviver   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> toJS -> applyReviver
+  createNode   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode
+  Document.add   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> toJS -> applyReviver -> add
+  Document.createNode   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode
+  Document.delete   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> toJS -> applyReviver -> delete
+  Document.get   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> toJS -> applyReviver -> get
+  Document.set   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> toJS -> applyReviver -> set
+  Document.toJS   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> toJS
+  Document.toString   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString
+  addPairToJSMap   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap
+  stringifyKey   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey
+  Alias.toJSON   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON
+  getAliasCount   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> getAliasCount
+  collectionFromPath   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> toJS -> applyReviver -> set -> collectionFromPath
+  createPair   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> createPairs -> createPair
+  Pair.toJSON   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON
+  Pair.toString   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString
+  Scalar.toJSON   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON
+  toJS   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> toJS
+  YAMLMap.from   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> from
+  add   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> from -> add
+  YAMLMap.toJSON   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON
+  YAMLMap.toString   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString
+  YAMLSeq.toJSON   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON
+  YAMLSeq.toString   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString
+  YAMLSeq.from   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> from
+  Parser.step   <- entry parse
+      path: parse -> next -> step
+  Parser.pop   <- entry parse
+      path: parse -> end -> pop
+  Parser.document   <- entry parse
+      path: parse -> next -> step -> document
+  Parser.scalar   <- entry parse
+      path: parse -> next -> step -> scalar
+  Parser.blockMap   <- entry parse
+      path: parse -> next -> step -> blockMap
+  Parser.blockSequence   <- entry parse
+      path: parse -> next -> step -> blockSequence
+  Parser.flowCollection   <- entry parse
+      path: parse -> next -> step -> flowCollection
+  intStringify   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString -> stringifyPair -> stringify -> #317 -> intStringify
+  addMergeToJSMap   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> addMergeToJSMap
+  mergeValue   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> addMergeToJSMap -> mergeValue
+  YAMLOMap.toJSON   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON
+  YAMLOMap.from   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> from
+  createPairs   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> createPairs
+  YAMLSet.toJSON   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON
+  YAMLSet.toString   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString
+  YAMLSet.from   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> from
+  stringify   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString -> stringifyPair -> stringify
+  stringifyCollection   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString -> stringifyCollection
+  stringifyDocument   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString -> stringifyDocument
+  stringifyPair   <- entry parseAllDocuments
+      path: parseAllDocuments -> compose -> end -> #112 -> createNode -> createNode -> toJSON -> addPairToJSMap -> stringifyKey -> toString -> stringifyPair
+
+dist                     time=0.8s  jelly_functions=523  edges=1391  topology=39  traversals=71  triggered=54
+wrote findings JSON to $ARTIFACT_ROOT/experiments/YAML/npm/yaml/results/findings.json

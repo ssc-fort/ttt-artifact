@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/Markdown/pypi/markdown-it-py/instances/03-nested-emphasis",
+  "note": "ported from the markdown-it-py instance. goldmark HAS been analysed (experiments/Markdown/go/goldmark/results/ttt-analysis.txt), but the 36 triggered buffer traversals it reports are all ast.<Node>.Dump methods \u2014 the AST debug printer, not the parse path this PoV drives through Convert. So the instance is not traceable to a finding: kind stays ported."
+}

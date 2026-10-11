@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/CBOR/pypi/cbor2/instances/03-big-length-string",
+  "note": "ported from the cbor2 instance; probes the declared-length allocation guard rather than a traversal, so it is not traceable to a traversal finding even though the library has been analysed."
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/YAML/pypi/pyyaml/results/ttt-analysis.txt",
+  "note": "TTT-informed on PyYAML (results/ttt-analysis.txt / findings.json). TOPOLOGY: composer.Composer.anchors and serializer.Serializer.{anchors,serialized_nodes} are COLLECTION composites — the self-referential many-to-many node graph built by YAML anchors/aliases. PoV: an anchor/alias bomb (safe_load shares aliases -> O(n) nodes) whose downstream un-memoised recursive traversal is exponential (2^n) -> time-blowout/timeout (SerialDoS)."
+}

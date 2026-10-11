@@ -1,0 +1,136 @@
+==================================================================
+TTT analysis report: yaml
+time: 0.0 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [24]
+  Serializer -> Serializer [COLLECTION] (field serialized_nodes)   [serializer.Serializer <: serializer.Serializer]
+  Serializer -> Serializer [COLLECTION] (field anchors)   [serializer.Serializer <: serializer.Serializer]
+  Composer -> Composer [COLLECTION] (field anchors)   [composer.Composer <: composer.Composer]
+  YAMLObjectMetaclass -> YAMLObjectMetaclass [INFERRED] (field (inferred: recursive self/param descent))   [YAMLObjectMetaclass <: YAMLObjectMetaclass]
+  SafeConstructor -> SafeConstructor [INFERRED] (field (inferred: recursive self/param descent))   [constructor.SafeConstructor <: constructor.SafeConstructor]
+  UnsafeConstructor -> UnsafeConstructor [INFERRED] (field (inferred: recursive self/param descent))   [constructor.UnsafeConstructor <: constructor.UnsafeConstructor]
+  CBaseLoader -> CBaseLoader [INFERRED] (field (inferred: recursive self/param descent))   [cyaml.CBaseLoader <: cyaml.CBaseLoader]
+  CSafeLoader -> CSafeLoader [INFERRED] (field (inferred: recursive self/param descent))   [cyaml.CSafeLoader <: cyaml.CSafeLoader]
+  CFullLoader -> CFullLoader [INFERRED] (field (inferred: recursive self/param descent))   [cyaml.CFullLoader <: cyaml.CFullLoader]
+  CUnsafeLoader -> CUnsafeLoader [INFERRED] (field (inferred: recursive self/param descent))   [cyaml.CUnsafeLoader <: cyaml.CUnsafeLoader]
+  CLoader -> CLoader [INFERRED] (field (inferred: recursive self/param descent))   [cyaml.CLoader <: cyaml.CLoader]
+  CBaseDumper -> CBaseDumper [INFERRED] (field (inferred: recursive self/param descent))   [cyaml.CBaseDumper <: cyaml.CBaseDumper]
+  CSafeDumper -> CSafeDumper [INFERRED] (field (inferred: recursive self/param descent))   [cyaml.CSafeDumper <: cyaml.CSafeDumper]
+  CDumper -> CDumper [INFERRED] (field (inferred: recursive self/param descent))   [cyaml.CDumper <: cyaml.CDumper]
+  BaseDumper -> BaseDumper [INFERRED] (field (inferred: recursive self/param descent))   [dumper.BaseDumper <: dumper.BaseDumper]
+  SafeDumper -> SafeDumper [INFERRED] (field (inferred: recursive self/param descent))   [dumper.SafeDumper <: dumper.SafeDumper]
+  Dumper -> Dumper [INFERRED] (field (inferred: recursive self/param descent))   [dumper.Dumper <: dumper.Dumper]
+  BaseLoader -> BaseLoader [INFERRED] (field (inferred: recursive self/param descent))   [loader.BaseLoader <: loader.BaseLoader]
+  FullLoader -> FullLoader [INFERRED] (field (inferred: recursive self/param descent))   [loader.FullLoader <: loader.FullLoader]
+  SafeLoader -> SafeLoader [INFERRED] (field (inferred: recursive self/param descent))   [loader.SafeLoader <: loader.SafeLoader]
+  Loader -> Loader [INFERRED] (field (inferred: recursive self/param descent))   [loader.Loader <: loader.Loader]
+  UnsafeLoader -> UnsafeLoader [INFERRED] (field (inferred: recursive self/param descent))   [loader.UnsafeLoader <: loader.UnsafeLoader]
+  Serializer -> Serializer [INFERRED] (field (inferred: recursive self/param descent))   [serializer.Serializer <: serializer.Serializer]
+  Composer -> Composer [INFERRED] (field (inferred: recursive self/param descent))   [composer.Composer <: composer.Composer]
+
+METHODS with a composite-typed parameter  [54]
+  YAMLObjectMetaclass.__init__
+  constructor.SafeConstructor.construct_scalar
+  constructor.SafeConstructor.flatten_mapping
+  constructor.SafeConstructor.construct_mapping
+  constructor.SafeConstructor.construct_yaml_null
+  constructor.SafeConstructor.construct_yaml_bool
+  constructor.SafeConstructor.construct_yaml_int
+  constructor.SafeConstructor.construct_yaml_float
+  constructor.SafeConstructor.construct_yaml_binary
+  constructor.SafeConstructor.construct_yaml_timestamp
+  constructor.SafeConstructor.construct_yaml_omap
+  constructor.SafeConstructor.construct_yaml_pairs
+  constructor.SafeConstructor.construct_yaml_set
+  constructor.SafeConstructor.construct_yaml_str
+  constructor.SafeConstructor.construct_yaml_seq
+  constructor.SafeConstructor.construct_yaml_map
+  constructor.SafeConstructor.construct_yaml_object
+  constructor.SafeConstructor.construct_undefined
+  constructor.UnsafeConstructor.find_python_module
+  constructor.UnsafeConstructor.find_python_name
+  constructor.UnsafeConstructor.make_python_instance
+  constructor.UnsafeConstructor.set_python_instance_state
+  cyaml.CBaseLoader.__init__
+  cyaml.CSafeLoader.__init__
+  cyaml.CFullLoader.__init__
+  cyaml.CUnsafeLoader.__init__
+  cyaml.CLoader.__init__
+  cyaml.CBaseDumper.__init__
+  cyaml.CSafeDumper.__init__
+  cyaml.CDumper.__init__
+  dumper.BaseDumper.__init__
+  dumper.SafeDumper.__init__
+  dumper.Dumper.__init__
+  loader.BaseLoader.__init__
+  loader.FullLoader.__init__
+  loader.SafeLoader.__init__
+  loader.Loader.__init__
+  loader.UnsafeLoader.__init__
+  serializer.Serializer.__init__
+  serializer.Serializer.open
+  serializer.Serializer.close
+  serializer.Serializer.serialize
+  serializer.Serializer.anchor_node
+  serializer.Serializer.generate_anchor
+  serializer.Serializer.serialize_node
+  composer.Composer.__init__
+  composer.Composer.check_node
+  composer.Composer.get_node
+  composer.Composer.get_single_node
+  composer.Composer.compose_document
+  composer.Composer.compose_node
+  composer.Composer.compose_scalar_node
+  composer.Composer.compose_sequence_node
+  composer.Composer.compose_mapping_node
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [38]
+  YAMLObjectMetaclass.__init__   (component YAMLObjectMetaclass) [confirmed]
+  emit   (component ) [confirmed]
+  add_implicit_resolver   (component ) [confirmed]
+  add_path_resolver   (component ) [confirmed]
+  add_constructor   (component ) [confirmed]
+  add_multi_constructor   (component ) [confirmed]
+  add_representer   (component ) [confirmed]
+  add_multi_representer   (component ) [confirmed]
+  constructor.SafeConstructor.construct_scalar   (component SafeConstructor) [confirmed]
+  constructor.SafeConstructor.flatten_mapping   (component SafeConstructor) [confirmed]
+  constructor.SafeConstructor.construct_mapping   (component SafeConstructor) [confirmed]
+  constructor.UnsafeConstructor.find_python_module   (component UnsafeConstructor) [confirmed]
+  constructor.UnsafeConstructor.find_python_name   (component UnsafeConstructor) [confirmed]
+  constructor.UnsafeConstructor.make_python_instance   (component UnsafeConstructor) [confirmed]
+  constructor.UnsafeConstructor.set_python_instance_state   (component UnsafeConstructor) [confirmed]
+  cyaml.CBaseLoader.__init__   (component CBaseLoader) [confirmed]
+  cyaml.CSafeLoader.__init__   (component CSafeLoader) [confirmed]
+  cyaml.CFullLoader.__init__   (component CFullLoader) [confirmed]
+  cyaml.CUnsafeLoader.__init__   (component CUnsafeLoader) [confirmed]
+  cyaml.CLoader.__init__   (component CLoader) [confirmed]
+  cyaml.CBaseDumper.__init__   (component CBaseDumper) [confirmed]
+  cyaml.CSafeDumper.__init__   (component CSafeDumper) [confirmed]
+  cyaml.CDumper.__init__   (component CDumper) [confirmed]
+  dumper.BaseDumper.__init__   (component BaseDumper) [confirmed]
+  dumper.SafeDumper.__init__   (component SafeDumper) [confirmed]
+  dumper.Dumper.__init__   (component Dumper) [confirmed]
+  loader.BaseLoader.__init__   (component BaseLoader) [confirmed]
+  loader.FullLoader.__init__   (component FullLoader) [confirmed]
+  loader.SafeLoader.__init__   (component SafeLoader) [confirmed]
+  loader.Loader.__init__   (component Loader) [confirmed]
+  loader.UnsafeLoader.__init__   (component UnsafeLoader) [confirmed]
+  serializer.Serializer.anchor_node   (component Serializer) [confirmed]
+  serializer.Serializer.serialize_node   (component Serializer) [confirmed]
+  composer.Composer.compose_mapping_node   (component Composer) [confirmed]
+  composer.Composer.compose_sequence_node   (component Composer) [confirmed]
+  composer.Composer.compose_node   (component Composer) [confirmed]
+  serialize   (component ) [confirmed]
+  serialize_all   (component ) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [5]
+  composer.Composer.compose_sequence_node   reachable from compose_node  (call path 1)
+  composer.Composer.compose_node   reachable from compose_node  (call path 0)
+  composer.Composer.compose_mapping_node   reachable from compose_node  (call path 1)
+  constructor.SafeConstructor.flatten_mapping   reachable from construct_mapping  (call path 1)
+  constructor.SafeConstructor.construct_mapping   reachable from construct_mapping  (call path 0)
+
+yaml                     time=  0.0s  topology=24    methods(composite)=54    traversals=38   triggered=5  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/YAML/pypi/pyyaml/results/findings.json

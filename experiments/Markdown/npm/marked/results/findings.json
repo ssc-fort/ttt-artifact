@@ -1,0 +1,471 @@
+{
+  "target": "lib",
+  "backend": "jelly",
+  "analysisMillis": 489,
+  "jelly": {
+    "functions": 314,
+    "funEdges": 383,
+    "files": 2
+  },
+  "composites": [
+    {
+      "container": "xe",
+      "component": "xe",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "blockquote",
+      "component": "blockquote",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "list",
+      "component": "list",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "link",
+      "component": "link",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "reflink",
+      "component": "reflink",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "emStrong",
+      "component": "emStrong",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "del",
+      "component": "del",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "l",
+      "component": "l",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "listitem",
+      "component": "listitem",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "strong",
+      "component": "strong",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "em",
+      "component": "em",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "image",
+      "component": "image",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "text",
+      "component": "text",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "walkTokens",
+      "component": "walkTokens",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "be",
+      "component": "be",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "xe",
+      "componentType": "xe",
+      "flowConfirmed": true
+    },
+    {
+      "method": "blockquote",
+      "componentType": "blockquote",
+      "flowConfirmed": true
+    },
+    {
+      "method": "list",
+      "componentType": "list",
+      "flowConfirmed": true
+    },
+    {
+      "method": "link",
+      "componentType": "link",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reflink",
+      "componentType": "reflink",
+      "flowConfirmed": true
+    },
+    {
+      "method": "emStrong",
+      "componentType": "emStrong",
+      "flowConfirmed": true
+    },
+    {
+      "method": "del",
+      "componentType": "del",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.lex",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.blockTokens",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.inlineTokens",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "listitem",
+      "componentType": "listitem",
+      "flowConfirmed": true
+    },
+    {
+      "method": "strong",
+      "componentType": "strong",
+      "flowConfirmed": true
+    },
+    {
+      "method": "em",
+      "componentType": "em",
+      "flowConfirmed": true
+    },
+    {
+      "method": "image",
+      "componentType": "image",
+      "flowConfirmed": true
+    },
+    {
+      "method": "text",
+      "componentType": "text",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.parse",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.parseInline",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "walkTokens",
+      "componentType": "walkTokens",
+      "flowConfirmed": true
+    },
+    {
+      "method": "be",
+      "componentType": "be",
+      "flowConfirmed": true
+    },
+    {
+      "method": "blockquote",
+      "componentType": "blockquote",
+      "flowConfirmed": true
+    },
+    {
+      "method": "list",
+      "componentType": "list",
+      "flowConfirmed": true
+    },
+    {
+      "method": "link",
+      "componentType": "link",
+      "flowConfirmed": true
+    },
+    {
+      "method": "reflink",
+      "componentType": "reflink",
+      "flowConfirmed": true
+    },
+    {
+      "method": "emStrong",
+      "componentType": "emStrong",
+      "flowConfirmed": true
+    },
+    {
+      "method": "del",
+      "componentType": "del",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.lex",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.blockTokens",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.inlineTokens",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "listitem",
+      "componentType": "listitem",
+      "flowConfirmed": true
+    },
+    {
+      "method": "strong",
+      "componentType": "strong",
+      "flowConfirmed": true
+    },
+    {
+      "method": "em",
+      "componentType": "em",
+      "flowConfirmed": true
+    },
+    {
+      "method": "image",
+      "componentType": "image",
+      "flowConfirmed": true
+    },
+    {
+      "method": "text",
+      "componentType": "text",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.parse",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "l.parseInline",
+      "componentType": "l",
+      "flowConfirmed": true
+    },
+    {
+      "method": "walkTokens",
+      "componentType": "walkTokens",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "xe",
+      "entryPoint": "lex",
+      "callPathLength": 4
+    },
+    {
+      "method": "blockquote",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "list",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "link",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "reflink",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "emStrong",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "del",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "l.lex",
+      "entryPoint": "lex",
+      "callPathLength": 1
+    },
+    {
+      "method": "l.blockTokens",
+      "entryPoint": "lex",
+      "callPathLength": 2
+    },
+    {
+      "method": "l.inlineTokens",
+      "entryPoint": "lex",
+      "callPathLength": 2
+    },
+    {
+      "method": "listitem",
+      "entryPoint": "lex",
+      "callPathLength": 4
+    },
+    {
+      "method": "strong",
+      "entryPoint": "lex",
+      "callPathLength": 5
+    },
+    {
+      "method": "em",
+      "entryPoint": "lex",
+      "callPathLength": 5
+    },
+    {
+      "method": "image",
+      "entryPoint": "lex",
+      "callPathLength": 5
+    },
+    {
+      "method": "text",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "l.parse",
+      "entryPoint": "lex",
+      "callPathLength": 4
+    },
+    {
+      "method": "l.parseInline",
+      "entryPoint": "lex",
+      "callPathLength": 4
+    },
+    {
+      "method": "be",
+      "entryPoint": "lex",
+      "callPathLength": 4
+    },
+    {
+      "method": "blockquote",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "list",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "link",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "reflink",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "emStrong",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "del",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "l.lex",
+      "entryPoint": "lex",
+      "callPathLength": 1
+    },
+    {
+      "method": "l.blockTokens",
+      "entryPoint": "lex",
+      "callPathLength": 2
+    },
+    {
+      "method": "l.inlineTokens",
+      "entryPoint": "lex",
+      "callPathLength": 2
+    },
+    {
+      "method": "listitem",
+      "entryPoint": "lex",
+      "callPathLength": 4
+    },
+    {
+      "method": "strong",
+      "entryPoint": "lex",
+      "callPathLength": 5
+    },
+    {
+      "method": "em",
+      "entryPoint": "lex",
+      "callPathLength": 5
+    },
+    {
+      "method": "image",
+      "entryPoint": "lex",
+      "callPathLength": 5
+    },
+    {
+      "method": "text",
+      "entryPoint": "lex",
+      "callPathLength": 3
+    },
+    {
+      "method": "l.parse",
+      "entryPoint": "lex",
+      "callPathLength": 4
+    },
+    {
+      "method": "l.parseInline",
+      "entryPoint": "lex",
+      "callPathLength": 4
+    }
+  ]
+}

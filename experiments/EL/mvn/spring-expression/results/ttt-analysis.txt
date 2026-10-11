@@ -1,0 +1,531 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/EL/mvn/spring-expression/lib/spring-expression-7.0.8.jar
+time: 9.6 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [86]
+  Composite[cont=ResolvableType, comp=ResolvableType, field=componentType, kind=FIELD]
+  Composite[cont=ResolvableType, comp=ResolvableType, field=superType, kind=FIELD]
+  Composite[cont=ResolvableType, comp=ResolvableType, field=interfaces, kind=ARRAY]
+  Composite[cont=ResolvableType, comp=ResolvableType, field=generics, kind=ARRAY]
+  Composite[cont=MethodParameter, comp=MethodParameter, field=nestedMethodParameter, kind=FIELD]
+  Composite[cont=RepeatableContainers, comp=RepeatableContainers, field=parent, kind=FIELD]
+  Composite[cont=ConcurrentReferenceHashMap, comp=ConcurrentReferenceHashMap, field=segments via ConcurrentReferenceHashMap$Segment, kind=INDIRECT]
+  Composite[cont=ResolvableType$DefaultVariableResolver, comp=ResolvableType$VariableResolver, field=source via ResolvableType, kind=INDIRECT]
+  Composite[cont=ResolvableType$TypeVariablesVariableResolver, comp=ResolvableType$VariableResolver, field=generics via ResolvableType, kind=INDIRECT]
+  Composite[cont=SingleToMultiValueMapAdapter, comp=Map, field=targetMap, kind=COLLECTION]
+  Composite[cont=MultiValueMapAdapter, comp=Map, field=targetMap, kind=COLLECTION]
+  Composite[cont=PrioritizedParameterNameDiscoverer, comp=ParameterNameDiscoverer, field=parameterNameDiscoverers, kind=COLLECTION]
+  Composite[cont=ConcurrentReferenceHashMap$Segment, comp=ConcurrentReferenceHashMap$Segment, field=this$0 via ConcurrentReferenceHashMap, kind=INDIRECT]
+  Composite[cont=ConcurrentReferenceHashMap$EntrySet, comp=Set, field=this$0 via ConcurrentReferenceHashMap, kind=INDIRECT]
+  Composite[cont=ConcurrentReferenceHashMap$KeyIterator, comp=Iterator, field=iterator, kind=FIELD]
+  Composite[cont=ConcurrentReferenceHashMap$Values, comp=Collection, field=this$0 via ConcurrentReferenceHashMap, kind=INDIRECT]
+  Composite[cont=ConcurrentReferenceHashMap$WeakEntryReference, comp=ConcurrentReferenceHashMap$Reference, field=nextReference, kind=FIELD]
+  Composite[cont=ConcurrentReferenceHashMap$ValueIterator, comp=Iterator, field=iterator, kind=FIELD]
+  Composite[cont=ConcurrentReferenceHashMap$KeySet, comp=Set, field=this$0 via ConcurrentReferenceHashMap, kind=INDIRECT]
+  Composite[cont=ConcurrentReferenceHashMap$SoftEntryReference, comp=ConcurrentReferenceHashMap$Reference, field=nextReference, kind=FIELD]
+  Composite[cont=SerializableTypeWrapper$MethodInvokeTypeProvider, comp=SerializableTypeWrapper$TypeProvider, field=provider, kind=FIELD]
+  Composite[cont=CompositeMap, comp=Map, field=first, kind=COLLECTION]
+  Composite[cont=CompositeMap, comp=Map, field=second, kind=COLLECTION]
+  Composite[cont=UnmodifiableMultiValueMap, comp=MultiValueMap, field=delegate, kind=COLLECTION]
+  Composite[cont=AnnotationTypeMapping$MirrorSets, comp=AnnotationTypeMapping$MirrorSets, field=mirrorSets via AnnotationTypeMapping$MirrorSets$MirrorSet, kind=INDIRECT]
+  Composite[cont=AnnotationTypeMapping$MirrorSets, comp=AnnotationTypeMapping$MirrorSets, field=assigned via AnnotationTypeMapping$MirrorSets$MirrorSet, kind=INDIRECT]
+  Composite[cont=AnnotationTypeMapping$MirrorSets, comp=AnnotationTypeMapping$MirrorSets, field=this$0 via AnnotationTypeMapping, kind=INDIRECT]
+  Composite[cont=AnnotationTypeMapping, comp=AnnotationTypeMapping, field=source, kind=FIELD]
+  Composite[cont=AnnotationTypeMapping, comp=AnnotationTypeMapping, field=root, kind=FIELD]
+  Composite[cont=AnnotationTypeMapping, comp=AnnotationTypeMapping, field=mirrorSets via AnnotationTypeMapping$MirrorSets, kind=INDIRECT]
+  Composite[cont=AnnotationTypeMapping, comp=AnnotationTypeMapping, field=annotationValueSource, kind=ARRAY]
+  Composite[cont=AnnotationTypeMapping$MirrorSets$MirrorSet, comp=AnnotationTypeMapping$MirrorSets$MirrorSet, field=this$1 via AnnotationTypeMapping$MirrorSets, kind=INDIRECT]
+  Composite[cont=SingleToMultiValueMapAdapter$2$1, comp=Iterator, field=val$targetIterator, kind=FIELD]
+  Composite[cont=SingleToMultiValueMapAdapter$1$1, comp=Iterator, field=val$targetIterator, kind=FIELD]
+  Composite[cont=SingleToMultiValueMapAdapter$2, comp=Set, field=val$targetEntries, kind=COLLECTION]
+  Composite[cont=SingleToMultiValueMapAdapter$2, comp=Collection, field=this$0 via SingleToMultiValueMapAdapter, kind=INDIRECT]
+  Composite[cont=SingleToMultiValueMapAdapter$1, comp=Collection, field=val$targetValues, kind=COLLECTION]
+  Composite[cont=SingleToMultiValueMapAdapter$1, comp=Collection, field=this$0 via SingleToMultiValueMapAdapter, kind=INDIRECT]
+  Composite[cont=MultiToSingleValueMapAdapter$2$1, comp=Iterator, field=val$targetIterator, kind=FIELD]
+  Composite[cont=MultiToSingleValueMapAdapter$1$1, comp=Iterator, field=val$targetIterator, kind=FIELD]
+  Composite[cont=MultiToSingleValueMapAdapter$2, comp=Set, field=val$targetEntries, kind=COLLECTION]
+  Composite[cont=MultiToSingleValueMapAdapter$2, comp=Collection, field=this$0 via MultiToSingleValueMapAdapter, kind=INDIRECT]
+  Composite[cont=MultiToSingleValueMapAdapter$1, comp=Collection, field=val$targetValues, kind=COLLECTION]
+  Composite[cont=MultiToSingleValueMapAdapter$1, comp=Collection, field=this$0 via MultiToSingleValueMapAdapter, kind=INDIRECT]
+  Composite[cont=CompositeCollection, comp=Collection, field=first, kind=COLLECTION]
+  Composite[cont=CompositeCollection, comp=Collection, field=second, kind=COLLECTION]
+  Composite[cont=FilteredMap, comp=Map, field=delegate, kind=COLLECTION]
+  Composite[cont=UnmodifiableMultiValueMap$UnmodifiableValueCollection$UnmodifiableValueSpliterator, comp=Spliterator, field=delegate, kind=FIELD]
+  Composite[cont=UnmodifiableMultiValueMap$UnmodifiableEntrySet$UnmodifiableEntrySpliterator, comp=Spliterator, field=delegate, kind=FIELD]
+  Composite[cont=UnmodifiableMultiValueMap$UnmodifiableValueCollection, comp=Collection, field=delegate, kind=COLLECTION]
+  Composite[cont=UnmodifiableMultiValueMap$UnmodifiableEntrySet, comp=Set, field=delegate, kind=COLLECTION]
+  Composite[cont=UnmodifiableMultiValueMap$UnmodifiableEntrySet$UnmodifiableEntry, comp=Map$Entry, field=delegate, kind=FIELD]
+  Composite[cont=UnmodifiableMultiValueMap$UnmodifiableEntrySet$1, comp=Iterator, field=val$iterator, kind=FIELD]
+  Composite[cont=UnmodifiableMultiValueMap$UnmodifiableValueCollection$1, comp=Iterator, field=val$iterator, kind=FIELD]
+  Composite[cont=FilteredCollection, comp=Collection, field=delegate, kind=COLLECTION]
+  Composite[cont=FilteredIterator, comp=Iterator, field=delegate, kind=FIELD]
+  Composite[cont=CompositeStringExpression, comp=Expression, field=expressions, kind=ARRAY]
+  Composite[cont=MethodVisitor, comp=MethodVisitor, field=mv, kind=FIELD]
+  Composite[cont=ClassWriter, comp=ClassWriter, field=symbolTable via SymbolTable, kind=INDIRECT]
+  Composite[cont=AnnotationVisitor, comp=AnnotationVisitor, field=av, kind=FIELD]
+  Composite[cont=Attribute, comp=Attribute, field=nextAttribute, kind=FIELD]
+  Composite[cont=Label, comp=Label, field=frame via Frame, kind=INDIRECT]
+  Composite[cont=Label, comp=Label, field=nextBasicBlock, kind=FIELD]
+  Composite[cont=Label, comp=Label, field=outgoingEdges via Edge, kind=INDIRECT]
+  Composite[cont=Label, comp=Label, field=nextListElement, kind=FIELD]
+  Composite[cont=ClassVisitor, comp=ClassVisitor, field=cv, kind=FIELD]
+  Composite[cont=SymbolTable, comp=SymbolTable, field=classWriter via ClassWriter, kind=INDIRECT]
+  Composite[cont=AnnotationWriter, comp=AnnotationWriter, field=previousAnnotation, kind=FIELD]
+  Composite[cont=AnnotationWriter, comp=AnnotationWriter, field=nextAnnotation, kind=FIELD]
+  Composite[cont=ModuleVisitor, comp=ModuleVisitor, field=mv, kind=FIELD]
+  Composite[cont=RecordComponentVisitor, comp=RecordComponentVisitor, field=delegate, kind=FIELD]
+  Composite[cont=FieldVisitor, comp=FieldVisitor, field=fv, kind=FIELD]
+  Composite[cont=Frame, comp=Frame, field=owner via Label, kind=INDIRECT]
+  Composite[cont=Edge, comp=Edge, field=successor via Label, kind=INDIRECT]
+  Composite[cont=Edge, comp=Edge, field=nextEdge, kind=FIELD]
+  Composite[cont=SymbolTable$Entry, comp=SymbolTable$Entry, field=next, kind=FIELD]
+  Composite[cont=SymbolTable$LabelEntry, comp=SymbolTable$LabelEntry, field=next, kind=FIELD]
+  Composite[cont=Handler, comp=Handler, field=nextHandler, kind=FIELD]
+  Composite[cont=SpelNodeImpl, comp=SpelNodeImpl, field=children, kind=ARRAY]
+  Composite[cont=SpelNodeImpl, comp=SpelNodeImpl, field=parent, kind=FIELD]
+  Composite[cont=ConstructorReference, comp=SpelNodeImpl, field=dimensions, kind=ARRAY]
+  Composite[cont=GenericConversionService$ConverterAdapter, comp=GenericConverter, field=this$0 via GenericConversionService, kind=INDIRECT]
+  Composite[cont=GenericConversionService$ConverterFactoryAdapter, comp=GenericConverter, field=this$0 via GenericConversionService, kind=INDIRECT]
+  Composite[cont=ConcurrentLruCache$Node, comp=ConcurrentLruCache$Node, field=prev, kind=FIELD]
+  Composite[cont=ConcurrentLruCache$Node, comp=ConcurrentLruCache$Node, field=next, kind=FIELD]
+  Composite[cont=FilteredMap$lambda_entrySet_0__9, comp=Predicate, field=cap0 via FilteredMap, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [1068]
+  <org.springframework.core.ResolvableType: void <init>(java.lang.reflect.Type,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver)>
+  <org.springframework.core.ResolvableType: void <init>(java.lang.reflect.Type,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver,java.lang.Integer)>
+  <org.springframework.core.ResolvableType: void <init>(java.lang.reflect.Type,org.springframework.core.ResolvableType,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver)>
+  <org.springframework.core.ResolvableType: void <init>(java.lang.Class)>
+  <org.springframework.core.ResolvableType: java.lang.reflect.Type getType()>
+  <org.springframework.core.ResolvableType: java.lang.Class getRawClass()>
+  <org.springframework.core.ResolvableType: java.lang.Object getSource()>
+  <org.springframework.core.ResolvableType: java.lang.Class toClass()>
+  <org.springframework.core.ResolvableType: boolean isInstance(java.lang.Object)>
+  <org.springframework.core.ResolvableType: boolean isAssignableFrom(java.lang.Class)>
+  <org.springframework.core.ResolvableType: boolean isAssignableFrom(org.springframework.core.ResolvableType)>
+  <org.springframework.core.ResolvableType: boolean isAssignableFromResolvedPart(org.springframework.core.ResolvableType)>
+  <org.springframework.core.ResolvableType: boolean isAssignableFrom(org.springframework.core.ResolvableType,boolean,java.util.Map,boolean)>
+  <org.springframework.core.ResolvableType: boolean isArray()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType getComponentType()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType asCollection()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType asMap()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType as(java.lang.Class)>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType getSuperType()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType[] getInterfaces()>
+  <org.springframework.core.ResolvableType: boolean hasGenerics()>
+  <org.springframework.core.ResolvableType: boolean hasResolvableGenerics()>
+  <org.springframework.core.ResolvableType: boolean hasUnresolvableGenerics()>
+  <org.springframework.core.ResolvableType: boolean hasUnresolvableGenerics(java.util.Set)>
+  <org.springframework.core.ResolvableType: boolean determineUnresolvableGenerics(java.util.Set)>
+  <org.springframework.core.ResolvableType: java.util.Set currentTypeSeen(java.util.Set)>
+  <org.springframework.core.ResolvableType: boolean isUnresolvableTypeVariable()>
+  <org.springframework.core.ResolvableType: boolean isWildcardWithoutBounds()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType getNested(int)>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType getNested(int,java.util.Map)>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType getGeneric(int[])>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType[] getGenerics()>
+  <org.springframework.core.ResolvableType: java.lang.Class[] resolveGenerics()>
+  <org.springframework.core.ResolvableType: java.lang.Class[] resolveGenerics(java.lang.Class)>
+  <org.springframework.core.ResolvableType: java.lang.Class resolveGeneric(int[])>
+  <org.springframework.core.ResolvableType: java.lang.Class resolve()>
+  <org.springframework.core.ResolvableType: java.lang.Class resolve(java.lang.Class)>
+  <org.springframework.core.ResolvableType: java.lang.Class resolveClass()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType resolveType()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType resolveVariable(java.lang.reflect.TypeVariable)>
+  <org.springframework.core.ResolvableType: boolean equals(java.lang.Object)>
+  <org.springframework.core.ResolvableType: boolean equalsType(org.springframework.core.ResolvableType)>
+  <org.springframework.core.ResolvableType: int hashCode()>
+  <org.springframework.core.ResolvableType: int calculateHashCode()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType$VariableResolver asVariableResolver()>
+  <org.springframework.core.ResolvableType: java.lang.Object readResolve()>
+  <org.springframework.core.ResolvableType: java.lang.String toString()>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType forClassWithGenerics(java.lang.Class,org.springframework.core.ResolvableType[])>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType forField(java.lang.reflect.Field,org.springframework.core.ResolvableType)>
+  <org.springframework.core.ResolvableType: org.springframework.core.ResolvableType forMethodParameter(org.springframework.core.MethodParameter)>
+  ... (1018 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [128]
+  Traversal[<org.springframework.core.ResolvableType: void <init>(java.lang.reflect.Type,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver,java.lang.Integer)>  on ResolvableType]
+  Traversal[<org.springframework.core.ResolvableType: void <init>(java.lang.reflect.Type,org.springframework.core.ResolvableType,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver)>  on ResolvableType]
+  Traversal[<org.springframework.core.ResolvableType: boolean isArray()>  on ResolvableType]
+  Traversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType getComponentType()>  on ResolvableType]
+  Traversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType[] getGenerics()>  on ResolvableType]
+  Traversal[<org.springframework.core.ResolvableType: java.lang.Class resolveClass()>  on ResolvableType]
+  Traversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType resolveType()>  on ResolvableType]
+  Traversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType resolveVariable(java.lang.reflect.TypeVariable)>  on ResolvableType]
+  Traversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType forType(java.lang.reflect.Type,org.springframework.core.ResolvableType$VariableResolver)>  on ResolvableType$VariableResolver]
+  Traversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType forType(java.lang.reflect.Type,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver)>  on SerializableTypeWrapper$TypeProvider]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap: boolean containsKey(java.lang.Object)>  on ConcurrentReferenceHashMap]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap: org.springframework.util.ConcurrentReferenceHashMap$Reference getReference(java.lang.Object,org.springframework.util.ConcurrentReferenceHashMap$Restructure)>  on ConcurrentReferenceHashMap]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$Segment: org.springframework.util.ConcurrentReferenceHashMap$Reference getReference(java.lang.Object,int,org.springframework.util.ConcurrentReferenceHashMap$Restructure)>  on ConcurrentReferenceHashMap$Segment]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$Segment: void restructureIfNecessary(boolean)>  on ConcurrentReferenceHashMap$Segment]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$Segment: void restructure(boolean,org.springframework.util.ConcurrentReferenceHashMap$Reference)>  on ConcurrentReferenceHashMap$Segment (flow unconfirmed)]
+  Traversal[<org.springframework.core.ResolvableType$DefaultVariableResolver: org.springframework.core.ResolvableType resolveVariable(java.lang.reflect.TypeVariable)>  on ResolvableType$DefaultVariableResolver]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: int size()>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: boolean isEmpty()>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: boolean containsKey(java.lang.Object)>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.List get(java.lang.Object)>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.List put(java.lang.Object,java.util.List)>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.List remove(java.lang.Object)>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.Set keySet()>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.Collection values()>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.Set entrySet()>  on SingleToMultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.lang.Object put(java.lang.Object,java.lang.Object)>  on SingleToMultiValueMapAdapter]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: int size()>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: boolean isEmpty()>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: boolean containsKey(java.lang.Object)>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.util.List get(java.lang.Object)>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.util.List put(java.lang.Object,java.util.List)>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.util.List putIfAbsent(java.lang.Object,java.util.List)>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.util.List remove(java.lang.Object)>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: void putAll(java.util.Map)>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.util.Set keySet()>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.util.Collection values()>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.util.Set entrySet()>  on MultiValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.lang.Object putIfAbsent(java.lang.Object,java.lang.Object)>  on MultiValueMapAdapter]
+  Traversal[<org.springframework.util.MultiValueMapAdapter: java.lang.Object put(java.lang.Object,java.lang.Object)>  on MultiValueMapAdapter]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$EntrySet: boolean contains(java.lang.Object)>  on ConcurrentReferenceHashMap$EntrySet]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$KeyIterator: void <init>(org.springframework.util.ConcurrentReferenceHashMap)>  on ConcurrentReferenceHashMap$KeyIterator (flow unconfirmed)]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$KeyIterator: boolean hasNext()>  on ConcurrentReferenceHashMap$KeyIterator (flow unconfirmed)]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$KeyIterator: java.lang.Object next()>  on ConcurrentReferenceHashMap$KeyIterator (flow unconfirmed)]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$Values: java.util.Iterator iterator()>  on ConcurrentReferenceHashMap$Values]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$ValueIterator: void <init>(org.springframework.util.ConcurrentReferenceHashMap)>  on ConcurrentReferenceHashMap$ValueIterator (flow unconfirmed)]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$ValueIterator: boolean hasNext()>  on ConcurrentReferenceHashMap$ValueIterator (flow unconfirmed)]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$ValueIterator: java.lang.Object next()>  on ConcurrentReferenceHashMap$ValueIterator (flow unconfirmed)]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$KeySet: java.util.Iterator iterator()>  on ConcurrentReferenceHashMap$KeySet]
+  Traversal[<org.springframework.util.ConcurrentReferenceHashMap$KeySet: boolean contains(java.lang.Object)>  on ConcurrentReferenceHashMap$KeySet]
+  Traversal[<org.springframework.core.SerializableTypeWrapper$MethodInvokeTypeProvider: java.lang.reflect.Type getType()>  on SerializableTypeWrapper$MethodInvokeTypeProvider (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeMap: int size()>  on CompositeMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeMap: boolean isEmpty()>  on CompositeMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeMap: boolean containsKey(java.lang.Object)>  on CompositeMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeMap: java.lang.Object get(java.lang.Object)>  on CompositeMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeMap: java.lang.Object remove(java.lang.Object)>  on CompositeMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeMap: java.util.Set keySet()>  on CompositeMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeMap: java.util.Collection values()>  on CompositeMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeMap: java.util.Set entrySet()>  on CompositeMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: int size()>  on UnmodifiableMultiValueMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: boolean isEmpty()>  on UnmodifiableMultiValueMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: boolean containsKey(java.lang.Object)>  on UnmodifiableMultiValueMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.List get(java.lang.Object)>  on UnmodifiableMultiValueMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.List getOrDefault(java.lang.Object,java.util.List)>  on UnmodifiableMultiValueMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.Set keySet()>  on UnmodifiableMultiValueMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.Set entrySet()>  on UnmodifiableMultiValueMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.Collection values()>  on UnmodifiableMultiValueMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap: java.lang.Object getOrDefault(java.lang.Object,java.lang.Object)>  on UnmodifiableMultiValueMap]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter$2$1: boolean hasNext()>  on SingleToMultiValueMapAdapter$2$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter$2$1: java.util.Map$Entry next()>  on SingleToMultiValueMapAdapter$2$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter$1$1: boolean hasNext()>  on SingleToMultiValueMapAdapter$1$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter$1$1: java.util.List next()>  on SingleToMultiValueMapAdapter$1$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter$2: java.util.Iterator iterator()>  on SingleToMultiValueMapAdapter$2 (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter$2: int size()>  on SingleToMultiValueMapAdapter$2 (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter$1: java.util.Iterator iterator()>  on SingleToMultiValueMapAdapter$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.SingleToMultiValueMapAdapter$1: int size()>  on SingleToMultiValueMapAdapter$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter$2$1: boolean hasNext()>  on MultiToSingleValueMapAdapter$2$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter$2$1: java.util.Map$Entry next()>  on MultiToSingleValueMapAdapter$2$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter$1$1: boolean hasNext()>  on MultiToSingleValueMapAdapter$1$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter$1$1: java.lang.Object next()>  on MultiToSingleValueMapAdapter$1$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter$2: java.util.Iterator iterator()>  on MultiToSingleValueMapAdapter$2 (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter$2: int size()>  on MultiToSingleValueMapAdapter$2 (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: int size()>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: boolean isEmpty()>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: boolean containsKey(java.lang.Object)>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.lang.Object get(java.lang.Object)>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.lang.Object put(java.lang.Object,java.lang.Object)>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.lang.Object remove(java.lang.Object)>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.util.Set keySet()>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.util.Collection values()>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.util.Set entrySet()>  on MultiToSingleValueMapAdapter (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter$1: java.util.Iterator iterator()>  on MultiToSingleValueMapAdapter$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.MultiToSingleValueMapAdapter$1: int size()>  on MultiToSingleValueMapAdapter$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeCollection: int size()>  on CompositeCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeCollection: boolean isEmpty()>  on CompositeCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeCollection: boolean contains(java.lang.Object)>  on CompositeCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeCollection: java.util.Iterator iterator()>  on CompositeCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.CompositeCollection: boolean remove(java.lang.Object)>  on CompositeCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredMap: java.util.Set entrySet()>  on FilteredMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredMap: boolean containsKey(java.lang.Object)>  on FilteredMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredMap: java.lang.Object get(java.lang.Object)>  on FilteredMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredMap: java.lang.Object put(java.lang.Object,java.lang.Object)>  on FilteredMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredMap: java.lang.Object remove(java.lang.Object)>  on FilteredMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredMap: java.util.Set keySet()>  on FilteredMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredMap: boolean lambda$entrySet$0(java.util.Map$Entry)>  on FilteredMap (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection: int size()>  on UnmodifiableMultiValueMap$UnmodifiableValueCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection: boolean isEmpty()>  on UnmodifiableMultiValueMap$UnmodifiableValueCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection: boolean contains(java.lang.Object)>  on UnmodifiableMultiValueMap$UnmodifiableValueCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection: java.util.Iterator iterator()>  on UnmodifiableMultiValueMap$UnmodifiableValueCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: int size()>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: boolean isEmpty()>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: boolean contains(java.lang.Object)>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: boolean containsAll(java.util.Collection)>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: java.util.Iterator iterator()>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: java.util.Spliterator spliterator()>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet$UnmodifiableEntry: java.lang.Object getKey()>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet$UnmodifiableEntry (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet$UnmodifiableEntry: java.util.List getValue()>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet$UnmodifiableEntry (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet$1: boolean hasNext()>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet$1: java.util.Map$Entry next()>  on UnmodifiableMultiValueMap$UnmodifiableEntrySet$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection$1: boolean hasNext()>  on UnmodifiableMultiValueMap$UnmodifiableValueCollection$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection$1: java.util.List next()>  on UnmodifiableMultiValueMap$UnmodifiableValueCollection$1 (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredCollection: java.util.Iterator iterator()>  on FilteredCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredCollection: boolean add(java.lang.Object)>  on FilteredCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredCollection: boolean remove(java.lang.Object)>  on FilteredCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredCollection: boolean contains(java.lang.Object)>  on FilteredCollection (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredIterator: boolean hasNext()>  on FilteredIterator]
+  Traversal[<org.springframework.util.FilteredIterator: java.lang.Object next()>  on FilteredIterator]
+  Traversal[<org.springframework.util.FilteredIterator: boolean setNext()>  on FilteredIterator (flow unconfirmed)]
+  Traversal[<org.springframework.util.FilteredMap$lambda_entrySet_0__9: boolean test(java.lang.Object)>  on FilteredMap$lambda_entrySet_0__9]
+
+TRIGGER   — traversals reachable from the entry point  [124]
+  TriggeredTraversal[<org.springframework.core.ResolvableType: void <init>(java.lang.reflect.Type,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver,java.lang.Integer)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getGenerics -> <clinit> -> <init>
+  TriggeredTraversal[<org.springframework.core.ResolvableType: void <init>(java.lang.reflect.Type,org.springframework.core.ResolvableType,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getGenerics -> forType -> forType -> <init>
+  TriggeredTraversal[<org.springframework.core.ResolvableType: boolean isArray()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> isArray
+  TriggeredTraversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType getComponentType()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getComponentType
+  TriggeredTraversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType[] getGenerics()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getGenerics
+  TriggeredTraversal[<org.springframework.core.ResolvableType: java.lang.Class resolveClass()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getGenerics -> <clinit> -> <init> -> resolveClass
+  TriggeredTraversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType resolveType()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getGenerics -> resolveType
+  TriggeredTraversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType resolveVariable(java.lang.reflect.TypeVariable)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> resolveVariable
+  TriggeredTraversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType forType(java.lang.reflect.Type,org.springframework.core.ResolvableType$VariableResolver)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getGenerics -> forType
+  TriggeredTraversal[<org.springframework.core.ResolvableType: org.springframework.core.ResolvableType forType(java.lang.reflect.Type,org.springframework.core.SerializableTypeWrapper$TypeProvider,org.springframework.core.ResolvableType$VariableResolver)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getGenerics -> forType -> forType
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap: boolean containsKey(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> add -> contains -> containsKey
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap: org.springframework.util.ConcurrentReferenceHashMap$Reference getReference(java.lang.Object,org.springframework.util.ConcurrentReferenceHashMap$Restructure)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> getReference
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$Segment: org.springframework.util.ConcurrentReferenceHashMap$Reference getReference(java.lang.Object,int,org.springframework.util.ConcurrentReferenceHashMap$Restructure)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> getReference -> getReference
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$Segment: void restructureIfNecessary(boolean)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> getReference -> getReference -> restructureIfNecessary
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$Segment: void restructure(boolean,org.springframework.util.ConcurrentReferenceHashMap$Reference)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> getReference -> getReference -> restructureIfNecessary -> restructure
+  TriggeredTraversal[<org.springframework.core.ResolvableType$DefaultVariableResolver: org.springframework.core.ResolvableType resolveVariable(java.lang.reflect.TypeVariable)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> size
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: boolean isEmpty()>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> adaptValue -> isEmpty -> isEmpty -> isEmpty -> isEmpty
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: boolean containsKey(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> containsKey
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.List get(java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.List put(java.lang.Object,java.util.List)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> enumConstantDirectory -> put -> put
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.List remove(java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> removeStaleReferences -> remove
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.Set keySet()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> filterKeySet -> keySet
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.Collection values()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> values
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.util.Set entrySet()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> enumConstantDirectory -> put
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> size
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: boolean isEmpty()>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> adaptValue -> isEmpty -> isEmpty -> isEmpty -> isEmpty
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: boolean containsKey(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> containsKey
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.util.List get(java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.util.List put(java.lang.Object,java.util.List)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> enumConstantDirectory -> put -> put
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.util.List putIfAbsent(java.lang.Object,java.util.List)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> findResource -> findMiscResource -> putIfAbsent -> putIfAbsent
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.util.List remove(java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> removeStaleReferences -> remove
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: void putAll(java.util.Map)>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> hashCode -> calculateHashCode -> getType -> getGenericParameterType -> isKotlinType -> getDeclaredAnnotation -> annotationData -> createAnnotationData -> putAll
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.util.Set keySet()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> filterKeySet -> keySet
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.util.Collection values()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> values
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.util.Set entrySet()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.lang.Object putIfAbsent(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> findResource -> findMiscResource -> putIfAbsent
+  TriggeredTraversal[<org.springframework.util.MultiValueMapAdapter: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> enumConstantDirectory -> put
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$EntrySet: boolean contains(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> add -> contains
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$KeyIterator: void <init>(org.springframework.util.ConcurrentReferenceHashMap)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> <init>
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$KeyIterator: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$KeyIterator: java.lang.Object next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$Values: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$ValueIterator: void <init>(org.springframework.util.ConcurrentReferenceHashMap)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> <init>
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$ValueIterator: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$ValueIterator: java.lang.Object next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$KeySet: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.ConcurrentReferenceHashMap$KeySet: boolean contains(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> add -> contains
+  TriggeredTraversal[<org.springframework.core.SerializableTypeWrapper$MethodInvokeTypeProvider: java.lang.reflect.Type getType()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> hashCode -> calculateHashCode -> getType
+  TriggeredTraversal[<org.springframework.util.CompositeMap: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> size
+  TriggeredTraversal[<org.springframework.util.CompositeMap: boolean isEmpty()>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> adaptValue -> isEmpty -> isEmpty -> isEmpty -> isEmpty
+  TriggeredTraversal[<org.springframework.util.CompositeMap: boolean containsKey(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> containsKey
+  TriggeredTraversal[<org.springframework.util.CompositeMap: java.lang.Object get(java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get
+  TriggeredTraversal[<org.springframework.util.CompositeMap: java.lang.Object remove(java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> removeStaleReferences -> remove
+  TriggeredTraversal[<org.springframework.util.CompositeMap: java.util.Set keySet()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> filterKeySet -> keySet
+  TriggeredTraversal[<org.springframework.util.CompositeMap: java.util.Collection values()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> values
+  TriggeredTraversal[<org.springframework.util.CompositeMap: java.util.Set entrySet()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> size
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap: boolean isEmpty()>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> adaptValue -> isEmpty -> isEmpty -> isEmpty -> isEmpty
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap: boolean containsKey(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> containsKey
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.List get(java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.Set keySet()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> filterKeySet -> keySet
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.Set entrySet()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap: java.util.Collection values()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> values
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter$2$1: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter$2$1: java.util.Map$Entry next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter$1$1: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter$1$1: java.util.List next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter$2: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter$2: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> collectionToCommaDelimitedString -> collectionToDelimitedString -> collectionToDelimitedString -> size
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter$1: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.SingleToMultiValueMapAdapter$1: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> collectionToCommaDelimitedString -> collectionToDelimitedString -> collectionToDelimitedString -> size
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter$2$1: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter$2$1: java.util.Map$Entry next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter$1$1: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter$1$1: java.lang.Object next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter$2: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter$2: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> collectionToCommaDelimitedString -> collectionToDelimitedString -> collectionToDelimitedString -> size
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> size
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: boolean isEmpty()>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> adaptValue -> isEmpty -> isEmpty -> isEmpty -> isEmpty
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: boolean containsKey(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> containsKey
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.lang.Object get(java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> enumConstantDirectory -> put
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.lang.Object remove(java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> removeStaleReferences -> remove
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.util.Set keySet()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> filterKeySet -> keySet
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.util.Collection values()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> values
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter: java.util.Set entrySet()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter$1: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.MultiToSingleValueMapAdapter$1: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> collectionToCommaDelimitedString -> collectionToDelimitedString -> collectionToDelimitedString -> size
+  TriggeredTraversal[<org.springframework.util.CompositeCollection: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> collectionToCommaDelimitedString -> collectionToDelimitedString -> collectionToDelimitedString -> size
+  TriggeredTraversal[<org.springframework.util.CompositeCollection: boolean isEmpty()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> adaptValue -> isEmpty -> isEmpty
+  TriggeredTraversal[<org.springframework.util.CompositeCollection: boolean contains(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> add -> contains
+  TriggeredTraversal[<org.springframework.util.CompositeCollection: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.FilteredMap: java.util.Set entrySet()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> entrySet
+  TriggeredTraversal[<org.springframework.util.FilteredMap: boolean containsKey(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> containsKey
+  TriggeredTraversal[<org.springframework.util.FilteredMap: java.lang.Object get(java.lang.Object)>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get
+  TriggeredTraversal[<org.springframework.util.FilteredMap: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> enumConstantDirectory -> put
+  TriggeredTraversal[<org.springframework.util.FilteredMap: java.lang.Object remove(java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> removeStaleReferences -> remove
+  TriggeredTraversal[<org.springframework.util.FilteredMap: java.util.Set keySet()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> filterKeySet -> keySet
+  TriggeredTraversal[<org.springframework.util.FilteredMap: boolean lambda$entrySet$0(java.util.Map$Entry)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> test -> lambda$entrySet$0
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> collectionToCommaDelimitedString -> collectionToDelimitedString -> collectionToDelimitedString -> size
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection: boolean isEmpty()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> adaptValue -> isEmpty -> isEmpty
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection: boolean contains(java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> add -> contains -> contains
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: int size()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> collectionToCommaDelimitedString -> collectionToDelimitedString -> collectionToDelimitedString -> size
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: boolean isEmpty()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> adaptValue -> isEmpty -> isEmpty
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: boolean contains(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> add -> contains
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: boolean containsAll(java.util.Collection)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> resolveVariable -> nullSafeEquals -> equals -> containsAll
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet: java.util.Spliterator spliterator()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> stream -> spliterator
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet$UnmodifiableEntry: java.lang.Object getKey()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getKey
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet$UnmodifiableEntry: java.util.List getValue()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> valueOf -> toString -> getValue
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet$1: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableEntrySet$1: java.util.Map$Entry next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection$1: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.UnmodifiableMultiValueMap$UnmodifiableValueCollection$1: java.util.List next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.FilteredCollection: java.util.Iterator iterator()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator
+  TriggeredTraversal[<org.springframework.util.FilteredCollection: boolean add(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> add -> add
+  TriggeredTraversal[<org.springframework.util.FilteredCollection: boolean contains(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> iterator -> add -> contains
+  TriggeredTraversal[<org.springframework.util.FilteredIterator: boolean hasNext()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> hasNext
+  TriggeredTraversal[<org.springframework.util.FilteredIterator: java.lang.Object next()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next
+  TriggeredTraversal[<org.springframework.util.FilteredIterator: boolean setNext()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <clinit> -> getResource -> findResource -> next -> setNext
+  TriggeredTraversal[<org.springframework.util.FilteredMap$lambda_entrySet_0__9: boolean test(java.lang.Object)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> valueOf -> valueOf -> get -> test
+
+$ARTIFACT_ROOT/experiments/EL/mvn/spring-expression/lib/spring-expression-7.0.8.jar time=  9.6s  topology=86    methods(composite)=1068  traversals=128  triggered=124
+wrote findings JSON to $ARTIFACT_ROOT/experiments/EL/mvn/spring-expression/results/findings.json

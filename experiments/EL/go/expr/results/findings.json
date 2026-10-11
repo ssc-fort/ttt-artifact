@@ -1,0 +1,964 @@
+{
+  "target": "github.com/expr-lang/expr/...",
+  "analysisMillis": 1544,
+  "composites": [
+    {
+      "container": "github.com/expr-lang/expr/ast.ArrayNode",
+      "component": "github.com/expr-lang/expr/ast.Node",
+      "intermediate": null,
+      "field": "Nodes",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/expr-lang/expr/optimizer.sumArrayFold (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/sum_array.go:27:43",
+        "UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseArrayExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:717:39"
+      ],
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/node.go:237:2"
+    },
+    {
+      "container": "github.com/expr-lang/expr/ast.BuiltinNode",
+      "component": "github.com/expr-lang/expr/ast.Node",
+      "intermediate": null,
+      "field": "Arguments",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: (*github.com/expr-lang/expr/optimizer.countAny).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/count_any.go:33:13",
+        "ALIASED: (*github.com/expr-lang/expr/optimizer.filterFirst).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/filter_first.go:17:15",
+        "ALIASED: (*github.com/expr-lang/expr/optimizer.filterFirst).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/filter_first.go:32:14"
+      ],
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/node.go:187:2"
+    },
+    {
+      "container": "github.com/expr-lang/expr/ast.CallNode",
+      "component": "github.com/expr-lang/expr/ast.Node",
+      "intermediate": null,
+      "field": "Arguments",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: (*github.com/expr-lang/expr/parser.Parser).parseCall (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:638:13",
+        "ALIASED: (*github.com/expr-lang/expr/parser.Parser).parsePostfixExpression (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:823:15",
+        "ALIASED: (github.com/expr-lang/expr/patcher.WithContext).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/patcher/with_context.go:63:13"
+      ],
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/node.go:180:2"
+    },
+    {
+      "container": "github.com/expr-lang/expr/ast.MapNode",
+      "component": "github.com/expr-lang/expr/ast.Node",
+      "intermediate": null,
+      "field": "Pairs",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "UNKNOWN",
+      "evidence": [
+        "UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseMapExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:770:37"
+      ],
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/node.go:243:2"
+    },
+    {
+      "container": "github.com/expr-lang/expr/ast.SequenceNode",
+      "component": "github.com/expr-lang/expr/ast.Node",
+      "intermediate": null,
+      "field": "Nodes",
+      "kind": "COLLECTION",
+      "topology": "IFACE",
+      "edge": "SLICE",
+      "aliasing": "UNKNOWN",
+      "evidence": [
+        "UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseSequenceExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:216:8"
+      ],
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/node.go:231:2"
+    },
+    {
+      "container": "github.com/expr-lang/expr/checker/nature.TypeData",
+      "component": "github.com/expr-lang/expr/checker/nature.TypeData",
+      "intermediate": "github.com/expr-lang/expr/checker/nature.Nature",
+      "field": "Fields",
+      "kind": "INDIRECT",
+      "topology": "INDIRECT",
+      "edge": "MAP",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: github.com/expr-lang/expr/conf.EnvWithCache (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/conf/env.go:64:14",
+        "ALIASED: github.com/expr-lang/expr/conf.EnvWithCache (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/conf/env.go:67:13",
+        "UNKNOWN: (github.com/expr-lang/expr/types.Map).Nature (dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/types/types.go:116:12"
+      ],
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/nature/nature.go:80:2"
+    },
+    {
+      "container": "github.com/expr-lang/expr/docgen.Type",
+      "component": "github.com/expr-lang/expr/docgen.Type",
+      "intermediate": null,
+      "field": "Arguments",
+      "kind": "COLLECTION",
+      "topology": "SELF",
+      "edge": "SLICE",
+      "aliasing": "UNKNOWN",
+      "evidence": [
+        "UNKNOWN: (*github.com/expr-lang/expr/docgen.Context).use (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:197:13"
+      ],
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:34:2"
+    },
+    {
+      "container": "github.com/expr-lang/expr/docgen.Type",
+      "component": "github.com/expr-lang/expr/docgen.Type",
+      "intermediate": null,
+      "field": "Fields",
+      "kind": "COLLECTION",
+      "topology": "SELF",
+      "edge": "MAP",
+      "aliasing": "ALIASABLE",
+      "evidence": [
+        "ALIASED: (*github.com/expr-lang/expr/docgen.Context).use (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:234:12",
+        "ALIASED: (*github.com/expr-lang/expr/docgen.Context).use (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:241:12"
+      ],
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:33:2"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "(*github.com/expr-lang/expr/ast.ArrayNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.ArrayNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:243:21"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.BinaryNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.BinaryNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:72:22"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.BuiltinNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.BuiltinNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:185:23"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.CallNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.CallNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:177:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.ChainNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.ChainNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:138:21"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.ConditionalNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.ConditionalNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:213:27"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.MapNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.MapNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:251:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.MemberNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.MemberNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:142:22"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.PairNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.PairNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:259:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.PredicateNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.PredicateNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:193:25"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.SequenceNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.SequenceNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:205:24"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.SliceNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.SliceNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:164:21"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.UnaryNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.UnaryNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:51:21"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.VariableDeclaratorNode).String",
+      "componentType": "github.com/expr-lang/expr/ast.VariableDeclaratorNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/print.go:201:34"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).arrayNode",
+      "componentType": "github.com/expr-lang/expr/ast.ArrayNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1315:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).binaryNode",
+      "componentType": "github.com/expr-lang/expr/ast.BinaryNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:320:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).builtinNode",
+      "componentType": "github.com/expr-lang/expr/ast.BuiltinNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:695:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).callNode",
+      "componentType": "github.com/expr-lang/expr/ast.CallNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:638:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).chainNode",
+      "componentType": "github.com/expr-lang/expr/ast.ChainNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:511:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).checkArguments",
+      "componentType": "github.com/expr-lang/expr/checker/nature.Nature",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1050:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).checkBuiltinGet",
+      "componentType": "github.com/expr-lang/expr/ast.BuiltinNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:959:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).checkFunction",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:996:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).conditionalNode",
+      "componentType": "github.com/expr-lang/expr/ast.ConditionalNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1283:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).mapNode",
+      "componentType": "github.com/expr-lang/expr/ast.MapNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1333:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).memberNode",
+      "componentType": "github.com/expr-lang/expr/ast.MemberNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:515:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).pairNode",
+      "componentType": "github.com/expr-lang/expr/ast.PairNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1340:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).predicateNode",
+      "componentType": "github.com/expr-lang/expr/ast.PredicateNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1212:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).sequenceNode",
+      "componentType": "github.com/expr-lang/expr/ast.SequenceNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1272:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).sliceNode",
+      "componentType": "github.com/expr-lang/expr/ast.SliceNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:605:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).unaryNode",
+      "componentType": "github.com/expr-lang/expr/ast.UnaryNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:291:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).variableDeclaratorNode",
+      "componentType": "github.com/expr-lang/expr/ast.VariableDeclaratorNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1250:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).visit",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:183:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker/nature.structData).structField",
+      "componentType": "github.com/expr-lang/expr/checker/nature.structData",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/nature/utils.go:40:22"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker/nature.structData).trySet",
+      "componentType": "github.com/expr-lang/expr/checker/nature.structData",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/nature/utils.go:156:22"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).ArrayNode",
+      "componentType": "github.com/expr-lang/expr/ast.ArrayNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:1292:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).BinaryNode",
+      "componentType": "github.com/expr-lang/expr/ast.BinaryNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:447:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).CallNode",
+      "componentType": "github.com/expr-lang/expr/ast.CallNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:778:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).ChainNode",
+      "componentType": "github.com/expr-lang/expr/ast.ChainNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:660:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).ConditionalNode",
+      "componentType": "github.com/expr-lang/expr/ast.ConditionalNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:1276:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).MapNode",
+      "componentType": "github.com/expr-lang/expr/ast.MapNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:1301:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).MemberNode",
+      "componentType": "github.com/expr-lang/expr/ast.MemberNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:682:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).PairNode",
+      "componentType": "github.com/expr-lang/expr/ast.PairNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:1310:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).PredicateNode",
+      "componentType": "github.com/expr-lang/expr/ast.PredicateNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:1224:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).SequenceNode",
+      "componentType": "github.com/expr-lang/expr/ast.SequenceNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:1250:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).SliceNode",
+      "componentType": "github.com/expr-lang/expr/ast.SliceNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:761:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).UnaryNode",
+      "componentType": "github.com/expr-lang/expr/ast.UnaryNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:427:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).VariableDeclaratorNode",
+      "componentType": "github.com/expr-lang/expr/ast.VariableDeclaratorNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:1241:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).compile",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:216:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).equalBinaryNode",
+      "componentType": "github.com/expr-lang/expr/ast.BinaryNode",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:627:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/optimizer.filterMap).Visit",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/filter_map.go:9:19"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parseCall",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:569:18"
+    },
+    {
+      "method": "github.com/expr-lang/expr/ast.Walk",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/visitor.go:9:6"
+    },
+    {
+      "method": "github.com/expr-lang/expr/checker.traverseAndReplaceIntegerNodesWithFloatNodes",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1175:6"
+    },
+    {
+      "method": "github.com/expr-lang/expr/checker.traverseAndReplaceIntegerNodesWithIntegerNodes",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/checker.go:1193:6"
+    },
+    {
+      "method": "github.com/expr-lang/expr/docgen.link",
+      "componentType": "github.com/expr-lang/expr/docgen.Type",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/markdown.go:65:6"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker/nature.structData).findInEmbedded",
+      "componentType": "github.com/expr-lang/expr/checker/nature.structData",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/checker/nature/utils.go:112:22"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).BuiltinNode",
+      "componentType": "github.com/expr-lang/expr/ast.BuiltinNode",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/compiler/compiler.go:840:20"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/optimizer.predicateCombination).Visit",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/predicate_combination.go:18:32"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parseArguments",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:647:18"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parseComparison",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:907:18"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parseConditional",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:366:18"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parsePostfixExpression",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:777:18"
+    },
+    {
+      "method": "github.com/expr-lang/expr/ast.Find",
+      "componentType": "github.com/expr-lang/expr/ast.Node",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/ast/find.go:3:6"
+    },
+    {
+      "method": "github.com/expr-lang/expr/optimizer.sumArrayFold",
+      "componentType": "github.com/expr-lang/expr/ast.ArrayNode",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/sum_array.go:22:6"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/expr-lang/expr/ast.ArrayNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.ArrayNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.BinaryNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.BinaryNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.BuiltinNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.BuiltinNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.CallNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.CallNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.ChainNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.ChainNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.ConditionalNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.ConditionalNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.MapNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.MapNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.MemberNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.MemberNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.PairNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.PairNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.PredicateNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.PredicateNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.SequenceNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.SequenceNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.SliceNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.SliceNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.UnaryNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.UnaryNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/ast.VariableDeclaratorNode).String",
+      "entryPoint": "(*github.com/expr-lang/expr/ast.VariableDeclaratorNode).String",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).arrayNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).binaryNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).builtinNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).callNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).chainNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).checkArguments",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).checkBuiltinGet",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).checkFunction",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).conditionalNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).mapNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).memberNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).pairNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).predicateNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).sequenceNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).sliceNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).unaryNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).variableDeclaratorNode",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker.Checker).visit",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker/nature.structData).findInEmbedded",
+      "entryPoint": "(*github.com/expr-lang/expr/checker/nature.Nature).FieldByName",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker/nature.structData).structField",
+      "entryPoint": "(*github.com/expr-lang/expr/checker/nature.Nature).FieldByName",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/checker/nature.structData).trySet",
+      "entryPoint": "(*github.com/expr-lang/expr/checker/nature.Nature).FieldByName",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).ArrayNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).ArrayNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).BinaryNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).BinaryNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).BuiltinNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).BuiltinNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).CallNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).CallNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).ChainNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).ChainNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).ConditionalNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).ConditionalNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).MapNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).MapNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).MemberNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).MemberNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).PairNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).PairNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).PredicateNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).PredicateNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).SequenceNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).SequenceNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).SliceNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).SliceNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).UnaryNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).UnaryNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).VariableDeclaratorNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).VariableDeclaratorNode",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).compile",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).ArrayNode",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/compiler.compiler).equalBinaryNode",
+      "entryPoint": "(*github.com/expr-lang/expr/compiler.compiler).BinaryNode",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/optimizer.filterMap).Visit",
+      "entryPoint": "(*github.com/expr-lang/expr/optimizer.filterMap).Visit",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/optimizer.predicateCombination).Visit",
+      "entryPoint": "(*github.com/expr-lang/expr/optimizer.predicateCombination).Visit",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parseArguments",
+      "entryPoint": "(*github.com/expr-lang/expr/parser.Parser).Parse",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parseCall",
+      "entryPoint": "(*github.com/expr-lang/expr/parser.Parser).Parse",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parseComparison",
+      "entryPoint": "(*github.com/expr-lang/expr/parser.Parser).Parse",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parseConditional",
+      "entryPoint": "(*github.com/expr-lang/expr/parser.Parser).Parse",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/expr-lang/expr/parser.Parser).parsePostfixExpression",
+      "entryPoint": "(*github.com/expr-lang/expr/parser.Parser).Parse",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/expr-lang/expr/ast.Find",
+      "entryPoint": "github.com/expr-lang/expr/ast.Find",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/expr-lang/expr/ast.Walk",
+      "entryPoint": "github.com/expr-lang/expr/ast.Walk",
+      "callPathLength": 1,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/expr-lang/expr/checker.traverseAndReplaceIntegerNodesWithFloatNodes",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/expr-lang/expr/checker.traverseAndReplaceIntegerNodesWithIntegerNodes",
+      "entryPoint": "(*github.com/expr-lang/expr/checker.Checker).Check",
+      "callPathLength": 6,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/expr-lang/expr/docgen.link",
+      "entryPoint": "(*github.com/expr-lang/expr/docgen.Context).Markdown",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "github.com/expr-lang/expr/optimizer.sumArrayFold",
+      "entryPoint": "(*github.com/expr-lang/expr/optimizer.sumArray).Visit",
+      "callPathLength": 2,
+      "kind": "heap"
+    }
+  ],
+  "bufferTraversals": [],
+  "entryPoints": 1072
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "ttt",
+  "param": "experiments/TTF/mvn/fontbox/results/ttt-analysis.txt",
+  "match": "Composite[cont=GlyfCompositeDescript, comp=GlyphDescription, field=descriptions, kind=COLLECTION]; Traversal[GlyfCompositeDescript.<init> / resolve() / initDescriptions(int) on GlyfCompositeDescript]; TriggeredTraversal reachable from getPath via getPath -> getGlyph -> getGlyph -> getGlyphData -> initData -> <init>",
+  "match_note": "Same finding as 01-composite-glyph-dag; this instance varies breadth rather than depth.",
+  "note": "The breadth control for 01-composite-glyph-dag: depth is pinned at 4 -- an unremarkable value no guard objects to -- and the escalation varies maxComponentElements, which fontbox does not bound. Built for this experiment from the same generator (TtfGen.java, ported from go-ttt/ttfgen/ttfgen.go); it isolates the axis the disclosure's argument rests on, namely that the two existing guards cap depth and catch cycles but leave breadth unlimited."
+}

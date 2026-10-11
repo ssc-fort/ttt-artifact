@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/YAML/npm/yaml/results/ttt-analysis.txt",
+  "match": "addPairToJSMap -> addMergeToJSMap -> mergeValue (recursive merge-key resolution over the composite), triggered from entry parse / parseAllDocuments",
+  "note": "New shape specific to this library, not ported: merge keys (<<) resolve their source via Alias.resolve() rather than Alias.toJS(), skipping both the maxAliasCount counter and the ctx.anchors result memo, so nesting that doubles per level costs 2^n. The %YAML 1.1 directive activates the merge tag, so no caller opt-in is needed. The payload shape was derived by reading the library source and predates the analysis run; the Jelly call graph confirms addMergeToJSMap / mergeValue as recursive traversals reachable from the public parse entry point."
+}

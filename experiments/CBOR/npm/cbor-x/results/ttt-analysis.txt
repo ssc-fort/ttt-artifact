@@ -1,0 +1,9 @@
+==================================================================
+TTT analysis report (Jelly backend): dist
+time: 4.5 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [16]
+  Decoder -> Decoder [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  readObject -> readObject [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  encode -> encode [INFERRED] ((inferred: recursive self/param descent))

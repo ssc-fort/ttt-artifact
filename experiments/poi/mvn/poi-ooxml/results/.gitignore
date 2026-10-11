@@ -1,0 +1,8 @@
+# generated experiment artifacts (transient)
+inputs/
+gen-classes/
+*.csv
+
+# NOTE: findings.json IS tracked — it holds the source-derived candidate catalogue
+# (TTT-POI-CANDIDATES.md is the human-readable companion). run-ttt.sh overwrites
+# findings.json with the analyzer's authentic output on a real run.

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  JSON-LD experiment bench. Depends on the target library (titanium-json-ld), a Jakarta JSON
+  provider (titanium is a JSON-P client and needs one at runtime), and on the ttt-analysis
+  artifact for the harness classes (BoundedRunner / GrowthClassifier / ...).
+
+  Prerequisite: install the analyzer into the local repo first:
+      mvn -q -DskipTests install         (from the repo root)
+
+  Run the sweep:
+      mvn -f experiments/json-ld/mvn/titanium-json-ld/bench/pom.xml -q compile exec:java -Dexec.args="20 8000 3 experiments/json-ld/mvn/titanium-json-ld"
+
+  Version note: titanium 1.4.0 pairs with the org.glassfish jakarta.json 2.0.1 provider used here.
+  To try the latest titanium (1.7.0), bump <jsonld.version> and switch the provider to
+  org.eclipse.parsson:parsson (the Jakarta JSON 2.1 RI).
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>anon.experiments</groupId>
+    <artifactId>jsonld-experiment</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <properties>
+        <maven.compiler.release>11</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <jsonld.version>1.7.0</jsonld.version>
+    </properties>
+
+    <dependencies>
+        <!-- the target library under experiment -->
+        <dependency>
+            <groupId>com.apicatalog</groupId>
+            <artifactId>titanium-json-ld</artifactId>
+            <version>${jsonld.version}</version>
+        </dependency>
+        <!-- Jakarta JSON (JSON-P) provider required by titanium at runtime -->
+        <dependency>
+            <groupId>org.glassfish</groupId>
+            <artifactId>jakarta.json</artifactId>
+            <version>2.0.1</version>
+        </dependency>
+
+        <!-- harness classes (BoundedRunner, GrowthClassifier, Trial, MetamorphicOracle) -->
+        <dependency>
+            <groupId>anon</groupId>
+            <artifactId>ttt-analysis</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.2.0</version>
+                <configuration>
+                    <mainClass>anon.experiments.jsonld.Bench</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

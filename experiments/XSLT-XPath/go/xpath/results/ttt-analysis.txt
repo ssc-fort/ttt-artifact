@@ -1,0 +1,123 @@
+go-ttt — github.com/antchfx/xpath  (162 entry points, 627 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER           FIELD  COMPONENT   KIND   EDGE   ALIASING
+  xpath.functionNode  Args   xpath.node  IFACE  SLICE  ALIASABLE
+
+  evidence for aliasable edges:
+    xpath.functionNode.Args  ALIASED: github.com/antchfx/xpath.newFunctionNode (parameter) at $GOMODCACHE/github.com/antchfx/xpath@v1.3.8/parse.go:126:83
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                            ON                                   HEAP-FLOW  TRIGGERED
+  (*github.com/antchfx/xpath.ancestorQuery).Clone                     xpath.ancestorQuery                  yes        yes
+  (*github.com/antchfx/xpath.ancestorQuery).Evaluate                  xpath.ancestorQuery                  yes        yes
+  (*github.com/antchfx/xpath.attributeQuery).Clone                    xpath.attributeQuery                 yes        yes
+  (*github.com/antchfx/xpath.attributeQuery).Evaluate                 xpath.attributeQuery                 yes        yes
+  (*github.com/antchfx/xpath.booleanQuery).Clone                      xpath.booleanQuery                   yes        yes
+  (*github.com/antchfx/xpath.booleanQuery).Evaluate                   xpath.booleanQuery                   yes        yes
+  (*github.com/antchfx/xpath.booleanQuery).Select                     xpath.booleanQuery                   yes        yes
+  (*github.com/antchfx/xpath.builder).processAxis                     xpath.axisNode                       yes        yes
+  (*github.com/antchfx/xpath.builder).processFilter                   xpath.filterNode                     yes        yes
+  (*github.com/antchfx/xpath.builder).processFunction                 xpath.functionNode                   yes        yes
+  (*github.com/antchfx/xpath.builder).processNode                     xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.builder).processOperator                 xpath.operatorNode                   yes        yes
+  (*github.com/antchfx/xpath.cachedChildQuery).Clone                  xpath.cachedChildQuery               yes        yes
+  (*github.com/antchfx/xpath.cachedChildQuery).Evaluate               xpath.cachedChildQuery               yes        yes
+  (*github.com/antchfx/xpath.childQuery).Clone                        xpath.childQuery                     yes        yes
+  (*github.com/antchfx/xpath.childQuery).Evaluate                     xpath.childQuery                     yes        yes
+  (*github.com/antchfx/xpath.descendantOverDescendantQuery).Clone     xpath.descendantOverDescendantQuery  yes        yes
+  (*github.com/antchfx/xpath.descendantOverDescendantQuery).Evaluate  xpath.descendantOverDescendantQuery  yes        yes
+  (*github.com/antchfx/xpath.descendantOverDescendantQuery).Select    xpath.descendantOverDescendantQuery  yes        yes
+  (*github.com/antchfx/xpath.descendantQuery).Clone                   xpath.descendantQuery                yes        yes
+  (*github.com/antchfx/xpath.descendantQuery).Evaluate                xpath.descendantQuery                yes        yes
+  (*github.com/antchfx/xpath.filterQuery).Clone                       xpath.filterQuery                    yes        yes
+  (*github.com/antchfx/xpath.filterQuery).Evaluate                    xpath.filterQuery                    yes        yes
+  (*github.com/antchfx/xpath.filterQuery).Properties                  xpath.filterQuery                    yes        yes
+  (*github.com/antchfx/xpath.filterQuery).Select                      xpath.filterQuery                    yes        yes
+  (*github.com/antchfx/xpath.filterQuery).do                          xpath.filterQuery                    yes        yes
+  (*github.com/antchfx/xpath.followingQuery).Clone                    xpath.followingQuery                 yes        yes
+  (*github.com/antchfx/xpath.followingQuery).Evaluate                 xpath.followingQuery                 yes        yes
+  (*github.com/antchfx/xpath.functionQuery).Clone                     xpath.functionQuery                  yes        yes
+  (*github.com/antchfx/xpath.functionQuery).Evaluate                  xpath.functionQuery                  yes        yes
+  (*github.com/antchfx/xpath.groupQuery).Clone                        xpath.groupQuery                     yes        yes
+  (*github.com/antchfx/xpath.groupQuery).Evaluate                     xpath.groupQuery                     yes        yes
+  (*github.com/antchfx/xpath.groupQuery).Select                       xpath.groupQuery                     yes        yes
+  (*github.com/antchfx/xpath.groupQuery).ValueType                    xpath.groupQuery                     yes        yes
+  (*github.com/antchfx/xpath.lastFuncQuery).Clone                     xpath.lastFuncQuery                  yes        yes
+  (*github.com/antchfx/xpath.lastFuncQuery).Evaluate                  xpath.lastFuncQuery                  yes        yes
+  (*github.com/antchfx/xpath.logicalQuery).Clone                      xpath.logicalQuery                   yes        yes
+  (*github.com/antchfx/xpath.logicalQuery).Evaluate                   xpath.logicalQuery                   yes        yes
+  (*github.com/antchfx/xpath.mergeQuery).Clone                        xpath.mergeQuery                     yes        yes
+  (*github.com/antchfx/xpath.mergeQuery).Evaluate                     xpath.mergeQuery                     yes        yes
+  (*github.com/antchfx/xpath.mergeQuery).Select                       xpath.mergeQuery                     yes        yes
+  (*github.com/antchfx/xpath.numericQuery).Clone                      xpath.numericQuery                   yes        yes
+  (*github.com/antchfx/xpath.numericQuery).Evaluate                   xpath.numericQuery                   yes        yes
+  (*github.com/antchfx/xpath.parentQuery).Clone                       xpath.parentQuery                    yes        yes
+  (*github.com/antchfx/xpath.parentQuery).Evaluate                    xpath.parentQuery                    yes        yes
+  (*github.com/antchfx/xpath.parentQuery).Select                      xpath.parentQuery                    yes        yes
+  (*github.com/antchfx/xpath.parser).parseAdditiveExpr                xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseAndExpr                     xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseEqualityExpr                xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseExpression                  xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseFilterExpr                  xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseLocationPath                xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseMethod                      xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseMultiplicativeExpr          xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseOrExpr                      xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parsePathExpr                    xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parsePredicate                   xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parsePrimaryExpr                 xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseRelationalExpr              xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseRelativeLocationPath        xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseSequence                    xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseStep                        xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseUnaryExpr                   xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.parser).parseUnionExpr                   xpath.node                           yes        yes
+  (*github.com/antchfx/xpath.precedingQuery).Clone                    xpath.precedingQuery                 yes        yes
+  (*github.com/antchfx/xpath.precedingQuery).Evaluate                 xpath.precedingQuery                 yes        yes
+  (*github.com/antchfx/xpath.selfQuery).Clone                         xpath.selfQuery                      yes        yes
+  (*github.com/antchfx/xpath.selfQuery).Evaluate                      xpath.selfQuery                      yes        yes
+  (*github.com/antchfx/xpath.selfQuery).Select                        xpath.selfQuery                      yes        yes
+  (*github.com/antchfx/xpath.transformFunctionQuery).Clone            xpath.transformFunctionQuery         yes        yes
+  (*github.com/antchfx/xpath.transformFunctionQuery).Evaluate         xpath.transformFunctionQuery         yes        yes
+  (*github.com/antchfx/xpath.transformFunctionQuery).Select           xpath.transformFunctionQuery         yes        yes
+  (*github.com/antchfx/xpath.unionQuery).Clone                        xpath.unionQuery                     yes        yes
+  (*github.com/antchfx/xpath.unionQuery).Evaluate                     xpath.unionQuery                     yes        yes
+  (*github.com/antchfx/xpath.unionQuery).Select                       xpath.unionQuery                     yes        yes
+  github.com/antchfx/xpath.reverseFunc                                xpath.query                          yes        yes
+  (*github.com/antchfx/xpath.ancestorQuery).Select                    xpath.ancestorQuery                  no         yes
+  (*github.com/antchfx/xpath.attributeQuery).Select                   xpath.attributeQuery                 no         yes
+  (*github.com/antchfx/xpath.cachedChildQuery).Select                 xpath.cachedChildQuery               no         yes
+  (*github.com/antchfx/xpath.childQuery).Select                       xpath.childQuery                     no         yes
+  (*github.com/antchfx/xpath.descendantQuery).Select                  xpath.descendantQuery                no         yes
+  (*github.com/antchfx/xpath.followingQuery).Select                   xpath.followingQuery                 no         yes
+  (*github.com/antchfx/xpath.precedingQuery).Select                   xpath.precedingQuery                 no         yes
+  github.com/antchfx/xpath.booleanFunc$1                              xpath.query                          no         yes
+  github.com/antchfx/xpath.ceilingFunc$1                              xpath.query                          no         yes
+  github.com/antchfx/xpath.concatFunc$1                               xpath.query                          no         yes
+  github.com/antchfx/xpath.containsFunc$1                             xpath.query                          no         yes
+  github.com/antchfx/xpath.countFunc$1                                xpath.query                          no         yes
+  github.com/antchfx/xpath.endwithFunc$1                              xpath.query                          no         yes
+  github.com/antchfx/xpath.floorFunc$1                                xpath.query                          no         yes
+  github.com/antchfx/xpath.localNameFunc$1                            xpath.query                          no         yes
+  github.com/antchfx/xpath.lowerCaseFunc$1                            xpath.query                          no         yes
+  github.com/antchfx/xpath.matchesFunc$1                              xpath.query                          no         yes
+  github.com/antchfx/xpath.nameFunc$1                                 xpath.query                          no         yes
+  github.com/antchfx/xpath.namespaceFunc$1                            xpath.query                          no         yes
+  github.com/antchfx/xpath.normalizespaceFunc$1                       xpath.query                          no         yes
+  github.com/antchfx/xpath.notFunc$1                                  xpath.query                          no         yes
+  github.com/antchfx/xpath.numberFunc$1                               xpath.query                          no         yes
+  github.com/antchfx/xpath.replaceFunc$1                              xpath.query                          no         yes
+  github.com/antchfx/xpath.roundFunc$1                                xpath.query                          no         yes
+  github.com/antchfx/xpath.startwithFunc$1                            xpath.query                          no         yes
+  github.com/antchfx/xpath.stringFunc$1                               xpath.query                          no         yes
+  github.com/antchfx/xpath.stringJoinFunc$1                           xpath.query                          no         yes
+  github.com/antchfx/xpath.stringLengthFunc$1                         xpath.query                          no         yes
+  github.com/antchfx/xpath.substringFunc$1                            xpath.query                          no         yes
+  github.com/antchfx/xpath.substringIndFunc$1                         xpath.query                          no         yes
+  github.com/antchfx/xpath.sumFunc$1                                  xpath.query                          no         yes
+  github.com/antchfx/xpath.translateFunc$1                            xpath.query                          no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION  VIA  TRIGGERED  SITE
+  (none)

@@ -1,0 +1,167 @@
+{
+  "target": "github.com/xeipuuv/gojsonschema",
+  "analysisMillis": 694,
+  "composites": [],
+  "traversals": [
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.JsonContext).stringLen",
+      "componentType": "github.com/xeipuuv/gojsonschema.JsonContext",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/jsonContext.go:51:23"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.JsonContext).writeStringToBuffer",
+      "componentType": "github.com/xeipuuv/gojsonschema.JsonContext",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/jsonContext.go:61:23"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.Schema).parseReference",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/schema.go:968:18"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.Schema).parseSchema",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/schema.go:77:18"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).subValidateWithContext",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/validation.go:64:21"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validateArray",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/validation.go:446:21"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validateObject",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/validation.go:572:21"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validatePatternProperty",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/validation.go:669:21"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validateRecursive",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/validation.go:71:21"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validateSchema",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/validation.go:270:21"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.Schema).parseDependencies",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/schema.go:1033:18"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.Schema).parseProperties",
+      "componentType": "github.com/xeipuuv/gojsonschema.subSchema",
+      "flowConfirmed": false,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/xeipuuv/gojsonschema@v1.2.0/schema.go:1010:18"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.JsonContext).stringLen",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.JsonContext).String",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.JsonContext).writeStringToBuffer",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.JsonContext).String",
+      "callPathLength": 2,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.Schema).parseDependencies",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.SchemaLoader).Compile",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.Schema).parseProperties",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.SchemaLoader).Compile",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.Schema).parseReference",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.SchemaLoader).Compile",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.Schema).parseSchema",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.SchemaLoader).Compile",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).subValidateWithContext",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.Schema).Validate",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validateArray",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.Schema).Validate",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validateObject",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.Schema).Validate",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validatePatternProperty",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.Schema).Validate",
+      "callPathLength": 5,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validateRecursive",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.Schema).Validate",
+      "callPathLength": 3,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/xeipuuv/gojsonschema.subSchema).validateSchema",
+      "entryPoint": "(*github.com/xeipuuv/gojsonschema.Schema).Validate",
+      "callPathLength": 4,
+      "kind": "heap"
+    }
+  ],
+  "bufferTraversals": [],
+  "entryPoints": 142
+}

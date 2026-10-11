@@ -1,0 +1,46 @@
+go-ttt — gopkg.in/yaml.v3  (20 entry points, 217 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                   ON            HEAP-FLOW  TRIGGERED
+  (*gopkg.in/yaml.v3.Node).ShortTag          yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.decoder).alias          yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.decoder).document       yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.decoder).mapping        yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.decoder).mappingStruct  yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.decoder).merge          yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.decoder).sequence       yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.decoder).unmarshal      yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.encoder).node           yaml.v3.Node  yes        yes
+  (*gopkg.in/yaml.v3.parser).parseChild      yaml.v3.Node  no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                   VIA                  TRIGGERED  SITE
+  (*gopkg.in/yaml.v3.Node).ShortTag          input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/yaml.go:447:28
+  (*gopkg.in/yaml.v3.decoder).alias          input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:540:20
+  (*gopkg.in/yaml.v3.decoder).document       input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:527:14
+  (*gopkg.in/yaml.v3.decoder).mapping        input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:786:25
+  (*gopkg.in/yaml.v3.decoder).mappingStruct  input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:911:18
+  (*gopkg.in/yaml.v3.decoder).merge          input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:965:18
+  (*gopkg.in/yaml.v3.decoder).sequence       input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:753:23
+  (*gopkg.in/yaml.v3.decoder).unmarshal      input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:498:20
+  (*gopkg.in/yaml.v3.encoder).node           input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/encode.go:477:10
+  (*gopkg.in/yaml.v3.parser).document        input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:206:14
+  (*gopkg.in/yaml.v3.parser).mapping         input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:280:20
+  (*gopkg.in/yaml.v3.parser).parse           input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:155:19
+  (*gopkg.in/yaml.v3.parser).parseChild      input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:197:18
+  (*gopkg.in/yaml.v3.parser).sequence        input-derived index  yes        $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:262:15
+    resolves via gopkg.in/yaml.v3.shortTag (map lookup) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/resolve.go:98:27
+    resolves via (*gopkg.in/yaml.v3.decoder).alias (map lookup) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:534:14
+    resolves via (*gopkg.in/yaml.v3.decoder).mapping (map lookup) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:835:20
+    resolves via gopkg.in/yaml.v3.getStructInfo (map lookup) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/yaml.go:529:27
+    resolves via gopkg.in/yaml.v3.longTag (map lookup) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/resolve.go:108:26
+    resolves via (*gopkg.in/yaml.v3.parser).mapping (slice index) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:284:14
+    resolves via (*gopkg.in/yaml.v3.parser).mapping (slice index) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:303:12
+    resolves via (*gopkg.in/yaml.v3.parser).alias (map lookup) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/decode.go:216:21
+    resolves via (gopkg.in/yaml.v3.yaml_event_type_t).String (slice index) at $GOMODCACHE/gopkg.in/yaml.v3@v3.0.1/yamlh.go:285:21

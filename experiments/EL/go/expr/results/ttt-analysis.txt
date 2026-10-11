@@ -1,0 +1,101 @@
+go-ttt — github.com/expr-lang/expr/...  (1072 entry points, 1544 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER         FIELD      COMPONENT                          KIND      EDGE   ALIASING
+  ast.ArrayNode     Nodes      ast.Node                           IFACE     SLICE  ALIASABLE
+  ast.BuiltinNode   Arguments  ast.Node                           IFACE     SLICE  ALIASABLE
+  ast.CallNode      Arguments  ast.Node                           IFACE     SLICE  ALIASABLE
+  ast.MapNode       Pairs      ast.Node                           IFACE     SLICE  UNKNOWN
+  ast.SequenceNode  Nodes      ast.Node                           IFACE     SLICE  UNKNOWN
+  nature.TypeData   Fields     nature.TypeData via nature.Nature  INDIRECT  MAP    ALIASABLE
+  docgen.Type       Arguments  docgen.Type                        SELF      SLICE  UNKNOWN
+  docgen.Type       Fields     docgen.Type                        SELF      MAP    ALIASABLE
+
+  evidence for aliasable edges:
+    ast.ArrayNode.Nodes  ALIASED: github.com/expr-lang/expr/optimizer.sumArrayFold (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/sum_array.go:27:43
+    ast.ArrayNode.Nodes  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseArrayExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:717:39
+    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.countAny).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/count_any.go:33:13
+    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.filterFirst).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/filter_first.go:17:15
+    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.filterFirst).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/filter_first.go:32:14
+    ast.CallNode.Arguments  ALIASED: (*github.com/expr-lang/expr/parser.Parser).parseCall (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:638:13
+    ast.CallNode.Arguments  ALIASED: (*github.com/expr-lang/expr/parser.Parser).parsePostfixExpression (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:823:15
+    ast.CallNode.Arguments  ALIASED: (github.com/expr-lang/expr/patcher.WithContext).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/patcher/with_context.go:63:13
+    ast.MapNode.Pairs  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseMapExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:770:37
+    ast.SequenceNode.Nodes  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseSequenceExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:216:8
+    nature.TypeData.Fields  ALIASED: github.com/expr-lang/expr/conf.EnvWithCache (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/conf/env.go:64:14
+    nature.TypeData.Fields  ALIASED: github.com/expr-lang/expr/conf.EnvWithCache (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/conf/env.go:67:13
+    nature.TypeData.Fields  UNKNOWN: (github.com/expr-lang/expr/types.Map).Nature (dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/types/types.go:116:12
+    docgen.Type.Arguments  UNKNOWN: (*github.com/expr-lang/expr/docgen.Context).use (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:197:13
+    docgen.Type.Fields  ALIASED: (*github.com/expr-lang/expr/docgen.Context).use (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:234:12
+    docgen.Type.Fields  ALIASED: (*github.com/expr-lang/expr/docgen.Context).use (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:241:12
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                                          ON                          HEAP-FLOW  TRIGGERED
+  (*github.com/expr-lang/expr/ast.ArrayNode).String                                 ast.ArrayNode               yes        yes
+  (*github.com/expr-lang/expr/ast.BinaryNode).String                                ast.BinaryNode              yes        yes
+  (*github.com/expr-lang/expr/ast.BuiltinNode).String                               ast.BuiltinNode             yes        yes
+  (*github.com/expr-lang/expr/ast.CallNode).String                                  ast.CallNode                yes        yes
+  (*github.com/expr-lang/expr/ast.ChainNode).String                                 ast.ChainNode               yes        yes
+  (*github.com/expr-lang/expr/ast.ConditionalNode).String                           ast.ConditionalNode         yes        yes
+  (*github.com/expr-lang/expr/ast.MapNode).String                                   ast.MapNode                 yes        yes
+  (*github.com/expr-lang/expr/ast.MemberNode).String                                ast.MemberNode              yes        yes
+  (*github.com/expr-lang/expr/ast.PairNode).String                                  ast.PairNode                yes        yes
+  (*github.com/expr-lang/expr/ast.PredicateNode).String                             ast.PredicateNode           yes        yes
+  (*github.com/expr-lang/expr/ast.SequenceNode).String                              ast.SequenceNode            yes        yes
+  (*github.com/expr-lang/expr/ast.SliceNode).String                                 ast.SliceNode               yes        yes
+  (*github.com/expr-lang/expr/ast.UnaryNode).String                                 ast.UnaryNode               yes        yes
+  (*github.com/expr-lang/expr/ast.VariableDeclaratorNode).String                    ast.VariableDeclaratorNode  yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).arrayNode                            ast.ArrayNode               yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).binaryNode                           ast.BinaryNode              yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).builtinNode                          ast.BuiltinNode             yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).callNode                             ast.CallNode                yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).chainNode                            ast.ChainNode               yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).checkArguments                       nature.Nature               yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).checkBuiltinGet                      ast.BuiltinNode             yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).checkFunction                        ast.Node                    yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).conditionalNode                      ast.ConditionalNode         yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).mapNode                              ast.MapNode                 yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).memberNode                           ast.MemberNode              yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).pairNode                             ast.PairNode                yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).predicateNode                        ast.PredicateNode           yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).sequenceNode                         ast.SequenceNode            yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).sliceNode                            ast.SliceNode               yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).unaryNode                            ast.UnaryNode               yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).variableDeclaratorNode               ast.VariableDeclaratorNode  yes        yes
+  (*github.com/expr-lang/expr/checker.Checker).visit                                ast.Node                    yes        yes
+  (*github.com/expr-lang/expr/checker/nature.structData).structField                nature.structData           yes        yes
+  (*github.com/expr-lang/expr/checker/nature.structData).trySet                     nature.structData           yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).ArrayNode                          ast.ArrayNode               yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).BinaryNode                         ast.BinaryNode              yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).CallNode                           ast.CallNode                yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).ChainNode                          ast.ChainNode               yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).ConditionalNode                    ast.ConditionalNode         yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).MapNode                            ast.MapNode                 yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).MemberNode                         ast.MemberNode              yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).PairNode                           ast.PairNode                yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).PredicateNode                      ast.PredicateNode           yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).SequenceNode                       ast.SequenceNode            yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).SliceNode                          ast.SliceNode               yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).UnaryNode                          ast.UnaryNode               yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).VariableDeclaratorNode             ast.VariableDeclaratorNode  yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).compile                            ast.Node                    yes        yes
+  (*github.com/expr-lang/expr/compiler.compiler).equalBinaryNode                    ast.BinaryNode              yes        yes
+  (*github.com/expr-lang/expr/optimizer.filterMap).Visit                            ast.Node                    yes        yes
+  (*github.com/expr-lang/expr/parser.Parser).parseCall                              ast.Node                    yes        yes
+  github.com/expr-lang/expr/ast.Walk                                                ast.Node                    yes        yes
+  github.com/expr-lang/expr/checker.traverseAndReplaceIntegerNodesWithFloatNodes    ast.Node                    yes        yes
+  github.com/expr-lang/expr/checker.traverseAndReplaceIntegerNodesWithIntegerNodes  ast.Node                    yes        yes
+  github.com/expr-lang/expr/docgen.link                                             docgen.Type                 yes        yes
+  (*github.com/expr-lang/expr/checker/nature.structData).findInEmbedded             nature.structData           no         yes
+  (*github.com/expr-lang/expr/compiler.compiler).BuiltinNode                        ast.BuiltinNode             no         yes
+  (*github.com/expr-lang/expr/optimizer.predicateCombination).Visit                 ast.Node                    no         yes
+  (*github.com/expr-lang/expr/parser.Parser).parseArguments                         ast.Node                    no         yes
+  (*github.com/expr-lang/expr/parser.Parser).parseComparison                        ast.Node                    no         yes
+  (*github.com/expr-lang/expr/parser.Parser).parseConditional                       ast.Node                    no         yes
+  (*github.com/expr-lang/expr/parser.Parser).parsePostfixExpression                 ast.Node                    no         yes
+  github.com/expr-lang/expr/ast.Find                                                ast.Node                    no         yes
+  github.com/expr-lang/expr/optimizer.sumArrayFold                                  ast.ArrayNode               no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION  VIA  TRIGGERED  SITE
+  (none)

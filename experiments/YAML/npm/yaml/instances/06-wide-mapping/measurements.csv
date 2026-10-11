@@ -1,0 +1,21 @@
+# eemeli/yaml 2.9.0, node v25.9.0, macOS (Darwin 25.6.0), measured 2026-09-12.
+# Geometric sweep, n doubling. consumed_ms is MICROSECONDS — the label matches the
+# harness trace, which prints hrtime.bigint()/1000 under an 'ms' label (npm/pov-runner.js:96).
+levels_L,file_bytes,consumed_ms,result
+1,6,1783,ok
+2,12,522,ok
+4,24,250,ok
+8,48,235,ok
+16,108,418,ok
+32,236,516,ok
+64,492,862,ok
+128,1060,1506,ok
+256,2340,2376,ok
+512,4900,4481,ok
+1024,10068,10591,ok
+2048,22356,28855,ok
+4096,46932,92181,ok
+8192,96084,251151,ok
+16384,207156,855071,ok
+32768,436532,3828693,ok
+65536,895284,22502291,ok

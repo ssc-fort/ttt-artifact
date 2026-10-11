@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/ASN1/pypi/asn1crypto/instances/03-nested-tagged",
+  "note": "ported from the asn1crypto instance. encoding/asn1 HAS been analysed, but its 10 triggered traversals are all on the ENCODER (taggedEncoder.Encode/Len, multiEncoder.Encode) \u2014 nothing on the decode path this PoV drives, because Go's decoder is not recursive over unknown content: asn1.Unmarshal into a RawValue parses one TLV and keeps the rest as bytes. That laziness is itself the expected result here, mirroring bouncycastle's lazy parsing in filters.md."
+}

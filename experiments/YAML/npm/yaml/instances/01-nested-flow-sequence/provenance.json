@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/YAML/npm/js-yaml/instances/01-nested-flow-sequence",
+  "note": "Payload shape ported from the sibling npm library js-yaml onto eemeli/yaml; predates this library's analysis run. The later TTT run (experiments/YAML/npm/yaml/results/ttt-analysis.txt) independently confirms the matching traversal -- composeNode / composeCollection / resolveCollection / resolveFlowCollection, triggered from entry parse / parseAllDocuments -- but the instance did not originate from it."
+}

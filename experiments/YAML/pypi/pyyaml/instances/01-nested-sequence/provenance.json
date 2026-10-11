@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/YAML/pypi/pyyaml/results/ttt-analysis.txt",
+  "note": "TTT-informed on PyYAML (results/ttt-analysis.txt / findings.json). TRIGGER: composer.Composer.compose_node is a flow-confirmed recursive traversal reachable from the compose entry point, descending via compose_sequence_node. PoV: deeply nested flow sequences [[[...]]] parsed by yaml.safe_load drive that composer recursion -> RecursionError."
+}

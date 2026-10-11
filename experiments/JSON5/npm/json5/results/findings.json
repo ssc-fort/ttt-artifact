@@ -1,0 +1,63 @@
+{
+  "target": "lib",
+  "backend": "jelly",
+  "analysisMillis": 310,
+  "jelly": {
+    "functions": 81,
+    "funEdges": 154,
+    "files": 8
+  },
+  "composites": [
+    {
+      "container": "internalize",
+      "component": "internalize",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "serializeProperty",
+      "component": "serializeProperty",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "serializeObject",
+      "component": "serializeObject",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    },
+    {
+      "container": "serializeArray",
+      "component": "serializeArray",
+      "intermediate": null,
+      "field": "(inferred: recursive self/param descent)",
+      "kind": "INFERRED"
+    }
+  ],
+  "traversals": [
+    {
+      "method": "internalize",
+      "componentType": "internalize",
+      "flowConfirmed": true
+    },
+    {
+      "method": "serializeProperty",
+      "componentType": "serializeProperty",
+      "flowConfirmed": true
+    },
+    {
+      "method": "serializeObject",
+      "componentType": "serializeObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "serializeArray",
+      "componentType": "serializeArray",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": []
+}

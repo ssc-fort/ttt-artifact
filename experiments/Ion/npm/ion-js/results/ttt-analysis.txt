@@ -1,0 +1,109 @@
+==================================================================
+TTT analysis report (Jelly backend): es6
+time: 0.7 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [25]
+  AbstractWriter -> AbstractWriter [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  BinaryReader -> BinaryReader [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  BinaryWriter -> BinaryWriter [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  SequenceNode -> SequenceNode [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Decimal -> Decimal [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Import -> Import [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  ParserTextRaw -> ParserTextRaw [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  load_imports -> load_imports [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  load_symbols -> load_symbols [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  makeSymbolTable -> makeSymbolTable [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  TextReader -> TextReader [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Timestamp -> Timestamp [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _loadValue -> _loadValue [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _loadStruct -> _loadStruct [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _loadList -> _loadList [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _loadSExpression -> _loadSExpression [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _loadSequence -> _loadSequence [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Integer -> Integer [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _ionValueFromJsValue -> _ionValueFromJsValue [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  _fromJsValue -> _fromJsValue [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  equals -> equals [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  from -> from [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  AbstractIonEvent -> AbstractIonEvent [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  IonDecimalEvent -> IonDecimalEvent [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  IonStructEvent -> IonStructEvent [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [33]
+  AbstractWriter._writeValues   (component AbstractWriter) [confirmed]
+  AbstractWriter._writeValue   (component AbstractWriter) [confirmed]
+  BinaryReader.next   (component BinaryReader) [confirmed]
+  BinaryWriter.writeImport   (component BinaryWriter) [confirmed]
+  SequenceNode.write   (component SequenceNode) [confirmed]
+  SequenceNode.getValueLength   (component SequenceNode) [confirmed]
+  Decimal.toString   (component Decimal) [confirmed]
+  Import.getSymbolText   (component Import) [confirmed]
+  Import.getSymbolId   (component Import) [confirmed]
+  ParserTextRaw._read_value   (component ParserTextRaw) [confirmed]
+  ParserTextRaw._read_sexp_value   (component ParserTextRaw) [confirmed]
+  load_imports   (component load_imports) [confirmed]
+  load_symbols   (component load_symbols) [confirmed]
+  makeSymbolTable   (component makeSymbolTable) [confirmed]
+  TextReader.next   (component TextReader) [confirmed]
+  Timestamp._splitSecondsDecimal   (component Timestamp) [confirmed]
+  Timestamp.toString   (component Timestamp) [confirmed]
+  Decimal.toString   (component Decimal) [confirmed]
+  Decimal._valueEquals   (component Decimal) [confirmed]
+  _loadValue   (component _loadValue) [confirmed]
+  _loadStruct   (component _loadStruct) [confirmed]
+  _loadList   (component _loadList) [confirmed]
+  _loadSExpression   (component _loadSExpression) [confirmed]
+  _loadSequence   (component _loadSequence) [confirmed]
+  Integer.toString   (component Integer) [confirmed]
+  _ionValueFromJsValue   (component _ionValueFromJsValue) [confirmed]
+  _fromJsValue   (component _fromJsValue) [confirmed]
+  Timestamp._valueEquals   (component Timestamp) [confirmed]
+  equals   (component equals) [confirmed]
+  from   (component from) [confirmed]
+  AbstractIonEvent.compare   (component AbstractIonEvent) [confirmed]
+  IonDecimalEvent.valueCompare   (component IonDecimalEvent) [confirmed]
+  IonStructEvent.structsCompare   (component IonStructEvent) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [19]
+  BinaryReader.next   <- entry loadAll
+      path: loadAll -> next
+  Decimal.toString   <- entry loadAll
+      path: loadAll -> _loadValue -> stringValue -> getSymbolText -> toString
+  Import.getSymbolText   <- entry loadAll
+      path: loadAll -> _loadValue -> stringValue -> getSymbolText -> getSymbolText
+  Import.getSymbolId   <- entry makeReader
+      path: makeReader -> #433 -> defaultLocalSymbolTable -> #175 -> assignSymbolId -> getSymbolId -> getSymbolId
+  ParserTextRaw._read_value   <- entry loadAll
+      path: loadAll -> next -> next -> _run -> _read_value
+  ParserTextRaw._read_sexp_value   <- entry loadAll
+      path: loadAll -> next -> next -> _run -> _read_sexp_value
+  load_imports   <- entry loadAll
+      path: loadAll -> next -> makeSymbolTable -> load_imports
+  load_symbols   <- entry loadAll
+      path: loadAll -> next -> makeSymbolTable -> load_symbols
+  makeSymbolTable   <- entry loadAll
+      path: loadAll -> next -> makeSymbolTable
+  TextReader.next   <- entry loadAll
+      path: loadAll -> next
+  Timestamp._splitSecondsDecimal   <- entry loadAll
+      path: loadAll -> _loadValue -> stringValue -> getSymbolText -> toString -> _splitSecondsDecimal
+  Timestamp.toString   <- entry loadAll
+      path: loadAll -> _loadValue -> stringValue -> getSymbolText -> toString
+  Decimal.toString   <- entry loadAll
+      path: loadAll -> _loadValue -> stringValue -> getSymbolText -> toString -> toString
+  _loadValue   <- entry loadAll
+      path: loadAll -> _loadValue
+  _loadStruct   <- entry loadAll
+      path: loadAll -> _loadValue -> _loadStruct
+  _loadList   <- entry loadAll
+      path: loadAll -> _loadValue -> _loadList
+  _loadSExpression   <- entry loadAll
+      path: loadAll -> _loadValue -> _loadSExpression
+  _loadSequence   <- entry loadAll
+      path: loadAll -> _loadValue -> _loadList -> _loadSequence
+  Integer.toString   <- entry loadAll
+      path: loadAll -> _loadValue -> stringValue -> getSymbolText -> toString -> toString
+
+es6                      time=0.7s  jelly_functions=878  edges=2071  topology=25  traversals=33  triggered=19
+wrote findings JSON to $ARTIFACT_ROOT/experiments/Ion/npm/ion-js/results/findings.json

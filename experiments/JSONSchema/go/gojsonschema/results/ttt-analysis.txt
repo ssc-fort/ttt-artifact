@@ -1,0 +1,26 @@
+go-ttt — github.com/xeipuuv/gojsonschema  (142 entry points, 694 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                              ON                        HEAP-FLOW  TRIGGERED
+  (*github.com/xeipuuv/gojsonschema.JsonContext).stringLen              gojsonschema.JsonContext  yes        yes
+  (*github.com/xeipuuv/gojsonschema.JsonContext).writeStringToBuffer    gojsonschema.JsonContext  yes        yes
+  (*github.com/xeipuuv/gojsonschema.Schema).parseReference              gojsonschema.subSchema    yes        yes
+  (*github.com/xeipuuv/gojsonschema.Schema).parseSchema                 gojsonschema.subSchema    yes        yes
+  (*github.com/xeipuuv/gojsonschema.subSchema).subValidateWithContext   gojsonschema.subSchema    yes        yes
+  (*github.com/xeipuuv/gojsonschema.subSchema).validateArray            gojsonschema.subSchema    yes        yes
+  (*github.com/xeipuuv/gojsonschema.subSchema).validateObject           gojsonschema.subSchema    yes        yes
+  (*github.com/xeipuuv/gojsonschema.subSchema).validatePatternProperty  gojsonschema.subSchema    yes        yes
+  (*github.com/xeipuuv/gojsonschema.subSchema).validateRecursive        gojsonschema.subSchema    yes        yes
+  (*github.com/xeipuuv/gojsonschema.subSchema).validateSchema           gojsonschema.subSchema    yes        yes
+  (*github.com/xeipuuv/gojsonschema.Schema).parseDependencies           gojsonschema.subSchema    no         yes
+  (*github.com/xeipuuv/gojsonschema.Schema).parseProperties             gojsonschema.subSchema    no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION  VIA  TRIGGERED  SITE
+  (none)

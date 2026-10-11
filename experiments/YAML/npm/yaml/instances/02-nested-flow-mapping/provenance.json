@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/YAML/npm/js-yaml/instances/02-nested-flow-mapping",
+  "note": "Payload shape ported from the sibling npm library js-yaml onto eemeli/yaml; predates this library's analysis run. The later TTT run independently confirms the matching traversal -- composeNode / composeCollection / resolveCollection / resolveFlowCollection, triggered from entry parse / parseAllDocuments -- but the instance did not originate from it. Reaches mapIncludes with one key per map; 06-wide-mapping supplies the width at the same call site."
+}

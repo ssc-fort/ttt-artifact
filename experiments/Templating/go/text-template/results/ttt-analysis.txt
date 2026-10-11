@@ -1,0 +1,16 @@
+go-ttt — text/template  (31 entry points, 213 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER        FIELD  COMPONENT                              KIND      EDGE  ALIASING
+  template.common  tmpl   template.common via template.Template  INDIRECT  MAP   ALIASABLE
+
+  evidence for aliasable edges:
+    template.common.tmpl  ALIASED: (*text/template.Template).associate (parameter) at /usr/local/go/src/text/template/template.go:234:8
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION  ON  HEAP-FLOW  TRIGGERED
+  (none)
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION  VIA  TRIGGERED  SITE
+  (none)

@@ -1,0 +1,755 @@
+==================================================================
+TTT analysis report: odf
+time: 2.0 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [46]
+  Element -> Element [COLLECTION] (field childNodes)   [element.Element <: element.Element]
+  Element -> Element [COLLECTION] (field attributes)   [element.Element <: element.Element]
+  ODF2MoinMoin -> ODF2MoinMoin [COLLECTION] (field footnotes)   [odf2moinmoin.ODF2MoinMoin <: odf2moinmoin.ODF2MoinMoin]
+  ODF2MoinMoin -> ODF2MoinMoin [COLLECTION] (field textStyles)   [odf2moinmoin.ODF2MoinMoin <: odf2moinmoin.ODF2MoinMoin]
+  ODF2MoinMoin -> ODF2MoinMoin [COLLECTION] (field paragraphStyles)   [odf2moinmoin.ODF2MoinMoin <: odf2moinmoin.ODF2MoinMoin]
+  ODF2MoinMoin -> ODF2MoinMoin [COLLECTION] (field listStyles)   [odf2moinmoin.ODF2MoinMoin <: odf2moinmoin.ODF2MoinMoin]
+  ODF2MoinMoin -> ODF2MoinMoin [COLLECTION] (field fixedFonts)   [odf2moinmoin.ODF2MoinMoin <: odf2moinmoin.ODF2MoinMoin]
+  ODF2MoinMoin -> ODF2MoinMoin [COLLECTION] (field elements)   [odf2moinmoin.ODF2MoinMoin <: odf2moinmoin.ODF2MoinMoin]
+  TagStack -> TagStack [COLLECTION] (field stack)   [odf2xhtml.TagStack <: odf2xhtml.TagStack]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field elements)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field notedict)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field lines)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field data)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field htmlstack)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field pstack)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field listtypes)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field headinglevels)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field anchors)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field stylestack)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field styledict)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field metatags)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field notebody)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  ODF2XHTML -> ODF2XHTML [COLLECTION] (field _csslines)   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  OpenDocument -> OpenDocument [COLLECTION] (field childobjects)   [opendocument.OpenDocument <: opendocument.OpenDocument]
+  OpenDocument -> OpenDocument [COLLECTION] (field _extra)   [opendocument.OpenDocument <: opendocument.OpenDocument]
+  OpenDocument -> OpenDocument [COLLECTION] (field Pictures)   [opendocument.OpenDocument <: opendocument.OpenDocument]
+  OpenDocument -> OpenDocument [COLLECTION] (field element_dict)   [opendocument.OpenDocument <: opendocument.OpenDocument]
+  OpenDocument -> OpenDocument [COLLECTION] (field _styles_dict)   [opendocument.OpenDocument <: opendocument.OpenDocument]
+  OpenDocument -> OpenDocument [COLLECTION] (field _styles_ooo_fix)   [opendocument.OpenDocument <: opendocument.OpenDocument]
+  Node -> Node [INFERRED] (field (inferred: recursive self/param descent))   [element.Node <: element.Node]
+  Element -> Element [INFERRED] (field (inferred: recursive self/param descent))   [element.Element <: element.Element]
+  ODF2MoinMoin -> ODF2MoinMoin [INFERRED] (field (inferred: recursive self/param descent))   [odf2moinmoin.ODF2MoinMoin <: odf2moinmoin.ODF2MoinMoin]
+  TagStack -> TagStack [INFERRED] (field (inferred: recursive self/param descent))   [odf2xhtml.TagStack <: odf2xhtml.TagStack]
+  ODF2XHTML -> ODF2XHTML [INFERRED] (field (inferred: recursive self/param descent))   [odf2xhtml.ODF2XHTML <: odf2xhtml.ODF2XHTML]
+  OpenDocument -> OpenDocument [INFERRED] (field (inferred: recursive self/param descent))   [opendocument.OpenDocument <: opendocument.OpenDocument]
+  teletype -> teletype [INFERRED] (field (inferred: recursive self/param descent))   [teletype <: teletype]
+  office -> office [INFERRED] (field (inferred: recursive self/param descent))   [office <: office]
+  presentation -> presentation [INFERRED] (field (inferred: recursive self/param descent))   [presentation <: presentation]
+  meta -> meta [INFERRED] (field (inferred: recursive self/param descent))   [meta <: meta]
+  text -> text [INFERRED] (field (inferred: recursive self/param descent))   [text <: text]
+  table -> table [INFERRED] (field (inferred: recursive self/param descent))   [table <: table]
+  opendocument -> opendocument [INFERRED] (field (inferred: recursive self/param descent))   [opendocument <: opendocument]
+  UserFields -> UserFields [INFERRED] (field (inferred: recursive self/param descent))   [userfield.UserFields <: userfield.UserFields]
+  AttrConverters -> AttrConverters [INFERRED] (field (inferred: recursive self/param descent))   [attrconverters.AttrConverters <: attrconverters.AttrConverters]
+  CDATASection -> CDATASection [INFERRED] (field (inferred: recursive self/param descent))   [element.CDATASection <: element.CDATASection]
+  Text -> Text [INFERRED] (field (inferred: recursive self/param descent))   [element.Text <: element.Text]
+
+METHODS with a composite-typed parameter  [573]
+  element.Node.hasChildNodes
+  element.Node._get_childNodes
+  element.Node._get_firstChild
+  element.Node._get_lastChild
+  element.Node.insertBefore
+  element.Node.appendChild
+  element.Node.removeChild
+  element.Node.__str__
+  element.Node.__unicode__
+  element.Element.__init__
+  element.Element.get_knownns
+  element.Element.get_nsprefix
+  element.Element.allowed_attributes
+  element.Element._setOwnerDoc
+  element.Element.addElement
+  element.Element.addText
+  element.Element.addCDATA
+  element.Element.removeAttribute
+  element.Element.setAttribute
+  element.Element.setAttrNS
+  element.Element.getAttrNS
+  element.Element.removeAttrNS
+  element.Element.getAttribute
+  element.Element.write_open_tag
+  element.Element.write_close_tag
+  element.Element.toXml
+  element.Element._getElementsByObj
+  element.Element.getElementsByType
+  element.Element.isInstanceOf
+  odf2moinmoin.ODF2MoinMoin.__init__
+  odf2moinmoin.ODF2MoinMoin.processFontDeclarations
+  odf2moinmoin.ODF2MoinMoin.extractTextProperties
+  odf2moinmoin.ODF2MoinMoin.extractParagraphProperties
+  odf2moinmoin.ODF2MoinMoin.processStyles
+  odf2moinmoin.ODF2MoinMoin.processListStyles
+  odf2moinmoin.ODF2MoinMoin.load
+  odf2moinmoin.ODF2MoinMoin.compressCodeBlocks
+  odf2moinmoin.ODF2MoinMoin.do_nothing
+  odf2moinmoin.ODF2MoinMoin.draw_image
+  odf2moinmoin.ODF2MoinMoin.text_a
+  odf2moinmoin.ODF2MoinMoin.text_line_break
+  odf2moinmoin.ODF2MoinMoin.text_note
+  odf2moinmoin.ODF2MoinMoin.text_s
+  odf2moinmoin.ODF2MoinMoin.text_tab
+  odf2moinmoin.ODF2MoinMoin.inline_markup
+  odf2moinmoin.ODF2MoinMoin.listToString
+  odf2moinmoin.ODF2MoinMoin.tableToString
+  odf2moinmoin.ODF2MoinMoin.toString
+  odf2moinmoin.ODF2MoinMoin.textToString
+  odf2moinmoin.ODF2MoinMoin.paragraphToString
+  odf2moinmoin.ODF2MoinMoin.wrapParagraph
+  odf2xhtml.TagStack.__init__
+  odf2xhtml.TagStack.push
+  odf2xhtml.TagStack.pop
+  odf2xhtml.TagStack.stackparent
+  odf2xhtml.TagStack.rfindattr
+  odf2xhtml.TagStack.count_tags
+  odf2xhtml.ODF2XHTML.__init__
+  odf2xhtml.ODF2XHTML.set_plain
+  odf2xhtml.ODF2XHTML.set_embedable
+  odf2xhtml.ODF2XHTML.add_style_file
+  odf2xhtml.ODF2XHTML._resetfootnotes
+  odf2xhtml.ODF2XHTML._resetobject
+  odf2xhtml.ODF2XHTML.writeout
+  odf2xhtml.ODF2XHTML.writedata
+  odf2xhtml.ODF2XHTML.opentag
+  odf2xhtml.ODF2XHTML.closetag
+  odf2xhtml.ODF2XHTML.emptytag
+  odf2xhtml.ODF2XHTML.characters
+  odf2xhtml.ODF2XHTML.startElementNS
+  odf2xhtml.ODF2XHTML.endElementNS
+  odf2xhtml.ODF2XHTML.handle_starttag
+  odf2xhtml.ODF2XHTML.handle_endtag
+  odf2xhtml.ODF2XHTML.unknown_starttag
+  odf2xhtml.ODF2XHTML.unknown_endtag
+  odf2xhtml.ODF2XHTML.s_ignorexml
+  odf2xhtml.ODF2XHTML.s_ignorecont
+  odf2xhtml.ODF2XHTML.s_processcont
+  odf2xhtml.ODF2XHTML.classname
+  odf2xhtml.ODF2XHTML.get_anchor
+  odf2xhtml.ODF2XHTML.purgedata
+  odf2xhtml.ODF2XHTML.e_dc_title
+  odf2xhtml.ODF2XHTML.e_dc_metatag
+  odf2xhtml.ODF2XHTML.e_dc_contentlanguage
+  odf2xhtml.ODF2XHTML.e_dc_creator
+  odf2xhtml.ODF2XHTML.s_custom_shape
+  odf2xhtml.ODF2XHTML.e_custom_shape
+  odf2xhtml.ODF2XHTML.s_draw_frame
+  odf2xhtml.ODF2XHTML.e_draw_frame
+  odf2xhtml.ODF2XHTML.s_draw_fill_image
+  odf2xhtml.ODF2XHTML.rewritelink
+  odf2xhtml.ODF2XHTML.s_draw_image
+  odf2xhtml.ODF2XHTML.s_draw_object
+  odf2xhtml.ODF2XHTML.s_draw_object_ole
+  odf2xhtml.ODF2XHTML.s_draw_page
+  odf2xhtml.ODF2XHTML.e_draw_page
+  odf2xhtml.ODF2XHTML.s_draw_textbox
+  odf2xhtml.ODF2XHTML.e_draw_textbox
+  odf2xhtml.ODF2XHTML.html_body
+  odf2xhtml.ODF2XHTML.generate_stylesheet
+  odf2xhtml.ODF2XHTML.generate_footnotes
+  odf2xhtml.ODF2XHTML.s_office_automatic_styles
+  odf2xhtml.ODF2XHTML.s_office_document_content
+  odf2xhtml.ODF2XHTML.e_office_document_content
+  odf2xhtml.ODF2XHTML.s_office_master_styles
+  odf2xhtml.ODF2XHTML.s_office_presentation
+  odf2xhtml.ODF2XHTML.e_office_presentation
+  odf2xhtml.ODF2XHTML.s_office_spreadsheet
+  odf2xhtml.ODF2XHTML.e_office_spreadsheet
+  odf2xhtml.ODF2XHTML.s_office_styles
+  odf2xhtml.ODF2XHTML.s_office_text
+  odf2xhtml.ODF2XHTML.e_office_text
+  odf2xhtml.ODF2XHTML.s_style_handle_properties
+  odf2xhtml.ODF2XHTML.s_style_default_style
+  odf2xhtml.ODF2XHTML.e_style_default_style
+  odf2xhtml.ODF2XHTML.s_style_font_face
+  odf2xhtml.ODF2XHTML.s_style_footer
+  odf2xhtml.ODF2XHTML.e_style_footer
+  odf2xhtml.ODF2XHTML.s_style_footer_style
+  odf2xhtml.ODF2XHTML.s_style_header
+  odf2xhtml.ODF2XHTML.e_style_header
+  odf2xhtml.ODF2XHTML.s_style_header_style
+  odf2xhtml.ODF2XHTML.s_style_default_page_layout
+  odf2xhtml.ODF2XHTML.s_style_page_layout
+  odf2xhtml.ODF2XHTML.e_style_page_layout
+  odf2xhtml.ODF2XHTML.s_style_master_page
+  odf2xhtml.ODF2XHTML.s_style_style
+  odf2xhtml.ODF2XHTML.e_style_style
+  odf2xhtml.ODF2XHTML.s_table_table
+  odf2xhtml.ODF2XHTML.e_table_table
+  odf2xhtml.ODF2XHTML.s_table_table_cell
+  odf2xhtml.ODF2XHTML.e_table_table_cell
+  odf2xhtml.ODF2XHTML.s_table_table_column
+  odf2xhtml.ODF2XHTML.s_table_table_row
+  odf2xhtml.ODF2XHTML.e_table_table_row
+  odf2xhtml.ODF2XHTML.s_text_a
+  odf2xhtml.ODF2XHTML.e_text_a
+  odf2xhtml.ODF2XHTML.s_text_bookmark
+  odf2xhtml.ODF2XHTML.s_text_bookmark_ref
+  odf2xhtml.ODF2XHTML.s_text_h
+  odf2xhtml.ODF2XHTML.e_text_h
+  odf2xhtml.ODF2XHTML.s_text_line_break
+  odf2xhtml.ODF2XHTML.s_text_list
+  odf2xhtml.ODF2XHTML.e_text_list
+  odf2xhtml.ODF2XHTML.s_text_list_item
+  odf2xhtml.ODF2XHTML.e_text_list_item
+  odf2xhtml.ODF2XHTML.s_text_list_level_style_bullet
+  odf2xhtml.ODF2XHTML.e_text_list_level_style_bullet
+  odf2xhtml.ODF2XHTML.s_text_list_level_style_number
+  odf2xhtml.ODF2XHTML.e_text_list_level_style_number
+  odf2xhtml.ODF2XHTML.s_text_note
+  odf2xhtml.ODF2XHTML.e_text_note
+  odf2xhtml.ODF2XHTML.collectnote
+  odf2xhtml.ODF2XHTML.s_text_note_body
+  odf2xhtml.ODF2XHTML.e_text_note_body
+  odf2xhtml.ODF2XHTML.e_text_note_citation
+  odf2xhtml.ODF2XHTML.s_text_p
+  odf2xhtml.ODF2XHTML.e_text_p
+  odf2xhtml.ODF2XHTML.s_text_s
+  odf2xhtml.ODF2XHTML.s_text_span
+  odf2xhtml.ODF2XHTML.e_text_span
+  odf2xhtml.ODF2XHTML.s_text_tab
+  odf2xhtml.ODF2XHTML.s_text_x_source
+  odf2xhtml.ODF2XHTML.e_text_x_source
+  odf2xhtml.ODF2XHTML.load
+  odf2xhtml.ODF2XHTML._walknode
+  odf2xhtml.ODF2XHTML.odf2xhtml
+  odf2xhtml.ODF2XHTML._wlines
+  odf2xhtml.ODF2XHTML.xhtml
+  odf2xhtml.ODF2XHTML._writecss
+  odf2xhtml.ODF2XHTML._writenothing
+  odf2xhtml.ODF2XHTML.css
+  odf2xhtml.ODF2XHTML.save
+  opendocument.OpenDocument.__init__
+  opendocument.OpenDocument.rebuild_caches
+  opendocument.OpenDocument.clear_caches
+  opendocument.OpenDocument.build_caches
+  opendocument.OpenDocument.remove_from_caches
+  opendocument.OpenDocument.__register_stylename
+  opendocument.OpenDocument.toXml
+  opendocument.OpenDocument.xml
+  opendocument.OpenDocument.contentxml
+  opendocument.OpenDocument.__manifestxml
+  opendocument.OpenDocument.metaxml
+  opendocument.OpenDocument.settingsxml
+  opendocument.OpenDocument._parseoneelement
+  opendocument.OpenDocument._used_auto_styles
+  opendocument.OpenDocument.stylesxml
+  opendocument.OpenDocument.addPicture
+  opendocument.OpenDocument.addPictureFromFile
+  opendocument.OpenDocument.addPictureFromString
+  opendocument.OpenDocument.addThumbnail
+  opendocument.OpenDocument.addObject
+  opendocument.OpenDocument._savePictures
+  opendocument.OpenDocument.__replaceGenerator
+  opendocument.OpenDocument.save
+  opendocument.OpenDocument.write
+  opendocument.OpenDocument.__zipwrite
+  opendocument.OpenDocument._saveXmlObjects
+  opendocument.OpenDocument.createElement
+  opendocument.OpenDocument.createTextNode
+  opendocument.OpenDocument.createCDATASection
+  opendocument.OpenDocument.getMediaType
+  opendocument.OpenDocument.getStyleByName
+  opendocument.OpenDocument.getElementsByType
+  teletype.addTextToElement
+  teletype.extractText
+  office.Annotation
+  office.AnnotationEnd
+  office.AutomaticStyles
+  office.BinaryData
+  office.Body
+  office.ChangeInfo
+  office.Chart
+  office.DdeSource
+  office.Document
+  office.DocumentContent
+  office.DocumentMeta
+  office.DocumentSettings
+  office.DocumentStyles
+  office.Drawing
+  office.EventListeners
+  office.FontFaceDecls
+  office.Forms
+  office.Image
+  office.MasterStyles
+  office.Meta
+  office.Presentation
+  office.Script
+  office.Scripts
+  office.Settings
+  office.Spreadsheet
+  office.Styles
+  office.Text
+  presentation.AnimationGroup
+  presentation.Animations
+  presentation.DateTime
+  presentation.DateTimeDecl
+  presentation.Dim
+  presentation.EventListener
+  presentation.Footer
+  presentation.FooterDecl
+  presentation.Header
+  presentation.HeaderDecl
+  presentation.HideShape
+  presentation.HideText
+  presentation.Notes
+  presentation.Placeholder
+  presentation.Play
+  presentation.Settings
+  presentation.Show
+  presentation.ShowShape
+  presentation.ShowText
+  presentation.Sound
+  meta.AutoReload
+  meta.CreationDate
+  meta.DateString
+  meta.DocumentStatistic
+  meta.EditingCycles
+  meta.EditingDuration
+  meta.Generator
+  meta.HyperlinkBehaviour
+  meta.InitialCreator
+  meta.Keyword
+  meta.PrintDate
+  meta.PrintedBy
+  meta.Template
+  meta.UserDefined
+  text.A
+  text.AlphabeticalIndex
+  text.AlphabeticalIndexAutoMarkFile
+  text.AlphabeticalIndexEntryTemplate
+  text.AlphabeticalIndexMark
+  text.AlphabeticalIndexMarkEnd
+  text.AlphabeticalIndexMarkStart
+  text.AlphabeticalIndexSource
+  text.AuthorInitials
+  text.AuthorName
+  text.Bibliography
+  text.BibliographyConfiguration
+  text.BibliographyEntryTemplate
+  text.BibliographyMark
+  text.BibliographySource
+  text.Bookmark
+  text.BookmarkEnd
+  text.BookmarkRef
+  text.BookmarkStart
+  text.Change
+  text.ChangeEnd
+  text.ChangeStart
+  text.ChangedRegion
+  text.Chapter
+  text.CharacterCount
+  text.ConditionalText
+  text.CreationDate
+  text.CreationTime
+  text.Creator
+  text.DatabaseDisplay
+  text.DatabaseName
+  text.DatabaseNext
+  text.DatabaseRowNumber
+  text.DatabaseRowSelect
+  text.Date
+  text.DdeConnection
+  text.DdeConnectionDecl
+  text.DdeConnectionDecls
+  text.Deletion
+  text.Description
+  text.EditingCycles
+  text.EditingDuration
+  text.ExecuteMacro
+  text.Expression
+  text.FileName
+  text.FormatChange
+  text.H
+  text.HiddenParagraph
+  text.HiddenText
+  text.IllustrationIndex
+  text.IllustrationIndexEntryTemplate
+  text.IllustrationIndexSource
+  text.ImageCount
+  text.IndexBody
+  text.IndexEntryBibliography
+  text.IndexEntryChapter
+  text.IndexEntryLinkEnd
+  text.IndexEntryLinkStart
+  text.IndexEntryPageNumber
+  text.IndexEntrySpan
+  text.IndexEntryTabStop
+  text.IndexEntryText
+  text.IndexSourceStyle
+  text.IndexSourceStyles
+  text.IndexTitle
+  text.IndexTitleTemplate
+  text.InitialCreator
+  text.Insertion
+  text.Keywords
+  text.LineBreak
+  text.LinenumberingConfiguration
+  text.LinenumberingSeparator
+  text.List
+  text.ListHeader
+  text.ListItem
+  text.ListLevelStyleBullet
+  text.ListLevelStyleImage
+  text.ListLevelStyleNumber
+  text.ListStyle
+  text.Measure
+  text.Meta
+  text.MetaField
+  text.ModificationDate
+  text.ModificationTime
+  text.Note
+  text.NoteBody
+  text.NoteCitation
+  text.NoteContinuationNoticeBackward
+  text.NoteContinuationNoticeForward
+  text.NoteRef
+  text.NotesConfiguration
+  text.Number
+  text.NumberedParagraph
+  text.ObjectCount
+  text.ObjectIndex
+  text.ObjectIndexEntryTemplate
+  text.ObjectIndexSource
+  text.OutlineLevelStyle
+  text.OutlineStyle
+  text.P
+  text.Page
+  text.PageContinuation
+  text.PageCount
+  text.PageNumber
+  text.PageSequence
+  text.PageVariableGet
+  text.PageVariableSet
+  text.ParagraphCount
+  text.Placeholder
+  text.PrintDate
+  text.PrintTime
+  text.PrintedBy
+  text.ReferenceMark
+  text.ReferenceMarkEnd
+  text.ReferenceMarkStart
+  text.ReferenceRef
+  text.Ruby
+  text.RubyBase
+  text.RubyText
+  text.S
+  text.Script
+  text.Section
+  text.SectionSource
+  text.SenderCity
+  text.SenderCompany
+  text.SenderCountry
+  text.SenderEmail
+  text.SenderFax
+  text.SenderFirstname
+  text.SenderInitials
+  text.SenderLastname
+  text.SenderPhonePrivate
+  text.SenderPhoneWork
+  text.SenderPosition
+  text.SenderPostalCode
+  text.SenderStateOrProvince
+  text.SenderStreet
+  text.SenderTitle
+  text.Sequence
+  text.SequenceDecl
+  text.SequenceDecls
+  text.SequenceRef
+  text.SheetName
+  text.SoftPageBreak
+  text.SortKey
+  text.Span
+  text.Subject
+  text.Tab
+  text.TableCount
+  text.TableFormula
+  text.TableIndex
+  text.TableIndexEntryTemplate
+  text.TableIndexSource
+  text.TableOfContent
+  text.TableOfContentEntryTemplate
+  text.TableOfContentSource
+  text.TemplateName
+  text.TextInput
+  text.Time
+  text.Title
+  text.TocMark
+  text.TocMarkEnd
+  text.TocMarkStart
+  text.TrackedChanges
+  text.UserDefined
+  text.UserFieldDecl
+  text.UserFieldDecls
+  text.UserFieldGet
+  text.UserFieldInput
+  text.UserIndex
+  text.UserIndexEntryTemplate
+  text.UserIndexMark
+  text.UserIndexMarkEnd
+  text.UserIndexMarkStart
+  text.UserIndexSource
+  text.VariableDecl
+  text.VariableDecls
+  text.VariableGet
+  text.VariableInput
+  text.VariableSet
+  text.WordCount
+  table.Background
+  table.Body
+  table.CalculationSettings
+  table.CellAddress
+  table.CellContentChange
+  table.CellContentDeletion
+  table.CellRangeSource
+  table.ChangeDeletion
+  table.ChangeTrackTableCell
+  table.Consolidation
+  table.ContentValidation
+  table.ContentValidations
+  table.CoveredTableCell
+  table.CutOffs
+  table.DataPilotDisplayInfo
+  table.DataPilotField
+  table.DataPilotFieldReference
+  table.DataPilotGroup
+  table.DataPilotGroupMember
+  table.DataPilotGroups
+  table.DataPilotLayoutInfo
+  table.DataPilotLevel
+  table.DataPilotMember
+  table.DataPilotMembers
+  table.DataPilotSortInfo
+  table.DataPilotSubtotal
+  table.DataPilotSubtotals
+  table.DataPilotTable
+  table.DataPilotTables
+  table.DatabaseRange
+  table.DatabaseRanges
+  table.DatabaseSourceQuery
+  table.DatabaseSourceSql
+  table.DatabaseSourceTable
+  table.DdeLink
+  table.DdeLinks
+  table.Deletion
+  table.Deletions
+  table.Dependencies
+  table.Dependency
+  table.Desc
+  table.Detective
+  table.ErrorMacro
+  table.ErrorMessage
+  table.EvenColumns
+  table.EvenRows
+  table.Filter
+  table.FilterAnd
+  table.FilterCondition
+  table.FilterOr
+  table.FilterSetItem
+  table.FirstColumn
+  table.FirstRow
+  table.HelpMessage
+  table.HighlightedRange
+  table.Insertion
+  table.InsertionCutOff
+  table.Iteration
+  table.LabelRange
+  table.LabelRanges
+  table.LastColumn
+  table.LastRow
+  table.Movement
+  table.MovementCutOff
+  table.NamedExpression
+  table.NamedExpressions
+  table.NamedRange
+  table.NullDate
+  table.OddColumns
+  table.OddRows
+  table.Operation
+  table.Previous
+  table.Scenario
+  table.Shapes
+  table.Sort
+  table.SortBy
+  table.SortGroups
+  table.SourceCellRange
+  table.SourceRangeAddress
+  table.SourceService
+  table.SubtotalField
+  table.SubtotalRule
+  table.SubtotalRules
+  table.Table
+  table.TableCell
+  table.TableColumn
+  table.TableColumnGroup
+  table.TableColumns
+  table.TableHeaderColumns
+  table.TableHeaderRows
+  table.TableRow
+  table.TableRowGroup
+  table.TableRows
+  table.TableSource
+  table.TableTemplate
+  table.TargetRangeAddress
+  table.Title
+  table.TrackedChanges
+  opendocument.OpenDocumentChart
+  opendocument.OpenDocumentDrawing
+  opendocument.OpenDocumentImage
+  opendocument.OpenDocumentPresentation
+  opendocument.OpenDocumentSpreadsheet
+  opendocument.OpenDocumentText
+  opendocument.OpenDocumentTextMaster
+  opendocument.__loadxmlparts
+  opendocument.__fixXmlPart
+  opendocument.__detectmimetype
+  opendocument.load
+  userfield.UserFields.__init__
+  userfield.UserFields.loaddoc
+  userfield.UserFields.savedoc
+  userfield.UserFields.list_fields
+  userfield.UserFields.list_fields_and_values
+  userfield.UserFields.list_values
+  userfield.UserFields.get
+  userfield.UserFields.get_type_and_value
+  userfield.UserFields.update
+  attrconverters.AttrConverters.convert
+  element.CDATASection.toXml
+  element.Text.__init__
+  element.Text.__str__
+  element.Text.__unicode__
+  element.Text.toXml
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [72]
+  element.Node.appendChild   (component Node) [confirmed]
+  element.Element._setOwnerDoc   (component Element) [confirmed]
+  element.Element.toXml   (component Element) [confirmed]
+  element.Element._getElementsByObj   (component Element) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.listToString   (component ODF2MoinMoin) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.tableToString   (component ODF2MoinMoin) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.textToString   (component ODF2MoinMoin) [confirmed]
+  odf2xhtml.TagStack.pop   (component TagStack) [confirmed]
+  odf2xhtml.ODF2XHTML.load   (component ODF2XHTML) [confirmed]
+  odf2xhtml.ODF2XHTML._walknode   (component ODF2XHTML) [confirmed]
+  opendocument.OpenDocument.rebuild_caches   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument.remove_from_caches   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument.toXml   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument._parseoneelement   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument._savePictures   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument._saveXmlObjects   (component OpenDocument) [confirmed]
+  teletype.addTextToElement   (component teletype) [confirmed]
+  teletype.extractText   (component teletype) [confirmed]
+  element.Element.setAttribute   (component Element) [confirmed]
+  element.Element.addCDATA   (component Element) [confirmed]
+  element.Element.addText   (component Element) [confirmed]
+  odf2xhtml.ODF2XHTML.endElementNS   (component ODF2XHTML) [confirmed]
+  odf2xhtml.ODF2XHTML.startElementNS   (component ODF2XHTML) [confirmed]
+  office.Body   (component office) [confirmed]
+  presentation.Settings   (component presentation) [confirmed]
+  office.Settings   (component office) [confirmed]
+  office.Document   (component office) [confirmed]
+  element.Node.removeChild   (component Node) [confirmed]
+  element.Element.addElement   (component Element) [confirmed]
+  office.Scripts   (component office) [confirmed]
+  meta.Generator   (component meta) [confirmed]
+  text.Meta   (component text) [confirmed]
+  table.Body   (component table) [confirmed]
+  office.Styles   (component office) [confirmed]
+  office.Meta   (component office) [confirmed]
+  office.MasterStyles   (component office) [confirmed]
+  office.FontFaceDecls   (component office) [confirmed]
+  office.AutomaticStyles   (component office) [confirmed]
+  opendocument.OpenDocument.__init__   (component OpenDocument) [confirmed]
+  opendocument.load   (component opendocument) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.extractParagraphProperties   (component ODF2MoinMoin) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.extractTextProperties   (component ODF2MoinMoin) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.processStyles   (component ODF2MoinMoin) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.processListStyles   (component ODF2MoinMoin) [confirmed]
+  element.Element.getAttribute   (component Element) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.processFontDeclarations   (component ODF2MoinMoin) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.load   (component ODF2MoinMoin) [confirmed]
+  userfield.UserFields.loaddoc   (component UserFields) [confirmed]
+  element.Element.allowed_attributes   (component Element) [confirmed]
+  attrconverters.AttrConverters.convert   (component AttrConverters) [confirmed]
+  element.Element.setAttrNS   (component Element) [confirmed]
+  opendocument.OpenDocument.__register_stylename   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument.build_caches   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument.getElementsByType   (component OpenDocument) [confirmed]
+  userfield.UserFields.list_fields_and_values   (component UserFields) [confirmed]
+  userfield.UserFields.list_values   (component UserFields) [confirmed]
+  userfield.UserFields.get   (component UserFields) [confirmed]
+  element.Element.getAttrNS   (component Element) [confirmed]
+  element.Element.__init__   (component Element) [confirmed]
+  opendocument.OpenDocument.settingsxml   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument.metaxml   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument.contentxml   (component OpenDocument) [confirmed]
+  element.Element.write_close_tag   (component Element) [confirmed]
+  element.Element.write_open_tag   (component Element) [confirmed]
+  opendocument.OpenDocument.stylesxml   (component OpenDocument) [confirmed]
+  element.CDATASection.toXml   (component CDATASection) [confirmed]
+  opendocument.OpenDocument.__manifestxml   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument.__zipwrite   (component OpenDocument) [confirmed]
+  opendocument.OpenDocument.write   (component OpenDocument) [confirmed]
+  element.Text.toXml   (component Text) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.inline_markup   (component ODF2MoinMoin) [confirmed]
+  odf2moinmoin.ODF2MoinMoin.paragraphToString   (component ODF2MoinMoin) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [49]
+  element.Element.getAttrNS   reachable from load  (call path 3)
+  odf2xhtml.ODF2XHTML.startElementNS   reachable from load  (call path 2)
+  office.MasterStyles   reachable from load  (call path 2)
+  office.Styles   reachable from load  (call path 2)
+  table.Body   reachable from load  (call path 2)
+  text.Meta   reachable from load  (call path 2)
+  odf2xhtml.ODF2XHTML._walknode   reachable from load  (call path 1)
+  userfield.UserFields.loaddoc   reachable from load  (call path 5)
+  office.Scripts   reachable from load  (call path 2)
+  userfield.UserFields.list_values   reachable from load  (call path 3)
+  opendocument.OpenDocument.__register_stylename   reachable from load  (call path 4)
+  odf2xhtml.ODF2XHTML.load   reachable from load  (call path 0)
+  office.Settings   reachable from load  (call path 2)
+  odf2moinmoin.ODF2MoinMoin.processListStyles   reachable from load  (call path 1)
+  office.AutomaticStyles   reachable from load  (call path 2)
+  odf2moinmoin.ODF2MoinMoin.processFontDeclarations   reachable from load  (call path 1)
+  odf2moinmoin.ODF2MoinMoin.load   reachable from load  (call path 0)
+  office.Meta   reachable from load  (call path 2)
+  element.Element.allowed_attributes   reachable from load  (call path 3)
+  userfield.UserFields.get   reachable from load  (call path 2)
+  opendocument.load   reachable from load  (call path 0)
+  odf2xhtml.TagStack.pop   reachable from load  (call path 3)
+  office.Document   reachable from load  (call path 2)
+  office.Body   reachable from load  (call path 2)
+  element.Element.getAttribute   reachable from load  (call path 2)
+  element.Element._setOwnerDoc   reachable from load  (call path 3)
+  attrconverters.AttrConverters.convert   reachable from load  (call path 5)
+  element.Element.__init__   reachable from load  (call path 3)
+  element.Element._getElementsByObj   reachable from load  (call path 2)
+  odf2xhtml.ODF2XHTML.endElementNS   reachable from load  (call path 2)
+  element.Element.setAttrNS   reachable from load  (call path 4)
+  odf2moinmoin.ODF2MoinMoin.extractTextProperties   reachable from load  (call path 2)
+  element.Node.removeChild   reachable from load  (call path 4)
+  element.Element.setAttribute   reachable from load  (call path 4)
+  meta.Generator   reachable from load  (call path 2)
+  odf2moinmoin.ODF2MoinMoin.extractParagraphProperties   reachable from load  (call path 2)
+  opendocument.OpenDocument.build_caches   reachable from load  (call path 3)
+  element.Element.addElement   reachable from load  (call path 2)
+  opendocument.OpenDocument.remove_from_caches   reachable from load  (call path 5)
+  opendocument.OpenDocument.getElementsByType   reachable from load  (call path 1)
+  office.FontFaceDecls   reachable from load  (call path 2)
+  opendocument.OpenDocument.__init__   reachable from load  (call path 1)
+  opendocument.OpenDocument.rebuild_caches   reachable from load  (call path 2)
+  userfield.UserFields.list_fields_and_values   reachable from load  (call path 4)
+  odf2moinmoin.ODF2MoinMoin.processStyles   reachable from load  (call path 1)
+  element.Node.appendChild   reachable from load  (call path 3)
+  presentation.Settings   reachable from load  (call path 2)
+  element.Element.addText   reachable from load  (call path 4)
+  element.Element.addCDATA   reachable from load  (call path 4)
+
+odf                      time=  2.0s  topology=46    methods(composite)=573   traversals=72   triggered=49  
+wrote findings JSON to $ARTIFACT_ROOT/experiments/ODF/pypi/odfpy/results/findings.json

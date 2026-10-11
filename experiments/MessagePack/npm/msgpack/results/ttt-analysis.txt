@@ -1,0 +1,35 @@
+==================================================================
+TTT analysis report (Jelly backend): dist.cjs
+time: 0.4 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [2]
+  Decoder -> Decoder [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  Encoder -> Encoder [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [12]
+  Decoder.decode   (component Decoder) [confirmed]
+  Decoder.decodeMulti   (component Decoder) [confirmed]
+  Decoder.decodeAsync   (component Decoder) [confirmed]
+  Decoder.decodeMultiAsync   (component Decoder) [confirmed]
+  Decoder.pushMapState   (component Decoder) [confirmed]
+  Decoder.pushArrayState   (component Decoder) [confirmed]
+  Encoder.encodeSharedRef   (component Encoder) [confirmed]
+  Encoder.encode   (component Encoder) [confirmed]
+  Encoder.doEncode   (component Encoder) [confirmed]
+  Encoder.encodeObject   (component Encoder) [confirmed]
+  Encoder.encodeArray   (component Encoder) [confirmed]
+  Encoder.encodeMap   (component Encoder) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [4]
+  Decoder.decode   <- entry decode
+      path: decode -> decode
+  Decoder.decodeMulti   <- entry decodeMulti
+      path: decodeMulti -> decodeMulti
+  Decoder.pushMapState   <- entry decode
+      path: decode -> decode -> doDecodeSync -> pushMapState
+  Decoder.pushArrayState   <- entry decode
+      path: decode -> decode -> doDecodeSync -> pushArrayState
+
+dist.cjs                 time=0.4s  jelly_functions=155  edges=242  topology=2  traversals=12  triggered=4
+wrote findings JSON to $ARTIFACT_ROOT/experiments/MessagePack/npm/msgpack/results/findings.json

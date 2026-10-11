@@ -1,0 +1,31 @@
+go-ttt — github.com/santhosh-tekuri/jsonschema/v6  (72 entry points, 571 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER           FIELD              COMPONENT           KIND  EDGE   ALIASING
+  v6.OutputUnit       Errors             v6.OutputUnit       SELF  SLICE  ALIASABLE
+  v6.Schema           AllOf              v6.Schema           SELF  SLICE  UNKNOWN
+  v6.Schema           PatternProperties  v6.Schema           SELF  MAP    UNKNOWN
+  v6.Schema           dynamicAnchors     v6.Schema           SELF  MAP    ALIASABLE
+  v6.ValidationError  Causes             v6.ValidationError  SELF  SLICE  ALIASABLE
+
+  evidence for aliasable edges:
+    v6.OutputUnit.Errors  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.ValidationError).output (load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:206:9
+    v6.Schema.AllOf  UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.dialect).getSchema (phi/phi/cycle) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/draft.go:295:8
+    v6.Schema.PatternProperties  UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.objCompiler).compileDraft4 (other) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/objcompiler.go:124:24
+    v6.Schema.dynamicAnchors  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Compiler).compileValue (call returns non-fresh) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/compiler.go:233:23
+    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Schema).validate (phi/load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:46:10
+    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).addErrors (parameter) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:846:6
+    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).validate (load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:193:8
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                             ON                  HEAP-FLOW  TRIGGERED
+  (*github.com/santhosh-tekuri/jsonschema/v6.ValidationError).display  v6.ValidationError  yes        yes
+  (*github.com/santhosh-tekuri/jsonschema/v6.ValidationError).output   v6.ValidationError  yes        yes
+  (*github.com/santhosh-tekuri/jsonschema/v6.validator).validateRef    v6.Schema           yes        yes
+  (*github.com/santhosh-tekuri/jsonschema/v6.Schema).validate          v6.Schema           no         yes
+  (*github.com/santhosh-tekuri/jsonschema/v6.validator).validateSelf   v6.Schema           no         yes
+  (*github.com/santhosh-tekuri/jsonschema/v6.validator).validateVal    v6.Schema           no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION  VIA  TRIGGERED  SITE
+  (none)

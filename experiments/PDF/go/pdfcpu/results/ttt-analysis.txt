@@ -1,0 +1,371 @@
+go-ttt — github.com/pdfcpu/pdfcpu/pkg/...  (1578 entry points, 1088 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER               FIELD           COMPONENT                               KIND      EDGE   ALIASING
+  pdfcpu.Bookmark         Kids            pdfcpu.Bookmark                         SELF      SLICE  ALIASABLE
+  model.Node              Kids            model.Node                              SELF      SLICE  ALIASABLE
+  pkcs7.asn1Structured    content         pkcs7.asn1Object                        IFACE     SLICE  ALIASABLE
+  primitives.PDF          Borders         primitives.PDF via primitives.Border    INDIRECT  MAP    ALIASABLE
+  primitives.PDF          FormFonts       primitives.PDF via primitives.FormFont  INDIRECT  MAP    ALIASABLE
+  primitives.PDF          pages           primitives.PDF via primitives.PDFPage   INDIRECT  SLICE  UNKNOWN
+  types.ObjectStreamDict  ObjArray        types.Object                            IFACE     SLICE  ALIASABLE
+  types.StreamDict        Dict            types.Object                            IFACE     MAP    ALIASABLE
+  types.StreamDict        FilterPipeline  types.Object via types.PDFFilter        INDIRECT  SLICE  ALIASABLE
+
+  evidence for aliasable edges:
+    pdfcpu.Bookmark.Kids  ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bookmarksForOutlineItem (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/bookmark.go:329:7
+    model.Node.Kids  ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeKid (load) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:496:5
+    model.Node.Kids  ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeKid (load) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:502:5
+    model.Node.Kids  ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeKid (load) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:508:5
+    pkcs7.asn1Structured.content  ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readObject (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:188:63
+    primitives.PDF.Borders  ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).validateBorders (load) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:290:14
+    primitives.PDF.FormFonts  ALIASED: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).ensureFormFont (parameter) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:747:15
+    primitives.PDF.pages  UNKNOWN: (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDF).Validate (phi/dynamic call result) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/pdf.go:492:6
+    types.ObjectStreamDict.ObjArray  ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parseObjectStream (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:626:6
+    types.StreamDict.Dict  ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu.migrateObject (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/migrate.go:75:13
+    types.StreamDict.Dict  ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu.resolveWidth (call returns non-fresh) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1684:10
+    types.StreamDict.Dict  ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.NewStreamDict (parameter) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:53:3
+    types.StreamDict.FilterPipeline  ALIASED: github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.NewStreamDict (parameter) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:57:3
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                                                     ON                            HEAP-FLOW  TRIGGERED
+  (*github.com/pdfcpu/pdfcpu/pkg/api.UnsupportedResourceError).Error                           api.UnsupportedResourceError  yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateDict              types.Object                  yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateObject            types.Object                  yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Remove                                     model.Node                    yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).removeFromKids                             model.Node                    yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).DeleteObject                          types.Object                  yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcBorder                         primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcFieldGroups                    primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcFont                           primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcImageBoxes                     primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcMargin                         primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcPadding                        primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcSimpleBoxes                    primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcTables                         primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).calcTextBoxes                      primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedBorder                        primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFieldGroup                    primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFont                          primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedImageBox                      primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedMargin                        primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedPadding                       primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedSimpleBox                     primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedTable                         primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedTextBox                       primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).render                             primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).validate                           primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).validateRegions                    primitives.Content            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Regions).render                             primitives.Regions            yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Regions).validate                           primitives.Regions            yes        yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).Clone                                      types.Object                  yes        yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).PDFString                                  types.Object                  yes        yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String                                     types.Object                  yes        yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).indentedString                             types.Object                  yes        yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Clone                                       types.Object                  yes        yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).PDFString                                   types.Object                  yes        yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).String                                      types.Object                  yes        yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).indentedString                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFArray                                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict                                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDictEntry                                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFObject                                          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.colorSpaceArrayComponents                                types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDeepObject                                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDict                                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encrypt                                                  types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDeepObject                                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDict                                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepArray                                             types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepDict                                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepObject                                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDirectObject                                          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.indexedColorSpaceComponents                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.migrateObject                                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResources                               types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResourcesDict                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeForm                                             types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeFormResources                                    types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeResources                                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeSMaskResources                                   types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResource                                  types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResourcesDict                             types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parsePagesDict                                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parseTrailerDict                                         types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchArray                                               types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchDict                                                types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchObject                                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.pdfFilterPipeline                                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processExtGStateResources                                types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processXObjectResources                                  types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.resolveObject                                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamDictForObject                                      types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverse                                                 types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverseObjectGraphAndMarkDuplicates                     types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepArray                                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepDict                                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepObject                                          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepStreamDict                                      types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDirectObject                                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeKids                                                types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeObjectGeneric                                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.fullyQualifiedFieldNameDepth                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.inheritedDV                                         types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.inheritedV                                          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects                                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalArrays                                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts                                         types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalStreamDicts                                   types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processArrayRefCounts                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processDictRefCounts                               types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processRefCounts                                   types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate._validateFontDict                               types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunction                                 types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunctionDict                             types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processPagesKids                                types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDict                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictCore                          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObject                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObjectDepth                   types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionOrDestination                     types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAdditionalActions                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateColorSpaceEntryForICC          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateImageStreamDicts               types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDict                          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictConcrete                  types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictLink                      types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictScreen                    types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAnnotationDictWidget                    types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateCMapStreamDict                          types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpace                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceArray                         types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceEntry                         types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpace                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceAttributesDict         types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceColorantsDict          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceProcessDict            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateDict                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateDictPart3                      types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateExtGStateResourceDict                   types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFontObject                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFontResourceDict                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldDictDepth                      error                         yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldKids                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDict                          types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDictPart1                     types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunction                                types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunctionArrayEntry                      types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateGoTo3DViewActionDict                    types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateHalfToneDict                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateHalfToneEntry                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateICCBasedColorSpace                      types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIRTEntry                                types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDict                         types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDictPart2                    types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIndexedColorSpace                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotation                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotationPart1                   types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMarkupAnnotationPart2                   types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMaskStreamDict                          types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMediaClipDict                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMediaClipSectionDict                    types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNameTreeDepthWithViolations             types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNameTreeKids                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNextAction                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNumberTreeDepth                         types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesAnnotations                        types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesDictDepth                          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePattern                                 types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternColorSpace                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternResourceDict                     types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePopupEntry                              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePropertiesDict                          types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePropertiesResourceDict                  types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateRenditionDict                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateResourceDict                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSelectorRenditionDict                   types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSeparationColorSpace                    types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateShadingPatternDict                      types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSoftMaskDict                            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSoftMaskEntry                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStitchingFunctionDict                   types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictDepth                  types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKArrayDepth       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKArrayElement     types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictEntryKDepth            types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementDictPart1                  types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStructElementKArrayElement              types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTargetDictEntry                         types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTilingPatternDict                       types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateType3FontDict                           types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateType5HalftoneDict                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectResourceDict                     types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDict                       types.Object                  yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDictMissingSubtype         types.StreamDict              yes        yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateXObjectStreamDictSubtype                types.StreamDict              yes        yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).appendBlankPagesForKid                types.Object                  no         yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTreeKids  types.Object                  no         yes
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).consolidatePageResourcesForKid        types.Object                  no         yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.CertificateDetails).string                        model.CertificateDetails      no         yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).String                                      model.Node                    no         yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Value                                       model.Node                    no         yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.asn1Structured).EncodeTo                          pkcs7.asn1Structured          no         yes
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict).Clone                                 types.StreamDict              no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bookmarkList                                             pdfcpu.Bookmark               no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bookmarksForOutlineItem                                  pdfcpu.Bookmark               no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.buildFilterPipeline                                      types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.bypassXrefSection                                        error                         no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.createOutlineItemDictDepth                               pdfcpu.Bookmark               no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.detectMigratedAnnot                                      types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.detectPageTreeChildWatermarks                            types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fieldWidgetObjNrs                                        types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.parsePageTreeKid                                         types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.removeNamedDestForOutlineItem                            types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.singleFilter                                             types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.annotIndRefForFieldDepth                            types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.annotIndRefsDepth                                   types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form.removeFormFieldsDepth                               types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateMaskEntry                               types.Object                  no         yes
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateUseCMapEntry                            types.Object                  no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                                                                     VIA                  TRIGGERED  SITE
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateDict              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:1031:29
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateObject            input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:1041:31
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).DeleteObject                          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:616:33
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTree      input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2740:55
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).collectPageBoundariesForPageTreeKids  input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2621:55
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).processPageTreeForPageNumberDepth     input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:2427:62
+  (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFont                          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:491:28
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.Node).Value                                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:99:18
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).PDFString                                  input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:170:43
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).String                                     input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:146:25
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Array).indentedString                             input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/array.go:120:35
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).PDFString                                   input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:503:69
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).indentedString                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:459:31
+  (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.StreamDict).Clone                                 input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:69:26
+  github.com/pdfcpu/pdfcpu/pkg/font.resolveCompoundGlyph                                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/font/install.go:1990:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.ParseObjectWithContext                                   input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2565:22
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFArray                                           input buffer         yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:71:29
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict                                            input buffer         yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:92:32
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDictEntry                                       input buffer         yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:115:24
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFObject                                          input buffer         yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:32:23
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.buildFilterPipeline                                      input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2241:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.colorSpaceArrayComponents                                input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/extract.go:266:37
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDeepObject                                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1873:24
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.decryptDict                                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1853:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.dereferencedDict                                         input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2630:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.dereferencedObject                                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2590:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encrypt                                                  input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1669:29
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDeepObject                                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1795:21
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.encryptDict                                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/crypto.go:1696:17
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepArray                                             input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1501:27
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepDict                                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1487:27
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDeepObject                                            input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1595:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixDirectObject                                          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1517:28
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject                                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1576:20
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.indexedColorSpaceComponents                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/extract.go:210:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResources                               input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:697:36
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeExtGStateResourcesDict                           input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:791:39
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeForm                                             input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:683:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeFormResources                                    input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:620:29
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeResources                                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:953:36
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeSMaskResources                                   input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:749:25
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResource                                  input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:823:25
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectResourcesDict                             input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:867:36
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchArray                                               input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:979:19
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchDict                                                input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:959:19
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchObject                                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:926:12
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.pdfFilterPipeline                                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2331:33
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processExtGStateResources                                input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:923:42
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.processXObjectResources                                  input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:907:40
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.resolveObject                                            input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2514:29
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.singleFilter                                             input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2268:32
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamDictForObject                                      input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2385:42
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.traverseObjectGraphAndMarkDuplicates                     input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1126:22
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepObject                                          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:817:43
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDeepStreamDict                                      input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:696:34
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeDirectObject                                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:614:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeIndirectObject                                      input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:803:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu.writeObjectGeneric                                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects.go:734:22
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.EqualObjects                                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:97:23
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalArrays                                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:120:26
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts                                         input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:213:26
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalStreamDicts                                   input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:134:23
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processArrayRefCounts                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:61:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processDictRefCounts                               input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:40:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.processRefCounts                                   input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/dereference.go:76:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readObject                                         input buffer         yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:184:51
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readStructuredContent                              input buffer         yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:268:31
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunction                                 input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:262:28
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processFunctionDict                             input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:219:41
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.processPagesKids                                input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:1228:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDict                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:959:31
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictCore                          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:860:24
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObject                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:871:38
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionDictObjectDepth                   input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:892:30
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateActionOrDestination                     input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/annotation.go:269:38
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAdditionalActions                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:1031:33
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateColorSpaceEntryForICC          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:160:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateAlternateImageStreamDicts               input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:416:32
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateCMapStreamDict                          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/font.go:958:29
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpace                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:657:32
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceArray                         input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:606:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateColorSpaceEntry                         input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:689:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpace                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:507:26
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceAttributesDict         input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:457:47
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceColorantsDict          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:353:38
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateDeviceNColorSpaceProcessDict            input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:367:32
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldDictDepth                      input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/form.go:605:31
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormFieldKids                           input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/form.go:530:39
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFormStreamDictPart1                     input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:628:32
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunction                                input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:285:24
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateFunctionArrayEntry                      input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/object.go:400:28
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateICCBasedColorSpace                      input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:219:46
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDict                         input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:542:36
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateImageStreamDictPart2                    input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/xObject.go:507:26
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateIndexedColorSpace                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:274:26
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateNextAction                              input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/action.go:904:42
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateOutlineTreeDepth                        input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/outlineTree.go:241:43
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePagesDictDepth                          input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:1290:35
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validatePatternColorSpace                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:304:28
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateResourceDict                            input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/page.go:48:20
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateSeparationColorSpace                    input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/colorspace.go:332:26
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateStitchingFunctionDict                   input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/function.go:83:37
+  github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.validateTilingPatternDict                       input-derived index  yes        $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/pattern.go:79:31
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).validateIndirectRef (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:994:22
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu.annotationDeletionValidator).remainingRefCount (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/annotation.go:986:36
+    resolves via (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.Dict).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/dict.go:96:15
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:88:16
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.PageTreeVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:91:11
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.Content).namedFont (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/content.go:486:14
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDFPage).namedFont (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/page.go:308:17
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives.PDFPage).namedFont (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/primitives/page.go:312:23
+    resolves via github.com/pdfcpu/pdfcpu/pkg/font.resolveCompoundGlyph (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/font/install.go:1979:15
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.appendPDFDict (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/writeObjects_pdf.go:92:44
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.streamFilterName (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/read.go:2178:51
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.XRefTable).Find (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/xreftable.go:318:29
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types.ObjectStreamDict).IndexedObject (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/types/streamdict.go:482:21
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.fixIndirectObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:1543:23
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeXObjectForm (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:581:6
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.formResourcesVisited (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:643:10
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.optimizeFontResourcesDict (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:382:42
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:469:51
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:488:49
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:496:40
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.handleDuplicateImageObject (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/optimize.go:533:37
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu.patchIndRef (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/merge.go:905:17
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.WriteContext).HasWriteOffset (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/context.go:626:22
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.equalDicts (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/equal.go:194:18
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readObject (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:166:32
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readTag (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:196:14
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readTag (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:206:17
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.readLength (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:222:14
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.isIndefiniteTermination (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:289:12
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/pkcs7.isIndefiniteTermination (slice index) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/pkcs7/ber.go:289:32
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.ActionVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:199:16
+    resolves via (github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.NameMap).Add (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/nameTree.go:134:13
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.FormFieldVisit).Enter (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:124:16
+    resolves via (*github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model.FormFieldVisit).Check (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/model/recursion.go:136:16
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.scanAndFixOutlineItems (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/outlineTree.go:397:13
+    resolves via github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate.scanAndFixOutlineItems (map lookup) at $GOMODCACHE/github.com/pdfcpu/pdfcpu@v0.15.0/pkg/pdfcpu/validate/outlineTree.go:418:10

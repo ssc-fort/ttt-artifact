@@ -1,0 +1,56 @@
+go-ttt — github.com/fxamacker/cbor/v2  (106 entry points, 1284 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER  FIELD  COMPONENT  KIND  EDGE  ALIASING
+  (none)
+
+  evidence for aliasable edges:
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                                     ON           HEAP-FLOW  TRIGGERED
+  (*github.com/fxamacker/cbor/v2.decoder).parseArrayToArray    v2.typeInfo  yes        yes
+  (*github.com/fxamacker/cbor/v2.decoder).parseArrayToSlice    v2.typeInfo  yes        yes
+  (*github.com/fxamacker/cbor/v2.decoder).parseArrayToStruct   v2.typeInfo  yes        yes
+  (*github.com/fxamacker/cbor/v2.decoder).parseMapToMap        v2.typeInfo  yes        yes
+  (*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct     v2.typeInfo  yes        yes
+  (*github.com/fxamacker/cbor/v2.decoder).parseToValue         v2.typeInfo  yes        yes
+  (*github.com/fxamacker/cbor/v2.decoder).decodeToStructField  v2.typeInfo  no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                                                VIA                  TRIGGERED  SITE
+  (*github.com/fxamacker/cbor/v2.decoder).decodeToStructField             input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2703:23
+  (*github.com/fxamacker/cbor/v2.decoder).parseArrayToArray               input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2393:32
+  (*github.com/fxamacker/cbor/v2.decoder).parseArrayToSlice               input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2374:31
+  (*github.com/fxamacker/cbor/v2.decoder).parseArrayToStruct              input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2638:30
+  (*github.com/fxamacker/cbor/v2.decoder).parseMapToMap                   input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2511:30
+  (*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct                input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2789:42
+  (*github.com/fxamacker/cbor/v2.decoder).skip                            input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2936:11
+  (*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteArrayOrMap  input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:255:37
+  (*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString      input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:234:39
+  (*github.com/fxamacker/cbor/v2.decoder).wellformedInternal              input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:114:39
+  (*github.com/fxamacker/cbor/v2.diagnose).diag                           input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:202:25
+  (*github.com/fxamacker/cbor/v2.diagnose).encodeByteString               input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:498:27
+  (*github.com/fxamacker/cbor/v2.diagnose).item                           input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:269:21
+  github.com/fxamacker/cbor/v2.getTypeInfo                                input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:404:22
+  github.com/fxamacker/cbor/v2.newTypeInfo                                input-derived index  yes        $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:85:35
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).parseToValue (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:1470:43
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).skip (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2932:26
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).nextCBORNil (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3043:15
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).nextCBORNil (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3043:40
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).foundBreak (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3025:23
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).getHead (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2973:33
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).getHead (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2982:22
+    resolves via github.com/fxamacker/cbor/v2.getDecodingStructType (map lookup) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:151:34
+    resolves via github.com/fxamacker/cbor/v2.getDecodingStructType (map lookup) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/cache.go:141:36
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).nextCBORType (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:3039:23
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).parseMapToMap (map lookup) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2561:21
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2785:29
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).parseMapToStruct (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/decode.go:2841:29
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteArrayOrMap (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:250:24
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).wellformedInternal (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:186:41
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).wellformedInternal (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:197:21
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:222:24
+    resolves via (*github.com/fxamacker/cbor/v2.decoder).wellformedIndefiniteString (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/valid.go:227:36
+    resolves via (*github.com/fxamacker/cbor/v2.diagnose).item (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:240:26
+    resolves via (*github.com/fxamacker/cbor/v2.diagnose).item (slice index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:245:27
+    resolves via (*github.com/fxamacker/cbor/v2.diagnose).encodeTextString (array index) at $GOMODCACHE/github.com/fxamacker/cbor/v2@v2.9.3/diagnose.go:580:14

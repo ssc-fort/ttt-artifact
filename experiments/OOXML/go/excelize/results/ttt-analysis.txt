@@ -1,0 +1,56 @@
+go-ttt — github.com/xuri/excelize/v2  (709 entry points, 1030 ms)
+
+TOPOLOGY — composites with a shareable child edge
+  CONTAINER      FIELD   COMPONENT      KIND  EDGE   ALIASING
+  v2.formulaArg  List    v2.formulaArg  SELF  SLICE  ALIASABLE
+  v2.formulaArg  Matrix  v2.formulaArg  SELF  SLICE  ALIASABLE
+
+  evidence for aliasable edges:
+    v2.formulaArg.List  ALIASED: github.com/xuri/excelize/v2.newListFormulaArg (parameter) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:997:39
+    v2.formulaArg.Matrix  ALIASED: github.com/xuri/excelize/v2.newMatrixFormulaArg (parameter) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:992:43
+    v2.formulaArg.Matrix  UNKNOWN: (*github.com/xuri/excelize/v2.File).rangeResolver (phi/dynamic call result) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1951:8
+
+TRAVERSAL / TRIGGER — recursive functions over those types
+  FUNCTION                                               ON             HEAP-FLOW  TRIGGERED
+  (*github.com/xuri/excelize/v2.File).calcCellValue      v2.File        yes        yes
+  (*github.com/xuri/excelize/v2.File).cellResolver       v2.File        yes        yes
+  (*github.com/xuri/excelize/v2.File).evalInfixExp       v2.File        yes        yes
+  (*github.com/xuri/excelize/v2.File).getFromStringItem  v2.File        yes        yes
+  (*github.com/xuri/excelize/v2.File).parse3DReference   v2.File        yes        yes
+  (*github.com/xuri/excelize/v2.File).parseReference     v2.File        yes        yes
+  (*github.com/xuri/excelize/v2.File).parseToken         v2.File        yes        yes
+  (*github.com/xuri/excelize/v2.File).rangeResolver      v2.File        yes        yes
+  github.com/xuri/excelize/v2.compareFormulaArgList      v2.formulaArg  yes        yes
+  github.com/xuri/excelize/v2.compareFormulaArgMatrix    v2.formulaArg  yes        yes
+  (*github.com/xuri/excelize/v2.formulaFuncs).countSum   v2.formulaArg  no         yes
+  (github.com/xuri/excelize/v2.formulaArg).ToNumber      v2.formulaArg  no         yes
+  (github.com/xuri/excelize/v2.formulaArg).Value         v2.formulaArg  no         yes
+  github.com/xuri/excelize/v2.compareFormulaArg          v2.formulaArg  no         yes
+
+BUFFER TRAVERSAL — recursion driven by the input, not the heap
+  FUNCTION                                                             VIA                  TRIGGERED  SITE
+  (*github.com/xuri/excelize/v2.File).calcCellValue                    input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:959:24
+  (*github.com/xuri/excelize/v2.File).cellResolver                     input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1826:29
+  (*github.com/xuri/excelize/v2.File).evalInfixExp                     input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1046:25
+  (*github.com/xuri/excelize/v2.File).parse3DReference                 input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1703:34
+  (*github.com/xuri/excelize/v2.File).parseReference                   input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1652:28
+  (*github.com/xuri/excelize/v2.File).parseToken                       input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1557:34
+  (*github.com/xuri/excelize/v2.File).rangeResolver                    input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1945:36
+  (*github.com/xuri/excelize/v2.numberFormat).currencyLanguageHandler  input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/numfmt.go:5719:23
+  (*github.com/xuri/excelize/v2.numberFormat).numberHandler            input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/numfmt.go:5582:32
+  github.com/xuri/excelize/v2.compareFormulaArgList                    input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:15270:32
+  github.com/xuri/excelize/v2.compareFormulaArgMatrix                  input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:15296:33
+  github.com/xuri/excelize/v2.det                                      input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:4992:33
+  github.com/xuri/excelize/v2.getODDFPRICE                             input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:17889:21
+  github.com/xuri/excelize/v2.textJoin                                 input-derived index  yes        $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:14754:25
+    resolves via (*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1823:21
+    resolves via (*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1824:19
+    resolves via (*github.com/xuri/excelize/v2.File).cellResolver (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1832:30
+    resolves via (*github.com/xuri/excelize/v2.File).getCellStringFunc (slice index) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/cell.go:1518:32
+    resolves via (*github.com/xuri/excelize/v2.File).GetCellType (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/cell.go:95:22
+    resolves via github.com/xuri/excelize/v2.calculate (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1432:28
+    resolves via github.com/xuri/excelize/v2.isOperatorPrefixToken (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:1513:24
+    resolves via github.com/xuri/excelize/v2.ColumnNameToNumber (array index) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/lib.go:211:12
+    resolves via github.com/xuri/excelize/v2.getPriority (map lookup) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/calc.go:967:21
+    resolves via (*github.com/xuri/excelize/v2.xlsxWorksheet).checkSheet (slice index) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/excelize.go:399:17
+    resolves via github.com/xuri/excelize/v2.handleDigitsLiteral (slice index) at $GOMODCACHE/github.com/xuri/excelize/v2@v2.11.0/numfmt.go:5417:33

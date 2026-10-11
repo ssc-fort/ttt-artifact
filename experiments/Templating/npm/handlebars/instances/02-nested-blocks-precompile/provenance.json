@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/Templating/npm/handlebars/results/findings.json",
+  "match": "main (recursive code generation, reachable from precompile)",
+  "note": "Jelly-TTT-informed (Jelly call-graph backend): deeply nested block helpers drive the recursive code-generation traversal main, reached from Handlebars.precompile."
+}

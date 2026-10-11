@@ -1,0 +1,106 @@
+{
+  "target": "github.com/benoitkugler/textlayout/fonts/truetype",
+  "analysisMillis": 277,
+  "composites": [],
+  "traversals": [
+    {
+      "method": "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).getPointsForGlyph",
+      "componentType": "github.com/benoitkugler/textlayout/fonts/truetype.Font",
+      "flowConfirmed": true,
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/metrics.go:198:16"
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).getPointsForGlyph",
+      "entryPoint": "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).GlyphData",
+      "callPathLength": 4,
+      "kind": "heap"
+    },
+    {
+      "method": "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).getPointsForGlyph",
+      "entryPoint": "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).GlyphData",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "(*github.com/benoitkugler/textlayout/fonts/truetype.bitmapStrike).getGlyph",
+      "entryPoint": "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).GlyphData",
+      "callPathLength": 3,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/benoitkugler/textlayout/fonts/truetype.parseExtensionSub",
+      "entryPoint": "(*github.com/benoitkugler/textlayout/fonts/truetype.FontParser).GSUBTable",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/benoitkugler/textlayout/fonts/truetype.parseGPOSExtension",
+      "entryPoint": "(*github.com/benoitkugler/textlayout/fonts/truetype.FontParser).GPOSTable",
+      "callPathLength": 5,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/benoitkugler/textlayout/fonts/truetype.parseGPOSSubtable",
+      "entryPoint": "(*github.com/benoitkugler/textlayout/fonts/truetype.FontParser).GPOSTable",
+      "callPathLength": 4,
+      "kind": "buffer"
+    },
+    {
+      "method": "github.com/benoitkugler/textlayout/fonts/truetype.parseGSUBSubtable",
+      "entryPoint": "(*github.com/benoitkugler/textlayout/fonts/truetype.FontParser).GSUBTable",
+      "callPathLength": 4,
+      "kind": "buffer"
+    }
+  ],
+  "bufferTraversals": [
+    {
+      "func": "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).getPointsForGlyph",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).getPointsForGlyph (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/metrics.go:204:13",
+        "(github.com/benoitkugler/textlayout/fonts/truetype.simpleGlyphData).getContourPoints (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_glyf.go:147:9",
+        "(github.com/benoitkugler/textlayout/fonts/truetype.TableHVmtx).getSideBearing (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_htmx.go:25:10",
+        "(*github.com/benoitkugler/textlayout/fonts/truetype.Font).getBaseAdvance (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/metrics.go:184:14"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/metrics.go:238:23"
+    },
+    {
+      "func": "(*github.com/benoitkugler/textlayout/fonts/truetype.bitmapStrike).getGlyph",
+      "via": "input-derived index",
+      "resolutionSites": [
+        "(*github.com/benoitkugler/textlayout/fonts/truetype.bitmapStrike).getGlyph (slice index) at $GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/bitmaps_sbix.go:109:17"
+      ],
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/bitmaps_sbix.go:115:20"
+    },
+    {
+      "func": "github.com/benoitkugler/textlayout/fonts/truetype.parseExtensionSub",
+      "via": "input buffer",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_gsub.go:402:26"
+    },
+    {
+      "func": "github.com/benoitkugler/textlayout/fonts/truetype.parseGPOSExtension",
+      "via": "input buffer",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_gpos.go:672:26"
+    },
+    {
+      "func": "github.com/benoitkugler/textlayout/fonts/truetype.parseGPOSSubtable",
+      "via": "input buffer",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_gpos.go:182:32"
+    },
+    {
+      "func": "github.com/benoitkugler/textlayout/fonts/truetype.parseGSUBSubtable",
+      "via": "input buffer",
+      "triggered": true,
+      "pos": "$GOMODCACHE/github.com/benoitkugler/textlayout@v0.3.2/fonts/truetype/table_gsub.go:119:31"
+    }
+  ],
+  "entryPoints": 183
+}

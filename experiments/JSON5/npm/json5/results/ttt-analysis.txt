@@ -1,0 +1,21 @@
+==================================================================
+TTT analysis report (Jelly backend): lib
+time: 0.3 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [4]
+  internalize -> internalize [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  serializeProperty -> serializeProperty [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  serializeObject -> serializeObject [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+  serializeArray -> serializeArray [INFERRED] ((inferred: recursive self/param descent))   [inferred]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [4]
+  internalize   (component internalize) [confirmed]
+  serializeProperty   (component serializeProperty) [confirmed]
+  serializeObject   (component serializeObject) [confirmed]
+  serializeArray   (component serializeArray) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [0]
+
+lib                      time=0.3s  jelly_functions=81  edges=154  topology=4  traversals=4  triggered=0
+wrote findings JSON to $ARTIFACT_ROOT/experiments/JSON5/npm/json5/results/findings.json

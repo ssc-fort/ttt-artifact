@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/Regex/pypi/re/instances/01-nested-groups-compile",
+  "note": "ported from the pypi re instance as the SAFE-ENGINE control: Go's stdlib regexp is RE2, which is linear-time by construction and rejects oversized programs, so this is expected to be bounded where regexp2 (the .NET backtracking port) is not."
+}

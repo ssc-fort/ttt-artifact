@@ -1,0 +1,17 @@
+font,fanout_N,levels_L,expansions,file_bytes,library,load_ms,live_heap_bytes,segments,result
+dag_N9_L3.ttf,9,3,729,872,textlayout,1,1153434,,ok
+dag_N9_L3.ttf,9,3,729,872,sfnt,0,629658,3645,ok
+dag_N9_L4.ttf,9,4,6561,952,textlayout,3,2621440,,ok
+dag_N9_L4.ttf,9,4,6561,952,sfnt,2,2936013,32805,ok
+dag_N9_L5.ttf,9,5,59049,1024,textlayout,21,24012390,,ok
+dag_N9_L5.ttf,9,5,59049,1024,sfnt,12,15414067,295245,ok
+dag_N20_L4.ttf,20,4,160000,1276,textlayout,50,55887462,,ok
+dag_N20_L4.ttf,20,4,160000,1276,sfnt,0,,,REJECTED (sum of fan-outs 80 > maxCompoundStackSize 64)
+deep_N2_L19.ttf,2,19,524288,1308,textlayout,203,79165849,,ok
+deep_N2_L19.ttf,2,19,524288,1308,sfnt,0,,,REJECTED (depth 19 > maxCompoundRecursionDepth 8)
+dag_N20_L5.ttf,20,5,3200000,1428,textlayout,701,1021313843,,ok
+dag_N20_L5.ttf,20,5,3200000,1428,sfnt,0,,,REJECTED
+dag_N50_L4.ttf,50,4,6250000,2236,textlayout,1346,2040109465,,ok
+dag_N50_L4.ttf,50,4,6250000,2236,sfnt,0,,,REJECTED
+dag_N50_L5.ttf,50,5,312500000,2628,textlayout,,>6442450944,,ABORTED by watchdog at 6GB and still growing
+dag_N50_L5.ttf,50,5,312500000,2628,sfnt,0,,,REJECTED

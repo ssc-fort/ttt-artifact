@@ -1,0 +1,811 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: $ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-anim-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-awt-util-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-constants-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-css-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-dom-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-ext-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-i18n-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-parser-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-shared-resources-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-svg-dom-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-util-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-xml-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/commons-io-2.17.0.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/commons-logging-1.3.0.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/xml-apis-1.4.01.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/xml-apis-ext-1.3.04.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/xmlgraphics-commons-2.11.jar
+time: 17.8 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [208]
+  Composite[cont=AbstractDocument, comp=AbstractDocument, field=domConfig via AbstractDocument$DocumentConfiguration, kind=INDIRECT]
+  Composite[cont=CSSEngine, comp=CSSEngine, field=styleDeclarationDocumentHandler via CSSEngine$StyleDeclarationDocumentHandler, kind=INDIRECT]
+  Composite[cont=CSSEngine, comp=CSSEngine, field=styleDeclarationUpdateHandler via CSSEngine$StyleDeclarationUpdateHandler, kind=INDIRECT]
+  Composite[cont=CSSEngine, comp=CSSEngine, field=styleSheetDocumentHandler via CSSEngine$StyleSheetDocumentHandler, kind=INDIRECT]
+  Composite[cont=CSSEngine, comp=CSSEngine, field=styleDeclarationBuilder via CSSEngine$StyleDeclarationBuilder, kind=INDIRECT]
+  Composite[cont=CSSEngine, comp=CSSEngine, field=cssNavigableDocumentListener via CSSEngine$CSSNavigableDocumentHandler, kind=INDIRECT]
+  Composite[cont=AbstractStylableDocument, comp=Document, field=cssEngine via CSSEngine, kind=INDIRECT]
+  Composite[cont=StyleSheet, comp=StyleSheet, field=parent, kind=FIELD]
+  Composite[cont=AbstractParentNode, comp=ExtendedNode, field=childNodes via AbstractParentNode$ChildNodes, kind=INDIRECT]
+  Composite[cont=AbstractDocument$DocumentConfiguration, comp=AbstractDocument$DocumentConfiguration, field=paramNameList via AbstractDocument$DocumentConfiguration$ParameterNameList, kind=INDIRECT]
+  Composite[cont=AbstractDocument$DocumentConfiguration, comp=AbstractDocument$DocumentConfiguration, field=this$0 via AbstractDocument, kind=INDIRECT]
+  Composite[cont=AbstractNode, comp=AbstractNode, field=eventSupport via EventSupport, kind=INDIRECT]
+  Composite[cont=SoftDoublyIndexedTable, comp=SoftDoublyIndexedTable, field=table via SoftDoublyIndexedTable$Entry, kind=INDIRECT]
+  Composite[cont=AbstractDocument$XPathExpr, comp=AbstractDocument$XPathExpr, field=prefixResolver via AbstractDocument$XPathExpr$NSPrefixResolver, kind=INDIRECT]
+  Composite[cont=EventSupport, comp=EventSupport, field=node via AbstractNode, kind=INDIRECT]
+  Composite[cont=ExtendedParserWrapper, comp=Parser, field=parser, kind=FIELD]
+  Composite[cont=SVGStylableElement, comp=SVGStylableElement, field=overrideStyleDeclaration via SVGStylableElement$OverrideStyleDeclaration, kind=INDIRECT]
+  Composite[cont=SVGStylableElement, comp=SVGStylableElement, field=style via SVGStylableElement$StyleDeclaration, kind=INDIRECT]
+  Composite[cont=SVGOMDocument$AnimAttrListener, comp=AnimatedAttributeListener, field=this$0 via SVGOMDocument, kind=INDIRECT]
+  Composite[cont=SVGOMUseElement, comp=Element, field=shadowTree via SVGOMUseShadowRoot, kind=INDIRECT]
+  Composite[cont=CSSEngine$StyleDeclarationDocumentHandler, comp=CSSEngine$StyleDeclarationDocumentHandler, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=CSSEngine$StyleDeclarationUpdateHandler, comp=CSSEngine$StyleDeclarationUpdateHandler, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=CSSEngine$StyleSheetDocumentHandler, comp=CSSEngine$StyleSheetDocumentHandler, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=CSSEngine$StyleDeclarationBuilder, comp=CSSEngine$StyleDeclarationBuilder, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=CSSEngine$CSSNavigableDocumentHandler, comp=CSSEngine$CSSNavigableDocumentHandler, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=ComputedValue, comp=Value, field=cascadedValue, kind=FIELD]
+  Composite[cont=ComputedValue, comp=Value, field=computedValue, kind=FIELD]
+  Composite[cont=CSSEngine$DOMSubtreeModifiedListener, comp=EventListener, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=CSSEngine$DOMNodeInsertedListener, comp=EventListener, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=CSSEngine$DOMAttrModifiedListener, comp=EventListener, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=CSSEngine$DOMCharacterDataModifiedListener, comp=EventListener, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=CSSEngine$DOMNodeRemovedListener, comp=EventListener, field=this$0 via CSSEngine, kind=INDIRECT]
+  Composite[cont=DOMUtilities$NSMap, comp=DOMUtilities$NSMap, field=next, kind=FIELD]
+  Composite[cont=SAXDocumentFactory, comp=ErrorHandler, field=errorHandler, kind=FIELD]
+  Composite[cont=DoublyIndexedTable$Entry, comp=DoublyIndexedTable$Entry, field=next, kind=FIELD]
+  Composite[cont=AbstractParentNode$ChildNodes, comp=AbstractParentNode$ChildNodes, field=this$0 via AbstractParentNode, kind=INDIRECT]
+  Composite[cont=SoftDoublyIndexedTable$Entry, comp=SoftDoublyIndexedTable$Entry, field=next, kind=FIELD]
+  Composite[cont=SoftDoublyIndexedTable$Entry, comp=SoftDoublyIndexedTable$Entry, field=this$0 via SoftDoublyIndexedTable, kind=INDIRECT]
+  Composite[cont=AbstractParentChildNode, comp=Node, field=parentNode, kind=FIELD]
+  Composite[cont=AbstractParentChildNode, comp=Node, field=previousSibling, kind=FIELD]
+  Composite[cont=AbstractParentChildNode, comp=Node, field=nextSibling, kind=FIELD]
+  Composite[cont=AbstractElement$Entry, comp=AbstractElement$Entry, field=next, kind=FIELD]
+  Composite[cont=AbstractElement$NamedNodeHashMap, comp=NamedNodeMap, field=this$0 via AbstractElement, kind=INDIRECT]
+  Composite[cont=AbstractDocument$XPathExpr$NSPrefixResolver, comp=AbstractDocument$XPathExpr$NSPrefixResolver, field=this$1 via AbstractDocument$XPathExpr, kind=INDIRECT]
+  Composite[cont=AbstractChildNode, comp=Node, field=parentNode, kind=FIELD]
+  Composite[cont=AbstractChildNode, comp=Node, field=previousSibling, kind=FIELD]
+  Composite[cont=AbstractChildNode, comp=Node, field=nextSibling, kind=FIELD]
+  Composite[cont=AbstractDocument$DocumentConfiguration$ParameterNameList, comp=AbstractDocument$DocumentConfiguration$ParameterNameList, field=this$1 via AbstractDocument$DocumentConfiguration, kind=INDIRECT]
+  Composite[cont=AbstractEvent, comp=Event, field=originalEvent, kind=FIELD]
+  Composite[cont=EventListenerList$Entry, comp=EventListenerList$Entry, field=next, kind=FIELD]
+  Composite[cont=SVGOMAnimatedPreserveAspectRatio, comp=SVGOMAnimatedPreserveAspectRatio, field=baseVal via SVGOMAnimatedPreserveAspectRatio$BaseSVGPARValue, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPreserveAspectRatio, comp=SVGOMAnimatedPreserveAspectRatio, field=animVal via SVGOMAnimatedPreserveAspectRatio$AnimSVGPARValue, kind=INDIRECT]
+  Composite[cont=SVGStylableElement$OverrideStyleDeclaration, comp=SVGStylableElement$OverrideStyleDeclaration, field=this$0 via SVGStylableElement, kind=INDIRECT]
+  Composite[cont=SVGStylableElement$StyleDeclaration, comp=SVGStylableElement$StyleDeclaration, field=this$0 via SVGStylableElement, kind=INDIRECT]
+  Composite[cont=RGBColorValue, comp=Value, field=red, kind=FIELD]
+  Composite[cont=RGBColorValue, comp=Value, field=green, kind=FIELD]
+  Composite[cont=RGBColorValue, comp=Value, field=blue, kind=FIELD]
+  Composite[cont=ListValue, comp=Value, field=items, kind=ARRAY]
+  Composite[cont=CSSLexicalUnit, comp=LexicalUnit, field=nextLexicalUnit, kind=FIELD]
+  Composite[cont=CSSLexicalUnit, comp=LexicalUnit, field=previousLexicalUnit, kind=FIELD]
+  Composite[cont=SVGOMAnimatedPathData, comp=SVGOMAnimatedPathData, field=pathSegs via SVGOMAnimatedPathData$BaseSVGPathSegList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPathData, comp=SVGOMAnimatedPathData, field=normalizedPathSegs via SVGOMAnimatedPathData$NormalizedBaseSVGPathSegList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPathData, comp=SVGOMAnimatedPathData, field=animPathSegs via SVGOMAnimatedPathData$AnimSVGPathSegList, kind=INDIRECT]
+  Composite[cont=AbstractSVGAnimatedLength, comp=AbstractSVGAnimatedLength, field=baseVal via AbstractSVGAnimatedLength$BaseSVGLength, kind=INDIRECT]
+  Composite[cont=AbstractSVGAnimatedLength, comp=AbstractSVGAnimatedLength, field=animVal via AbstractSVGAnimatedLength$AnimSVGLength, kind=INDIRECT]
+  Composite[cont=SVGOMRectElement$2, comp=AbstractSVGAnimatedLength, field=this$0 via SVGOMRectElement, kind=INDIRECT]
+  Composite[cont=SVGOMRectElement$1, comp=AbstractSVGAnimatedLength, field=this$0 via SVGOMRectElement, kind=INDIRECT]
+  Composite[cont=SVGOMRadialGradientElement$2, comp=AbstractSVGAnimatedLength, field=this$0 via SVGOMRadialGradientElement, kind=INDIRECT]
+  Composite[cont=SVGOMRadialGradientElement$1, comp=AbstractSVGAnimatedLength, field=this$0 via SVGOMRadialGradientElement, kind=INDIRECT]
+  Composite[cont=SVGOMStyleElement$DOMCharacterDataModifiedListener, comp=EventListener, field=this$0 via SVGOMStyleElement, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedRect, comp=SVGOMAnimatedRect, field=baseVal via SVGOMAnimatedRect$BaseSVGRect, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedRect, comp=SVGOMAnimatedRect, field=animVal via SVGOMAnimatedRect$AnimSVGRect, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedMarkerOrientValue, comp=SVGOMAnimatedMarkerOrientValue, field=animatedAngle via SVGOMAnimatedMarkerOrientValue$AnimatedAngle, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedMarkerOrientValue, comp=SVGOMAnimatedMarkerOrientValue, field=animatedEnumeration via SVGOMAnimatedMarkerOrientValue$AnimatedEnumeration, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedMarkerOrientValue, comp=SVGOMAnimatedMarkerOrientValue, field=baseAngleVal via SVGOMAnimatedMarkerOrientValue$BaseSVGAngle, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedMarkerOrientValue, comp=SVGOMAnimatedMarkerOrientValue, field=animAngleVal via SVGOMAnimatedMarkerOrientValue$AnimSVGAngle, kind=INDIRECT]
+  Composite[cont=StringIntMap$Entry, comp=StringIntMap$Entry, field=next, kind=FIELD]
+  Composite[cont=CSSConditionalSelector, comp=SimpleSelector, field=simpleSelector, kind=FIELD]
+  Composite[cont=SVGOMAnimatedTransformList, comp=SVGOMAnimatedTransformList, field=baseVal via SVGOMAnimatedTransformList$BaseSVGTransformList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedTransformList, comp=SVGOMAnimatedTransformList, field=animVal via SVGOMAnimatedTransformList$AnimSVGTransformList, kind=INDIRECT]
+  Composite[cont=DocumentDescriptor, comp=DocumentDescriptor, field=table via DocumentDescriptor$Entry, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedNumberList, comp=SVGOMAnimatedNumberList, field=baseVal via SVGOMAnimatedNumberList$BaseSVGNumberList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedNumberList, comp=SVGOMAnimatedNumberList, field=animVal via SVGOMAnimatedNumberList$AnimSVGNumberList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedLengthList, comp=SVGOMAnimatedLengthList, field=baseVal via SVGOMAnimatedLengthList$BaseSVGLengthList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedLengthList, comp=SVGOMAnimatedLengthList, field=animVal via SVGOMAnimatedLengthList$AnimSVGLengthList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPreserveAspectRatio$BaseSVGPARValue, comp=SVGOMAnimatedPreserveAspectRatio$BaseSVGPARValue, field=this$0 via SVGOMAnimatedPreserveAspectRatio, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPreserveAspectRatio$AnimSVGPARValue, comp=SVGOMAnimatedPreserveAspectRatio$AnimSVGPARValue, field=this$0 via SVGOMAnimatedPreserveAspectRatio, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPoints, comp=SVGOMAnimatedPoints, field=baseVal via SVGOMAnimatedPoints$BaseSVGPointList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPoints, comp=SVGOMAnimatedPoints, field=animVal via SVGOMAnimatedPoints$AnimSVGPointList, kind=INDIRECT]
+  Composite[cont=SVGOMElement$UnitContext, comp=UnitProcessor$Context, field=this$0 via SVGOMElement, kind=INDIRECT]
+  Composite[cont=CSSOMSVGColor, comp=CSSOMSVGColor, field=redComponent via CSSOMSVGColor$RedComponent, kind=INDIRECT]
+  Composite[cont=CSSOMSVGColor, comp=CSSOMSVGColor, field=greenComponent via CSSOMSVGColor$GreenComponent, kind=INDIRECT]
+  Composite[cont=CSSOMSVGColor, comp=CSSOMSVGColor, field=blueComponent via CSSOMSVGColor$BlueComponent, kind=INDIRECT]
+  Composite[cont=CSSOMValue, comp=CSSOMValue, field=leftComponent via CSSOMValue$LeftComponent, kind=INDIRECT]
+  Composite[cont=CSSOMValue, comp=CSSOMValue, field=rightComponent via CSSOMValue$RightComponent, kind=INDIRECT]
+  Composite[cont=CSSOMValue, comp=CSSOMValue, field=bottomComponent via CSSOMValue$BottomComponent, kind=INDIRECT]
+  Composite[cont=CSSOMValue, comp=CSSOMValue, field=topComponent via CSSOMValue$TopComponent, kind=INDIRECT]
+  Composite[cont=CSSOMValue, comp=CSSOMValue, field=redComponent via CSSOMValue$RedComponent, kind=INDIRECT]
+  Composite[cont=CSSOMValue, comp=CSSOMValue, field=greenComponent via CSSOMValue$GreenComponent, kind=INDIRECT]
+  Composite[cont=CSSOMValue, comp=CSSOMValue, field=blueComponent via CSSOMValue$BlueComponent, kind=INDIRECT]
+  Composite[cont=CSSOMValue, comp=CSSValue, field=items, kind=ARRAY]
+  Composite[cont=StringMap$Entry, comp=StringMap$Entry, field=next, kind=FIELD]
+  Composite[cont=CSSLexicalUnit$FunctionLexicalUnit, comp=LexicalUnit, field=parameters, kind=FIELD]
+  Composite[cont=CSSLexicalUnit$PredefinedFunctionLexicalUnit, comp=LexicalUnit, field=parameters, kind=FIELD]
+  Composite[cont=RectValue, comp=Value, field=top, kind=FIELD]
+  Composite[cont=RectValue, comp=Value, field=right, kind=FIELD]
+  Composite[cont=RectValue, comp=Value, field=bottom, kind=FIELD]
+  Composite[cont=RectValue, comp=Value, field=left, kind=FIELD]
+  Composite[cont=SVGOMAnimatedPathData$BaseSVGPathSegList, comp=SVGOMAnimatedPathData$BaseSVGPathSegList, field=this$0 via SVGOMAnimatedPathData, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPathData$NormalizedBaseSVGPathSegList, comp=SVGOMAnimatedPathData$NormalizedBaseSVGPathSegList, field=this$0 via SVGOMAnimatedPathData, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPathData$AnimSVGPathSegList, comp=SVGOMAnimatedPathData$AnimSVGPathSegList, field=this$0 via SVGOMAnimatedPathData, kind=INDIRECT]
+  Composite[cont=AbstractSVGAnimatedLength$BaseSVGLength, comp=AbstractSVGAnimatedLength$BaseSVGLength, field=this$0 via AbstractSVGAnimatedLength, kind=INDIRECT]
+  Composite[cont=AbstractSVGAnimatedLength$AnimSVGLength, comp=AbstractSVGAnimatedLength$AnimSVGLength, field=this$0 via AbstractSVGAnimatedLength, kind=INDIRECT]
+  Composite[cont=SVGOMTextContentElement$1, comp=AbstractSVGAnimatedLength, field=this$0 via SVGOMTextContentElement, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedRect$BaseSVGRect, comp=SVGOMAnimatedRect$BaseSVGRect, field=this$0 via SVGOMAnimatedRect, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedRect$AnimSVGRect, comp=SVGOMAnimatedRect$AnimSVGRect, field=this$0 via SVGOMAnimatedRect, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedMarkerOrientValue$AnimatedAngle, comp=SVGOMAnimatedMarkerOrientValue$AnimatedAngle, field=this$0 via SVGOMAnimatedMarkerOrientValue, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedMarkerOrientValue$AnimatedEnumeration, comp=SVGOMAnimatedMarkerOrientValue$AnimatedEnumeration, field=this$0 via SVGOMAnimatedMarkerOrientValue, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedMarkerOrientValue$BaseSVGAngle, comp=SVGOMAnimatedMarkerOrientValue$BaseSVGAngle, field=this$0 via SVGOMAnimatedMarkerOrientValue, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedMarkerOrientValue$AnimSVGAngle, comp=SVGOMAnimatedMarkerOrientValue$AnimSVGAngle, field=this$0 via SVGOMAnimatedMarkerOrientValue, kind=INDIRECT]
+  Composite[cont=AbstractCombinatorCondition, comp=Condition, field=firstCondition, kind=FIELD]
+  Composite[cont=AbstractCombinatorCondition, comp=Condition, field=secondCondition, kind=FIELD]
+  Composite[cont=AbstractSiblingSelector, comp=Selector, field=selector, kind=FIELD]
+  Composite[cont=AbstractDescendantSelector, comp=Selector, field=ancestorSelector, kind=FIELD]
+  Composite[cont=SVGOMAnimatedTransformList$BaseSVGTransformList, comp=SVGOMAnimatedTransformList$BaseSVGTransformList, field=this$0 via SVGOMAnimatedTransformList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedTransformList$AnimSVGTransformList, comp=SVGOMAnimatedTransformList$AnimSVGTransformList, field=this$0 via SVGOMAnimatedTransformList, kind=INDIRECT]
+  Composite[cont=HashTableStack$Link, comp=HashTableStack$Link, field=next, kind=FIELD]
+  Composite[cont=DocumentDescriptor$Entry, comp=DocumentDescriptor$Entry, field=next, kind=FIELD]
+  Composite[cont=DocumentDescriptor$Entry, comp=DocumentDescriptor$Entry, field=this$0 via DocumentDescriptor, kind=INDIRECT]
+  Composite[cont=IntTable$Entry, comp=IntTable$Entry, field=next, kind=FIELD]
+  Composite[cont=SVGOMAnimatedNumberList$BaseSVGNumberList, comp=SVGOMAnimatedNumberList$BaseSVGNumberList, field=this$0 via SVGOMAnimatedNumberList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedNumberList$AnimSVGNumberList, comp=SVGOMAnimatedNumberList$AnimSVGNumberList, field=this$0 via SVGOMAnimatedNumberList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedLengthList$BaseSVGLengthList, comp=SVGOMAnimatedLengthList$BaseSVGLengthList, field=this$0 via SVGOMAnimatedLengthList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedLengthList$AnimSVGLengthList, comp=SVGOMAnimatedLengthList$AnimSVGLengthList, field=this$0 via SVGOMAnimatedLengthList, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPoints$BaseSVGPointList, comp=SVGOMAnimatedPoints$BaseSVGPointList, field=this$0 via SVGOMAnimatedPoints, kind=INDIRECT]
+  Composite[cont=SVGOMAnimatedPoints$AnimSVGPointList, comp=SVGOMAnimatedPoints$AnimSVGPointList, field=this$0 via SVGOMAnimatedPoints, kind=INDIRECT]
+  Composite[cont=CSSOMSVGColor$RedComponent, comp=CSSOMSVGColor$RedComponent, field=this$0 via CSSOMSVGColor, kind=INDIRECT]
+  Composite[cont=CSSOMSVGColor$GreenComponent, comp=CSSOMSVGColor$GreenComponent, field=this$0 via CSSOMSVGColor, kind=INDIRECT]
+  Composite[cont=CSSOMSVGColor$BlueComponent, comp=CSSOMSVGColor$BlueComponent, field=this$0 via CSSOMSVGColor, kind=INDIRECT]
+  Composite[cont=CSSOMSVGColor$AbstractModificationHandler, comp=CSSOMSVGColor$ModificationHandler, field=this$0 via CSSOMSVGColor, kind=INDIRECT]
+  Composite[cont=CSSOMValue$LeftComponent, comp=CSSOMValue$LeftComponent, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$RightComponent, comp=CSSOMValue$RightComponent, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$BottomComponent, comp=CSSOMValue$BottomComponent, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$TopComponent, comp=CSSOMValue$TopComponent, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$RedComponent, comp=CSSOMValue$RedComponent, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$GreenComponent, comp=CSSOMValue$GreenComponent, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$BlueComponent, comp=CSSOMValue$BlueComponent, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$FloatComponent, comp=CSSValue, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$ListComponent, comp=CSSValue, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=CSSOMValue$AbstractComponent, comp=CSSValue, field=this$0 via CSSOMValue, kind=INDIRECT]
+  Composite[cont=AbstractSVGLength$DefaultContext, comp=UnitProcessor$Context, field=this$0 via AbstractSVGLength, kind=INDIRECT]
+  Composite[cont=AbstractAnimation, comp=AbstractAnimation, field=lowerAnimation, kind=FIELD]
+  Composite[cont=AbstractAnimation, comp=AbstractAnimation, field=higherAnimation, kind=FIELD]
+  Composite[cont=TimedElement, comp=TimedElement, field=beginTimes via TimingSpecifier, kind=INDIRECT]
+  Composite[cont=TimedElement, comp=TimedElement, field=endTimes via TimingSpecifier, kind=INDIRECT]
+  Composite[cont=TimingSpecifier, comp=TimingSpecifier, field=owner via TimedElement, kind=INDIRECT]
+  Composite[cont=WallclockTimingSpecifier, comp=TimingSpecifier, field=instance via InstanceTime, kind=INDIRECT]
+  Composite[cont=SyncbaseTimingSpecifier, comp=TimingSpecifier, field=syncbaseElement via TimedElement, kind=INDIRECT]
+  Composite[cont=MediaMarkerTimingSpecifier, comp=TimingSpecifier, field=mediaElement via TimedElement, kind=INDIRECT]
+  Composite[cont=MediaMarkerTimingSpecifier, comp=TimingSpecifier, field=instance via InstanceTime, kind=INDIRECT]
+  Composite[cont=EventbaseTimingSpecifier, comp=TimingSpecifier, field=eventbase via TimedElement, kind=INDIRECT]
+  Composite[cont=AnimationEngine, comp=AnimationEngine, field=targetListener via AnimationEngine$Listener, kind=INDIRECT]
+  Composite[cont=AnimationEngine$Listener, comp=AnimationEngine$Listener, field=this$0 via AnimationEngine, kind=INDIRECT]
+  Composite[cont=TileLRUMember, comp=LRUCache$LRUObj, field=myNode via LRUCache$LRUNode, kind=INDIRECT]
+  Composite[cont=DoublyLinkedList$Node, comp=DoublyLinkedList$Node, field=next, kind=FIELD]
+  Composite[cont=DoublyLinkedList$Node, comp=DoublyLinkedList$Node, field=prev, kind=FIELD]
+  Composite[cont=DeferRable, comp=Filter, field=src, kind=FIELD]
+  Composite[cont=DisplacementMapRed, comp=CachableRed, field=image, kind=FIELD]
+  Composite[cont=DisplacementMapRed, comp=CachableRed, field=offsets, kind=FIELD]
+  Composite[cont=FilterChainRable8Bit, comp=Filter, field=chainSource, kind=FIELD]
+  Composite[cont=AbstractDescendantSelector, comp=Selector, field=ancestorSelector, kind=FIELD]
+  Composite[cont=AbstractCombinatorCondition, comp=Condition, field=firstCondition, kind=FIELD]
+  Composite[cont=AbstractCombinatorCondition, comp=Condition, field=secondCondition, kind=FIELD]
+  Composite[cont=DefaultConditionalSelector, comp=SimpleSelector, field=simpleSelector, kind=FIELD]
+  Composite[cont=AbstractSiblingSelector, comp=Selector, field=selector, kind=FIELD]
+  Composite[cont=TriplyIndexedTable$Entry, comp=TriplyIndexedTable$Entry, field=next, kind=FIELD]
+  Composite[cont=ThresholdingOutputStream, comp=ThresholdingOutputStream, field=thresholdConsumer, kind=FIELD]
+  Composite[cont=ThresholdingOutputStream, comp=ThresholdingOutputStream, field=outputStreamGetter, kind=FIELD]
+  Composite[cont=StreamIterator, comp=Iterator, field=iterator, kind=FIELD]
+  Composite[cont=AndFileFilter, comp=IOFileFilter, field=fileFilters, kind=COLLECTION]
+  Composite[cont=OrFileFilter, comp=IOFileFilter, field=fileFilters, kind=COLLECTION]
+  Composite[cont=NotFileFilter, comp=IOFileFilter, field=filter, kind=FIELD]
+  Composite[cont=CompositeFileComparator, comp=Comparator, field=delegates, kind=ARRAY]
+  Composite[cont=ReverseFileComparator, comp=Comparator, field=delegate, kind=FIELD]
+  Composite[cont=PathVisitorFileFilter, comp=PathVisitor, field=pathVisitor, kind=FIELD]
+  Composite[cont=ReversedLinesFileReader, comp=ReversedLinesFileReader, field=currentFilePart via ReversedLinesFileReader$FilePart, kind=INDIRECT]
+  Composite[cont=ReversedLinesFileReader$FilePart, comp=ReversedLinesFileReader$FilePart, field=this$0 via ReversedLinesFileReader, kind=INDIRECT]
+  Composite[cont=FileEntry, comp=FileEntry, field=parent, kind=FIELD]
+  Composite[cont=FileEntry, comp=FileEntry, field=children, kind=ARRAY]
+  Composite[cont=SubstituteLoggingEvent, comp=SubstituteLoggingEvent, field=logger via SubstituteLogger, kind=INDIRECT]
+  Composite[cont=SubstituteLogger, comp=Logger, field=_delegate, kind=FIELD]
+  Composite[cont=SubstituteLogger, comp=SubstituteLogger, field=eventRecordingLogger via EventRecordingLogger, kind=INDIRECT]
+  Composite[cont=SubstituteLogger, comp=SubstituteLogger, field=eventQueue via SubstituteLoggingEvent, kind=INDIRECT]
+  Composite[cont=EventRecordingLogger, comp=Logger, field=logger via SubstituteLogger, kind=INDIRECT]
+  Composite[cont=BasicMarker, comp=Marker, field=referenceList, kind=COLLECTION]
+  Composite[cont=WeakHashtable$1, comp=Enumeration, field=val$enumer, kind=FIELD]
+  Composite[cont=PSGenerator, comp=PSCommandMap, field=commandMap, kind=FIELD]
+  Composite[cont=PSPageDeviceDictionary, comp=PSDictionary, field=unRetrievedContentDictionary, kind=COLLECTION]
+  Composite[cont=DijkstraAlgorithm$1, comp=Comparator, field=this$0 via DijkstraAlgorithm, kind=INDIRECT]
+  Composite[cont=ImageManager, comp=ImageManager, field=pipelineFactory via PipelineFactory, kind=INDIRECT]
+  Composite[cont=PipelineFactory, comp=PipelineFactory, field=manager via ImageManager, kind=INDIRECT]
+  Composite[cont=ImageImplRegistry$MyIterator, comp=Iterator, field=iter, kind=FIELD]
+  Composite[cont=CompositeImageLoader, comp=ImageLoader, field=loaders, kind=ARRAY]
+  Composite[cont=RefinedImageFlavor, comp=ImageFlavor, field=parentFlavor, kind=FIELD]
+  Composite[cont=PSGraphics2D, comp=PSGraphics2D, field=rootG2D, kind=FIELD]
+  Composite[cont=ProxyInputStream$handleIOException__10, comp=IOConsumer, field=cap0 via ProxyInputStream, kind=INDIRECT]
+  Composite[cont=SimplePathVisitor$lambda_new_0__43, comp=IOBiFunction, field=cap0 via SimplePathVisitor, kind=INDIRECT]
+  Composite[cont=AbstractStreamBuilder$lambda_new_0__56, comp=IntUnaryOperator, field=cap0 via AbstractStreamBuilder, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [3299]
+  <org.apache.batik.dom.AbstractDocument: void <init>()>
+  <org.apache.batik.dom.AbstractDocument: void <init>(org.w3c.dom.DocumentType,org.w3c.dom.DOMImplementation)>
+  <org.apache.batik.dom.AbstractDocument: void setDocumentInputEncoding(java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: void setDocumentXmlEncoding(java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: void setLocale(java.util.Locale)>
+  <org.apache.batik.dom.AbstractDocument: java.util.Locale getLocale()>
+  <org.apache.batik.dom.AbstractDocument: java.lang.String formatMessage(java.lang.String,java.lang.Object[])>
+  <org.apache.batik.dom.AbstractDocument: boolean getEventsEnabled()>
+  <org.apache.batik.dom.AbstractDocument: void setEventsEnabled(boolean)>
+  <org.apache.batik.dom.AbstractDocument: java.lang.String getNodeName()>
+  <org.apache.batik.dom.AbstractDocument: short getNodeType()>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.DocumentType getDoctype()>
+  <org.apache.batik.dom.AbstractDocument: void setDoctype(org.w3c.dom.DocumentType)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.DOMImplementation getImplementation()>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Element getDocumentElement()>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Node importNode(org.w3c.dom.Node,boolean)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Node importNode(org.w3c.dom.Node,boolean,boolean)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Node cloneNode(boolean)>
+  <org.apache.batik.dom.AbstractDocument: boolean isId(org.w3c.dom.Attr)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Element getElementById(java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Element getChildElementById(org.w3c.dom.Node,java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Node getRoot(org.w3c.dom.Node)>
+  <org.apache.batik.dom.AbstractDocument: void removeIdEntry(org.w3c.dom.Element,java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: void addIdEntry(org.w3c.dom.Element,java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: void updateIdEntry(org.w3c.dom.Element,java.lang.String,java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: org.apache.batik.dom.AbstractParentNode$ElementsByTagName getElementsByTagName(org.w3c.dom.Node,java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: void putElementsByTagName(org.w3c.dom.Node,java.lang.String,org.apache.batik.dom.AbstractParentNode$ElementsByTagName)>
+  <org.apache.batik.dom.AbstractDocument: org.apache.batik.dom.AbstractParentNode$ElementsByTagNameNS getElementsByTagNameNS(org.w3c.dom.Node,java.lang.String,java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: void putElementsByTagNameNS(org.w3c.dom.Node,java.lang.String,java.lang.String,org.apache.batik.dom.AbstractParentNode$ElementsByTagNameNS)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.events.Event createEvent(java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: boolean canDispatch(java.lang.String,java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.traversal.NodeIterator createNodeIterator(org.w3c.dom.Node,int,org.w3c.dom.traversal.NodeFilter,boolean)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.traversal.TreeWalker createTreeWalker(org.w3c.dom.Node,int,org.w3c.dom.traversal.NodeFilter,boolean)>
+  <org.apache.batik.dom.AbstractDocument: void detachNodeIterator(org.w3c.dom.traversal.NodeIterator)>
+  <org.apache.batik.dom.AbstractDocument: void nodeToBeRemoved(org.w3c.dom.Node)>
+  <org.apache.batik.dom.AbstractDocument: org.apache.batik.dom.AbstractDocument getCurrentDocument()>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Node export(org.w3c.dom.Node,org.w3c.dom.Document)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Node deepExport(org.w3c.dom.Node,org.w3c.dom.Document)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Node copyInto(org.w3c.dom.Node)>
+  <org.apache.batik.dom.AbstractDocument: org.w3c.dom.Node deepCopyInto(org.w3c.dom.Node)>
+  <org.apache.batik.dom.AbstractDocument: void checkChildType(org.w3c.dom.Node,boolean)>
+  <org.apache.batik.dom.AbstractDocument: java.lang.String getInputEncoding()>
+  <org.apache.batik.dom.AbstractDocument: java.lang.String getXmlEncoding()>
+  <org.apache.batik.dom.AbstractDocument: boolean getXmlStandalone()>
+  <org.apache.batik.dom.AbstractDocument: void setXmlStandalone(boolean)>
+  <org.apache.batik.dom.AbstractDocument: java.lang.String getXmlVersion()>
+  <org.apache.batik.dom.AbstractDocument: void setXmlVersion(java.lang.String)>
+  <org.apache.batik.dom.AbstractDocument: boolean getStrictErrorChecking()>
+  <org.apache.batik.dom.AbstractDocument: void setStrictErrorChecking(boolean)>
+  <org.apache.batik.dom.AbstractDocument: java.lang.String getDocumentURI()>
+  ... (3249 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [178]
+  Traversal[<org.apache.batik.anim.dom.SVGOMElement: java.lang.String getNodeName()>  on SVGOMElement]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.FormatRed: org.apache.batik.ext.awt.image.rendered.CachableRed construct(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.image.ColorModel)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.FormatRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.image.ColorModel)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.AffineRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.geom.AffineTransform,java.awt.RenderingHints)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.spi.JDKRegistryEntry: java.awt.image.RenderedImage loadImage(java.awt.Image,org.apache.batik.ext.awt.image.renderable.DeferRable)>  on DeferRable (flow unconfirmed)]
+  Traversal[<org.apache.batik.ext.awt.image.GraphicsUtil: void drawImage(java.awt.Graphics2D,org.apache.batik.ext.awt.image.rendered.CachableRed)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.GraphicsUtil: org.apache.batik.ext.awt.image.rendered.CachableRed convertToLsRGB(org.apache.batik.ext.awt.image.rendered.CachableRed)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.GraphicsUtil: org.apache.batik.ext.awt.image.rendered.CachableRed convertTosRGB(org.apache.batik.ext.awt.image.rendered.CachableRed)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.TranslateRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed,int,int)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.AbstractRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.Rectangle,java.awt.image.ColorModel,java.awt.image.SampleModel,int,int,java.util.Map)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.AbstractRed: void init(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.Rectangle,java.awt.image.ColorModel,java.awt.image.SampleModel,int,int,java.util.Map)>  on CachableRed (flow unconfirmed)]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.AbstractTiledRed: void init(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.Rectangle,java.awt.image.ColorModel,java.awt.image.SampleModel,int,int,java.util.Map)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.AbstractTiledRed: void init(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.Rectangle,java.awt.image.ColorModel,java.awt.image.SampleModel,int,int,org.apache.batik.ext.awt.image.rendered.TileStore,java.util.Map)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.DisplacementMapRed: java.awt.image.WritableRaster copyData(java.awt.image.WritableRaster)>  on DisplacementMapRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.DisplacementMapRed: java.awt.image.Raster getTile(int,int)>  on DisplacementMapRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.DisplacementMapRed: void filterBL(java.awt.image.Raster,java.awt.image.WritableRaster,int[],int[],int[],int[])>  on DisplacementMapRed (flow unconfirmed)]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.DisplacementMapRed: void filterBLPre(java.awt.image.Raster,java.awt.image.WritableRaster,int[],int[],int[],int[])>  on DisplacementMapRed (flow unconfirmed)]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.Any2sRGBRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.Any2LsRGBRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed)>  on CachableRed]
+  Traversal[<org.apache.batik.ext.awt.image.rendered.TileLRUMember: void <init>(java.awt.image.Raster)>  on TileLRUMember (flow unconfirmed)]
+  Traversal[<org.apache.batik.ext.awt.image.renderable.AbstractRable: void <init>(org.apache.batik.ext.awt.image.renderable.Filter)>  on Filter]
+  Traversal[<org.apache.batik.ext.awt.image.renderable.AbstractRable: void init(org.apache.batik.ext.awt.image.renderable.Filter,java.util.Map)>  on Filter (flow unconfirmed)]
+  Traversal[<org.apache.batik.ext.awt.image.renderable.DeferRable: void setSource(org.apache.batik.ext.awt.image.renderable.Filter)>  on DeferRable (flow unconfirmed)]
+  Traversal[<org.apache.batik.ext.awt.image.renderable.DeferRable: java.awt.geom.Rectangle2D getBounds2D()>  on DeferRable (flow unconfirmed)]
+  Traversal[<org.apache.batik.ext.awt.image.renderable.RedRable: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed)>  on CachableRed (flow unconfirmed)]
+  Traversal[<org.apache.batik.css.engine.value.RectValue: java.lang.String getCssText()>  on RectValue (flow unconfirmed)]
+  Traversal[<org.apache.batik.css.engine.value.RGBColorValue: java.lang.String getCssText()>  on RGBColorValue (flow unconfirmed)]
+  Traversal[<org.apache.batik.css.engine.value.ComputedValue: java.lang.String getCssText()>  on ComputedValue (flow unconfirmed)]
+  Traversal[<org.apache.batik.css.engine.value.ListValue: java.lang.String getCssText()>  on ListValue (flow unconfirmed)]
+  Traversal[<org.apache.batik.dom.AbstractNode: java.lang.String getLocalName()>  on AbstractNode (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.IOUtils: void close(java.io.Closeable,org.apache.commons.io.function.IOConsumer)>  on IOConsumer (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.StreamIterator: boolean hasNext()>  on StreamIterator (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.StreamIterator: java.lang.Object next()>  on StreamIterator (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.build.AbstractStreamBuilder: java.lang.CharSequence getCharSequence()>  on AbstractStreamBuilder]
+  Traversal[<org.apache.commons.io.build.AbstractStreamBuilder: java.io.InputStream getInputStream()>  on AbstractStreamBuilder (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.comparator.CompositeFileComparator: int compare(java.io.File,java.io.File)>  on CompositeFileComparator (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.comparator.CompositeFileComparator: int compare(java.lang.Object,java.lang.Object)>  on CompositeFileComparator]
+  Traversal[<org.apache.commons.io.comparator.CompositeFileComparator: java.lang.Integer lambda$compare$1(java.io.File,java.io.File,java.util.Comparator)>  on Comparator (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.comparator.ReverseFileComparator: int compare(java.io.File,java.io.File)>  on ReverseFileComparator (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.comparator.ReverseFileComparator: int compare(java.lang.Object,java.lang.Object)>  on ReverseFileComparator]
+  Traversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean accept(java.io.File)>  on AndFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean accept(java.io.File,java.lang.String)>  on AndFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.AndFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  on AndFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean lambda$accept$2(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes,org.apache.commons.io.filefilter.IOFileFilter)>  on IOFileFilter]
+  Traversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean lambda$accept$1(java.io.File,java.lang.String,org.apache.commons.io.filefilter.IOFileFilter)>  on IOFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean lambda$accept$0(java.io.File,org.apache.commons.io.filefilter.IOFileFilter)>  on IOFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.IOFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  on IOFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.IOFileFilter: boolean matches(java.nio.file.Path)>  on IOFileFilter]
+  Traversal[<org.apache.commons.io.filefilter.NotFileFilter: boolean accept(java.io.File)>  on NotFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.NotFileFilter: boolean accept(java.io.File,java.lang.String)>  on NotFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.NotFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  on NotFileFilter]
+  Traversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean accept(java.io.File)>  on OrFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean accept(java.io.File,java.lang.String)>  on OrFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.OrFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  on OrFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean lambda$accept$2(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes,org.apache.commons.io.filefilter.IOFileFilter)>  on IOFileFilter]
+  Traversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean lambda$accept$1(java.io.File,java.lang.String,org.apache.commons.io.filefilter.IOFileFilter)>  on IOFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean lambda$accept$0(java.io.File,org.apache.commons.io.filefilter.IOFileFilter)>  on IOFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: boolean accept(java.io.File)>  on PathVisitorFileFilter]
+  Traversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: boolean accept(java.io.File,java.lang.String)>  on PathVisitorFileFilter]
+  Traversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  on PathVisitorFileFilter]
+  Traversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: java.nio.file.FileVisitResult visitFile(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  on PathVisitorFileFilter (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: java.nio.file.FileVisitResult visitFile(java.lang.Object,java.nio.file.attribute.BasicFileAttributes)>  on PathVisitorFileFilter]
+  Traversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: java.nio.file.FileVisitResult lambda$accept$0(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  on PathVisitorFileFilter]
+  Traversal[<org.apache.commons.io.function.Erase: void accept(org.apache.commons.io.function.IOConsumer,java.lang.Object)>  on IOConsumer (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.function.IOConsumer: void forAll(org.apache.commons.io.function.IOConsumer,java.lang.Iterable)>  on IOConsumer]
+  Traversal[<org.apache.commons.io.function.IOConsumer: void forAll(org.apache.commons.io.function.IOConsumer,java.util.stream.Stream)>  on IOConsumer]
+  Traversal[<org.apache.commons.io.function.IOConsumer: void forAll(org.apache.commons.io.function.IOConsumer,java.lang.Object[])>  on IOConsumer]
+  Traversal[<org.apache.commons.io.function.IOConsumer: void forEach(java.util.stream.Stream,org.apache.commons.io.function.IOConsumer)>  on IOConsumer]
+  Traversal[<org.apache.commons.io.function.IOStream: void forAll(org.apache.commons.io.function.IOConsumer,java.util.function.BiFunction)>  on IOConsumer (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.function.IOStream: void lambda$forAll$11(org.apache.commons.io.function.IOConsumer,java.util.concurrent.atomic.AtomicReference,java.util.function.BiFunction,java.util.concurrent.atomic.AtomicInteger,java.lang.Object)>  on IOConsumer (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.function.IOStreams: void forAll(java.util.stream.Stream,org.apache.commons.io.function.IOConsumer)>  on IOConsumer]
+  Traversal[<org.apache.commons.io.function.IOStreams: void forAll(java.util.stream.Stream,org.apache.commons.io.function.IOConsumer,java.util.function.BiFunction)>  on IOConsumer]
+  Traversal[<org.apache.commons.io.function.IOStreams: void forEach(java.util.stream.Stream,org.apache.commons.io.function.IOConsumer)>  on IOConsumer (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.function.IOStreams: void lambda$forEach$1(org.apache.commons.io.function.IOConsumer,java.lang.Object)>  on IOConsumer]
+  Traversal[<org.apache.commons.io.function.Uncheck: void accept(org.apache.commons.io.function.IOConsumer,java.lang.Object)>  on IOConsumer (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.input.ObservableInputStream: void forEachObserver(org.apache.commons.io.function.IOConsumer)>  on IOConsumer]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: int available()>  on ProxyInputStream]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: void close()>  on ProxyInputStream]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: void handleIOException(java.io.IOException)>  on ProxyInputStream (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: void mark(int)>  on ProxyInputStream (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: boolean markSupported()>  on ProxyInputStream (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: int read()>  on ProxyInputStream]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: int read(byte[])>  on ProxyInputStream]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: int read(byte[],int,int)>  on ProxyInputStream]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: void reset()>  on ProxyInputStream]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream: long skip(long)>  on ProxyInputStream]
+  Traversal[<org.apache.commons.io.monitor.FileAlterationObserver: void checkAndFire(org.apache.commons.io.monitor.FileEntry,org.apache.commons.io.monitor.FileEntry[],java.io.File[])>  on FileEntry]
+  Traversal[<org.apache.commons.io.monitor.FileAlterationObserver: org.apache.commons.io.monitor.FileEntry createFileEntry(org.apache.commons.io.monitor.FileEntry,java.io.File)>  on FileEntry]
+  Traversal[<org.apache.commons.io.monitor.FileAlterationObserver: void fireOnChange(org.apache.commons.io.monitor.FileEntry,java.io.File)>  on FileEntry (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.monitor.FileAlterationObserver: void fireOnCreate(org.apache.commons.io.monitor.FileEntry)>  on FileEntry (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.monitor.FileAlterationObserver: void fireOnDelete(org.apache.commons.io.monitor.FileEntry)>  on FileEntry (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.monitor.FileAlterationObserver: org.apache.commons.io.monitor.FileEntry[] listFileEntries(java.io.File,org.apache.commons.io.monitor.FileEntry)>  on FileEntry (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.monitor.FileAlterationObserver: org.apache.commons.io.monitor.FileEntry lambda$listFileEntries$5(org.apache.commons.io.monitor.FileEntry,java.io.File)>  on FileEntry]
+  Traversal[<org.apache.commons.io.output.FilterCollectionWriter: org.apache.commons.io.output.FilterCollectionWriter forAllWriters(org.apache.commons.io.function.IOConsumer)>  on IOConsumer]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: void checkThreshold(int)>  on ThresholdingOutputStream]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: void close()>  on ThresholdingOutputStream]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: void flush()>  on ThresholdingOutputStream]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: java.io.OutputStream getOutputStream()>  on ThresholdingOutputStream (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: java.io.OutputStream getStream()>  on ThresholdingOutputStream]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: void thresholdReached()>  on ThresholdingOutputStream (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: void write(byte[])>  on ThresholdingOutputStream]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: void write(byte[],int,int)>  on ThresholdingOutputStream]
+  Traversal[<org.apache.commons.io.output.ThresholdingOutputStream: void write(int)>  on ThresholdingOutputStream]
+  Traversal[<org.apache.commons.logging.impl.WeakHashtable$1: boolean hasMoreElements()>  on WeakHashtable$1 (flow unconfirmed)]
+  Traversal[<org.apache.commons.logging.impl.WeakHashtable$1: java.lang.Object nextElement()>  on WeakHashtable$1 (flow unconfirmed)]
+  Traversal[<org.apache.commons.logging.impl.WeakHashtable$Referenced: void <init>(java.lang.Object,org.apache.commons.logging.impl.WeakHashtable$1)>  on WeakHashtable$1 (flow unconfirmed)]
+  Traversal[<org.apache.commons.logging.impl.WeakHashtable$Referenced: void <init>(java.lang.Object,java.lang.ref.ReferenceQueue,org.apache.commons.logging.impl.WeakHashtable$1)>  on WeakHashtable$1 (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void newLine()>  on PSGenerator (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void write(java.lang.String)>  on PSGenerator (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void writeln(java.lang.String)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void commentln(java.lang.String)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: java.lang.String mapCommand(java.lang.String)>  on PSGenerator (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void writeDSCComment(java.lang.String)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void writeDSCComment(java.lang.String,java.lang.Object[])>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void saveGraphicsState()>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: boolean restoreGraphicsState()>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void concatMatrix(java.awt.geom.AffineTransform)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void defineRect(double,double,double,double)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void useLineCap(int)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void useLineJoin(int)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void useMiterLimit(float)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void useLineWidth(double)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void useDash(java.lang.String)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void useColor(java.awt.Color)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: java.lang.String convertColorToPS(java.awt.Color)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: boolean establishColorFromColor(java.lang.StringBuffer,java.awt.Color)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void writeSetColor(java.lang.StringBuffer,float[],java.lang.String)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSGenerator: void establishFallbackRGB(java.lang.StringBuffer,java.awt.Color)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: void writeImage(org.apache.xmlgraphics.ps.ImageEncoder,java.awt.Dimension,java.lang.String,java.awt.geom.Rectangle2D,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSGenerator,java.awt.image.RenderedImage,boolean)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: void writeImage(org.apache.xmlgraphics.ps.ImageEncoder,java.awt.Dimension,java.lang.String,java.awt.geom.Rectangle2D,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSGenerator,java.awt.image.RenderedImage,java.awt.Color)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: java.awt.image.ColorModel populateImageDictionary(java.awt.Dimension,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSDictionary)>  on PSDictionary]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: java.awt.image.ColorModel populateImageDictionary(java.awt.Dimension,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSDictionary,java.awt.Color)>  on PSDictionary]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: java.awt.image.ColorModel writeImageDictionary(java.awt.Dimension,org.apache.xmlgraphics.ps.PSDictionary,java.awt.image.ColorModel)>  on PSDictionary (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: void prepareColorSpace(org.apache.xmlgraphics.ps.PSGenerator,java.awt.image.ColorModel)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: void writeImageCommand(org.apache.xmlgraphics.ps.PSDictionary,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSGenerator,boolean)>  on PSDictionary]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: void renderBitmapImage(java.awt.image.RenderedImage,float,float,float,float,org.apache.xmlgraphics.ps.PSGenerator,java.awt.Color,boolean)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: void compressAndWriteBitmap(org.apache.xmlgraphics.ps.ImageEncoder,org.apache.xmlgraphics.ps.PSGenerator)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSImageUtils: void translateAndScale(org.apache.xmlgraphics.ps.PSGenerator,java.awt.geom.Dimension2D,java.awt.geom.Rectangle2D)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.ps.PSPageDeviceDictionary: java.lang.Object put(java.lang.Object,java.lang.Object)>  on PSPageDeviceDictionary (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.ps.PSPageDeviceDictionary: void putAll(java.util.Map)>  on PSPageDeviceDictionary]
+  Traversal[<org.apache.xmlgraphics.ps.PSPageDeviceDictionary: void clear()>  on PSPageDeviceDictionary (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.ps.PSPageDeviceDictionary: boolean isEmpty()>  on PSPageDeviceDictionary (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.util.dijkstra.DijkstraAlgorithm$1: int compare(java.lang.Object,java.lang.Object)>  on DijkstraAlgorithm$1]
+  Traversal[<org.apache.xmlgraphics.util.dijkstra.DijkstraAlgorithm: int getLowestPenalty(org.apache.xmlgraphics.util.dijkstra.Vertex)>  on DijkstraAlgorithm (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.image.loader.spi.ImageImplRegistry$MyIterator: boolean hasNext()>  on ImageImplRegistry$MyIterator (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.image.loader.spi.ImageImplRegistry$MyIterator: java.lang.Object next()>  on ImageImplRegistry$MyIterator (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.image.loader.impl.imageio.ImageLoaderFactoryImageIO: org.apache.xmlgraphics.image.loader.spi.ImageLoader newImageLoader(org.apache.xmlgraphics.image.loader.ImageFlavor)>  on ImageFlavor (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.image.loader.impl.ImageLoaderFactoryRaw: org.apache.xmlgraphics.image.loader.spi.ImageLoader newImageLoader(org.apache.xmlgraphics.image.loader.ImageFlavor)>  on ImageFlavor (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.image.loader.impl.ImageLoaderFactoryRawCCITTFax: org.apache.xmlgraphics.image.loader.spi.ImageLoader newImageLoader(org.apache.xmlgraphics.image.loader.ImageFlavor)>  on ImageFlavor (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.image.loader.impl.CompositeImageLoader: int getUsagePenalty()>  on CompositeImageLoader (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.image.loader.impl.ImageLoaderFactoryInternalTIFF: org.apache.xmlgraphics.image.loader.spi.ImageLoader newImageLoader(org.apache.xmlgraphics.image.loader.ImageFlavor)>  on ImageFlavor (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void preparePainting()>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: boolean drawImage(java.awt.Image,int,int,java.awt.image.ImageObserver)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: boolean drawImage(java.awt.Image,int,int,java.awt.image.ImageObserver,java.awt.Color)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: boolean drawImage(java.awt.Image,int,int,java.awt.image.ImageObserver,java.awt.Color,java.awt.image.RenderedImage)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: int processShape(java.awt.Shape,boolean)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: java.lang.String processPathIteratorToString(java.awt.geom.PathIterator)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void processPathIteratorCached(java.awt.Shape)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void processPathIterator(java.awt.geom.PathIterator)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void draw(java.awt.Shape)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void writeClip(java.awt.Shape)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void applyPaint(java.awt.Paint,boolean)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void applyStroke(java.awt.Stroke)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void applyStroke(java.awt.Stroke,org.apache.xmlgraphics.ps.PSGenerator)>  on PSGenerator]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void establishColor(java.awt.Color)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void drawString(java.lang.String,float,float)>  on PSGraphics2D (flow unconfirmed)]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void fill(java.awt.Shape)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void doDrawing(boolean,boolean,boolean)>  on PSGraphics2D]
+  Traversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: java.awt.GraphicsConfiguration getDeviceConfiguration()>  on PSGraphics2D (flow unconfirmed)]
+  Traversal[<org.apache.commons.io.input.ProxyInputStream$handleIOException__10: void accept(java.lang.Object)>  on ProxyInputStream$handleIOException__10]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isEnabledForLevel(org.slf4j.event.Level)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isTraceEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled(org.slf4j.Marker)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String)>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isInfoEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isWarnEnabled()>  on SubstituteLogger (flow unconfirmed)]
+  Traversal[<org.slf4j.helpers.SubstituteLogger: boolean isErrorEnabled()>  on SubstituteLogger (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [178]
+  TriggeredTraversal[<org.apache.batik.anim.dom.SVGOMElement: java.lang.String getNodeName()>  reachable from createSVGDocument  (depth 4)]
+      path: createSVGDocument -> createDocument -> createDocument -> getNodeName
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.FormatRed: org.apache.batik.ext.awt.image.rendered.CachableRed construct(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.image.ColorModel)>  reachable from <init>  (depth 27)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> construct
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.FormatRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.image.ColorModel)>  reachable from <init>  (depth 28)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> construct -> <init>
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.AffineRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.geom.AffineTransform,java.awt.RenderingHints)>  reachable from <init>  (depth 27)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> <init>
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.spi.JDKRegistryEntry: java.awt.image.RenderedImage loadImage(java.awt.Image,org.apache.batik.ext.awt.image.renderable.DeferRable)>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.GraphicsUtil: void drawImage(java.awt.Graphics2D,org.apache.batik.ext.awt.image.rendered.CachableRed)>  reachable from <init>  (depth 26)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.GraphicsUtil: org.apache.batik.ext.awt.image.rendered.CachableRed convertToLsRGB(org.apache.batik.ext.awt.image.rendered.CachableRed)>  reachable from <init>  (depth 27)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> convertToLsRGB
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.GraphicsUtil: org.apache.batik.ext.awt.image.rendered.CachableRed convertTosRGB(org.apache.batik.ext.awt.image.rendered.CachableRed)>  reachable from <init>  (depth 27)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> convertTosRGB
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.TranslateRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed,int,int)>  reachable from <init>  (depth 27)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> <init>
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.AbstractRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.Rectangle,java.awt.image.ColorModel,java.awt.image.SampleModel,int,int,java.util.Map)>  reachable from <init>  (depth 16)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> wrap -> <init> -> <init>
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.AbstractRed: void init(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.Rectangle,java.awt.image.ColorModel,java.awt.image.SampleModel,int,int,java.util.Map)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> wrap -> <init> -> <init> -> init
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.AbstractTiledRed: void init(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.Rectangle,java.awt.image.ColorModel,java.awt.image.SampleModel,int,int,java.util.Map)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> wrap -> <init> -> <init> -> init
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.AbstractTiledRed: void init(org.apache.batik.ext.awt.image.rendered.CachableRed,java.awt.Rectangle,java.awt.image.ColorModel,java.awt.image.SampleModel,int,int,org.apache.batik.ext.awt.image.rendered.TileStore,java.util.Map)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> wrap -> <init> -> <init> -> init -> init
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.DisplacementMapRed: java.awt.image.WritableRaster copyData(java.awt.image.WritableRaster)>  reachable from <init>  (depth 22)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> getData -> getData -> copyData
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.DisplacementMapRed: java.awt.image.Raster getTile(int,int)>  reachable from <init>  (depth 22)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.DisplacementMapRed: void filterBL(java.awt.image.Raster,java.awt.image.WritableRaster,int[],int[],int[],int[])>  reachable from <init>  (depth 23)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> filterBL
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.DisplacementMapRed: void filterBLPre(java.awt.image.Raster,java.awt.image.WritableRaster,int[],int[],int[],int[])>  reachable from <init>  (depth 23)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> filterBLPre
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.Any2sRGBRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed)>  reachable from <init>  (depth 28)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> convertTosRGB -> <init>
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.Any2LsRGBRed: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed)>  reachable from <init>  (depth 28)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> convertToLsRGB -> <init>
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.rendered.TileLRUMember: void <init>(java.awt.image.Raster)>  reachable from <init>  (depth 25)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> getTile -> <init> -> <init>
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.renderable.AbstractRable: void <init>(org.apache.batik.ext.awt.image.renderable.Filter)>  reachable from <init>  (depth 15)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> <init> -> <init>
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.renderable.AbstractRable: void init(org.apache.batik.ext.awt.image.renderable.Filter,java.util.Map)>  reachable from <init>  (depth 16)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> <init> -> <init> -> init
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.renderable.DeferRable: void setSource(org.apache.batik.ext.awt.image.renderable.Filter)>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> setSource
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.renderable.DeferRable: java.awt.geom.Rectangle2D getBounds2D()>  reachable from <init>  (depth 15)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> setSource -> getBounds2D
+  TriggeredTraversal[<org.apache.batik.ext.awt.image.renderable.RedRable: void <init>(org.apache.batik.ext.awt.image.rendered.CachableRed)>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> <init>
+  TriggeredTraversal[<org.apache.batik.css.engine.value.RectValue: java.lang.String getCssText()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> getCssText
+  TriggeredTraversal[<org.apache.batik.css.engine.value.RGBColorValue: java.lang.String getCssText()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> getCssText
+  TriggeredTraversal[<org.apache.batik.css.engine.value.ComputedValue: java.lang.String getCssText()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> getCssText -> getCssText
+  TriggeredTraversal[<org.apache.batik.css.engine.value.ListValue: java.lang.String getCssText()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> getCssText
+  TriggeredTraversal[<org.apache.batik.dom.AbstractNode: java.lang.String getLocalName()>  reachable from createSVGDocument  (depth 4)]
+      path: createSVGDocument -> createDocument -> createDocument -> getLocalName
+  TriggeredTraversal[<org.apache.commons.io.IOUtils: void close(java.io.Closeable,org.apache.commons.io.function.IOConsumer)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> close
+  TriggeredTraversal[<org.apache.commons.io.StreamIterator: boolean hasNext()>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext
+  TriggeredTraversal[<org.apache.commons.io.StreamIterator: java.lang.Object next()>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> put -> equals -> next
+  TriggeredTraversal[<org.apache.commons.io.build.AbstractStreamBuilder: java.lang.CharSequence getCharSequence()>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1 -> accept -> accept -> get -> get -> lambda$get$0 -> getCharSequence
+  TriggeredTraversal[<org.apache.commons.io.build.AbstractStreamBuilder: java.io.InputStream getInputStream()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> getInputStream
+  TriggeredTraversal[<org.apache.commons.io.comparator.CompositeFileComparator: int compare(java.io.File,java.io.File)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> compare
+  TriggeredTraversal[<org.apache.commons.io.comparator.CompositeFileComparator: int compare(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare
+  TriggeredTraversal[<org.apache.commons.io.comparator.CompositeFileComparator: java.lang.Integer lambda$compare$1(java.io.File,java.io.File,java.util.Comparator)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> apply -> lambda$compare$1
+  TriggeredTraversal[<org.apache.commons.io.comparator.ReverseFileComparator: int compare(java.io.File,java.io.File)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> compare
+  TriggeredTraversal[<org.apache.commons.io.comparator.ReverseFileComparator: int compare(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare
+  TriggeredTraversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean accept(java.io.File)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean accept(java.io.File,java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1 -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.AndFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> matches -> matches -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean lambda$accept$2(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes,org.apache.commons.io.filefilter.IOFileFilter)>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> matches -> matches -> accept -> test -> lambda$accept$2
+  TriggeredTraversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean lambda$accept$1(java.io.File,java.lang.String,org.apache.commons.io.filefilter.IOFileFilter)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1
+  TriggeredTraversal[<org.apache.commons.io.filefilter.AndFileFilter: boolean lambda$accept$0(java.io.File,org.apache.commons.io.filefilter.IOFileFilter)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0
+  TriggeredTraversal[<org.apache.commons.io.filefilter.IOFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> matches -> matches -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.IOFileFilter: boolean matches(java.nio.file.Path)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> matches -> matches
+  TriggeredTraversal[<org.apache.commons.io.filefilter.NotFileFilter: boolean accept(java.io.File)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.NotFileFilter: boolean accept(java.io.File,java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1 -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.NotFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> matches -> matches -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean accept(java.io.File)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean accept(java.io.File,java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1 -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.OrFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> matches -> matches -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean lambda$accept$2(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes,org.apache.commons.io.filefilter.IOFileFilter)>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> matches -> matches -> accept -> test -> lambda$accept$2
+  TriggeredTraversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean lambda$accept$1(java.io.File,java.lang.String,org.apache.commons.io.filefilter.IOFileFilter)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1
+  TriggeredTraversal[<org.apache.commons.io.filefilter.OrFileFilter: boolean lambda$accept$0(java.io.File,org.apache.commons.io.filefilter.IOFileFilter)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0
+  TriggeredTraversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: boolean accept(java.io.File)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: boolean accept(java.io.File,java.lang.String)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1 -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: java.nio.file.FileVisitResult accept(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1 -> accept -> accept
+  TriggeredTraversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: java.nio.file.FileVisitResult visitFile(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> visitFile
+  TriggeredTraversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: java.nio.file.FileVisitResult visitFile(java.lang.Object,java.nio.file.attribute.BasicFileAttributes)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$0 -> accept -> visitFile -> visitFile
+  TriggeredTraversal[<org.apache.commons.io.filefilter.PathVisitorFileFilter: java.nio.file.FileVisitResult lambda$accept$0(java.nio.file.Path,java.nio.file.attribute.BasicFileAttributes)>  reachable from <init>  (depth 13)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> filterKeySet -> test -> lambda$accept$1 -> accept -> accept -> get -> get -> lambda$accept$0
+  TriggeredTraversal[<org.apache.commons.io.function.Erase: void accept(org.apache.commons.io.function.IOConsumer,java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> accept -> lambda$forEach$1 -> accept
+  TriggeredTraversal[<org.apache.commons.io.function.IOConsumer: void forAll(org.apache.commons.io.function.IOConsumer,java.lang.Iterable)>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> noteError -> forEachObserver -> forAll
+  TriggeredTraversal[<org.apache.commons.io.function.IOConsumer: void forAll(org.apache.commons.io.function.IOConsumer,java.util.stream.Stream)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> forAllWriters -> forAll
+  TriggeredTraversal[<org.apache.commons.io.function.IOConsumer: void forAll(org.apache.commons.io.function.IOConsumer,java.lang.Object[])>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> access$000 -> initWriter -> deleteQuietly -> cleanDirectory -> forAll
+  TriggeredTraversal[<org.apache.commons.io.function.IOConsumer: void forEach(java.util.stream.Stream,org.apache.commons.io.function.IOConsumer)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> forEach
+  TriggeredTraversal[<org.apache.commons.io.function.IOStream: void forAll(org.apache.commons.io.function.IOConsumer,java.util.function.BiFunction)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> forAllWriters -> forAll -> forAll -> forAll
+  TriggeredTraversal[<org.apache.commons.io.function.IOStream: void lambda$forAll$11(org.apache.commons.io.function.IOConsumer,java.util.concurrent.atomic.AtomicReference,java.util.function.BiFunction,java.util.concurrent.atomic.AtomicInteger,java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> accept -> lambda$forAll$11
+  TriggeredTraversal[<org.apache.commons.io.function.IOStreams: void forAll(java.util.stream.Stream,org.apache.commons.io.function.IOConsumer)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> noteError -> forEachObserver -> forAll -> forAll
+  TriggeredTraversal[<org.apache.commons.io.function.IOStreams: void forAll(java.util.stream.Stream,org.apache.commons.io.function.IOConsumer,java.util.function.BiFunction)>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> forAllWriters -> forAll -> forAll
+  TriggeredTraversal[<org.apache.commons.io.function.IOStreams: void forEach(java.util.stream.Stream,org.apache.commons.io.function.IOConsumer)>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> forEach -> forEach
+  TriggeredTraversal[<org.apache.commons.io.function.IOStreams: void lambda$forEach$1(org.apache.commons.io.function.IOConsumer,java.lang.Object)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> accept -> lambda$forEach$1
+  TriggeredTraversal[<org.apache.commons.io.function.Uncheck: void accept(org.apache.commons.io.function.IOConsumer,java.lang.Object)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> write -> accept
+  TriggeredTraversal[<org.apache.commons.io.input.ObservableInputStream: void forEachObserver(org.apache.commons.io.function.IOConsumer)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> noteError -> forEachObserver
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: int available()>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> available
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: void close()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: void handleIOException(java.io.IOException)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> accept -> lambda$forAll$11 -> accept -> handleIOException
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: void mark(int)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> mark
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: boolean markSupported()>  reachable from createSVGDocument  (depth 6)]
+      path: createSVGDocument -> createDocument -> openStream -> openStream -> checkGZIP -> markSupported
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: int read()>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getBOMCharsetName -> getBOM -> read
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: int read(byte[])>  reachable from <init>  (depth 13)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> fillBuffer -> read
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: int read(byte[],int,int)>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: void reset()>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> reset
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream: long skip(long)>  reachable from <init>  (depth 13)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> reset -> seek -> skip
+  TriggeredTraversal[<org.apache.commons.io.monitor.FileAlterationObserver: void checkAndFire(org.apache.commons.io.monitor.FileEntry,org.apache.commons.io.monitor.FileEntry[],java.io.File[])>  reachable from <init>  (depth 16)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> accept -> checkAndNotify -> checkAndFire
+  TriggeredTraversal[<org.apache.commons.io.monitor.FileAlterationObserver: org.apache.commons.io.monitor.FileEntry createFileEntry(org.apache.commons.io.monitor.FileEntry,java.io.File)>  reachable from <init>  (depth 14)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> lambda$listFileEntries$5 -> createFileEntry
+  TriggeredTraversal[<org.apache.commons.io.monitor.FileAlterationObserver: void fireOnChange(org.apache.commons.io.monitor.FileEntry,java.io.File)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> accept -> checkAndNotify -> checkAndFire -> fireOnChange
+  TriggeredTraversal[<org.apache.commons.io.monitor.FileAlterationObserver: void fireOnCreate(org.apache.commons.io.monitor.FileEntry)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> accept -> checkAndNotify -> accept -> fireOnCreate
+  TriggeredTraversal[<org.apache.commons.io.monitor.FileAlterationObserver: void fireOnDelete(org.apache.commons.io.monitor.FileEntry)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> accept -> checkAndNotify -> checkAndFire -> fireOnDelete
+  TriggeredTraversal[<org.apache.commons.io.monitor.FileAlterationObserver: org.apache.commons.io.monitor.FileEntry[] listFileEntries(java.io.File,org.apache.commons.io.monitor.FileEntry)>  reachable from <init>  (depth 15)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> lambda$listFileEntries$5 -> createFileEntry -> listFileEntries
+  TriggeredTraversal[<org.apache.commons.io.monitor.FileAlterationObserver: org.apache.commons.io.monitor.FileEntry lambda$listFileEntries$5(org.apache.commons.io.monitor.FileEntry,java.io.File)>  reachable from <init>  (depth 13)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> lambda$listFileEntries$5
+  TriggeredTraversal[<org.apache.commons.io.output.FilterCollectionWriter: org.apache.commons.io.output.FilterCollectionWriter forAllWriters(org.apache.commons.io.function.IOConsumer)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> forAllWriters
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: void checkThreshold(int)>  reachable from <init>  (depth 10)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> flush -> write -> checkThreshold
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: void close()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: void flush()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> flush
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: java.io.OutputStream getOutputStream()>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> getStream -> getOutputStream
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: java.io.OutputStream getStream()>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> getStream
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: void thresholdReached()>  reachable from <init>  (depth 11)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> flush -> write -> checkThreshold -> thresholdReached
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: void write(byte[])>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> flush -> write
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: void write(byte[],int,int)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> flush -> write
+  TriggeredTraversal[<org.apache.commons.io.output.ThresholdingOutputStream: void write(int)>  reachable from <init>  (depth 9)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext -> closeQuietly -> close -> finalizeStream -> write
+  TriggeredTraversal[<org.apache.commons.logging.impl.WeakHashtable$1: boolean hasMoreElements()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <init> -> <init> -> getDomExtensions -> providers -> hasMoreElements
+  TriggeredTraversal[<org.apache.commons.logging.impl.WeakHashtable$1: java.lang.Object nextElement()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> <init> -> <init> -> getDomExtensions -> providers -> nextElement
+  TriggeredTraversal[<org.apache.commons.logging.impl.WeakHashtable$Referenced: void <init>(java.lang.Object,org.apache.commons.logging.impl.WeakHashtable$1)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> put -> equals -> get -> <init>
+  TriggeredTraversal[<org.apache.commons.logging.impl.WeakHashtable$Referenced: void <init>(java.lang.Object,java.lang.ref.ReferenceQueue,org.apache.commons.logging.impl.WeakHashtable$1)>  reachable from <init>  (depth 12)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> apply -> apply -> open -> open -> open -> put -> <init>
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void newLine()>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> writeln -> newLine
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void write(java.lang.String)>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> writeln -> write
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void writeln(java.lang.String)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> writeln
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void commentln(java.lang.String)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> commentln
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: java.lang.String mapCommand(java.lang.String)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> mapCommand
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void writeDSCComment(java.lang.String)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> preparePainting -> startPage -> writeDSCComment
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void writeDSCComment(java.lang.String,java.lang.Object[])>  reachable from <init>  (depth 21)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> preparePainting -> startPage -> writePageHeader -> writeDSCComment
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void saveGraphicsState()>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> saveGraphicsState
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: boolean restoreGraphicsState()>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> restoreGraphicsState
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void concatMatrix(java.awt.geom.AffineTransform)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> concatMatrix
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void defineRect(double,double,double,double)>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> processShape -> defineRect
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void useLineCap(int)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> applyStroke -> applyStroke -> useLineCap
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void useLineJoin(int)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> applyStroke -> applyStroke -> useLineJoin
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void useMiterLimit(float)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> applyStroke -> applyStroke -> useMiterLimit
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void useLineWidth(double)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> applyStroke -> applyStroke -> useLineWidth
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void useDash(java.lang.String)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> applyStroke -> applyStroke -> useDash
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void useColor(java.awt.Color)>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> establishColor -> useColor
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: java.lang.String convertColorToPS(java.awt.Color)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> establishColor -> useColor -> convertColorToPS
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: boolean establishColorFromColor(java.lang.StringBuffer,java.awt.Color)>  reachable from <init>  (depth 21)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> establishColor -> useColor -> convertColorToPS -> establishColorFromColor
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void writeSetColor(java.lang.StringBuffer,float[],java.lang.String)>  reachable from <init>  (depth 22)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> establishColor -> useColor -> convertColorToPS -> establishColorFromColor -> writeSetColor
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSGenerator: void establishFallbackRGB(java.lang.StringBuffer,java.awt.Color)>  reachable from <init>  (depth 21)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> establishColor -> useColor -> convertColorToPS -> establishFallbackRGB
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: void writeImage(org.apache.xmlgraphics.ps.ImageEncoder,java.awt.Dimension,java.lang.String,java.awt.geom.Rectangle2D,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSGenerator,java.awt.image.RenderedImage,boolean)>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: void writeImage(org.apache.xmlgraphics.ps.ImageEncoder,java.awt.Dimension,java.lang.String,java.awt.geom.Rectangle2D,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSGenerator,java.awt.image.RenderedImage,java.awt.Color)>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: java.awt.image.ColorModel populateImageDictionary(java.awt.Dimension,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSDictionary)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> populateImageDictionary
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: java.awt.image.ColorModel populateImageDictionary(java.awt.Dimension,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSDictionary,java.awt.Color)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> populateImageDictionary
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: java.awt.image.ColorModel writeImageDictionary(java.awt.Dimension,org.apache.xmlgraphics.ps.PSDictionary,java.awt.image.ColorModel)>  reachable from <init>  (depth 21)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> populateImageDictionary -> writeImageDictionary
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: void prepareColorSpace(org.apache.xmlgraphics.ps.PSGenerator,java.awt.image.ColorModel)>  reachable from <init>  (depth 21)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> writeImageCommand -> prepareColorSpace
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: void writeImageCommand(org.apache.xmlgraphics.ps.PSDictionary,java.awt.image.ColorModel,org.apache.xmlgraphics.ps.PSGenerator,boolean)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> writeImageCommand
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: void renderBitmapImage(java.awt.image.RenderedImage,float,float,float,float,org.apache.xmlgraphics.ps.PSGenerator,java.awt.Color,boolean)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: void compressAndWriteBitmap(org.apache.xmlgraphics.ps.ImageEncoder,org.apache.xmlgraphics.ps.PSGenerator)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> compressAndWriteBitmap
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSImageUtils: void translateAndScale(org.apache.xmlgraphics.ps.PSGenerator,java.awt.geom.Dimension2D,java.awt.geom.Rectangle2D)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> writeImage -> translateAndScale
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSPageDeviceDictionary: java.lang.Object put(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 3)]
+      path: <init> -> <clinit> -> put
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSPageDeviceDictionary: void putAll(java.util.Map)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> <init> -> <init> -> init -> putAll
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSPageDeviceDictionary: void clear()>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> clear -> clear
+  TriggeredTraversal[<org.apache.xmlgraphics.ps.PSPageDeviceDictionary: boolean isEmpty()>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> isEmpty
+  TriggeredTraversal[<org.apache.xmlgraphics.util.dijkstra.DijkstraAlgorithm$1: int compare(java.lang.Object,java.lang.Object)>  reachable from <init>  (depth 6)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare
+  TriggeredTraversal[<org.apache.xmlgraphics.util.dijkstra.DijkstraAlgorithm: int getLowestPenalty(org.apache.xmlgraphics.util.dijkstra.Vertex)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> getLowestPenalty
+  TriggeredTraversal[<org.apache.xmlgraphics.image.loader.spi.ImageImplRegistry$MyIterator: boolean hasNext()>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> put -> equals -> hasNext
+  TriggeredTraversal[<org.apache.xmlgraphics.image.loader.spi.ImageImplRegistry$MyIterator: java.lang.Object next()>  reachable from <init>  (depth 5)]
+      path: <init> -> <clinit> -> put -> equals -> next
+  TriggeredTraversal[<org.apache.xmlgraphics.image.loader.impl.imageio.ImageLoaderFactoryImageIO: org.apache.xmlgraphics.image.loader.spi.ImageLoader newImageLoader(org.apache.xmlgraphics.image.loader.ImageFlavor)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader
+  TriggeredTraversal[<org.apache.xmlgraphics.image.loader.impl.ImageLoaderFactoryRaw: org.apache.xmlgraphics.image.loader.spi.ImageLoader newImageLoader(org.apache.xmlgraphics.image.loader.ImageFlavor)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader
+  TriggeredTraversal[<org.apache.xmlgraphics.image.loader.impl.ImageLoaderFactoryRawCCITTFax: org.apache.xmlgraphics.image.loader.spi.ImageLoader newImageLoader(org.apache.xmlgraphics.image.loader.ImageFlavor)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader
+  TriggeredTraversal[<org.apache.xmlgraphics.image.loader.impl.CompositeImageLoader: int getUsagePenalty()>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> getUsagePenalty
+  TriggeredTraversal[<org.apache.xmlgraphics.image.loader.impl.ImageLoaderFactoryInternalTIFF: org.apache.xmlgraphics.image.loader.spi.ImageLoader newImageLoader(org.apache.xmlgraphics.image.loader.ImageFlavor)>  reachable from <init>  (depth 7)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void preparePainting()>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> preparePainting
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: boolean drawImage(java.awt.Image,int,int,java.awt.image.ImageObserver)>  reachable from <init>  (depth 15)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: boolean drawImage(java.awt.Image,int,int,java.awt.image.ImageObserver,java.awt.Color)>  reachable from <init>  (depth 16)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: boolean drawImage(java.awt.Image,int,int,java.awt.image.ImageObserver,java.awt.Color,java.awt.image.RenderedImage)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: int processShape(java.awt.Shape,boolean)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> processShape
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: java.lang.String processPathIteratorToString(java.awt.geom.PathIterator)>  reachable from <init>  (depth 20)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> processShape -> processPathIterator -> processPathIteratorToString
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void processPathIteratorCached(java.awt.Shape)>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> processShape -> processPathIteratorCached
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void processPathIterator(java.awt.geom.PathIterator)>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> processShape -> processPathIterator
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void draw(java.awt.Shape)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void writeClip(java.awt.Shape)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> writeClip
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void applyPaint(java.awt.Paint,boolean)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> applyPaint
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void applyStroke(java.awt.Stroke)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> applyStroke
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void applyStroke(java.awt.Stroke,org.apache.xmlgraphics.ps.PSGenerator)>  reachable from <init>  (depth 19)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> applyStroke -> applyStroke
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void establishColor(java.awt.Color)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> establishColor
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void drawString(java.lang.String,float,float)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawString -> drawString
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void fill(java.awt.Shape)>  reachable from <init>  (depth 17)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> fillRect -> fill
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: void doDrawing(boolean,boolean,boolean)>  reachable from <init>  (depth 18)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> doDrawing
+  TriggeredTraversal[<org.apache.xmlgraphics.java2d.ps.PSGraphics2D: java.awt.GraphicsConfiguration getDeviceConfiguration()>  reachable from <init>  (depth 28)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> loadImage -> drawImage -> drawImage -> drawImage -> renderBitmapImage -> <init> -> <init> -> determineEncodedColorModel -> getTile -> genTile -> fillRasterFrom -> drawImage -> drawImage -> getDestinationColorModel -> getDeviceConfiguration
+  TriggeredTraversal[<org.apache.commons.io.input.ProxyInputStream$handleIOException__10: void accept(java.lang.Object)>  reachable from <init>  (depth 8)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> accept -> lambda$forAll$11 -> accept
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isEnabledForLevel(org.slf4j.event.Level)>  reachable from <init>  (depth 21)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isTraceEnabled()>  reachable from <init>  (depth 23)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isTraceEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled()>  reachable from <init>  (depth 23)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isDebugEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isDebugEnabled(org.slf4j.Marker)>  reachable from <init>  (depth 22)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> establishColor -> useColor -> convertColorToPS -> isDebugEnabled -> isDebugEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void debug(org.slf4j.Marker,java.lang.String)>  reachable from <init>  (depth 22)]
+      path: <init> -> <clinit> -> put -> equals -> next -> get -> get -> <init> -> processHttpStream -> getXmlProlog -> read -> readAsync -> run -> getBrokenLinkImage -> getBrokenLinkImage -> drawRect -> draw -> establishColor -> useColor -> convertColorToPS -> debug -> debug
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isInfoEnabled()>  reachable from <init>  (depth 23)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isInfoEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isWarnEnabled()>  reachable from <init>  (depth 23)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isWarnEnabled
+  TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: boolean isErrorEnabled()>  reachable from <init>  (depth 23)]
+      path: <init> -> <clinit> -> put -> equals -> toString -> compare -> newImageLoader -> <clinit> -> getLog -> getInstance -> getInstance -> apply -> <clinit> -> <clinit> -> getProvider -> performInitialization -> bind -> postBindCleanUp -> replayEvents -> replaySingleEvent -> isEnabledForLevel -> isEnabledForLevel -> isErrorEnabled
+
+$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-anim-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-awt-util-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-constants-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-css-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-dom-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-ext-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-i18n-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-parser-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-shared-resources-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-svg-dom-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-util-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/batik-xml-1.19.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/commons-io-2.17.0.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/commons-logging-1.3.0.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/xml-apis-1.4.01.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/xml-apis-ext-1.3.04.jar,$ARTIFACT_ROOT/experiments/SVG/mvn/batik/lib/xmlgraphics-commons-2.11.jar time= 17.8s  topology=208   methods(composite)=3299  traversals=178  triggered=178
+wrote findings JSON to $ARTIFACT_ROOT/experiments/SVG/mvn/batik/results/findings.json

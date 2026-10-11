@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/PDF/go/pdfcpu/results/ttt-analysis.txt",
+  "note": "traceable to the triggered traversals validateDict/validateObject on pdfcpu types.Object (the analysis reports 301 triggers and 9 composites), reached from api.ReadAndValidate \u2014 the API this PoV calls. The payload object is embedded in a minimal structurally valid PDF so the library is entered the way it would be by a file an attacker sends."
+}

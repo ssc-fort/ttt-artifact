@@ -1,0 +1,5 @@
+{
+  "kind": "ttt",
+  "param": "experiments/Regex/mvn/re2j/results/ttt-analysis.txt",
+  "note": "TTT-informed: targets the recursive AST traversal com.google.re2j.Compiler.compile(Regexp) / Simplify.simplify(Regexp) / Regexp.maxCap() (recursive over the nested Regexp AST). RE2/J is linear-time for MATCHING, but its COMPILER recurses over the nested Regexp tree."
+}
