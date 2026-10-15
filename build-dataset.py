@@ -116,6 +116,35 @@ PKGS = [
     ("npm", "js-yaml", "js-yaml@4.3.1", "https://www.npmjs.com/package/js-yaml/v/4.3.1"),
     ("npm", "yaml", "yaml@2.9.0", "https://www.npmjs.com/package/yaml/v/2.9.0"),
     ("npm", "jsonld", "jsonld@9.0.0", "https://www.npmjs.com/package/jsonld/v/9.0.0"),
+
+    # ---------------- go (module@version; keys are prefixed to avoid clashing with other ecosystems) ----------------
+    ("go", "go/asn1", "encoding/asn1 (Go stdlib)", None),
+    ("go", "go/cbor", "github.com/fxamacker/cbor/v2@v2.9.3", "https://pkg.go.dev/github.com/fxamacker/cbor/v2@v2.9.3"),
+    ("go", "go/expr", "github.com/expr-lang/expr@v1.17.8", "https://pkg.go.dev/github.com/expr-lang/expr@v1.17.8"),
+    ("go", "go/gqlparser", "github.com/vektah/gqlparser/v2@v2.5.36", "https://pkg.go.dev/github.com/vektah/gqlparser/v2@v2.5.36"),
+    ("go", "go/ion-go", "github.com/amazon-ion/ion-go@v1.5.0", "https://pkg.go.dev/github.com/amazon-ion/ion-go@v1.5.0"),
+    ("go", "go/json-gold", "github.com/piprate/json-gold@v0.8.0", "https://pkg.go.dev/github.com/piprate/json-gold@v0.8.0"),
+    ("go", "go/gojsonschema", "github.com/xeipuuv/gojsonschema@v1.2.0", "https://pkg.go.dev/github.com/xeipuuv/gojsonschema@v1.2.0"),
+    ("go", "go/jsonschema", "github.com/santhosh-tekuri/jsonschema/v6@v6.0.3", "https://pkg.go.dev/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3"),
+    ("go", "go/goldmark", "github.com/yuin/goldmark@v1.8.5", "https://pkg.go.dev/github.com/yuin/goldmark@v1.8.5"),
+    ("go", "go/msgpack", "github.com/vmihailenco/msgpack/v5@v5.4.1", "https://pkg.go.dev/github.com/vmihailenco/msgpack/v5@v5.4.1"),
+    ("go", "go/excelize", "github.com/xuri/excelize/v2@v2.11.0", "https://pkg.go.dev/github.com/xuri/excelize/v2@v2.11.0"),
+    ("go", "go/pdfcpu", "github.com/pdfcpu/pdfcpu@v0.15.0", "https://pkg.go.dev/github.com/pdfcpu/pdfcpu@v0.15.0"),
+    ("go", "go/gopickle", "github.com/nlpodyssey/gopickle@v0.3.0", "https://pkg.go.dev/github.com/nlpodyssey/gopickle@v0.3.0"),
+    ("go", "go/protobuf", "google.golang.org/protobuf@v1.36.12", "https://pkg.go.dev/google.golang.org/protobuf@v1.36.12"),
+    ("go", "go/regexp", "regexp (Go stdlib)", None),
+    ("go", "go/regexp2", "github.com/dlclark/regexp2/v2@v2.7.1", "https://pkg.go.dev/github.com/dlclark/regexp2/v2@v2.7.1"),
+    ("go", "go/canvas", "github.com/tdewolff/canvas@v0.0.0-20260829174008", "https://pkg.go.dev/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72"),
+    ("go", "go/oksvg", "github.com/srwiley/oksvg@v0.0.0-20221011165216", "https://pkg.go.dev/github.com/srwiley/oksvg@v0.0.0-20221011165216-be6e8873101c"),
+    ("go", "go/pongo2", "github.com/flosch/pongo2/v6@v6.1.0", "https://pkg.go.dev/github.com/flosch/pongo2/v6@v6.1.0"),
+    ("go", "go/text-template", "text/template (Go stdlib)", None),
+    ("go", "go/toml", "github.com/BurntSushi/toml@v1.6.0", "https://pkg.go.dev/github.com/BurntSushi/toml@v1.6.0"),
+    ("go", "go/sfnt", "golang.org/x/image/font/sfnt@v0.44.0", "https://pkg.go.dev/golang.org/x/image@v0.44.0/font/sfnt"),
+    ("go", "go/textlayout", "github.com/benoitkugler/textlayout@v0.3.2", "https://pkg.go.dev/github.com/benoitkugler/textlayout@v0.3.2"),
+    ("go", "go/typesetting", "github.com/go-text/typesetting@v0.3.4", "https://pkg.go.dev/github.com/go-text/typesetting@v0.3.4"),
+    ("go", "go/xpath", "github.com/antchfx/xpath@v1.3.8", "https://pkg.go.dev/github.com/antchfx/xpath@v1.3.8"),
+    ("go", "go/go-yaml", "github.com/goccy/go-yaml@v1.19.2", "https://pkg.go.dev/github.com/goccy/go-yaml@v1.19.2"),
+    ("go", "go/yaml.v3", "gopkg.in/yaml.v3@v3.0.1", "https://pkg.go.dev/gopkg.in/yaml.v3@v3.0.1"),
 ]
 
 # release-date per key (ISO yyyy-mm-dd). Fill in as fetched; "" -> shown as _pending_.
@@ -187,9 +216,22 @@ DATES = {
     "elementpath": "2026-06-28",
     "PyYAML": "2025-09-25",
     "PyLD": "2026-06-19",
+    # go module versions, from the `.info` document the module proxy serves for that version
+    # (https://proxy.golang.org/<module>/@v/<version>.info, `Time`), fetched 2026-10-15.
+    "go/cbor": "2026-08-18", "go/expr": "2026-02-14", "go/gqlparser": "2026-06-29",
+    "go/ion-go": "2024-06-06", "go/json-gold": "2026-02-23", "go/gojsonschema": "2019-10-15",
+    "go/jsonschema": "2026-06-28", "go/goldmark": "2026-07-28", "go/msgpack": "2023-10-26",
+    "go/excelize": "2026-07-06", "go/pdfcpu": "2026-08-11", "go/gopickle": "2023-11-28",
+    "go/protobuf": "2026-08-10", "go/regexp2": "2026-08-15", "go/canvas": "2026-08-29",
+    "go/oksvg": "2022-10-11", "go/pongo2": "2026-05-02", "go/toml": "2025-12-18",
+    "go/sfnt": "2026-07-08", "go/textlayout": "2026-03-04", "go/typesetting": "2026-02-25",
+    "go/xpath": "2026-07-20", "go/go-yaml": "2026-01-08", "go/yaml.v3": "2022-05-27",
     # builtins have no single release date:
     "re": "— (CPython stdlib)",
     "pickle": "— (CPython stdlib)",
+    "go/asn1": "— (Go stdlib)",
+    "go/regexp": "— (Go stdlib)",
+    "go/text-template": "— (Go stdlib)",
 }
 
 # ----------------------------------------------------------------------------------------------------
@@ -205,6 +247,8 @@ STAR_MIN = 100          # >=100 GitHub stars
 NPM_MIN  = 10_000       # >=10k weekly downloads
 PYPI_MIN = 10_000       # >=10k monthly downloads
 MVN_MIN  = 50           # >=50 dependent artifacts on Maven Central ("Used By")
+GO_MIN   = 50           # >=50 importing packages on pkg.go.dev ("Imported By")
+GO_CAP   = 20_000       # pkg.go.dev stops counting importers here and shows "20,000 packages"
 
 # key -> "owner/repo" that backs the artifact (None = not developed on GitHub).
 REPOS = {
@@ -236,6 +280,16 @@ REPOS = {
     "@msgpack/msgpack": "msgpack/msgpack-javascript", "exceljs": "exceljs/exceljs", "pdf-lib": "Hopding/pdf-lib",
     "protobufjs": "protobufjs/protobuf.js", "svgson": "elrumordelaluz/svgson", "smol-toml": "squirrelchat/smol-toml",
     "handlebars": "handlebars-lang/handlebars.js", "js-yaml": "nodeca/js-yaml", "yaml": "eemeli/yaml", "jsonld": "digitalbazaar/jsonld.js",
+    "go/cbor": "fxamacker/cbor", "go/expr": "expr-lang/expr", "go/gqlparser": "vektah/gqlparser",
+    "go/ion-go": "amazon-ion/ion-go", "go/json-gold": "piprate/json-gold",
+    "go/gojsonschema": "xeipuuv/gojsonschema", "go/jsonschema": "santhosh-tekuri/jsonschema",
+    "go/goldmark": "yuin/goldmark", "go/msgpack": "vmihailenco/msgpack", "go/excelize": "qax-os/excelize",
+    "go/pdfcpu": "pdfcpu/pdfcpu", "go/gopickle": "nlpodyssey/gopickle",
+    "go/protobuf": "protocolbuffers/protobuf-go", "go/regexp2": "dlclark/regexp2",
+    "go/canvas": "tdewolff/canvas", "go/oksvg": "srwiley/oksvg", "go/pongo2": "flosch/pongo2",
+    "go/toml": "BurntSushi/toml", "go/sfnt": "golang/image", "go/textlayout": "benoitkugler/textlayout",
+    "go/typesetting": "go-text/typesetting", "go/xpath": "antchfx/xpath", "go/go-yaml": "goccy/go-yaml",
+    "go/yaml.v3": "go-yaml/yaml",
 }
 
 # key -> GitHub star count (shields.io github/stars, fetched 2026-08-06). None where not on GitHub.
@@ -254,6 +308,13 @@ STARS = {
     "cbor-x": 390, "graphql": 20000, "ion-js": 364, "json5": 7100, "ajv": 15000, "marked": 37000,
     "@msgpack/msgpack": 1600, "exceljs": 15000, "pdf-lib": 8600, "protobufjs": 11000, "svgson": 473,
     "smol-toml": 298, "handlebars": 19000, "js-yaml": 6600, "yaml": 1691, "jsonld": 1800,
+    # go subjects (GitHub REST API, fetched 2026-10-15)
+    "go/cbor": 1094, "go/expr": 8043, "go/gqlparser": 559, "go/ion-go": 181, "go/json-gold": 315,
+    "go/gojsonschema": 2739, "go/jsonschema": 1285, "go/goldmark": 5058, "go/msgpack": 2676,
+    "go/excelize": 20993, "go/pdfcpu": 8865, "go/gopickle": 153, "go/protobuf": 3359,
+    "go/regexp2": 1192, "go/canvas": 1846, "go/oksvg": 185, "go/pongo2": 3082, "go/toml": 5022,
+    "go/sfnt": 552, "go/textlayout": 54, "go/typesetting": 161, "go/xpath": 742,
+    "go/go-yaml": 2239, "go/yaml.v3": 7017,
 }
 
 # key -> (value, unit) ecosystem-native reach.  unit: "dl/wk" (npm, api.npmjs.org, week of 2026-08),
@@ -271,11 +332,22 @@ REACH = {
     # headline artifacts (the remaining mvn subjects all clear the star bar, so reach is supplementary).
     "bcprov-jdk18on": (2600, "deps"), "spring-expression": (2100, "deps"), "pdfbox": (1300, "deps"),
     "snakeyaml": (6100, "deps"), "everit-json-schema": (134, "deps"), "tomlj": (91, "deps"), "SODS": (21, "deps"),
+    # go importing-package counts ("Imported By" on pkg.go.dev, fetched 2026-10-15), taken for the
+    # package the harness loads through where the module root is not itself an importable package.
+    "go/cbor": (2259, "importers"), "go/expr": (913, "importers"), "go/gqlparser": (4517, "importers"),
+    "go/ion-go": (9, "importers"), "go/json-gold": (385, "importers"),
+    "go/gojsonschema": (3124, "importers"), "go/jsonschema": (1552, "importers"),
+    "go/goldmark": (4155, "importers"), "go/msgpack": (2526, "importers"),
+    "go/excelize": (3468, "importers"), "go/pdfcpu": (504, "importers"), "go/gopickle": (20, "importers"),
+    "go/protobuf": (20_000, "importers"), "go/regexp2": (86, "importers"), "go/canvas": (270, "importers"),
+    "go/oksvg": (317, "importers"), "go/pongo2": (257, "importers"), "go/toml": (20_000, "importers"),
+    "go/sfnt": (452, "importers"), "go/textlayout": (12, "importers"), "go/typesetting": (205, "importers"),
+    "go/xpath": (296, "importers"), "go/go-yaml": (4802, "importers"), "go/yaml.v3": (20_000, "importers"),
 }
 
 # Packages whose relevance is well-established but whose passing metric was not machine-fetched this run.
 KNOWN_RELEVANT = {"openpyxl", "elementpath"}
-BUILTINS = {"re", "pickle"}
+BUILTINS = {"re", "pickle", "go/asn1", "go/regexp", "go/text-template"}
 
 
 def _humanize(n):
@@ -302,6 +374,8 @@ def reach_cell(key):
     if not r:
         return "—"
     val, unit = r
+    if unit == "importers" and val >= GO_CAP:
+        return f"≥{_humanize(GO_CAP)} {unit}"   # pkg.go.dev counts no further
     return f"{_humanize(val)} {unit}"
 
 
@@ -314,7 +388,7 @@ def relevant_cell(key):
     r = REACH.get(key)
     if r:
         val, unit = r
-        bar = {"dl/wk": NPM_MIN, "dl/mo": PYPI_MIN, "deps": MVN_MIN}[unit]
+        bar = {"dl/wk": NPM_MIN, "dl/mo": PYPI_MIN, "deps": MVN_MIN, "importers": GO_MIN}[unit]
         if val >= bar:
             return "✓"
     if key in KNOWN_RELEVANT:
@@ -332,31 +406,36 @@ def main():
                     f"{reach_cell(key)} | {relevant_cell(key)} |")
     filled = sum(1 for _, k, _, _ in PKGS if DATES.get(k))
     nrel = sum(1 for _, k, _, _ in PKGS if relevant_cell(k).startswith("✓"))
+    missed = [disp for _, k, disp, _ in PKGS if relevant_cell(k) == "✗"]
     doc = ("# Dataset — studied packages\n\n"
-           f"One row per package studied across the three ecosystems ({len(PKGS)} packages: "
+           f"One row per package studied across the four ecosystems ({len(PKGS)} packages: "
            f"{sum(1 for p in PKGS if p[0]=='mvn')} mvn + {sum(1 for p in PKGS if p[0]=='pypi')} pypi + "
-           f"{sum(1 for p in PKGS if p[0]=='npm')} npm). `package` links to the release page for that exact "
-           "version (Maven Central / PyPI / npm).\n\n"
+           f"{sum(1 for p in PKGS if p[0]=='npm')} npm + {sum(1 for p in PKGS if p[0]=='go')} go). "
+           "`package` links to the release page for that exact "
+           "version (Maven Central / PyPI / npm / pkg.go.dev).\n\n"
            "The **stars / reach / relevant?** columns show that these are packages that matter in practice: "
            f"a package is flagged **relevant** if it has ≥{STAR_MIN} GitHub stars *or* clears an "
            f"ecosystem-native usage bar (npm ≥{NPM_MIN:,}/wk, PyPI ≥{PYPI_MIN:,}/mo, "
-           f"Maven ≥{MVN_MIN} dependent artifacts). By this rule **{nrel}/{len(PKGS)}** qualify.\n\n"
+           f"Maven ≥{MVN_MIN} dependent artifacts, Go ≥{GO_MIN} importing packages). "
+           f"By this rule **{nrel}/{len(PKGS)}** qualify.\n\n"
            + "\n".join(rows) + "\n\n"
            f"_Release dates filled: {filled}/{len(PKGS)}. mvn dates = Maven Central repo1 upload date; "
-           "pypi = PyPI release date; npm = registry publish timestamp. `re`/`pickle` are CPython stdlib "
-           "(no standalone release)._\n\n"
+           "pypi = PyPI release date; npm = registry publish timestamp; go = the module proxy's `Time` for "
+           "that version. `re`/`pickle` are CPython stdlib and `encoding/asn1`, `regexp`, `text/template` "
+           "are Go stdlib (no standalone release)._\n\n"
            "**Relevance columns.** `stars` = GitHub stars of the backing repo (`n/a` = not developed on "
            "GitHub: snakeyaml is on Bitbucket, openpyxl on Heptapod). `reach` = ecosystem-native usage: "
-           "npm weekly downloads (`dl/wk`), Maven dependent-artifact count (`deps`); it is shown where "
+           "npm weekly downloads (`dl/wk`), Maven dependent-artifact count (`deps`), Go importing-package "
+           "count (`importers`); it is shown where "
            "collected and `—` otherwise (a package already past the star bar needs no reach number). "
-           "`relevant?` applies the either-bar rule above; `✓ (runtime)` marks the two built-ins that "
-           "ship inside CPython.\n\n"
+           "`relevant?` applies the either-bar rule above; `✓ (runtime)` marks the built-ins that ship "
+           "inside CPython or the Go toolchain.\n\n"
            "> **† openpyxl, elementpath** are established, heavily-used PyPI packages (openpyxl is a "
            "top-tier PyPI download; elementpath is a core dependency of `xmlschema`) whose PyPI monthly "
            "download figure was **not machine-fetched this run** — pypistats and shields' PyPI backend were "
            "rate-limited — so relevance is asserted on those grounds rather than a recorded number.  \n"
-           "> **SODS** is the one subject that misses **both** lenient bars (91 stars, 21 Maven dependents); "
-           "it is retained as a deliberately small-but-real ODF spreadsheet library.\n\n"
+           f"> **{', '.join(missed)}** miss **both** lenient bars and are retained as deliberately "
+           "small-but-real libraries for their format.\n\n"
            "## Notes on the relevance metrics — how they were located\n\n"
            "* **GitHub stars** (uniform signal, every backing repo): the shields.io endpoint "
            "`https://img.shields.io/github/stars/<owner>/<repo>.json` returns a compact `{\"value\":\"37k\"}` "
@@ -374,8 +453,15 @@ def main():
            "* **PyPI reach** = monthly downloads (pypistats.org / shields `pypi/dm`). These endpoints were "
            "rate-limited throughout this run, so no PyPI download numbers are recorded; PyPI relevance rests "
            "on GitHub stars (all pypi subjects clear the star bar except elementpath, see †).\n"
+           "* **Go reach** = the “Imported By” count on `https://pkg.go.dev/<pkg>?tab=importedby`, i.e. how "
+           "many packages in the module index import it — the Go analogue of the Maven dependent count. "
+           "Where the module root is not itself an importable package (pdfcpu, protobuf, ion-go, json-gold, "
+           "gopickle, x/image, textlayout, typesetting) the count is taken for the package the harness "
+           f"loads through. pkg.go.dev stops counting at {GO_CAP:,}, shown as `≥{GO_CAP//1000}K`. Release "
+           "dates come from the module proxy, `https://proxy.golang.org/<module>/@v/<version>.info`.\n"
            "* **Thresholds** are set as named constants at the top of `build-dataset.py` "
-           f"(`STAR_MIN={STAR_MIN}`, `NPM_MIN={NPM_MIN}`, `PYPI_MIN={PYPI_MIN}`, `MVN_MIN={MVN_MIN}`) and can "
+           f"(`STAR_MIN={STAR_MIN}`, `NPM_MIN={NPM_MIN}`, `PYPI_MIN={PYPI_MIN}`, `MVN_MIN={MVN_MIN}`, "
+           f"`GO_MIN={GO_MIN}`) and can "
            "be tightened/loosened there; the table and this summary recompute automatically.\n")
     with open(os.path.join(HERE, "dataset.md"), "w", encoding="utf-8") as f:
         f.write(doc)

@@ -176,7 +176,7 @@ pypi,markdown-it-py--01-nested-blockquote.md,timeout,timeout,,reviewer-a,6455c3a
 pypi,markdown-it-py--02-nested-brackets.md,timeout,timeout,,reviewer-a,bf779fb2bb08bc34051f9c3740f8ae98885657a725e71ec78828041c05cc13c1,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-13T20:09:26+12:00
 pypi,markdown-it-py--03-nested-emphasis.md,timeout,timeout,,reviewer-a,381462bc63c2eeb88d3aeb45574cc5ce7d92b1ba62933f0eb3be15f7336f5eed,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-13T20:09:27+12:00
 pypi,markdown-it-py--04-wide-paragraphs.md,timeout,timeout,,reviewer-a,b360f0cce80e6a96e63fe1dc583b74841816c97eef00bd78b03446dfe6f22879,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-13T20:09:28+12:00
-pypi,msgpack--01-nested-array.md,timeout,stackoverflow/deep,StackError,reviewer-a,4d98d67e331363d0b855483846611565b5e3134b51e79a2b2a12c32a811ce5cf,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-14T10:38:44+12:00
+pypi,msgpack--01-nested-array.md,timeout,domain-error/bound,StackError,reviewer-b,4d98d67e331363d0b855483846611565b5e3134b51e79a2b2a12c32a811ce5cf,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-10-15T11:45:24+13:00
 pypi,msgpack--02-big-length-array.md,domain-error,domain-error/bound,ValueError,reviewer-b,e6d4fcf1be69bac10f299175ad0876079c23881afb684c788579ef08e35fdfec,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-10-05T14:41:18+13:00
 pypi,odfpy--01-nested-list.md,timeout,timeout,,reviewer-a,80de4e2a72416dcb0cf578d750833a26d3ec48a8aa08bb12ff5bf32a3cde7b35,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-13T20:10:24+12:00
 pypi,odfpy--02-wide-paragraphs.md,timeout,timeout,,reviewer-a,7a61aa7d7dbf95d0c69d62fa2545db17a6472ede0095ab6c0757a817dd322350,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-13T20:10:25+12:00
@@ -204,7 +204,8 @@ pypi,svgelements--01-nested-groups.md,stackoverflow,stackoverflow/medium,Recursi
 pypi,svgelements--02-nested-svg.md,stackoverflow,stackoverflow/medium,RecursionError,reviewer-a,4ff0a979427730de6f437f21ca3e7a63def1ccd9da17f91bdcb83eba08074e02,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-13T20:12:15+12:00
 pypi,svgelements--03-wide-rects.md,timeout,timeout,,reviewer-a,f43f29930236a85e5e00202ae4612bde66306cdb4e62fab16487e741f2aee0b1,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-13T20:12:17+12:00
 pypi,tomlkit--01-nested-array.md,timeout,domain-error/bound,ParseError,reviewer-b,3b2f429faebfa52eb8a7213a668f997075f3b6d695cb2ca2c4e80395d72c288a,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-10-05T14:45:16+13:00
-pypi,tomlkit--02-nested-inline-table.md,timeout,timeout,ParseError,reviewer-a,ee7c697b16f15d3a366834d0ecb6cb361f49ad12432947c99195a8072c7edf08,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-08-13T20:12:35+12:00
+pypi,tomlkit--02-nested-inline-table.md,timeout,domain-error/bound,"ParseError
+reclassified",reviewer-b,ee7c697b16f15d3a366834d0ecb6cb361f49ad12432947c99195a8072c7edf08,04f12bbaf9db0ef7eb386f9722ec4569f0da5f67,2026-10-15T11:46:15+13:00
 npm,ajv--01-recursive-ref.md,timeout,timeout,,reviewer-a,929b6861f47ceca706c8c3b4b6f72b641f9885ed029700f7f8fbd91eb0d890d0,5ab038ae22442bd12fca120027b864bf24749f43,2026-09-04T08:37:43+12:00
 npm,ajv--02-nested-anyof.md,stackoverflow,stackoverflow/shallow,,reviewer-a,53de8d395753ab5bf8e6561265448a270da6213013ac42d75b9780e3c56b37a5,5ab038ae22442bd12fca120027b864bf24749f43,2026-09-04T08:39:12+12:00
 npm,ajv--03-deep-nested.md,stackoverflow,stackoverflow/medium,,reviewer-a,10c168daf660d4be82212efe251e3c1572c779cc2cd28626fc1902150182803e,5ab038ae22442bd12fca120027b864bf24749f43,2026-09-04T08:39:21+12:00
@@ -239,7 +240,7 @@ npm,marked--02-nested-brackets.md,timeout,timeout,,reviewer-a,97a4d6efc1cd8b9773
 npm,marked--03-nested-emphasis.md,timeout,timeout,,reviewer-a,3972eaffa8bfdbd0bb1f6fd2a39080a632d6bad57003d15c6e726ecd1a9f1623,5ab038ae22442bd12fca120027b864bf24749f43,2026-09-04T08:43:09+12:00
 npm,marked--04-wide-paragraphs.md,timeout,timeout,,reviewer-a,928b9ef313c47add3956a51bb3fc37315ec6f234d3516a7017ac6ab8492a4012,5ab038ae22442bd12fca120027b864bf24749f43,2026-09-04T08:43:10+12:00
 npm,msgpack--01-nested-array.md,timeout,timeout,,reviewer-a,a9da76502dcdf823be69891e1824b64e2c61824236eed4c30140fa8a92f423d7,5ab038ae22442bd12fca120027b864bf24749f43,2026-09-04T08:43:12+12:00
-npm,msgpack--02-big-length-array.md,domain-error,domain-error/unknown,,reviewer-b,17c41e5404cc6b474ff65498b44b15cfbdb41608b17ba53415dc40faf8a911d1,5ab038ae22442bd12fca120027b864bf24749f43,2026-10-05T14:58:53+13:00
+npm,msgpack--02-big-length-array.md,domain-error,domain-error/bound,,reviewer-b,17c41e5404cc6b474ff65498b44b15cfbdb41608b17ba53415dc40faf8a911d1,5ab038ae22442bd12fca120027b864bf24749f43,2026-10-15T11:52:47+13:00
 npm,pdf-lib--01-nested-array.md,timeout,timeout,,reviewer-a,88a6f4c6dae349bf9a556c3ef30881dbfd631eb3ee8175ac3e6749d4d3032678,5ab038ae22442bd12fca120027b864bf24749f43,2026-09-04T08:43:21+12:00
 npm,pdf-lib--02-wide-array.md,timeout,timeout,,reviewer-a,318f23efe06fd02c6b4b8d0d0e41e00495815d867d2161313f1d213fe5e33725,5ab038ae22442bd12fca120027b864bf24749f43,2026-09-04T08:43:23+12:00
 npm,protobufjs--01-nested-groups.md,timeout,domain-error/bound,,reviewer-b,851b0517f37ed731ce2c3334bcfc145df982bd7b2e2a3afe4260312ca5b06f95,5ab038ae22442bd12fca120027b864bf24749f43,2026-10-05T15:00:53+13:00

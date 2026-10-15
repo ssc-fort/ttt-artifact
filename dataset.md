@@ -1,8 +1,8 @@
 # Dataset — studied packages
 
-One row per package studied across the three ecosystems (69 packages: 32 mvn + 21 pypi + 16 npm). `package` links to the release page for that exact version (Maven Central / PyPI / npm).
+One row per package studied across the four ecosystems (96 packages: 32 mvn + 21 pypi + 16 npm + 27 go). `package` links to the release page for that exact version (Maven Central / PyPI / npm / pkg.go.dev).
 
-The **stars / reach / relevant?** columns show that these are packages that matter in practice: a package is flagged **relevant** if it has ≥100 GitHub stars *or* clears an ecosystem-native usage bar (npm ≥10,000/wk, PyPI ≥10,000/mo, Maven ≥50 dependent artifacts). By this rule **68/69** qualify.
+The **stars / reach / relevant?** columns show that these are packages that matter in practice: a package is flagged **relevant** if it has ≥100 GitHub stars *or* clears an ecosystem-native usage bar (npm ≥10,000/wk, PyPI ≥10,000/mo, Maven ≥50 dependent artifacts, Go ≥50 importing packages). By this rule **94/96** qualify.
 
 | package-manager | package | release-date | stars | reach | relevant? |
 |---|---|---|---:|---:|:---:|
@@ -75,13 +75,40 @@ The **stars / reach / relevant?** columns show that these are packages that matt
 | npm | [js-yaml@4.3.1](https://www.npmjs.com/package/js-yaml/v/4.3.1) | 2026-07-31 | 6.6K | 290.3M dl/wk | ✓ |
 | npm | [yaml@2.9.0](https://www.npmjs.com/package/yaml/v/2.9.0) | 2026-05-11 | 1.7K | 150M dl/wk | ✓ |
 | npm | [jsonld@9.0.0](https://www.npmjs.com/package/jsonld/v/9.0.0) | 2025-11-21 | 1.8K | 211K dl/wk | ✓ |
+| go | encoding/asn1 (Go stdlib) | — (Go stdlib) | — | — | ✓ (runtime) |
+| go | [github.com/fxamacker/cbor/v2@v2.9.3](https://pkg.go.dev/github.com/fxamacker/cbor/v2@v2.9.3) | 2026-08-18 | 1.1K | 2.3K importers | ✓ |
+| go | [github.com/expr-lang/expr@v1.17.8](https://pkg.go.dev/github.com/expr-lang/expr@v1.17.8) | 2026-02-14 | 8K | 913 importers | ✓ |
+| go | [github.com/vektah/gqlparser/v2@v2.5.36](https://pkg.go.dev/github.com/vektah/gqlparser/v2@v2.5.36) | 2026-06-29 | 559 | 4.5K importers | ✓ |
+| go | [github.com/amazon-ion/ion-go@v1.5.0](https://pkg.go.dev/github.com/amazon-ion/ion-go@v1.5.0) | 2024-06-06 | 181 | 9 importers | ✓ |
+| go | [github.com/piprate/json-gold@v0.8.0](https://pkg.go.dev/github.com/piprate/json-gold@v0.8.0) | 2026-02-23 | 315 | 385 importers | ✓ |
+| go | [github.com/xeipuuv/gojsonschema@v1.2.0](https://pkg.go.dev/github.com/xeipuuv/gojsonschema@v1.2.0) | 2019-10-15 | 2.7K | 3.1K importers | ✓ |
+| go | [github.com/santhosh-tekuri/jsonschema/v6@v6.0.3](https://pkg.go.dev/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3) | 2026-06-28 | 1.3K | 1.6K importers | ✓ |
+| go | [github.com/yuin/goldmark@v1.8.5](https://pkg.go.dev/github.com/yuin/goldmark@v1.8.5) | 2026-07-28 | 5.1K | 4.2K importers | ✓ |
+| go | [github.com/vmihailenco/msgpack/v5@v5.4.1](https://pkg.go.dev/github.com/vmihailenco/msgpack/v5@v5.4.1) | 2023-10-26 | 2.7K | 2.5K importers | ✓ |
+| go | [github.com/xuri/excelize/v2@v2.11.0](https://pkg.go.dev/github.com/xuri/excelize/v2@v2.11.0) | 2026-07-06 | 21K | 3.5K importers | ✓ |
+| go | [github.com/pdfcpu/pdfcpu@v0.15.0](https://pkg.go.dev/github.com/pdfcpu/pdfcpu@v0.15.0) | 2026-08-11 | 8.9K | 504 importers | ✓ |
+| go | [github.com/nlpodyssey/gopickle@v0.3.0](https://pkg.go.dev/github.com/nlpodyssey/gopickle@v0.3.0) | 2023-11-28 | 153 | 20 importers | ✓ |
+| go | [google.golang.org/protobuf@v1.36.12](https://pkg.go.dev/google.golang.org/protobuf@v1.36.12) | 2026-08-10 | 3.4K | ≥20K importers | ✓ |
+| go | regexp (Go stdlib) | — (Go stdlib) | — | — | ✓ (runtime) |
+| go | [github.com/dlclark/regexp2/v2@v2.7.1](https://pkg.go.dev/github.com/dlclark/regexp2/v2@v2.7.1) | 2026-08-15 | 1.2K | 86 importers | ✓ |
+| go | [github.com/tdewolff/canvas@v0.0.0-20260829174008](https://pkg.go.dev/github.com/tdewolff/canvas@v0.0.0-20260829174008-0338c272fe72) | 2026-08-29 | 1.8K | 270 importers | ✓ |
+| go | [github.com/srwiley/oksvg@v0.0.0-20221011165216](https://pkg.go.dev/github.com/srwiley/oksvg@v0.0.0-20221011165216-be6e8873101c) | 2022-10-11 | 185 | 317 importers | ✓ |
+| go | [github.com/flosch/pongo2/v6@v6.1.0](https://pkg.go.dev/github.com/flosch/pongo2/v6@v6.1.0) | 2026-05-02 | 3.1K | 257 importers | ✓ |
+| go | text/template (Go stdlib) | — (Go stdlib) | — | — | ✓ (runtime) |
+| go | [github.com/BurntSushi/toml@v1.6.0](https://pkg.go.dev/github.com/BurntSushi/toml@v1.6.0) | 2025-12-18 | 5K | ≥20K importers | ✓ |
+| go | [golang.org/x/image/font/sfnt@v0.44.0](https://pkg.go.dev/golang.org/x/image@v0.44.0/font/sfnt) | 2026-07-08 | 552 | 452 importers | ✓ |
+| go | [github.com/benoitkugler/textlayout@v0.3.2](https://pkg.go.dev/github.com/benoitkugler/textlayout@v0.3.2) | 2026-03-04 | 54 | 12 importers | ✗ |
+| go | [github.com/go-text/typesetting@v0.3.4](https://pkg.go.dev/github.com/go-text/typesetting@v0.3.4) | 2026-02-25 | 161 | 205 importers | ✓ |
+| go | [github.com/antchfx/xpath@v1.3.8](https://pkg.go.dev/github.com/antchfx/xpath@v1.3.8) | 2026-07-20 | 742 | 296 importers | ✓ |
+| go | [github.com/goccy/go-yaml@v1.19.2](https://pkg.go.dev/github.com/goccy/go-yaml@v1.19.2) | 2026-01-08 | 2.2K | 4.8K importers | ✓ |
+| go | [gopkg.in/yaml.v3@v3.0.1](https://pkg.go.dev/gopkg.in/yaml.v3@v3.0.1) | 2022-05-27 | 7K | ≥20K importers | ✓ |
 
-_Release dates filled: 69/69. mvn dates = Maven Central repo1 upload date; pypi = PyPI release date; npm = registry publish timestamp. `re`/`pickle` are CPython stdlib (no standalone release)._
+_Release dates filled: 96/96. mvn dates = Maven Central repo1 upload date; pypi = PyPI release date; npm = registry publish timestamp; go = the module proxy's `Time` for that version. `re`/`pickle` are CPython stdlib and `encoding/asn1`, `regexp`, `text/template` are Go stdlib (no standalone release)._
 
-**Relevance columns.** `stars` = GitHub stars of the backing repo (`n/a` = not developed on GitHub: snakeyaml is on Bitbucket, openpyxl on Heptapod). `reach` = ecosystem-native usage: npm weekly downloads (`dl/wk`), Maven dependent-artifact count (`deps`); it is shown where collected and `—` otherwise (a package already past the star bar needs no reach number). `relevant?` applies the either-bar rule above; `✓ (runtime)` marks the two built-ins that ship inside CPython.
+**Relevance columns.** `stars` = GitHub stars of the backing repo (`n/a` = not developed on GitHub: snakeyaml is on Bitbucket, openpyxl on Heptapod). `reach` = ecosystem-native usage: npm weekly downloads (`dl/wk`), Maven dependent-artifact count (`deps`), Go importing-package count (`importers`); it is shown where collected and `—` otherwise (a package already past the star bar needs no reach number). `relevant?` applies the either-bar rule above; `✓ (runtime)` marks the built-ins that ship inside CPython or the Go toolchain.
 
 > **† openpyxl, elementpath** are established, heavily-used PyPI packages (openpyxl is a top-tier PyPI download; elementpath is a core dependency of `xmlschema`) whose PyPI monthly download figure was **not machine-fetched this run** — pypistats and shields' PyPI backend were rate-limited — so relevance is asserted on those grounds rather than a recorded number.  
-> **SODS** is the one subject that misses **both** lenient bars (91 stars, 21 Maven dependents); it is retained as a deliberately small-but-real ODF spreadsheet library.
+> **com.github.miachm.sods:SODS:1.10.1, github.com/benoitkugler/textlayout@v0.3.2** miss **both** lenient bars and are retained as deliberately small-but-real libraries for their format.
 
 ## Notes on the relevance metrics — how they were located
 
@@ -89,4 +116,5 @@ _Release dates filled: 69/69. mvn dates = Maven Central repo1 upload date; pypi 
 * **npm reach** = weekly downloads from the npm downloads API, `https://api.npmjs.org/downloads/point/last-week/<pkg>` (`{"downloads":N}`); reliable, one call per package. Collected for all 14 npm subjects.
 * **Maven reach** = the dependent-artifact count shown as “Used By (N)” on the `https://mvnrepository.com/artifact/<group>/<artifact>` page (HTML). Collected for the low-star / non-GitHub Maven subjects (everit-json-schema, snakeyaml, SODS, tomlj) plus a few headline artifacts (bcprov, spring-expression, pdfbox); the remaining Maven subjects already clear the star bar, so their reach is supplementary and left `—`.
 * **PyPI reach** = monthly downloads (pypistats.org / shields `pypi/dm`). These endpoints were rate-limited throughout this run, so no PyPI download numbers are recorded; PyPI relevance rests on GitHub stars (all pypi subjects clear the star bar except elementpath, see †).
-* **Thresholds** are set as named constants at the top of `build-dataset.py` (`STAR_MIN=100`, `NPM_MIN=10000`, `PYPI_MIN=10000`, `MVN_MIN=50`) and can be tightened/loosened there; the table and this summary recompute automatically.
+* **Go reach** = the “Imported By” count on `https://pkg.go.dev/<pkg>?tab=importedby`, i.e. how many packages in the module index import it — the Go analogue of the Maven dependent count. Where the module root is not itself an importable package (pdfcpu, protobuf, ion-go, json-gold, gopickle, x/image, textlayout, typesetting) the count is taken for the package the harness loads through. pkg.go.dev stops counting at 20,000, shown as `≥20K`. Release dates come from the module proxy, `https://proxy.golang.org/<module>/@v/<version>.info`.
+* **Thresholds** are set as named constants at the top of `build-dataset.py` (`STAR_MIN=100`, `NPM_MIN=10000`, `PYPI_MIN=10000`, `MVN_MIN=50`, `GO_MIN=50`) and can be tightened/loosened there; the table and this summary recompute automatically.
