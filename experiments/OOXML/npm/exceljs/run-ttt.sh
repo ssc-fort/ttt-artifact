@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Jelly-backed JS TTT analysis (npm/ttt_js.js: @babel topology + @cs-au-dk/jelly call graph for
+# Jelly-backed JS TTT analysis (ttt/npm/ttt_js.js: @babel topology + @cs-au-dk/jelly call graph for
 # recursion & trigger) on the npm package "exceljs", writing this directory's results/{ttt-analysis.txt, findings.json}. Needs node + npm. Instances are added separately.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ROOT="$(cd "$HERE/../../../.." && pwd)"          # repo root (contains npm/)
-ANALYZER="$ROOT/npm/ttt_js.js"
+ROOT="$(cd "$HERE/../../../.." && pwd)"          # repo root (contains ttt/npm/)
+ANALYZER="$ROOT/ttt/npm/ttt_js.js"
 PKG="exceljs"
 
-[ -x "$ROOT/npm/node_modules/.bin/jelly" ] || (cd "$ROOT/npm" && npm install --no-audit --no-fund >/dev/null 2>&1)
+[ -x "$ROOT/ttt/npm/node_modules/.bin/jelly" ] || (cd "$ROOT/ttt/npm" && npm install --no-audit --no-fund >/dev/null 2>&1)
 [ -d "$HERE/node_modules/$PKG" ] || (cd "$HERE" && npm install --no-audit --no-fund >/dev/null 2>&1)
 
 mkdir -p "$HERE/results"

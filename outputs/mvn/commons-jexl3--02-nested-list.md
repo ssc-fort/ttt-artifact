@@ -3,7 +3,7 @@
 - **pov**: `EL/mvn/commons-jexl3/instances/02-nested-list/pov`
 - **timestamp**: 2026-08-12T22:29:13+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.jexl.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jexl.Main`)
 
 ## trace
 
@@ -62,7 +62,7 @@ java.lang.IllegalArgumentException
 	at org.apache.commons.jexl3.internal.Interpreter.interpret(Interpreter.java:781)
 	at org.apache.commons.jexl3.internal.Script.execute(Script.java:255)
 	at org.apache.commons.jexl3.internal.Script.evaluate(Script.java:247)
-	at anon.pov.jexl.Main.consume(Main.java:137)
-	at anon.pov.jexl.Main.main(Main.java:99)
+	at io.github.ssc_fort.pov.jexl.Main.consume(Main.java:137)
+	at io.github.ssc_fort.pov.jexl.Main.main(Main.java:99)
 --- other exception stacktrace ends here --- 
 ```

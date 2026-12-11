@@ -1,0 +1,39 @@
+TTT static analysis: mossadal-math-parser-v1.3.16
+========================================
+53 classes, 283 callables, 924 call edges, 180 entry points
+6 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #3  [B (recursive descent)]  mutual recursion  (3 members)
+    \MathParser\StdMathParser::parse   (StdMathParser.php:52)
+    \MathParser\RationalMathParser::parse   (RationalMathParser.php:53)
+    \MathParser\ComplexMathParser::parse   (ComplexMathParser.php:35)
+  reachable from: \MathParser\StdMathParser::parse, \MathParser\RationalMathParser::parse, \MathParser\ComplexMathParser::parse
+  guard-like conditions: none found
+
+CYCLE #1  [B (recursive descent)]  mutual recursion  (2 members)
+    \MathParser\Parsing\Nodes\FunctionNode::compareTo   (FunctionNode.php:73)
+    \MathParser\Parsing\Nodes\ExpressionNode::compareTo   (ExpressionNode.php:227)
+  reachable from: \MathParser\Parsing\Nodes\FunctionNode::compareTo, \MathParser\Parsing\Nodes\ExpressionNode::compareTo
+  guard-like conditions: none found
+
+CYCLE #2  [B (recursive descent)]  mutual recursion  (2 members)
+    \MathParser\Parsing\Nodes\Factories\ExponentiationNodeFactory::doubleExponentiation   (ExponentiationNodeFactory.php:116)
+    \MathParser\Parsing\Nodes\Factories\ExponentiationNodeFactory::makeNode   (ExponentiationNodeFactory.php:54)
+  reachable from: \MathParser\Parsing\Nodes\Factories\ExponentiationNodeFactory::makeNode
+  guard-like conditions: none found
+
+CYCLE #0  [B (recursive descent)]  self-recursive  (1 members)
+    \MathParser\AbstractMathParser::setSimplifying   (AbstractMathParser.php:29)
+  reachable from: \MathParser\AbstractMathParser::setSimplifying
+  guard-like conditions: none found
+
+CYCLE #4  [B (recursive descent)]  self-recursive  (1 members)
+    \MathParser\Extensions\Complex::powi   (Complex.php:358)
+  reachable from: \MathParser\Extensions\Complex::pow
+  guard-like conditions: none found
+
+CYCLE #5  [B (recursive descent)]  self-recursive  (1 members)
+    \MathParser\Parsing\Nodes\Node::complexity   (Node.php:177)
+  reachable from: \MathParser\Interpreting\LaTeXPrinter::visitFunctionNode
+  guard-like conditions: none found
+

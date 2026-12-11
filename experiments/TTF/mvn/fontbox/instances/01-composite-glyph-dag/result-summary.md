@@ -10,7 +10,7 @@
 
 Each level mints a TrueType font whose composite glyph names the same component **5 times**, nested
 `depth` deep — a shared-node DAG, not a tree. `generate(depth)` builds the font in process
-(`TtfGen.java`, a Java port of `go-ttt/ttfgen/ttfgen.go`), so nothing needs Python or fontTools.
+(`TtfGen.java`, a Java port of `ttt/go/ttfgen/ttfgen.go`), so nothing needs Python or fontTools.
 
 Naming the same child more than once is valid OpenType — it is how stacked diacritics are built — so
 the graph is acyclic and no cycle guard fires. fontbox expands the outline **per path** rather than

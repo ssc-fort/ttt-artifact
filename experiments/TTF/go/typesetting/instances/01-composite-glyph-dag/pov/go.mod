@@ -2,11 +2,11 @@ module typesetting-composite-dag
 
 go 1.26.4
 
-replace go-ttt => ../../../../../../../go-ttt
+replace github.com/ssc-fort/go-ttt => ../../../../../../../ttt/go
 
 require (
 	github.com/go-text/typesetting v0.3.4
-	go-ttt v0.0.0
+	github.com/ssc-fort/go-ttt v0.0.0
 )
 
 require golang.org/x/image v0.23.0 // indirect

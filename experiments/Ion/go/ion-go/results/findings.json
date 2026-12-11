@@ -12,9 +12,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/amazon-ion/ion-go/ion.datagram).Append (parameter) at $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:68:4"
+        "ALIASED: (*github.com/amazon-ion/ion-go/ion.datagram).Append (parameter) at /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:68:4"
       ],
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:63:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:63:2"
     }
   ],
   "traversals": [
@@ -23,70 +23,70 @@
       "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:343:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:343:19"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeMap",
       "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:262:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:262:19"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodePtr",
       "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:254:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:254:19"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeSlice",
       "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:318:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:318:19"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeStruct",
       "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:369:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:369:19"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeValue",
       "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:195:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:195:19"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeWithAnnotation",
       "componentType": "github.com/amazon-ion/ion-go/ion.Encoder",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:463:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:463:19"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.container).EmitTo",
       "componentType": "github.com/amazon-ion/ion-go/ion.container",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:98:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:98:21"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.datagram).EmitTo",
       "componentType": "github.com/amazon-ion/ion-go/ion.datagram",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:75:20"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:75:20"
     },
     {
       "method": "(*github.com/amazon-ion/ion-go/ion.lst).WriteTo",
       "componentType": "github.com/amazon-ion/ion-go/ion.Writer",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/symboltable.go:421:15"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/symboltable.go:421:15"
     }
   ],
   "triggeredTraversals": [
@@ -306,154 +306,154 @@
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decode",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:185:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:185:21"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeBoolTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:367:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:367:40"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeDecimalTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:498:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:498:40"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeFloatTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:471:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:471:40"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeIntTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:430:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:430:40"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeLobTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:622:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:622:40"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeMap",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:236:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:236:26"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSlice",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:260:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:260:25"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSliceTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:782:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:782:40"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStringTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:588:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:588:40"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:636:32"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:636:32"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToMap",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:746:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:746:24"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToStruct",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:679:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:679:25"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeSymbolTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:563:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:563:40"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeTimestampTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:531:41"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:531:41"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeTo",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:320:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:320:24"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Decoder).decodeToStructWithAnnotation",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:899:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:899:25"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeArray",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:357:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:357:26"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeMap",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:284:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:284:26"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodePtr",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:258:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:258:22"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeSlice",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:328:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:328:22"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeStruct",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:373:33"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:373:33"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeValue",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:233:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:233:21"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.Encoder).encodeWithAnnotation",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:484:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:484:22"
     },
     {
       "func": "(*github.com/amazon-ion/ion-go/ion.textWriter).beginValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/amazon-ion/ion-go/ion.ctxstack).peek (slice index) at $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/ctx.go:66:14"
+        "(*github.com/amazon-ion/ion-go/ion.ctxstack).peek (slice index) at /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/ctx.go:66:14"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/textwriter.go:315:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/textwriter.go:315:24"
     }
   ],
   "entryPoints": 307

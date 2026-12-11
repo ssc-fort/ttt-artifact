@@ -8,7 +8,7 @@ ROOT="$(cd "$HERE/../../../.." && pwd)"
 MAX="${1:-20}"; CAP="${2:-8000}"; REPEATS="${3:-3}"
 
 echo "installing the analyzer into the local repo (provides harness classes)…"
-( cd "$ROOT" && mvn -q -DskipTests install )
+( cd "$ROOT/ttt/mvn" && mvn -q -DskipTests install )
 
 echo "running the JSON-LD sweep (depths 1..$MAX, cap ${CAP}ms, $REPEATS repeats)…"
 mvn -f "$HERE/bench/pom.xml" -q compile exec:java -Dexec.args="$MAX $CAP $REPEATS $HERE"

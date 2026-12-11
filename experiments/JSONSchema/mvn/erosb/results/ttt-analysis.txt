@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/JSONSchema/mvn/erosb/lib/everit-json-schema-1.14.6.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/JSONSchema/mvn/erosb/lib/everit-json-schema-1.14.6.jar
 time: 11.4 s
 ==================================================================
 
@@ -771,5 +771,5 @@ TRIGGER   — traversals reachable from the entry point  [217]
   TriggeredTraversal[<com.google.re2j.Regexp: void appendTo(java.lang.StringBuilder)>  reachable from validate  (depth 9)]
       path: validate -> performValidation -> visit -> visit -> accept -> visitNumberSchema -> ifPassesTypeCheck -> toString -> appendTo
 
-$ARTIFACT_ROOT/experiments/JSONSchema/mvn/erosb/lib/everit-json-schema-1.14.6.jar time= 11.4s  topology=55    methods(composite)=1021  traversals=217  triggered=217
-wrote findings JSON to $ARTIFACT_ROOT/experiments/JSONSchema/mvn/erosb/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/JSONSchema/mvn/erosb/lib/everit-json-schema-1.14.6.jar time= 11.4s  topology=55    methods(composite)=1021  traversals=217  triggered=217
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/JSONSchema/mvn/erosb/results/findings.json

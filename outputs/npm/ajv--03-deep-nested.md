@@ -22,7 +22,7 @@ input at level 25 is 23143 bytes, generated in 30ms and consumed in 115092ms
 input at level 26 started
 ...
 RangeError: Maximum call stack size exceeded
-    at validate0 (eval at compileSchema ($ARTIFACT_ROOT/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/index.js:89:30), <anonymous>:3:254)
-    at validate0 (eval at compileSchema ($ARTIFACT_ROOT/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/index.js:89:30), <anonymous>:3:14344)
-    at validate0 (eval at compileSchema ($ARTIFACT_ROOT/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/index.js:89:30), <anonymous>:3:14344)
+    at validate0 (eval at compileSchema (/Users/jens/Development/TTT2.0/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/index.js:89:30), <anonymous>:3:254)
+    at validate0 (eval at compileSchema (/Users/jens/Development/TTT2.0/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/index.js:89:30), <anonymous>:3:14344)
+    at validate0 (eval at compileSchema (/Users/jens/Development/TTT2.0/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/index.js:89:30), <anonymous>:3:14344)
 ```

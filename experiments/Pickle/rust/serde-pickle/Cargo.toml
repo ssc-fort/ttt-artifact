@@ -1,0 +1,18 @@
+[package]
+name = "pov-serde-pickle"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde-pickle = "=1.2.0"
+
+[[bin]]
+name = "pov-01-serde"
+path = "instances/01-serde/pov/main.rs"
+
+[[bin]]
+name = "pov-02-value"
+path = "instances/02-value/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

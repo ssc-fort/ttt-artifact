@@ -1,0 +1,151 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): Markdig@1.6.0
+assemblies: Markdig 1.6.0.0
+call graph: 2364 methods, 7262 edges (CHA)
+time: 0.3 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [18]
+  Markdig.MarkdownPipeline -> Markdig.MarkdownPipeline [INDIRECT] (_rendererCache via HtmlRendererCache)
+  Markdig.MarkdownPipeline -> Markdig.MarkdownPipeline [INDIRECT] (_rendererCacheForCustomWriter via HtmlRendererCache)
+  Markdig.MarkdownPipeline/HtmlRendererCache -> Markdig.MarkdownPipeline/HtmlRendererCache [INDIRECT] (_pipeline via MarkdownPipeline)
+  Markdig.Syntax.ContainerBlock -> Markdig.Syntax.Block [INDIRECT] (_children via BlockWrapper)
+  Markdig.Syntax.ContainerBlock/BlockComparerWrapper -> System.Collections.Generic.IComparer`1 [FIELD] (_comparer)
+  Markdig.Syntax.LeafBlock -> Markdig.Syntax.LeafBlock [INDIRECT] (inline via ContainerInline)
+  Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  Markdig.Syntax.Inlines.ContainerInline -> Markdig.Syntax.Inlines.ContainerInline [INDIRECT] (ParentBlock via LeafBlock)
+  Markdig.Syntax.Inlines.ContainerInline -> Markdig.Syntax.Inlines.Inline [FIELD] (FirstChild)
+  Markdig.Syntax.Inlines.ContainerInline -> Markdig.Syntax.Inlines.Inline [FIELD] (LastChild)
+  Markdig.Syntax.Inlines.Inline -> Markdig.Syntax.Inlines.Inline [INDIRECT] (Parent via ContainerInline)
+  Markdig.Syntax.Inlines.Inline -> Markdig.Syntax.Inlines.Inline [FIELD] (PreviousSibling)
+  Markdig.Syntax.Inlines.Inline -> Markdig.Syntax.Inlines.Inline [FIELD] (NextSibling)
+  Markdig.Renderers.RendererBase -> Markdig.Renderers.IMarkdownRenderer [FIELD] (ObjectWriteBefore)
+  Markdig.Renderers.RendererBase -> Markdig.Renderers.IMarkdownRenderer [FIELD] (ObjectWriteAfter)
+  Markdig.Extensions.TableOfContents.TableOfContentsEntry -> Markdig.Extensions.TableOfContents.TableOfContentsEntry [COLLECTION] (Children)
+  Markdig.Extensions.Footnotes.Footnote -> Markdig.Extensions.Footnotes.Footnote [INDIRECT] (Links via FootnoteLink)
+  Markdig.Extensions.Footnotes.FootnoteLink -> Markdig.Extensions.Footnotes.FootnoteLink [INDIRECT] (Footnote via Footnote)
+
+METHODS with a composite-typed parameter  [375]
+  <Markdig.Extensions.Abbreviations.AbbreviationExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Abbreviations.AbbreviationParser: System.Void DocumentOnProcessInlinesEnd(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline)>
+  <Markdig.Extensions.Abbreviations.AbbreviationParser: System.Void SubstituteInlineTree(Markdig.Syntax.Inlines.ContainerInline,Markdig.Helpers.CompactPrefixTree`1<Markdig.Extensions.Abbreviations.Abbreviation>,System.Collections.Generic.Stack`1<Markdig.Syntax.Inlines.ContainerInline>)>
+  <Markdig.Extensions.Alerts.AlertExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Alerts.AlertInlineParser: System.Boolean IsInsideAlertBlock(Markdig.Syntax.Block)>
+  <Markdig.Extensions.AutoIdentifiers.AutoIdentifierExtension: Markdig.Syntax.Inlines.Inline CreateLinkInlineForHeading(Markdig.Parsers.InlineProcessor,Markdig.Syntax.LinkReferenceDefinition,Markdig.Syntax.Inlines.Inline)>
+  <Markdig.Extensions.AutoIdentifiers.AutoIdentifierExtension: System.Void DocumentOnProcessInlinesBegin(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline)>
+  <Markdig.Extensions.AutoIdentifiers.AutoIdentifierExtension: System.Void HeadingBlockParser_Closed(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>
+  <Markdig.Extensions.AutoIdentifiers.AutoIdentifierExtension: System.Void HeadingBlock_ProcessInlinesEnd(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline)>
+  <Markdig.Extensions.AutoIdentifiers.AutoIdentifierExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.AutoLinks.AutoLinkExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Bootstrap.BootstrapExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Citations.CitationExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.CustomContainers.CustomContainerExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.DefinitionLists.DefinitionListExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.DefinitionLists.DefinitionListParser: Markdig.Extensions.DefinitionLists.DefinitionList GetCurrentDefinitionList(Markdig.Syntax.ParagraphBlock,Markdig.Syntax.ContainerBlock)>
+  <Markdig.Extensions.DefinitionLists.DefinitionListParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>
+  <Markdig.Extensions.Diagrams.DiagramExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Emoji.EmojiExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Emoji.EmojiParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)>
+  <Markdig.Extensions.EmphasisExtras.EmphasisExtraExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Figures.FigureBlockParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>
+  <Markdig.Extensions.Figures.FigureExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Footers.FooterBlockParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>
+  <Markdig.Extensions.Footers.FooterExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Footnotes.Footnote: System.Boolean get_IsLastLineEmpty()>
+  <Markdig.Extensions.Footnotes.Footnote: System.Collections.Generic.List`1<Markdig.Extensions.Footnotes.FootnoteLink> get_Links()>
+  <Markdig.Extensions.Footnotes.Footnote: System.Int32 get_Order()>
+  <Markdig.Extensions.Footnotes.Footnote: System.String get_Label()>
+  <Markdig.Extensions.Footnotes.Footnote: System.Void .ctor(Markdig.Parsers.BlockParser)>
+  <Markdig.Extensions.Footnotes.Footnote: System.Void set_IsLastLineEmpty(System.Boolean)>
+  <Markdig.Extensions.Footnotes.Footnote: System.Void set_Label(System.String)>
+  <Markdig.Extensions.Footnotes.Footnote: System.Void set_Order(System.Int32)>
+  <Markdig.Extensions.Footnotes.FootnoteExtension: System.Void Setup(Markdig.MarkdownPipeline,Markdig.Renderers.IMarkdownRenderer)>
+  <Markdig.Extensions.Footnotes.FootnoteLink: Markdig.Extensions.Footnotes.Footnote get_Footnote()>
+  <Markdig.Extensions.Footnotes.FootnoteLink: System.Boolean get_IsBackLink()>
+  <Markdig.Extensions.Footnotes.FootnoteLink: System.Int32 get_Index()>
+  <Markdig.Extensions.Footnotes.FootnoteLink: System.Void .ctor(Markdig.Extensions.Footnotes.Footnote)>
+  <Markdig.Extensions.Footnotes.FootnoteLink: System.Void set_Footnote(Markdig.Extensions.Footnotes.Footnote)>
+  <Markdig.Extensions.Footnotes.FootnoteLink: System.Void set_Index(System.Int32)>
+  <Markdig.Extensions.Footnotes.FootnoteLink: System.Void set_IsBackLink(System.Boolean)>
+  <Markdig.Extensions.Footnotes.FootnoteLinkReferenceDefinition: System.Void .ctor(Markdig.Extensions.Footnotes.Footnote)>
+  <Markdig.Extensions.Footnotes.FootnoteLinkReferenceDefinition: System.Void set_Footnote(Markdig.Extensions.Footnotes.Footnote)>
+  <Markdig.Extensions.Footnotes.FootnoteParser/<>c: System.Int32 <Document_ProcessInlinesEnd>b__5_0(Markdig.Syntax.Block,Markdig.Syntax.Block)>
+  <Markdig.Extensions.Footnotes.FootnoteParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>
+  <Markdig.Extensions.Footnotes.FootnoteParser: Markdig.Syntax.Inlines.Inline CreateLinkToFootnote(Markdig.Parsers.InlineProcessor,Markdig.Syntax.LinkReferenceDefinition,Markdig.Syntax.Inlines.Inline)>
+  <Markdig.Extensions.Footnotes.FootnoteParser: System.Void Document_ProcessInlinesEnd(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline)>
+  <Markdig.Extensions.Footnotes.HtmlFootnoteLinkRenderer: System.Void Write(Markdig.Renderers.HtmlRenderer,Markdig.Extensions.Footnotes.FootnoteLink)>
+  <Markdig.Extensions.Footnotes.NormalizeFootnoteGroupRenderer: System.Boolean IsBackLinkParagraph(Markdig.Syntax.Block)>
+  <Markdig.Extensions.Footnotes.NormalizeFootnoteGroupRenderer: System.Void WriteFootnote(Markdig.Renderers.Normalize.NormalizeRenderer,Markdig.Extensions.Footnotes.Footnote)>
+  ... (325 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [29]
+  <Markdig.Syntax.BlockExtensions: Markdig.Syntax.Block FindBlockAtPosition(Markdig.Syntax.Block,System.Int32)>   (component Markdig.Syntax.Block) [confirmed]
+  <Markdig.Syntax.BlockExtensions: Markdig.Syntax.Block FindClosestBlock(Markdig.Syntax.Block,System.Int32)>   (component Markdig.Syntax.Block) [confirmed]
+  <Markdig.Syntax.BlockExtensions: Markdig.Syntax.Block FindClosestChild(Markdig.Syntax.ContainerBlock,System.Int32,System.Boolean)>   (component Markdig.Syntax.ContainerBlock) [confirmed]
+  <Markdig.Syntax.BlockExtensions: Markdig.Syntax.Block FindGroupChildAtLine(Markdig.Syntax.MarkdownDocument,Markdig.Syntax.ContainerBlock,System.Int32)>   (component Markdig.Syntax.ContainerBlock) [confirmed]
+  <Markdig.Syntax.ContainerBlock: System.Boolean HasValidSpan(System.Boolean)>   (component Markdig.Syntax.ContainerBlock) [confirmed]
+  <Markdig.Syntax.ContainerBlock: System.Boolean UpdateSpanFromChildren(System.Boolean,System.Boolean)>   (component Markdig.Syntax.ContainerBlock) [confirmed]
+  <Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1: System.Void System.IDisposable.Dispose()>   (component Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1) [confirmed]
+  <Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1: System.Boolean MoveNext()>   (component Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1) [unconfirmed]
+  <Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1: System.Void <>m__Finally1()>   (component Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1) [unconfirmed]
+  <Markdig.Syntax.Inlines.ContainerInline: System.Void DumpChildTo(System.IO.TextWriter,System.Int32)>   (component Markdig.Syntax.Inlines.ContainerInline) [confirmed]
+  <Markdig.Syntax.Inlines.ContainerInline: System.Boolean HasValidSpan(System.Boolean)>   (component Markdig.Syntax.Inlines.ContainerInline) [confirmed]
+  <Markdig.Syntax.Inlines.ContainerInline: System.Boolean UpdateSpanFromChildren(System.Boolean,System.Boolean)>   (component Markdig.Syntax.Inlines.ContainerInline) [confirmed]
+  <Markdig.Syntax.Inlines.Inline: System.Void DumpTo(System.IO.TextWriter,System.Int32)>   (component Markdig.Syntax.Inlines.Inline) [confirmed]
+  <Markdig.Renderers.RendererBase: System.Void WriteChildren(Markdig.Syntax.ContainerBlock)>   (component Markdig.Renderers.RendererBase) [confirmed]
+  <Markdig.Renderers.RendererBase: System.Void WriteChildren(Markdig.Syntax.Inlines.ContainerInline)>   (component Markdig.Renderers.RendererBase) [confirmed]
+  <Markdig.Renderers.RendererBase: System.Void Write(Markdig.Syntax.MarkdownObject)>   (component Markdig.Renderers.RendererBase) [confirmed]
+  <Markdig.Parsers.BlockProcessor: System.Void Close(Markdig.Syntax.Block)>   (component Markdig.Syntax.Block) [unconfirmed]
+  <Markdig.Parsers.InlineProcessor: System.Void PostProcessInlines(System.Int32,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Boolean)>   (component Markdig.Syntax.Inlines.Inline) [unconfirmed]
+  <Markdig.Parsers.ListBlockParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>   (component Markdig.Syntax.Block) [unconfirmed]
+  <Markdig.Extensions.Tables.GridTableParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>   (component Markdig.Syntax.Block) [confirmed]
+  <Markdig.Extensions.Tables.GridTableParser: System.Boolean Close(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>   (component Markdig.Syntax.Block) [confirmed]
+  <Markdig.Extensions.Tables.PipeTableParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)>   (component Markdig.Syntax.Inlines.Inline) [unconfirmed]
+  <Markdig.Extensions.Tables.PipeTableParser: System.Boolean IsEmptyInline(Markdig.Syntax.Inlines.Inline,System.Boolean)>   (component Markdig.Syntax.Inlines.Inline) [confirmed]
+  <Markdig.Extensions.Tables.PipeTableParser: System.Void AppendCellInline(Markdig.Syntax.Inlines.ContainerInline,Markdig.Syntax.Inlines.Inline)>   (component Markdig.Syntax.Inlines.ContainerInline) [confirmed]
+  <Markdig.Extensions.TableOfContents.HtmlTableOfContentsRenderer: System.Void WriteList(Markdig.Renderers.HtmlRenderer,System.Collections.Generic.IReadOnlyList`1<Markdig.Extensions.TableOfContents.TableOfContentsEntry>,System.Boolean)>   (component Markdig.Extensions.TableOfContents.TableOfContentsEntry) [confirmed]
+  <Markdig.Extensions.TableOfContents.HtmlTableOfContentsRenderer: System.Void WritePlainText(Markdig.Renderers.HtmlRenderer,System.Collections.Generic.IReadOnlyList`1<Markdig.Extensions.TableOfContents.TableOfContentsEntry>)>   (component Markdig.Extensions.TableOfContents.TableOfContentsEntry) [confirmed]
+  <Markdig.Extensions.PragmaLines.PragmaLineExtension: System.Void AddPragmas(Markdig.Syntax.Block,System.Int32&)>   (component Markdig.Syntax.Block) [confirmed]
+  <Markdig.Extensions.Footnotes.FootnoteParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>   (component Markdig.Syntax.Block) [unconfirmed]
+  <Markdig.Extensions.Emoji.EmojiParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)>   (component Markdig.Syntax.Inlines.Inline) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [18]
+  <Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1: System.Void System.IDisposable.Dispose()>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> Markdown.GetPipeline -> SelfPipelineExtension.CreatePipelineFromInput -> MarkdownPipelineBuilder.Build -> <InlineDescendantsInternal>d__5`1.System.IDisposable.Dispose
+  <Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1: System.Boolean MoveNext()>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> Markdown.GetPipeline -> SelfPipelineExtension.CreatePipelineFromInput -> MarkdownPipelineBuilder.Build -> PipeTableExtension.Setup -> GfmPipeTableParser.UpdateListTightness -> <InlineDescendantsInternal>d__5`1.MoveNext
+  <Markdig.Syntax.MarkdownObjectExtensions/<InlineDescendantsInternal>d__5`1: System.Void <>m__Finally1()>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> Markdown.GetPipeline -> SelfPipelineExtension.CreatePipelineFromInput -> MarkdownPipelineBuilder.Build -> <InlineDescendantsInternal>d__5`1.System.IDisposable.Dispose -> <InlineDescendantsInternal>d__5`1.<>m__Finally1
+  <Markdig.Syntax.Inlines.ContainerInline: System.Boolean UpdateSpanFromChildren(System.Boolean,System.Boolean)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessInlines -> InlineProcessor.ProcessInlineLeaf -> InlineProcessor.PostProcessInlines -> PipeTableParser.PostProcess -> PipeTableParser.RemoveEmptyBoundaryInlines -> ContainerInline.UpdateSpanFromChildren
+  <Markdig.Renderers.RendererBase: System.Void WriteChildren(Markdig.Syntax.ContainerBlock)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> Markdown.ToHtml -> TextRendererBase.Render -> RendererBase.Write -> RendererBase.WriteChildren
+  <Markdig.Renderers.RendererBase: System.Void WriteChildren(Markdig.Syntax.Inlines.ContainerInline)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> Markdown.ToHtml -> TextRendererBase.Render -> RendererBase.Write -> RendererBase.WriteChildren
+  <Markdig.Renderers.RendererBase: System.Void Write(Markdig.Syntax.MarkdownObject)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> Markdown.ToHtml -> TextRendererBase.Render -> RendererBase.Write
+  <Markdig.Parsers.BlockProcessor: System.Void Close(Markdig.Syntax.Block)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessBlocks -> BlockProcessor.ProcessLine -> BlockProcessor.Process -> BlockProcessor.TryContinueBlocks -> FootnoteParser.TryContinue -> BlockProcessor.Close
+  <Markdig.Parsers.InlineProcessor: System.Void PostProcessInlines(System.Int32,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Boolean)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessInlines -> InlineProcessor.ProcessInlineLeaf -> InlineProcessor.PostProcessInlines
+  <Markdig.Parsers.ListBlockParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessBlocks -> BlockProcessor.ProcessLine -> BlockProcessor.Process -> BlockProcessor.TryContinueBlocks -> ListBlockParser.TryContinue
+  <Markdig.Extensions.Tables.GridTableParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessBlocks -> BlockProcessor.ProcessLine -> BlockProcessor.Process -> BlockProcessor.TryContinueBlocks -> GridTableParser.TryContinue
+  <Markdig.Extensions.Tables.GridTableParser: System.Boolean Close(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessBlocks -> BlockProcessor.CloseAll -> BlockProcessor.Close -> GridTableParser.Close
+  <Markdig.Extensions.Tables.PipeTableParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessInlines -> InlineProcessor.ProcessInlineLeaf -> InlineProcessor.PostProcessInlines -> PipeTableParser.PostProcess
+  <Markdig.Extensions.Tables.PipeTableParser: System.Boolean IsEmptyInline(Markdig.Syntax.Inlines.Inline,System.Boolean)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessInlines -> InlineProcessor.ProcessInlineLeaf -> InlineProcessor.PostProcessInlines -> PipeTableParser.PostProcess -> PipeTableParser.IsEmptyInline -> PipeTableParser.IsEmptyInline
+  <Markdig.Extensions.Tables.PipeTableParser: System.Void AppendCellInline(Markdig.Syntax.Inlines.ContainerInline,Markdig.Syntax.Inlines.Inline)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessInlines -> InlineProcessor.ProcessInlineLeaf -> InlineProcessor.PostProcessInlines -> PipeTableParser.PostProcess -> PipeTableParser.AppendCellInline
+  <Markdig.Extensions.PragmaLines.PragmaLineExtension: System.Void AddPragmas(Markdig.Syntax.Block,System.Int32&)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> Markdown.GetPipeline -> SelfPipelineExtension.CreatePipelineFromInput -> MarkdownPipelineBuilder.Build -> PragmaLineExtension.Setup -> PragmaLineExtension.PipelineOnDocumentProcessed -> PragmaLineExtension.AddPragmas
+  <Markdig.Extensions.Footnotes.FootnoteParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessBlocks -> BlockProcessor.ProcessLine -> BlockProcessor.Process -> BlockProcessor.TryContinueBlocks -> FootnoteParser.TryContinue
+  <Markdig.Extensions.Emoji.EmojiParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)>   <- entry <Markdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)>
+      path: Markdown.ToHtml -> MarkdownParser.Parse -> MarkdownParser.ProcessInlines -> InlineProcessor.ProcessInlineLeaf -> InlineProcessor.PostProcessInlines -> EmojiParser.PostProcess
+
+Markdig@1.6.0            time=  0.3s  topology=18    methods(composite)=375   traversals=29   triggered=18 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/Markdown/nuget/Markdig/results/findings.json

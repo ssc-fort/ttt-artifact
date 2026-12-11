@@ -1,0 +1,121 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): Dahomey.Cbor@1.28.0
+assemblies: Dahomey.Cbor 1.28.0.0
+call graph: 1707 methods, 3383 edges (CHA)
+time: 0.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [51]
+  Dahomey.Cbor.CborOptions -> Dahomey.Cbor.CborOptions [INDIRECT] (Registry via SerializationRegistry)
+  Dahomey.Cbor.Util.ByteBufferDictionary`1/Node -> Dahomey.Cbor.Util.ByteBufferDictionary`1/Node [INDIRECT] (next via NodeCollection)
+  Dahomey.Cbor.Util.ByteBufferDictionary`1/NodeCollection -> Dahomey.Cbor.Util.ByteBufferDictionary`1/NodeCollection [INDIRECT] (_nodes via Node)
+  Dahomey.Cbor.Serialization.SerializationRegistry -> Dahomey.Cbor.Serialization.SerializationRegistry [INDIRECT] (Options via CborOptions)
+  Dahomey.Cbor.Serialization.SerializationRegistry -> Dahomey.Cbor.Serialization.SerializationRegistry [INDIRECT] (ObjectMappingRegistry via ObjectMappingRegistry)
+  Dahomey.Cbor.Serialization.SerializationRegistry -> Dahomey.Cbor.Serialization.SerializationRegistry [INDIRECT] (DiscriminatorConventionRegistry via DiscriminatorConventionRegistry)
+  Dahomey.Cbor.Serialization.Conventions.DiscriminatorConventionRegistry -> Dahomey.Cbor.Serialization.Conventions.DiscriminatorConventionRegistry [INDIRECT] (_serializationRegistry via SerializationRegistry)
+  Dahomey.Cbor.Serialization.Converters.AbstractCollectionConverter`2 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (ItemConverter)
+  Dahomey.Cbor.Serialization.Converters.AbstractDictionaryConverter`3 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (KeyConverter)
+  Dahomey.Cbor.Serialization.Converters.AbstractDictionaryConverter`3 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (ValueConverter)
+  Dahomey.Cbor.Serialization.Converters.ArrayConverter`1 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (ItemConverter)
+  Dahomey.Cbor.Serialization.Converters.NullableConverter`1 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_cborConverter)
+  Dahomey.Cbor.Serialization.Converters.Tuple1Converter`1 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item1Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple2Converter`2 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item1Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple2Converter`2 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item2Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple3Converter`3 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item1Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple3Converter`3 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item2Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple3Converter`3 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item3Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple4Converter`4 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item1Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple4Converter`4 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item2Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple4Converter`4 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item3Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple4Converter`4 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item4Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple5Converter`5 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item1Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple5Converter`5 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item2Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple5Converter`5 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item3Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple5Converter`5 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item4Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple5Converter`5 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item5Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple6Converter`6 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item1Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple6Converter`6 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item2Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple6Converter`6 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item3Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple6Converter`6 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item4Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple6Converter`6 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item5Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple6Converter`6 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item6Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple7Converter`7 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item1Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple7Converter`7 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item2Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple7Converter`7 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item3Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple7Converter`7 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item4Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple7Converter`7 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item5Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple7Converter`7 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item6Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple7Converter`7 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item7Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item1Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item2Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item3Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item4Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item5Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item6Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8 -> Dahomey.Cbor.Serialization.Converters.ICborConverter`1 [FIELD] (_item7Converter)
+  Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8 -> Dahomey.Cbor.Serialization.Converters.ICborTupleItems`1 [FIELD] (_restItems)
+  Dahomey.Cbor.Serialization.Converters.Mappings.ObjectMappingRegistry -> Dahomey.Cbor.Serialization.Converters.Mappings.ObjectMappingRegistry [INDIRECT] (_registry via SerializationRegistry)
+  Dahomey.Cbor.ObjectModel.CborArray -> Dahomey.Cbor.ObjectModel.CborValue [COLLECTION] (_values)
+  Dahomey.Cbor.ObjectModel.CborObject -> Dahomey.Cbor.ObjectModel.CborValue [COLLECTION] (_pairs)
+
+METHODS with a composite-typed parameter  [347]
+  <Dahomey.Cbor.Cbor: System.Boolean <ReadNextItemAsync>g__TryReadItem|25_0(System.Buffers.ReadOnlySequence`1<System.Byte>&,Dahomey.Cbor.CborOptions,TItem&,System.Int32&,Dahomey.Cbor.CborException&)>
+  <Dahomey.Cbor.Cbor: System.Object Deserialize(System.Type,System.Buffers.ReadOnlySequence`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: System.Object Deserialize(System.Type,System.ReadOnlySpan`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: System.Object[] DeserializeMultiple(System.Type,System.Buffers.ReadOnlySequence`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: System.Object[] DeserializeMultiple(System.Type,System.ReadOnlySpan`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: System.String ToJson(System.ReadOnlySpan`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.Task SerializeAsync(System.Object,System.Type,System.IO.Stream,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.Task SerializeAsync(T,System.IO.Stream,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.Task SerializeMultipleAsync(System.Object[],System.Type,System.IO.Stream,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.Task SerializeMultipleAsync(T[],System.IO.Stream,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<System.Object> DeserializeAsync(System.Type,System.IO.Pipelines.PipeReader,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<System.Object> DeserializeAsync(System.Type,System.IO.Stream,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<System.Object[]> DeserializeMultipleAsync(System.Type,System.IO.Pipelines.PipeReader,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<System.Object[]> DeserializeMultipleAsync(System.Type,System.IO.Stream,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<T> DeserializeAsync(System.IO.Pipelines.PipeReader,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<T> DeserializeAsync(System.IO.Stream,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<TItem> ReadNextItemAsync(System.IO.Pipelines.PipeReader,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<T[]> DeserializeMultipleAsync(System.IO.Pipelines.PipeReader,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Threading.Tasks.ValueTask`1<T[]> DeserializeMultipleAsync(System.IO.Stream,Dahomey.Cbor.CborOptions,System.Threading.CancellationToken)>
+  <Dahomey.Cbor.Cbor: System.Void Serialize(System.Object,System.Type,System.Buffers.IBufferWriter`1<System.Byte>&,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: System.Void Serialize(T,System.Buffers.IBufferWriter`1<System.Byte>&,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: System.Void SerializeMultiple(System.Object[],System.Type,System.Buffers.IBufferWriter`1<System.Byte>&,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: System.Void SerializeMultiple(T[],System.Buffers.IBufferWriter`1<System.Byte>&,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: T Deserialize(System.ReadOnlySpan`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: T DeserializeAnonymousType(System.ReadOnlySpan`1<System.Byte>,T,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: T[] DeserializeMultiple(System.Buffers.ReadOnlySequence`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.Cbor: T[] DeserializeMultiple(System.ReadOnlySpan`1<System.Byte>,Dahomey.Cbor.CborOptions)>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.Attributes.CborDiscriminatorPolicy get_DiscriminatorPolicy()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.Attributes.CborObjectFormat get_ObjectFormat()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.DateTimeFormat get_DateTimeFormat()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.DecimalFormat get_DecimalFormat()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.DuplicateKeyMode get_DuplicateKeyMode()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.LengthMode get_ArrayLengthMode()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.LengthMode get_MapLengthMode()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.Serialization.Conventions.INamingConvention get_DefaultNamingConvention()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.Serialization.SerializationRegistry get_Registry()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.TimeSpanFormat get_TimeSpanFormat()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.TypedArrayMode get_TypedArrayMode()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.UnhandledNameMode get_UnhandledNameMode()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.UntaggedGuidFormat get_UntaggedGuidFormat()>
+  <Dahomey.Cbor.CborOptions: Dahomey.Cbor.ValueFormat get_EnumFormat()>
+  <Dahomey.Cbor.CborOptions: System.Boolean get_Deterministic()>
+  <Dahomey.Cbor.CborOptions: System.DateTimeKind get_UnqualifiedTimeZoneDateTimeKind()>
+  <Dahomey.Cbor.CborOptions: System.Int32 get_MaxDepth()>
+  <Dahomey.Cbor.CborOptions: System.UInt64 get_DiscriminatorSemanticTag()>
+  <Dahomey.Cbor.CborOptions: System.Void .ctor()>
+  <Dahomey.Cbor.CborOptions: System.Void set_ArrayLengthMode(Dahomey.Cbor.LengthMode)>
+  <Dahomey.Cbor.CborOptions: System.Void set_DateTimeFormat(Dahomey.Cbor.DateTimeFormat)>
+  <Dahomey.Cbor.CborOptions: System.Void set_DecimalFormat(Dahomey.Cbor.DecimalFormat)>
+  ... (297 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [2]
+  <Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8: System.Int32 get_ItemCount()>   (component Dahomey.Cbor.Serialization.Converters.Tuple8Converter`8) [unconfirmed]
+  <Dahomey.Cbor.ObjectModel.CborObject: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>   (component Dahomey.Cbor.ObjectModel.CborObject) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [0]
+
+Dahomey.Cbor@1.28.0      time=  0.2s  topology=51    methods(composite)=347   traversals=2    triggered=0  
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/CBOR/nuget/Dahomey.Cbor/results/findings.json

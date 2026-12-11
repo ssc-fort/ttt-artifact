@@ -1,0 +1,105 @@
+crate handlebars
+
+TOPOLOGY: types that can contain themselves
+  template::DecoratorTemplate
+      via name: template::Parameter -> template::Parameter
+      via params: std::vec::Vec<template::Parameter> -> template::Parameter
+      via hash: std::collections::HashMap<std::string::String, template::Parameter> -> template::Parameter
+      via template: std::option::Option<template::Template> -> template::Template
+      drop: compiler-generated, recursive
+      returned by public: template::DecoratorTemplateBuilder::build, <template::DecoratorTemplate as std::clone::Clone>::clone, template::DecoratorTemplate::new
+  template::BlockParam
+      via Single.0: template::Parameter -> template::Parameter
+      via Pair.0: (template::Parameter, template::Parameter) -> template::Parameter
+      drop: compiler-generated, recursive
+      returned by public: <template::BlockParam as std::clone::Clone>::clone
+  template::Subexpression
+      via element: std::boxed::Box<template::TemplateElement> -> template::TemplateElement
+      drop: compiler-generated, recursive
+      returned by public: template::SubexpressionBuilder::build, <template::Subexpression as std::clone::Clone>::clone, template::Subexpression::new
+  template::Parameter
+      via Subexpression.0: template::Subexpression -> template::Subexpression
+      drop: compiler-generated, recursive
+      returned by public: template::Subexpression::params, template::Subexpression::hash, <template::Parameter as std::clone::Clone>::clone, template::Parameter::parse
+  template::HelperTemplate
+      via name: template::Parameter -> template::Parameter
+      via params: std::vec::Vec<template::Parameter> -> template::Parameter
+      via hash: std::collections::HashMap<std::string::String, template::Parameter> -> template::Parameter
+      via block_param: std::option::Option<template::BlockParam> -> template::BlockParam
+      via template: std::option::Option<template::Template> -> template::Template
+      via inverse: std::option::Option<template::Template> -> template::Template
+      drop: compiler-generated, recursive
+      returned by public: template::HelperTemplateBuilder::build, <template::HelperTemplate as std::clone::Clone>::clone, template::HelperTemplate::new, template::HelperTemplate::new_chain
+  template::TemplateElement
+      via HtmlExpression.0: std::boxed::Box<template::HelperTemplate> -> template::HelperTemplate
+      via Expression.0: std::boxed::Box<template::HelperTemplate> -> template::HelperTemplate
+      via HelperBlock.0: std::boxed::Box<template::HelperTemplate> -> template::HelperTemplate
+      via DecoratorExpression.0: std::boxed::Box<template::DecoratorTemplate> -> template::DecoratorTemplate
+      via DecoratorBlock.0: std::boxed::Box<template::DecoratorTemplate> -> template::DecoratorTemplate
+      via PartialExpression.0: std::boxed::Box<template::DecoratorTemplate> -> template::DecoratorTemplate
+      via PartialBlock.0: std::boxed::Box<template::DecoratorTemplate> -> template::DecoratorTemplate
+      drop: compiler-generated, recursive
+      returned by public: template::Subexpression::as_element, <template::TemplateElement as std::clone::Clone>::clone
+  template::Template
+      via elements: std::vec::Vec<template::TemplateElement> -> template::TemplateElement
+      drop: compiler-generated, recursive
+      returned by public: block::BlockContext::<'rc>::get_local_partial, registry::Registry::<'reg>::get_template, registry::Registry::<'reg>::get_templates, render::RenderContext::<'reg, 'rc>::get_partial, render::Helper::<'rc>::template (+8 more in the json)
+  error::RenderErrorReason
+      via NestedError.0: std::boxed::Box<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)> -> error::RenderErrorReason
+      via NestedError.0: std::boxed::Box<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)> -> error::RenderError
+      drop: compiler-generated, recursive
+      returned by public: <error::RenderErrorReason as std::convert::From<error::TemplateError>>::from, <error::RenderErrorReason as std::convert::From<serde_json::Error>>::from, <error::RenderErrorReason as std::convert::From<std::io::Error>>::from, <error::RenderErrorReason as std::convert::From<std::string::FromUtf8Error>>::from, <error::RenderErrorReason as std::convert::From<error::RenderError>>::from (+1 more in the json)
+  error::RenderError
+      via reason: std::boxed::Box<error::RenderErrorReason> -> error::RenderErrorReason
+      drop: compiler-generated, recursive
+      returned by public: block::BlockParams::<'reg>::add_path, block::BlockParams::<'reg>::add_value, context::Context::wraps, <F as decorators::DecoratorDef>::call, <decorators::inline::InlineDecorator as decorators::DecoratorDef>::call (+40 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: <template::TemplateElement as render::Evaluable>::eval passes a part of its argument to render::Decorator::<'rc>::try_from_template
+      trigger (input-taking entry): <template::TemplateElement as render::Renderable>::render -> <template::TemplateElement as render::Evaluable>::eval
+      <template::TemplateElement as render::Evaluable>::eval  (src/render.rs:949-965)
+          recurses at  src/render.rs:957  Decorator::try_from_template(dt, registry, ctx, rc)
+      render::render_helper::{closure#2}  (src/render.rs:825-825)
+          recurses at  src/render.rs:825  call_indent_aware(&*d, rc)
+      render::render_helper::{closure#0}  (src/render.rs:792-809)
+          recurses at  src/render.rs:800  helper_def.call(&h, registry, ctx, rc, out)
+      render::render_helper  (src/render.rs:778-827)
+          recurses at  src/render.rs:785  Helper::try_from_template(ht, registry, ctx, rc)
+          recurses at  src/render.rs:811  call_indent_aware(&**d, rc)
+      render::Decorator::<'rc>::try_from_template  (src/render.rs:492-530)
+          recurses at  src/render.rs:498  dt.name.expand_as_name(registry, context, render_context)
+          recurses at  src/render.rs:502  p.expand(registry, context, render_context)
+          recurses at  src/render.rs:508  p.expand(registry, context, render_context)
+      render::<impl template::Parameter>::expand::{closure#1}  (src/render.rs:701-701)
+          recurses at  src/render.rs:701  call_helper_for_value(d.as_ref(), &h, registry, ctx, rc)
+      render::call_helper_for_value  (src/render.rs:603-635)
+          recurses at  src/render.rs:622  hd.call(ht, r, ctx, rc, &mut so)
+      render::<impl template::Parameter>::expand  (src/render.rs:655-707)
+          recurses at  src/render.rs:685  call_helper_for_value(d.as_ref(), &h, registry, ctx, rc)
+          recurses at  src/render.rs:681  ht.name.expand_as_name(registry, ctx, rc)
+          recurses at  src/render.rs:683  Helper::try_from_template(ht, registry, ctx, rc)
+      (+12 more functions in the json)
+          in callee    <serde_json::Value as json::value::JsonRender>::render  src/json/value.rs:131  i < a.len() - 1
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <template::TemplateElement as render::Renderable>::render -> <serde_json::Value as json::value::JsonRender>::render
+      <serde_json::Value as json::value::JsonRender>::render  (src/json/value.rs:119-140)
+          recurses at  src/json/value.rs:129  value.render()
+          condition    src/json/value.rs:131  i < a.len() - 1
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): registry::Registry::<'reg>::register_template_string -> template::Template::compile2 -> template::Template::parse_expression -> template::Template::parse_hash
+      template::Template::parse_hash  (src/template.rs:459-474)
+          recurses at  src/template.rs:472  Template::parse_param(source, it.by_ref(), limit)
+      template::Template::parse_param  (src/template.rs:393-457)
+          recurses at  src/template.rs:443  Template::parse_subexpression(source, it.by_ref(), param_span.end())
+          condition    src/template.rs:450  n_span.end() > param_span.end()
+      template::Template::parse_expression  (src/template.rs:502-565)
+          recurses at  src/template.rs:521  Template::parse_name(source, it.by_ref(), limit)
+          recurses at  src/template.rs:542  Template::parse_param(source, it.by_ref(), end)
+          recurses at  src/template.rs:545  Template::parse_hash(source, it.by_ref(), end)
+          condition    src/template.rs:528  pair_span.end() < limit
+      template::Template::parse_subexpression  (src/template.rs:349-363)
+          recurses at  src/template.rs:357  Template::parse_expression(source, it.by_ref(), limit)
+      template::Template::parse_name  (src/template.rs:365-391)
+          recurses at  src/template.rs:387  Template::parse_subexpression(source, it.by_ref(), name_span.end())
+          in callee    json::path::parse_json_path_from_iter  src/json/path.rs:100  span.end() > limit

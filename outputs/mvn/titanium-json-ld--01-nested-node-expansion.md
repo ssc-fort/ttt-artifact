@@ -3,7 +3,7 @@
 - **pov**: `json-ld/mvn/titanium-json-ld/instances/01-nested-node-expansion/pov`
 - **timestamp**: 2026-08-12T23:40:38+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.jsonld.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonld.Main`)
 
 ## trace
 

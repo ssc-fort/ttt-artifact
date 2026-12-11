@@ -1,0 +1,516 @@
+{
+  "target": "NJsonSchema@11.6.2",
+  "backend": "cecil",
+  "analysisMillis": 236,
+  "assemblies": [
+    "NJsonSchema 11.6.2.0"
+  ],
+  "callGraph": {
+    "methods": 1227,
+    "edges": 2117
+  },
+  "composites": [
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_definitions",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_allOf",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_anyOf",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_oneOf",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_not",
+      "kind": "FIELD"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_dictionaryKey",
+      "kind": "FIELD"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_item",
+      "kind": "FIELD"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_items",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_additionalItemsSchema",
+      "kind": "FIELD"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": null,
+      "field": "_additionalPropertiesSchema",
+      "kind": "FIELD"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": "NJsonSchema.JsonXmlObject",
+      "field": "_xmlObject",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "NJsonSchema.JsonSchema",
+      "component": "NJsonSchema.JsonSchema",
+      "intermediate": "NJsonSchema.OpenApiDiscriminator",
+      "field": "DiscriminatorObject",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "NJsonSchema.JsonXmlObject",
+      "component": "NJsonSchema.JsonXmlObject",
+      "intermediate": "NJsonSchema.JsonSchema",
+      "field": "ParentSchema",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "NJsonSchema.OpenApiDiscriminator",
+      "component": "NJsonSchema.OpenApiDiscriminator",
+      "intermediate": "NJsonSchema.JsonSchema",
+      "field": "Mapping",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "NJsonSchema.Validation.ChildSchemaValidationError",
+      "component": "NJsonSchema.Validation.ValidationError",
+      "intermediate": null,
+      "field": "Errors",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "NJsonSchema.Validation.MultiTypeValidationError",
+      "component": "NJsonSchema.Validation.ValidationError",
+      "intermediate": null,
+      "field": "Errors",
+      "kind": "COLLECTION"
+    }
+  ],
+  "compositeParamMethods": 348,
+  "traversals": [
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.IReadOnlyCollection\u00601\u003CNJsonSchema.JsonSchema\u003E get_AllInheritedSchemas()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean Inherits(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: NJsonSchema.OpenApiDiscriminator get_ResponsibleDiscriminatorObject()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasActualProperties()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,NJsonSchema.JsonSchemaProperty\u003E get_ActualProperties()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Void set_AllowAdditionalItems(System.Boolean)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Void set_AdditionalItemsSchema(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Void set_AllowAdditionalProperties(System.Boolean)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Void set_AdditionalPropertiesSchema(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean IsNullable(NJsonSchema.SchemaType)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: NJsonSchema.JsonSchema get_ActualTypeSchema()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasReference()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasAllOfSchemaReference()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasOneOfSchemaReference()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasAnyOfSchemaReference()\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: NJsonSchema.JsonSchema GetActualSchema(NJsonSchema.JsonSchema/CheckedSchemaContainer\u0026)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: NJsonSchema.JsonSchema GetActualSchemaReferences(NJsonSchema.JsonSchema/CheckedSchemaContainer\u0026)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Collections.Generic.KeyValuePair\u00602\u003CSystem.String,NJsonSchema.JsonSchemaProperty\u003E\u003E \u003Cget_ActualProperties\u003Eb__53_1(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Boolean \u003Cget_ActualTypeSchema\u003Eb__255_2(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Boolean \u003Cget_HasAllOfSchemaReference\u003Eb__259_0(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Boolean \u003Cget_HasOneOfSchemaReference\u003Eb__261_0(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Boolean \u003Cget_HasAnyOfSchemaReference\u003Eb__263_0(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.SampleJsonSchemaGenerator: System.Void Generate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema,System.String)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.SampleJsonSchemaGenerator: System.Void GenerateWithoutReference(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema,System.String)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.SampleJsonSchemaGenerator: System.Void GenerateObject(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.SampleJsonSchemaGenerator: System.Void GenerateArray(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema,System.String)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateType(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAnyOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAllOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateOneOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateNot(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateProperties(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidatePatternProperties(System.Collections.Generic.List\u00601\u003CNewtonsoft.Json.Linq.JProperty\u003E,System.Collections.Generic.List\u00601\u003CNewtonsoft.Json.Linq.JProperty\u003E,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAdditionalProperties(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List\u00601\u003CNewtonsoft.Json.Linq.JProperty\u003E,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateArray(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,NJsonSchema.JsonObjectType,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAdditionalItems(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.Int32,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: NJsonSchema.Validation.ChildSchemaValidationError TryCreateChildSchemaError(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,NJsonSchema.Validation.ValidationErrorKind,System.String,System.String)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator/\u003C\u003Ec__DisplayClass10_0: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E \u003CValidateAllOf\u003Eb__1(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator/\u003C\u003Ec__DisplayClass11_0: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E \u003CValidateOneOf\u003Eb__1(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator/\u003C\u003Ec__DisplayClass9_0: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E \u003CValidateAnyOf\u003Eb__1(NJsonSchema.JsonSchema)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReference(Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaResolver,System.Action\u00602\u003CTSchemaType,NJsonSchema.JsonSchema\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReferenceAndNullability(Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaResolver,System.Action\u00602\u003CTSchemaType,NJsonSchema.JsonSchema\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReferenceAndNullability(Namotion.Reflection.ContextualType,System.Boolean,NJsonSchema.Generation.JsonSchemaResolver,System.Action\u00602\u003CTSchemaType,NJsonSchema.JsonSchema\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNJsonSchema.Generation.JsonSchemaGenerator: System.Void GenerateObject(NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonTypeDescription,NJsonSchema.Generation.JsonSchemaResolver)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Generation.JsonSchemaGenerator: NJsonSchema.JsonSchema GenerateInheritance(Namotion.Reflection.ContextualType,NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonSchemaResolver)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNJsonSchema.Generation.SampleJsonDataGenerator: Newtonsoft.Json.Linq.JToken Generate(NJsonSchema.JsonSchema,System.Collections.Generic.Stack\u00601\u003CNJsonSchema.JsonSchema\u003E)\u003E",
+      "componentType": "NJsonSchema.JsonSchema",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasActualProperties()\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean IsNullable(NJsonSchema.SchemaType)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: NJsonSchema.JsonSchema get_ActualTypeSchema()\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasReference()\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasAllOfSchemaReference()\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasOneOfSchemaReference()\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: System.Boolean get_HasAnyOfSchemaReference()\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: NJsonSchema.JsonSchema GetActualSchema(NJsonSchema.JsonSchema/CheckedSchemaContainer\u0026)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema: NJsonSchema.JsonSchema GetActualSchemaReferences(NJsonSchema.JsonSchema/CheckedSchemaContainer\u0026)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Boolean \u003Cget_ActualTypeSchema\u003Eb__255_2(NJsonSchema.JsonSchema)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Boolean \u003Cget_HasAllOfSchemaReference\u003Eb__259_0(NJsonSchema.JsonSchema)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Boolean \u003Cget_HasOneOfSchemaReference\u003Eb__261_0(NJsonSchema.JsonSchema)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.JsonSchema/\u003C\u003Ec: System.Boolean \u003Cget_HasAnyOfSchemaReference\u003Eb__263_0(NJsonSchema.JsonSchema)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateType(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAnyOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAllOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateOneOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateNot(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateProperties(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidatePatternProperties(System.Collections.Generic.List\u00601\u003CNewtonsoft.Json.Linq.JProperty\u003E,System.Collections.Generic.List\u00601\u003CNewtonsoft.Json.Linq.JProperty\u003E,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAdditionalProperties(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List\u00601\u003CNewtonsoft.Json.Linq.JProperty\u003E,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateArray(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,NJsonSchema.JsonObjectType,System.String,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAdditionalItems(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.Int32,System.String,System.Collections.Generic.List\u00601\u003CNJsonSchema.Validation.ValidationError\u003E)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator: NJsonSchema.Validation.ChildSchemaValidationError TryCreateChildSchemaError(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,NJsonSchema.Validation.ValidationErrorKind,System.String,System.String)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator/\u003C\u003Ec__DisplayClass10_0: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E \u003CValidateAllOf\u003Eb__1(NJsonSchema.JsonSchema)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator/\u003C\u003Ec__DisplayClass11_0: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E \u003CValidateOneOf\u003Eb__1(NJsonSchema.JsonSchema)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CNJsonSchema.Validation.JsonSchemaValidator/\u003C\u003Ec__DisplayClass9_0: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E \u003CValidateAnyOf\u003Eb__1(NJsonSchema.JsonSchema)\u003E",
+      "entryPoint": "\u003CNJsonSchema.JsonSchema: System.Collections.Generic.ICollection\u00601\u003CNJsonSchema.Validation.ValidationError\u003E Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)\u003E",
+      "callPathLength": 6
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 - **pov**: `YAML/mvn/snakeyaml/instances/03-alias-bomb/pov`
 - **timestamp**: 2026-08-12T23:38:34+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.yaml.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.yaml.Main`)
 
 ## trace
 
@@ -36,8 +36,8 @@ org.yaml.snakeyaml.error.YAMLException: Number of aliases for non-scalar nodes e
 	at org.yaml.snakeyaml.constructor.BaseConstructor.getSingleData(BaseConstructor.java:179)
 	at org.yaml.snakeyaml.Yaml.loadFromReader(Yaml.java:508)
 	at org.yaml.snakeyaml.Yaml.load(Yaml.java:437)
-	at anon.pov.yaml.Main.consume(Main.java:129)
-	at anon.pov.yaml.Main.main(Main.java:95)
+	at io.github.ssc_fort.pov.yaml.Main.consume(Main.java:129)
+	at io.github.ssc_fort.pov.yaml.Main.main(Main.java:95)
 --- other exception stacktrace ends here --- 
 note: org.yaml.snakeyaml.error.YAMLException first seen at level 26 (consumption); earlier level(s) consumed cleanly
 ```

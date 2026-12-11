@@ -1,0 +1,272 @@
+{
+  "target": "json-ld.net@1.0.7",
+  "backend": "cecil",
+  "analysisMillis": 182,
+  "assemblies": [
+    "json-ld.net 1.0.7.0"
+  ],
+  "callGraph": {
+    "methods": 604,
+    "edges": 1479
+  },
+  "composites": [
+    {
+      "container": "JsonLD.Impl.TurtleRDFParser/State/_Dictionary_126",
+      "component": "System.Collections.Generic.IDictionary\u00602",
+      "intermediate": "JsonLD.Impl.TurtleRDFParser/State",
+      "field": "_enclosing",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "JsonLD.Core.Context",
+      "component": "Newtonsoft.Json.Linq.JObject",
+      "intermediate": "JsonLD.Core.JsonLdOptions",
+      "field": "options",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "JsonLD.Core.Context",
+      "component": "Newtonsoft.Json.Linq.JObject",
+      "intermediate": null,
+      "field": "termDefinitions",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "JsonLD.Core.Context",
+      "component": "Newtonsoft.Json.Linq.JObject",
+      "intermediate": null,
+      "field": "inverse",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "JsonLD.Core.JsonLdApi/UsagesNode",
+      "component": "JsonLD.Core.JsonLdApi/UsagesNode",
+      "intermediate": "JsonLD.Core.JsonLdApi/NodeMapNode",
+      "field": "node",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "JsonLD.Core.JsonLdApi/NodeMapNode",
+      "component": "JsonLD.Core.JsonLdApi/NodeMapNode",
+      "intermediate": "JsonLD.Core.JsonLdApi/UsagesNode",
+      "field": "usages",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "JsonLD.Core.JsonLdApi/NodeMapNode",
+      "component": "System.Collections.Generic.IList\u00601",
+      "intermediate": null,
+      "field": "usages",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "JsonLD.Core.JsonLdApi/NodeMapNode",
+      "component": "Newtonsoft.Json.Linq.JToken",
+      "intermediate": "JsonLD.Core.JsonLdApi",
+      "field": "_enclosing",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "JsonLD.Core.RDFDataset",
+      "component": "System.Collections.Generic.IDictionary\u00602",
+      "intermediate": null,
+      "field": "context",
+      "kind": "COLLECTION"
+    }
+  ],
+  "compositeParamMethods": 362,
+  "traversals": [
+    {
+      "method": "\u003CJsonLD.Impl.TurtleTripleCallback: System.String GenerateTurtle(Newtonsoft.Json.Linq.JObject,System.Int32,System.Int32,System.Boolean)\u003E",
+      "componentType": "Newtonsoft.Json.Linq.JObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.Context: JsonLD.Core.Context Parse(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List\u00601\u003CSystem.String\u003E)\u003E",
+      "componentType": "JsonLD.Core.Context",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.Context: System.Void CreateTermDefinition(Newtonsoft.Json.Linq.JObject,System.String,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Boolean\u003E)\u003E",
+      "componentType": "JsonLD.Core.Context",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.Context: System.String ExpandIri(System.String,System.Boolean,System.Boolean,Newtonsoft.Json.Linq.JObject,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Boolean\u003E)\u003E",
+      "componentType": "JsonLD.Core.Context",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.Context: System.String CompactIri(System.String,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean)\u003E",
+      "componentType": "JsonLD.Core.Context",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)\u003E",
+      "componentType": "JsonLD.Core.JsonLdApi",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)\u003E",
+      "componentType": "JsonLD.Core.JsonLdApi",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void GenerateNodeMap(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.String,Newtonsoft.Json.Linq.JObject)\u003E",
+      "componentType": "JsonLD.Core.JsonLdApi",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void GenerateNodeMap(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.String,Newtonsoft.Json.Linq.JObject,System.Boolean)\u003E",
+      "componentType": "JsonLD.Core.JsonLdApi",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void Frame(JsonLD.Core.JsonLdApi/FramingContext,Newtonsoft.Json.Linq.JObject,Newtonsoft.Json.Linq.JObject,Newtonsoft.Json.Linq.JToken,System.String)\u003E",
+      "componentType": "JsonLD.Core.JsonLdApi",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void RemoveDependents(System.Collections.Generic.IDictionary\u00602\u003CSystem.String,JsonLD.Core.JsonLdApi/EmbedNode\u003E,System.String)\u003E",
+      "componentType": "System.Collections.Generic.IDictionary\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void EmbedValues(JsonLD.Core.JsonLdApi/FramingContext,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken)\u003E",
+      "componentType": "JsonLD.Core.JsonLdApi",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdUtils: System.Boolean DeepCompare(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken,System.Boolean)\u003E",
+      "componentType": "Newtonsoft.Json.Linq.JToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdUtils: System.Void AddValue(Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean)\u003E",
+      "componentType": "Newtonsoft.Json.Linq.JObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdUtils: Newtonsoft.Json.Linq.JToken RemovePreserve(JsonLD.Core.Context,Newtonsoft.Json.Linq.JToken,JsonLD.Core.JsonLdOptions)\u003E",
+      "componentType": "JsonLD.Core.Context",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdUtils: System.Void Resolve(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject)\u003E",
+      "componentType": "Newtonsoft.Json.Linq.JToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdUtils: System.Boolean FindContextUrls(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.Boolean)\u003E",
+      "componentType": "Newtonsoft.Json.Linq.JToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.NormalizeUtils: JsonLD.Core.NormalizeUtils/HashResult HashPaths(System.String,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E\u003E,JsonLD.Core.UniqueNamer,JsonLD.Core.UniqueNamer)\u003E",
+      "componentType": "System.Collections.Generic.IDictionary\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJsonLD.Core.RDFDataset: System.Void ParseContext(Newtonsoft.Json.Linq.JObject)\u003E",
+      "componentType": "JsonLD.Core.RDFDataset",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CNewtonsoft.Json.Linq.JObject: System.Void WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[])\u003E",
+      "componentType": "Newtonsoft.Json.Linq.JObject",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CNewtonsoft.Json.Linq.JToken: System.Dynamic.DynamicMetaObject System.Dynamic.IDynamicMetaObjectProvider.GetMetaObject(System.Linq.Expressions.Expression)\u003E",
+      "componentType": "Newtonsoft.Json.Linq.JToken",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CJsonLD.Impl.TurtleTripleCallback: System.String GenerateTurtle(Newtonsoft.Json.Linq.JObject,System.Int32,System.Int32,System.Boolean)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdProcessor: System.Object ToRDF(Newtonsoft.Json.Linq.JToken,JsonLD.Core.IJSONLDTripleCallback,JsonLD.Core.JsonLdOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJsonLD.Core.Context: JsonLD.Core.Context Parse(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List\u00601\u003CSystem.String\u003E)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJsonLD.Core.Context: System.Void CreateTermDefinition(Newtonsoft.Json.Linq.JObject,System.String,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Boolean\u003E)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJsonLD.Core.Context: System.String ExpandIri(System.String,System.Boolean,System.Boolean,Newtonsoft.Json.Linq.JObject,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Boolean\u003E)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CJsonLD.Core.Context: System.String CompactIri(System.String,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)\u003E",
+      "callPathLength": 1
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)\u003E",
+      "callPathLength": 1
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void GenerateNodeMap(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.String,Newtonsoft.Json.Linq.JObject)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void GenerateNodeMap(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.String,Newtonsoft.Json.Linq.JObject,System.Boolean)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void Frame(JsonLD.Core.JsonLdApi/FramingContext,Newtonsoft.Json.Linq.JObject,Newtonsoft.Json.Linq.JObject,Newtonsoft.Json.Linq.JToken,System.String)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void RemoveDependents(System.Collections.Generic.IDictionary\u00602\u003CSystem.String,JsonLD.Core.JsonLdApi/EmbedNode\u003E,System.String)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdApi: System.Void EmbedValues(JsonLD.Core.JsonLdApi/FramingContext,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdUtils: System.Boolean DeepCompare(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken,System.Boolean)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJsonLD.Core.JsonLdUtils: Newtonsoft.Json.Linq.JToken RemovePreserve(JsonLD.Core.Context,Newtonsoft.Json.Linq.JToken,JsonLD.Core.JsonLdOptions)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdProcessor: Newtonsoft.Json.Linq.JObject Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken,JsonLD.Core.JsonLdOptions)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CJsonLD.Core.NormalizeUtils: JsonLD.Core.NormalizeUtils/HashResult HashPaths(System.String,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E\u003E,JsonLD.Core.UniqueNamer,JsonLD.Core.UniqueNamer)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: System.Object Normalize(JsonLD.Core.RDFDataset)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJsonLD.Core.RDFDataset: System.Void ParseContext(Newtonsoft.Json.Linq.JObject)\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdProcessor: System.Object ToRDF(Newtonsoft.Json.Linq.JToken,JsonLD.Core.IJSONLDTripleCallback,JsonLD.Core.JsonLdOptions)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CNewtonsoft.Json.Linq.JObject: System.Void WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[])\u003E",
+      "entryPoint": "\u003CJsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)\u003E",
+      "callPathLength": 5
+    }
+  ]
+}

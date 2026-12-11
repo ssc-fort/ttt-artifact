@@ -1,0 +1,1143 @@
+{
+  "target": "PDFsharp@6.5.0",
+  "backend": "cecil",
+  "analysisMillis": 453,
+  "assemblies": [
+    "PdfSharp.Cryptography 6.5.0.0",
+    "PdfSharp.Shared 6.5.0.0",
+    "PdfSharp.System 6.5.0.0",
+    "PdfSharp 6.5.0.0"
+  ],
+  "callGraph": {
+    "methods": 5241,
+    "edges": 15911
+  },
+  "composites": [
+    {
+      "container": "PdfSharp.UniversalAccessibility.StructureBuilder",
+      "component": "PdfSharp.UniversalAccessibility.StructureBuilder",
+      "intermediate": "PdfSharp.UniversalAccessibility.UAManager",
+      "field": "UaManager",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.UniversalAccessibility.UAManager",
+      "component": "PdfSharp.UniversalAccessibility.UAManager",
+      "intermediate": "PdfSharp.UniversalAccessibility.StructureBuilder",
+      "field": "_sb",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.UniversalAccessibility.UAManager",
+      "component": "PdfSharp.UniversalAccessibility.UAManager",
+      "intermediate": "PdfSharp.Pdf.PdfDocument",
+      "field": "_document",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfArray",
+      "component": "PdfSharp.Pdf.PdfItem",
+      "intermediate": "PdfSharp.Pdf.PdfArray/ArrayElements",
+      "field": "_elements",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfArray/ArrayElements",
+      "component": "PdfSharp.Pdf.PdfArray/ArrayElements",
+      "intermediate": "PdfSharp.Pdf.PdfArray",
+      "field": "_ownerArray",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDictionary",
+      "component": "PdfSharp.Pdf.PdfItem",
+      "intermediate": "PdfSharp.Pdf.PdfDictionary/DictionaryElements",
+      "field": "_elements",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDictionary",
+      "component": "PdfSharp.Pdf.PdfDictionary",
+      "intermediate": "PdfSharp.Pdf.PdfDictionary/PdfStream",
+      "field": "_stream",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDictionary/DictionaryElements",
+      "component": "PdfSharp.Pdf.PdfDictionary/DictionaryElements",
+      "intermediate": "PdfSharp.Pdf.PdfDictionary",
+      "field": "_ownerDictionary",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDictionary/PdfStream",
+      "component": "PdfSharp.Pdf.PdfDictionary/PdfStream",
+      "intermediate": "PdfSharp.Pdf.PdfDictionary",
+      "field": "_ownerDictionary",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDocument",
+      "component": "PdfSharp.Pdf.PdfDocument",
+      "intermediate": "PdfSharp.Pdf.Security.PdfSecuritySettings",
+      "field": "_securitySettings",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDocument",
+      "component": "PdfSharp.Pdf.PdfDocument",
+      "intermediate": "PdfSharp.Pdf.Advanced.PdfFontDescriptorCache",
+      "field": "_pdfFontDescriptorCache",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDocument",
+      "component": "PdfSharp.Pdf.PdfDocument",
+      "intermediate": "PdfSharp.Pdf.Advanced.PdfInternals",
+      "field": "_internals",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDocument",
+      "component": "PdfSharp.Pdf.PdfDocument",
+      "intermediate": "PdfSharp.Pdf.Advanced.PdfCrossReferenceTable",
+      "field": "IrefTable",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDocument",
+      "component": "PdfSharp.Pdf.PdfDocument",
+      "intermediate": "PdfSharp.UniversalAccessibility.UAManager",
+      "field": "_uaManager",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfDocument",
+      "component": "PdfSharp.Pdf.PdfDocument",
+      "intermediate": "PdfSharp.Pdf.Signatures.DigitalSignatureHandler",
+      "field": "_digitalSignatureHandler",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfNameTreeNode",
+      "component": "PdfSharp.Pdf.PdfNameTreeNode",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfNameTreeNode",
+      "component": "PdfSharp.Pdf.PdfNameTreeNode",
+      "intermediate": null,
+      "field": "_kids",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfObject",
+      "component": "PdfSharp.Pdf.PdfObject",
+      "intermediate": "PdfSharp.Pdf.Advanced.PdfObjectInternals",
+      "field": "_internals",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfObject",
+      "component": "PdfSharp.Pdf.PdfObject",
+      "intermediate": "PdfSharp.Pdf.Advanced.PdfReference",
+      "field": "_iref",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfOutline",
+      "component": "PdfSharp.Pdf.PdfOutline",
+      "intermediate": null,
+      "field": "_parent",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfOutline",
+      "component": "PdfSharp.Pdf.PdfOutline",
+      "intermediate": "PdfSharp.Pdf.PdfOutlineCollection",
+      "field": "_outlines",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfOutlineCollection",
+      "component": "PdfSharp.Pdf.PdfOutlineCollection",
+      "intermediate": "PdfSharp.Pdf.PdfOutline",
+      "field": "_parent",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfOutlineCollection",
+      "component": "PdfSharp.Pdf.PdfOutlineCollection",
+      "intermediate": "PdfSharp.Pdf.PdfOutline",
+      "field": "_outlines",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfPage",
+      "component": "PdfSharp.Pdf.PdfPage",
+      "intermediate": "PdfSharp.Pdf.Annotations.PdfAnnotations",
+      "field": "_annotations",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.PdfPage",
+      "component": "PdfSharp.Pdf.PdfObject",
+      "intermediate": "PdfSharp.Pdf.Advanced.PdfResources",
+      "field": "_resources",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PdfSharp.Pdf.Signatures.PdfPlaceholderObject",
+      "component": "PdfSharp.Pdf.PdfObject",
+      "intermediate": null,
+      "field": "Object",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PdfSharp.Pdf.Signatures.DigitalSignatureHandler",
+      "component": "PdfSharp.Pdf.Signatures.DigitalSignatureHandler",
+      "intermediate": "PdfSharp.Pdf.PdfDocument",
+      "field": "Document",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Security.PdfCryptFilter",
+      "component": "PdfSharp.Pdf.Security.PdfCryptFilter",
+      "intermediate": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "field": "_parentStandardSecurityHandler",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PdfSharp.Pdf.Security.PdfSecuritySettings",
+      "component": "PdfSharp.Pdf.Security.PdfSecuritySettings",
+      "intermediate": "PdfSharp.Pdf.PdfDocument",
+      "field": "_document",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "component": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "intermediate": "PdfSharp.Pdf.Security.Encryption.PdfEncryptionBase",
+      "field": "_encryption",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "component": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "intermediate": "PdfSharp.Pdf.Security.PdfCryptFilter",
+      "field": "_loadedCryptFilters",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Security.Encryption.PdfEncryptionBase",
+      "component": "PdfSharp.Pdf.Security.Encryption.PdfEncryptionBase",
+      "intermediate": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "field": "SecurityHandler",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.IO.Parser",
+      "component": "PdfSharp.Pdf.IO.Parser",
+      "intermediate": null,
+      "field": "_objectStreamObjectSources",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PdfSharp.Pdf.IO.Parser",
+      "component": "PdfSharp.Pdf.IO.Parser",
+      "intermediate": null,
+      "field": "_documentParser",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PdfSharp.Pdf.Content.Objects.CSequence",
+      "component": "PdfSharp.Pdf.Content.Objects.CObject",
+      "intermediate": null,
+      "field": "_items",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PdfSharp.Pdf.Content.Objects.COperator",
+      "component": "PdfSharp.Pdf.Content.Objects.CObject",
+      "intermediate": "PdfSharp.Pdf.Content.Objects.CSequence",
+      "field": "_sequence",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Annotations.PdfAnnotations",
+      "component": "PdfSharp.Pdf.Annotations.PdfAnnotations",
+      "intermediate": "PdfSharp.Pdf.PdfPage",
+      "field": "_page",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfCrossReferenceTable",
+      "component": "PdfSharp.Pdf.Advanced.PdfCrossReferenceTable",
+      "intermediate": "PdfSharp.Pdf.PdfDocument",
+      "field": "document",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfDictionaryWithContentStream",
+      "component": "PdfSharp.Pdf.PdfObject",
+      "intermediate": "PdfSharp.Pdf.Advanced.PdfResources",
+      "field": "_resources",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfFontDescriptorCache",
+      "component": "PdfSharp.Pdf.Advanced.PdfFontDescriptorCache",
+      "intermediate": "PdfSharp.Pdf.PdfDocument",
+      "field": "Owner",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfFormXObject",
+      "component": "PdfSharp.Pdf.PdfObject",
+      "intermediate": "PdfSharp.Pdf.Advanced.PdfResources",
+      "field": "_resources",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfInternals",
+      "component": "PdfSharp.Pdf.Advanced.PdfInternals",
+      "intermediate": "PdfSharp.Pdf.PdfDocument",
+      "field": "_document",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfObjectInternals",
+      "component": "PdfSharp.Pdf.Advanced.PdfObjectInternals",
+      "intermediate": "PdfSharp.Pdf.PdfObject",
+      "field": "_obj",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfReference",
+      "component": "PdfSharp.Pdf.Advanced.PdfReference",
+      "intermediate": "PdfSharp.Pdf.PdfObject",
+      "field": "_value",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfResources",
+      "component": "PdfSharp.Pdf.PdfObject",
+      "intermediate": null,
+      "field": "_resources",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PdfSharp.Pdf.Advanced.PdfTrailer",
+      "component": "PdfSharp.Pdf.Advanced.PdfTrailer",
+      "intermediate": null,
+      "field": "PreviousTrailer",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PdfSharp.Fonts.OpenType.IRefFontTable",
+      "component": "PdfSharp.Fonts.OpenType.OpenTypeFontTable",
+      "intermediate": "PdfSharp.Fonts.OpenType.TableDirectoryEntry",
+      "field": "_irefDirectoryEntry",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Fonts.OpenType.OpenTypeFontFace",
+      "component": "PdfSharp.Fonts.OpenType.OpenTypeFontFace",
+      "intermediate": "PdfSharp.Drawing.XFontSource",
+      "field": "_fontSource",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Fonts.OpenType.OpenTypeFontTable",
+      "component": "PdfSharp.Fonts.OpenType.OpenTypeFontTable",
+      "intermediate": "PdfSharp.Fonts.OpenType.TableDirectoryEntry",
+      "field": "DirectoryEntry",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Fonts.OpenType.TableDirectoryEntry",
+      "component": "PdfSharp.Fonts.OpenType.TableDirectoryEntry",
+      "intermediate": "PdfSharp.Fonts.OpenType.OpenTypeFontTable",
+      "field": "FontTable",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.ImportedImage",
+      "component": "PdfSharp.Drawing.ImportedImage",
+      "intermediate": "PdfSharp.Drawing.ImagePrivateData",
+      "field": "Data",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.ImagePrivateData",
+      "component": "PdfSharp.Drawing.ImagePrivateData",
+      "intermediate": "PdfSharp.Drawing.ImportedImage",
+      "field": "_image",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.InternalGraphicsState",
+      "component": "PdfSharp.Drawing.InternalGraphicsState",
+      "intermediate": "PdfSharp.Drawing.XGraphicsState",
+      "field": "State",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XFontSource",
+      "component": "PdfSharp.Drawing.XFontSource",
+      "intermediate": "PdfSharp.Fonts.OpenType.OpenTypeFontFace",
+      "field": "_fontFace",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XForm",
+      "component": "PdfSharp.Drawing.XImage",
+      "intermediate": "PdfSharp.Drawing.XGraphics",
+      "field": "Gfx",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XForm",
+      "component": "PdfSharp.Drawing.XForm",
+      "intermediate": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "field": "PdfRenderer",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XGraphics",
+      "component": "PdfSharp.Drawing.XGraphics",
+      "intermediate": "PdfSharp.Drawing.XGraphics/XGraphicsInternals",
+      "field": "_internals",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XGraphics",
+      "component": "PdfSharp.Drawing.XGraphics",
+      "intermediate": "PdfSharp.Drawing.XGraphics/SpaceTransformer",
+      "field": "_transformer",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XGraphics",
+      "component": "PdfSharp.Drawing.XGraphics",
+      "intermediate": "PdfSharp.Drawing.XImage",
+      "field": "_associatedImage",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XGraphics",
+      "component": "PdfSharp.Drawing.XGraphics",
+      "intermediate": "PdfSharp.Drawing.XForm",
+      "field": "_form",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XGraphics/XGraphicsInternals",
+      "component": "PdfSharp.Drawing.XGraphics/XGraphicsInternals",
+      "intermediate": "PdfSharp.Drawing.XGraphics",
+      "field": "_gfx",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XGraphics/SpaceTransformer",
+      "component": "PdfSharp.Drawing.XGraphics/SpaceTransformer",
+      "intermediate": "PdfSharp.Drawing.XGraphics",
+      "field": "_gfx",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XGraphicsState",
+      "component": "PdfSharp.Drawing.XGraphicsState",
+      "intermediate": "PdfSharp.Drawing.InternalGraphicsState",
+      "field": "InternalState",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XImage",
+      "component": "PdfSharp.Drawing.XImage",
+      "intermediate": "PdfSharp.Drawing.XGraphics",
+      "field": "_associatedGraphics",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.XPdfForm",
+      "component": "PdfSharp.Drawing.XImage",
+      "intermediate": null,
+      "field": "_placeHolder",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PdfSharp.Drawing.Pdf.PdfGraphicsState",
+      "component": "PdfSharp.Drawing.Pdf.PdfGraphicsState",
+      "intermediate": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "field": "renderer",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "component": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "intermediate": "PdfSharp.Drawing.XForm",
+      "field": "_form",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "component": "PdfSharp.Drawing.IXGraphicsRenderer",
+      "intermediate": "PdfSharp.Drawing.XGraphics",
+      "field": "_gfx",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "component": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "intermediate": "PdfSharp.Drawing.Pdf.PdfGraphicsState",
+      "field": "_gfxState",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "component": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "intermediate": "PdfSharp.Drawing.Pdf.PdfGraphicsState",
+      "field": "_gfxStateStack",
+      "kind": "INDIRECT"
+    }
+  ],
+  "compositeParamMethods": 1607,
+  "traversals": [
+    {
+      "method": "\u003CPdfSharp.UniversalAccessibility.StructureBuilder: System.Void End()\u003E",
+      "componentType": "PdfSharp.UniversalAccessibility.StructureBuilder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.UniversalAccessibility.StructureBuilder: System.Void EndMarkedContentsWithId()\u003E",
+      "componentType": "PdfSharp.UniversalAccessibility.StructureBuilder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "PdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2: System.Boolean MoveNext()\u003E",
+      "componentType": "PdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "PdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfArray: System.Void .ctor(PdfSharp.Pdf.PdfDocument)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfArray: System.Object Copy()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfArray: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfArray",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDictionary",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary: System.Object Copy()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDictionary",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDictionary",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary: System.Void WriteDictionaryElement(PdfSharp.Pdf.IO.PdfWriter,PdfSharp.Pdf.PdfName)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDictionary",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary/DictionaryElements: PdfSharp.Pdf.PdfItem GetValue(System.String,PdfSharp.Pdf.VCF)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDictionary/DictionaryElements",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary/DictionaryElements: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDictionary/DictionaryElements",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDocument: System.Void PrepareForSave()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDocument",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDocument: System.Int32 get_PageCount()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDocument: PdfSharp.Pdf.PdfPages get_Pages()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDocument: PdfSharp.Pdf.Advanced.PdfCatalog get_Catalog()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfItem: System.Object System.ICloneable.Clone()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfItem",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfNameTreeNode: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfNameTreeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfNameTreeNode: System.Void Initialize()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfNameTreeNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfNameTreeNode: System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.String\u003E GetNames(System.Boolean)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfNameTreeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfNameTreeNode: System.Boolean ContainsName(System.String,System.Boolean)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfNameTreeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfNameTreeNode: PdfSharp.Pdf.PdfItem GetValue(System.String,System.Boolean)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfNameTreeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfNameTreeNode: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfNameTreeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfObject: System.Void .ctor(PdfSharp.Pdf.PdfDocument)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfObject",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfObject: System.Void .ctor(PdfSharp.Pdf.PdfObject)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfObject: System.Void FixUpObject(PdfSharp.Pdf.Advanced.PdfImportedObjectTable,PdfSharp.Pdf.PdfDocument,PdfSharp.Pdf.PdfObject)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDocument",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfOutline: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfOutline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfOutline: System.Void Initialize()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfOutline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfOutline: System.Void InitializeChildren()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfOutline",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfOutline: System.Void PrepareForSave()\u003E",
+      "componentType": "PdfSharp.Pdf.PdfOutline",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfOutline: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfOutline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPage: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfPage",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPage: System.Void set_Document(PdfSharp.Pdf.PdfDocument)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfPage",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPage: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfPage",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPage: System.Void InheritValues(PdfSharp.Pdf.PdfDictionary,PdfSharp.Pdf.PdfPage/InheritedValues)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfDictionary",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPages: PdfSharp.Pdf.PdfDictionary[] GetKids(PdfSharp.Pdf.Advanced.PdfReference,PdfSharp.Pdf.PdfPage/InheritedValues,PdfSharp.Pdf.PdfDictionary)\u003E",
+      "componentType": "PdfSharp.Pdf.Advanced.PdfReference",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "PdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "PdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "PdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfCryptFilter: System.Boolean EncryptForEnteredObject(System.Byte[]\u0026)\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfCryptFilter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5: System.Boolean MoveNext()\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void DecryptDictionary(PdfSharp.Pdf.PdfDictionary)\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void DecryptArray(PdfSharp.Pdf.PdfArray)\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void EncryptString(System.Byte[]\u0026)\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadObjectInternal(PdfSharp.Pdf.PdfObject,PdfSharp.Pdf.PdfObjectID,System.Boolean,System.Boolean,PdfSharp.Internal.SuppressExceptions)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Void ReadDictionaryStream(PdfSharp.Pdf.PdfDictionary,PdfSharp.Internal.SuppressExceptions)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Int32 GetStreamLength(PdfSharp.Pdf.PdfDictionary,PdfSharp.Internal.SuppressExceptions)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfArray ReadArray(PdfSharp.Pdf.PdfArray,System.Boolean)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfDictionary ReadDictionary(PdfSharp.Pdf.PdfDictionary,System.Boolean)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Collections.Generic.List\u00601\u003CPdfSharp.Pdf.PdfItem\u003E ParseObject(PdfSharp.Pdf.IO.Symbol)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Void ReadObjectID(PdfSharp.Pdf.PdfObject)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Int32 ReadInteger()\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadIndirectObject(PdfSharp.Pdf.Advanced.PdfReference,PdfSharp.Internal.SuppressExceptions,System.Boolean)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadIndirectObjectFromObjectStreamInternal(PdfSharp.Pdf.PdfObjectID,PdfSharp.Internal.SuppressExceptions)\u003E",
+      "componentType": "PdfSharp.Pdf.IO.Parser",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.PdfReader: System.Void RereadUnicodeStrings(PdfSharp.Pdf.PdfItem)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfItem",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Internal.PdfEncoders: System.String ToStringLiteral(System.String,PdfSharp.Pdf.PdfStringEncoding,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Internal.PdfEncoders: System.String ToHexStringLiteral(System.String,PdfSharp.Pdf.PdfStringEncoding,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Internal.PdfEncoders: System.Byte[] FormatStringLiteral(System.Byte[],System.Boolean,System.Boolean,System.Boolean,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)\u003E",
+      "componentType": "PdfSharp.Pdf.Security.PdfStandardSecurityHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Filters.Filtering: System.Byte[] Decode(System.Byte[],PdfSharp.Pdf.PdfItem,PdfSharp.Pdf.PdfItem)\u003E",
+      "componentType": "PdfSharp.Pdf.PdfItem",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Content.CParser: System.Void ParseObject(PdfSharp.Pdf.Content.Objects.CSequence,PdfSharp.Pdf.Content.CSymbol)\u003E",
+      "componentType": "PdfSharp.Pdf.Content.Objects.CSequence",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Content.Objects.CSequence: PdfSharp.Pdf.Content.Objects.CObject Copy()\u003E",
+      "componentType": "PdfSharp.Pdf.Content.Objects.CSequence",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Content.Objects.CSequence: System.Void WriteObject(PdfSharp.Pdf.Content.ContentWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.Content.Objects.CSequence",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Content.Objects.COperator: System.Void WriteObject(PdfSharp.Pdf.Content.ContentWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.Content.Objects.COperator",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Advanced.PdfCrossReferenceTable: System.Void Add(PdfSharp.Pdf.PdfObject)\u003E",
+      "componentType": "PdfSharp.Pdf.Advanced.PdfCrossReferenceTable",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Advanced.PdfTrailer: PdfSharp.Pdf.Advanced.PdfCatalog get_Root()\u003E",
+      "componentType": "PdfSharp.Pdf.Advanced.PdfTrailer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Advanced.PdfTrailer: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)\u003E",
+      "componentType": "PdfSharp.Pdf.Advanced.PdfTrailer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPdfSharp.Drawing.Pdf.XGraphicsPdfRenderer: System.String GetContent()\u003E",
+      "componentType": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPdfSharp.Drawing.Pdf.XGraphicsPdfRenderer: System.Void Close()\u003E",
+      "componentType": "PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CPdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.ArrayOrSingleItemHelper/\u003CGetAll\u003Ed__2: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfArray: System.Void .ctor(PdfSharp.Pdf.PdfDocument)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfArray: System.Object Copy()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary: System.Object Copy()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary/DictionaryElements: PdfSharp.Pdf.PdfItem GetValue(System.String,PdfSharp.Pdf.VCF)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDictionary/DictionaryElements: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDocument: System.Int32 get_PageCount()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDocument: PdfSharp.Pdf.PdfPages get_Pages()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfDocument: PdfSharp.Pdf.Advanced.PdfCatalog get_Catalog()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfItem: System.Object System.ICloneable.Clone()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfObject: System.Void .ctor(PdfSharp.Pdf.PdfDocument)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfObject: System.Void .ctor(PdfSharp.Pdf.PdfObject)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPage: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPage: System.Void set_Document(PdfSharp.Pdf.PdfDocument)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPage: System.Void InheritValues(PdfSharp.Pdf.PdfDictionary,PdfSharp.Pdf.PdfPage/InheritedValues)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.PdfPages: PdfSharp.Pdf.PdfDictionary[] GetKids(PdfSharp.Pdf.Advanced.PdfReference,PdfSharp.Pdf.PdfPage/InheritedValues,PdfSharp.Pdf.PdfDictionary)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Structure.PdfStructureElement/\u003CGetKids\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfCryptFilter: System.Boolean EncryptForEnteredObject(System.Byte[]\u0026)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfCryptFilters/\u003CGetCryptFilters\u003Ed__5: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void DecryptDictionary(PdfSharp.Pdf.PdfDictionary)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void DecryptArray(PdfSharp.Pdf.PdfArray)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void EncryptString(System.Byte[]\u0026)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadObjectInternal(PdfSharp.Pdf.PdfObject,PdfSharp.Pdf.PdfObjectID,System.Boolean,System.Boolean,PdfSharp.Internal.SuppressExceptions)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Void ReadDictionaryStream(PdfSharp.Pdf.PdfDictionary,PdfSharp.Internal.SuppressExceptions)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Int32 GetStreamLength(PdfSharp.Pdf.PdfDictionary,PdfSharp.Internal.SuppressExceptions)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfArray ReadArray(PdfSharp.Pdf.PdfArray,System.Boolean)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfDictionary ReadDictionary(PdfSharp.Pdf.PdfDictionary,System.Boolean)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Collections.Generic.List\u00601\u003CPdfSharp.Pdf.PdfItem\u003E ParseObject(PdfSharp.Pdf.IO.Symbol)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Void ReadObjectID(PdfSharp.Pdf.PdfObject)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: System.Int32 ReadInteger()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadIndirectObject(PdfSharp.Pdf.Advanced.PdfReference,PdfSharp.Internal.SuppressExceptions,System.Boolean)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadIndirectObjectFromObjectStreamInternal(PdfSharp.Pdf.PdfObjectID,PdfSharp.Internal.SuppressExceptions)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.IO.PdfReader: System.Void RereadUnicodeStrings(PdfSharp.Pdf.PdfItem)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Internal.PdfEncoders: System.String ToStringLiteral(System.String,PdfSharp.Pdf.PdfStringEncoding,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Internal.PdfEncoders: System.String ToHexStringLiteral(System.String,PdfSharp.Pdf.PdfStringEncoding,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Internal.PdfEncoders: System.Byte[] FormatStringLiteral(System.Byte[],System.Boolean,System.Boolean,System.Boolean,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Filters.Filtering: System.Byte[] Decode(System.Byte[],PdfSharp.Pdf.PdfItem,PdfSharp.Pdf.PdfItem)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Content.Objects.CSequence: PdfSharp.Pdf.Content.Objects.CObject Copy()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Advanced.PdfCrossReferenceTable: System.Void Add(PdfSharp.Pdf.PdfObject)\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPdfSharp.Pdf.Advanced.PdfTrailer: PdfSharp.Pdf.Advanced.PdfCatalog get_Root()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Drawing.Pdf.XGraphicsPdfRenderer: System.String GetContent()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPdfSharp.Drawing.Pdf.XGraphicsPdfRenderer: System.Void Close()\u003E",
+      "entryPoint": "\u003CPdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)\u003E",
+      "callPathLength": 6
+    }
+  ]
+}

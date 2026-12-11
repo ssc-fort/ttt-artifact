@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/HOCON/mvn/typesafe-config/lib/config-1.4.9.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/HOCON/mvn/typesafe-config/lib/config-1.4.9.jar
 time: 9.3 s
 ==================================================================
 
@@ -408,5 +408,5 @@ TRIGGER   — traversals reachable from the entry point  [107]
   TriggeredTraversal[<com.typesafe.config.impl.Tokens$Substitution: java.lang.String tokenText()>  reachable from load  (depth 13)]
       path: load -> load -> load -> resolve -> resolveWith -> resolve -> resolve -> realResolve -> get -> get -> hashCode -> render -> tokenText
 
-$ARTIFACT_ROOT/experiments/HOCON/mvn/typesafe-config/lib/config-1.4.9.jar time=  9.3s  topology=22    methods(composite)=742   traversals=107  triggered=107
-wrote findings JSON to $ARTIFACT_ROOT/experiments/HOCON/mvn/typesafe-config/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/HOCON/mvn/typesafe-config/lib/config-1.4.9.jar time=  9.3s  topology=22    methods(composite)=742   traversals=107  triggered=107
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/HOCON/mvn/typesafe-config/results/findings.json

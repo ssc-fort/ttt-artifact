@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential composite ArraySyntax -> ValueSyntax (Items via ArrayItemSyntax); triggered traversal SyntaxParser.Parse -> SyntaxVisitor.Visit -> ArraySyntax.Accept / ArrayItemSyntax.Accept over the nested array.",
+  "param": "experiments/TOML/nuget/Tomlyn/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on Tomlyn 2.11.1: a TOML array nested n deep (a = [[[...1...]]]), parsed and model-built by TomlSerializer.Deserialize<TomlTable>. RESULT: guarded — the parser caps nesting depth and throws a caught TomlException at depth 64 rather than overflowing the stack. Same nested-array payload family as the smol-toml / tomlj / tomlkit / BurntSushi-toml instances of this name."
+}

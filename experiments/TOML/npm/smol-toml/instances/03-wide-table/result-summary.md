@@ -1,7 +1,7 @@
 # 03 — wide-table  (NPM PoV)
 
 > **kind = manual** — not traceable to any finding of the static analysis; see `provenance.json`.
-> Node PoV on `smol-toml` 1.8.0 via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `smol-toml` 1.8.0 via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or
 > `./run-all-povs-npm.sh "npm/smol-toml"`.
 

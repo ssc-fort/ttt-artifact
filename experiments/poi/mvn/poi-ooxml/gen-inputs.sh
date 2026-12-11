@@ -6,7 +6,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MAX="${1:-20}"
-SRC="$HERE/bench/src/main/java/anon/experiments/poi/mvn/poi-ooxml/PoiGenerators.java"
+SRC="$HERE/bench/src/main/java/io/github/ssc_fort/experiments/poi/mvn/poi-ooxml/PoiGenerators.java"
 CLS="$HERE/results/gen-classes"
 OUT="$HERE/results/inputs"
 mkdir -p "$CLS" "$OUT"
@@ -16,7 +16,7 @@ javac -d "$CLS" "$SRC"
 
 echo "generating inputs for depths 1..$MAX …"
 for n in $(seq 1 "$MAX"); do
-    java -cp "$CLS" anon.experiments.poi.PoiGenerators "$OUT" "$n" >/dev/null
+    java -cp "$CLS" io.github.ssc_fort.experiments.poi.PoiGenerators "$OUT" "$n" >/dev/null
 done
 echo "inputs -> $OUT   (nested-<n>.docx, flat-<n>.docx)"
 ls -1 "$OUT" | head

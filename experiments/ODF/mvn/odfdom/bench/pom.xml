@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Odfdom experiment bench. Depends on the target library + the ttt-analysis harness.
-  Prerequisite: mvn -q -DskipTests install   (from the repo root)
+  Prerequisite: mvn -q -f ttt/mvn/pom.xml -DskipTests install   (from the repo root)
   Run:          mvn -f experiments/ODF/mvn/odfdom/bench/pom.xml -q compile exec:java \
                     -Dexec.args="20 8000 3 experiments/ODF/mvn/odfdom"
 -->
@@ -10,7 +10,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>anon.experiments</groupId>
+    <groupId>io.github.ssc_fort.experiments</groupId>
     <artifactId>odfdom-experiment</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
@@ -27,7 +27,7 @@
             <version>0.12.0</version>
         </dependency>
         <dependency>
-            <groupId>anon</groupId>
+            <groupId>io.github.ssc_fort</groupId>
             <artifactId>ttt-analysis</artifactId>
             <version>1.0.0</version>
         </dependency>
@@ -40,7 +40,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.2.0</version>
                 <configuration>
-                    <mainClass>anon.experiments.odfdom.Bench</mainClass>
+                    <mainClass>io.github.ssc_fort.experiments.odfdom.Bench</mainClass>
                 </configuration>
             </plugin>
         </plugins>

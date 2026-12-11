@@ -1,0 +1,15 @@
+crate tinytemplate
+
+TOPOLOGY: types that can contain themselves
+  error::Error
+      via CalledTemplateError.err: std::boxed::Box<error::Error> -> error::Error
+      via CalledFormatterError.err: std::boxed::Box<error::Error> -> error::Error
+      drop: compiler-generated, recursive
+      returned by public: <error::Error as std::convert::From<serde_json::Error>>::from, <error::Error as std::convert::From<std::fmt::Error>>::from, format, format_unescaped, TinyTemplate::<'template>::add_template (+1 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): TinyTemplate::<'template>::render -> template::Template::<'template>::render -> template::Template::<'template>::render_into
+      template::Template::<'template>::render_into  (src/template.rs:150-326)
+          recurses at  src/template.rs:304  templ.render_into( context_value, template_registry, formatter_registry, default_formatter, output, )
+          condition    src/template.rs:164  program_counter < self.instructions.len()

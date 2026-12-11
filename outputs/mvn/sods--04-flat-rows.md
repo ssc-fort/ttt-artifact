@@ -3,7 +3,7 @@
 - **pov**: `ODF/mvn/sods/instances/04-flat-rows/pov`
 - **timestamp**: 2026-08-12T23:17:30+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.sods.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.sods.Main`)
 
 ## trace
 

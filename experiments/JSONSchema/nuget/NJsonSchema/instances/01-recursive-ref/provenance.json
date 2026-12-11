@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Triggered traversal JsonSchemaValidator.Validate(JToken, JsonSchema, ...) over the self-referential schema node, reachable from JsonSchema.FromJsonAsync + Validate.",
+  "param": "experiments/JSONSchema/nuget/NJsonSchema/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on NJsonSchema 11.6.2: a schema whose 'next' property $ref's the root ('#'), validated against an instance object nested n deep under 'next'. RESULT: DoS confirmed in the validator, with a caveat. NJsonSchema validates Newtonsoft.Json tokens, and Newtonsoft's default JToken parse-depth cap (64) rejects the instance first (JsonReaderException) — so a caller on defaults is shielded. Once that parse cap is lifted (JsonTextReader.MaxDepth = null, as this PoV does), the validator itself is unguarded and overflows the stack ('Stack overflow.', exit 134) at about level 1572. Same recursive-$ref payload family as the mvn erosb/networknt / pypi jsonschema instances of this name."
+}

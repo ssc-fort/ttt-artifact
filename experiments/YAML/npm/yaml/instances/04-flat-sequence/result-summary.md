@@ -2,7 +2,7 @@
 
 > **kind = ported** — payload shape ported from `experiments/YAML/npm/js-yaml/instances/04-flat-sequence`;
 > see `provenance.json`.
-> Node PoV on `yaml` (eemeli/yaml) via the shared harness (`npm/pov-runner.js`): worker-thread
+> Node PoV on `yaml` (eemeli/yaml) via the shared harness (`ttt/npm/pov-runner.js`): worker-thread
 > watchdog, `generate`/`consume` + escalating loop. Run `node pov/main.js` or
 > `./run-all-povs-npm.sh "npm/yaml/"`.
 
@@ -39,7 +39,7 @@ past the committed levels.
   | 9,200 | 18,403 | 12.2 ms |
   | 9,201 | 18,405 | 13.1 ms |
 
-  (Times are `npm/pov-runner.js`'s per-level figures, which are printed in **microseconds** under an
+  (Times are `ttt/npm/pov-runner.js`'s per-level figures, which are printed in **microseconds** under an
   `ms` label — see caveat 3 in `06-wide-mapping/result-summary.md` — and converted here.)
 - **Verdict-collision note:** `timeout` here means "healthy, escalation bounded by the clock", while
   the same one-word verdict on `05-merge-alias-bomb` means "exponential, still running". The verdict

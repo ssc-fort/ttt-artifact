@@ -3,7 +3,7 @@
 - **pov**: `json-ld/pypi/pyld/instances/02-nested-scoped-contexts/pov`
 - **timestamp**: 2026-08-13T11:01:40+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/json-ld/pypi/pyld/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/json-ld/pypi/pyld/.venv/bin/python`)
 
 ## trace
 

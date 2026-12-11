@@ -1,0 +1,12 @@
+crate rmp_serde
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut decode::Deserializer<R, C> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <&mut decode::Deserializer<R, C> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/decode.rs:685-697)
+          recurses at  src/decode.rs:696  visitor.visit_newtype_struct(self)
+      <&mut decode::Deserializer<R, C> as serde::Deserializer<'de>>::deserialize_option  (src/decode.rs:638-663)
+          recurses at  src/decode.rs:661  visitor.visit_some(self)

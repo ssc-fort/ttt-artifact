@@ -8,7 +8,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$HERE/../../../.." && pwd)"
-GOTTT="$ROOT/go-ttt"
+GOTTT="$ROOT/ttt/go"
 
 IMPORT="encoding/asn1"
 PKGS="encoding/asn1"

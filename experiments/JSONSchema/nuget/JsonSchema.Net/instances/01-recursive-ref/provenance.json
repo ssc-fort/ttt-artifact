@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential schema-node composite ($ref back to #/$defs/node); triggered evaluation traversal reachable from JsonSchema.Evaluate that descends once per nested instance level.",
+  "param": "experiments/JSONSchema/nuget/JsonSchema.Net/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on JsonSchema.Net 9.7.1: a schema whose node $ref's itself, validated against an instance object nested n deep under 'next'. RESULT: DoS confirmed in the evaluator, with a caveat. JsonSchema.Net evaluates System.Text.Json values, and the default JsonDocument parse-depth cap (64) rejects the instance first (JsonReaderException) — so a caller on default settings is shielded. Once that parse cap is lifted (JsonDocumentOptions.MaxDepth = int.MaxValue, as this PoV does), the evaluator itself is unguarded and overflows the stack ('Stack overflow.', exit 134) at about level 210. Same recursive-$ref payload family as the mvn erosb/networknt / pypi jsonschema instances of this name."
+}

@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/XSLT-XPath/nuget/System.Xml.Xsl/results/ttt-analysis.txt",
+  "match": "composite MS.Internal.Xml.XPath.AstNode (self-referential expression AST); confirmed triggered traversal XPathParser.ParseExpression -> ParseOrExpr -> ... recursing once per nested parenthesis, reachable from XPathExpression.Compile.",
+  "note": "Built from the .NET TTT finding above on System.Xml.XPath (System.Private.Xml, .NET runtime built-in): an XPath expression with n nested parentheses '(((1)))', compiled by XPathExpression.Compile. RESULT: guarded — the recursive-descent XPath parser caps nesting depth and throws a caught System.Xml.XPath.XPathException at depth 200 rather than overflowing the stack; levels below 200 compile cleanly. Same nested-parens payload family as the mvn saxon-he / pypi elementpath / go xpath instances."
+}

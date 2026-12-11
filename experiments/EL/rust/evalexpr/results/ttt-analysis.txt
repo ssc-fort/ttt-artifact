@@ -1,0 +1,70 @@
+crate evalexpr
+
+TOPOLOGY: types that can contain themselves
+  value::Value
+      via Tuple.0: std::vec::Vec<value::Value<NumericTypes>> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: context::ContextWithMutableVariables::remove_value, <context::EmptyContext<NumericTypes> as context::Context>::get_value, <context::EmptyContext<NumericTypes> as context::Context>::call_function, <context::EmptyContextWithBuiltinFunctions<NumericTypes> as context::Context>::get_value, <context::EmptyContextWithBuiltinFunctions<NumericTypes> as context::Context>::call_function (+32 more in the json)
+  tree::Node
+      via children: std::vec::Vec<tree::Node<NumericTypes>> -> tree::Node
+      drop: compiler-generated, recursive
+      returned by public: interface::build_operator_tree, <tree::Node<NumericTypes> as std::clone::Clone>::clone, tree::Node::<NumericTypes>::children, tree::Node::<NumericTypes>::children_mut
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: value::display::<impl std::fmt::Display for value::Value<NumericTypes>>::fmt passes a part of its argument to value::display::<impl std::fmt::Display for value::Value<NumericTypes>>::fmt
+      trigger (input-taking entry): value::display::<impl std::fmt::Display for value::Value<NumericTypes>>::fmt
+      value::display::<impl std::fmt::Display for value::Value<NumericTypes>>::fmt  (src/value/display.rs:8-29)
+          recurses at  src/value/display.rs:23  value.fmt(f)
+  #2 [A: child-passing traversal]
+      evidence: tree::display::<impl std::fmt::Display for tree::Node>::fmt passes a part of its argument to tree::display::<impl std::fmt::Display for tree::Node>::fmt
+      trigger (input-taking entry): token::display::<impl std::fmt::Display for token::Token<NumericTypes>>::fmt -> tree::display::<impl std::fmt::Display for tree::Node>::fmt
+      tree::display::<impl std::fmt::Display for tree::Node>::fmt  (src/tree/display.rs:5-11)
+          recurses at  src/tree/display.rs:8  write!(f, " {}", child)
+  #3 [A: child-passing traversal]
+      evidence: tree::Node::<NumericTypes>::eval_with_context_mut passes a part of its argument to tree::Node::<NumericTypes>::eval_with_context_mut
+      trigger (input-taking entry): tree::Node::<NumericTypes>::eval_with_context_mut
+      tree::Node::<NumericTypes>::eval_with_context_mut  (src/tree/mod.rs:341-352)
+          recurses at  src/tree/mod.rs:349  child.eval_with_context_mut(context)
+  #4 [A: child-passing traversal]
+      evidence: tree::Node::<NumericTypes>::insert_back_prioritized passes a part of its argument to tree::Node::<NumericTypes>::insert_back_prioritized
+      trigger (input-taking entry): interface::eval_with_context -> tree::tokens_to_operator_tree -> tree::Node::<NumericTypes>::insert_back_prioritized
+      tree::Node::<NumericTypes>::insert_back_prioritized  (src/tree/mod.rs:667-749)
+          recurses at  src/tree/mod.rs:699  self.children .last_mut() .unwrap() .insert_back_prioritized(node, false)
+          condition    src/tree/mod.rs:678  self.operator().precedence() < node.operator().precedence()
+          condition    src/tree/mod.rs:688  last_child_operator.precedence() < node.operator().precedence()
+  #5 [A: child-passing traversal]
+      evidence: tree::Node::<NumericTypes>::eval_with_context passes a part of its argument to tree::Node::<NumericTypes>::eval_with_context
+      trigger (input-taking entry): tree::Node::<NumericTypes>::eval_with_context
+      tree::Node::<NumericTypes>::eval_with_context  (src/tree/mod.rs:327-336)
+          recurses at  src/tree/mod.rs:333  child.eval_with_context(context)
+          in callee    operator::Operator::<NumericTypes>::eval  src/operator/mod.rs:217  a.checked_add(&b)
+          in callee    operator::Operator::<NumericTypes>::eval  src/operator/mod.rs:237  a.checked_sub(&b)
+          in callee    operator::Operator::<NumericTypes>::eval  src/operator/mod.rs:249  a.checked_neg()
+          in callee    operator::Operator::<NumericTypes>::eval  src/operator/mod.rs:260  a.checked_mul(&b)
+          in callee    operator::Operator::<NumericTypes>::eval  src/operator/mod.rs:273  a.checked_div(&b)
+          in callee    operator::Operator::<NumericTypes>::eval  src/operator/mod.rs:286  a.checked_rem(&b)
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <tree::Node<NumericTypes> as std::clone::Clone>::clone
+      <tree::Node<NumericTypes> as std::clone::Clone>::clone  (src/tree/mod.rs:40-40)
+          recurses at  src/tree/mod.rs:40  Clone
+      <token::PartialToken<NumericTypes> as std::clone::Clone>::clone  (src/token/mod.rs:61-61)
+          recurses at  src/token/mod.rs:61  Clone
+      <token::Token<NumericTypes> as std::clone::Clone>::clone  (src/token/mod.rs:12-12)
+          recurses at  src/token/mod.rs:12  Clone
+      <operator::Operator<NumericTypes> as std::clone::Clone>::clone  (src/operator/mod.rs:19-19)
+          recurses at  src/operator/mod.rs:19  Clone
+      <error::EvalexprError<NumericTypes> as std::clone::Clone>::clone  (src/error/mod.rs:25-25)
+          recurses at  src/error/mod.rs:25  Clone
+      <value::Value<NumericTypes> as std::clone::Clone>::clone  (src/value/mod.rs:21-21)
+          recurses at  src/value/mod.rs:21  Clone
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): token::display::<impl std::fmt::Display for token::Token<NumericTypes>>::fmt
+      token::display::<impl std::fmt::Display for token::Token<NumericTypes>>::fmt  (src/token/display.rs:11-58)
+          recurses at  src/token/display.rs:54  int.fmt(f)
+          recurses at  src/token/display.rs:53  float.fmt(f)
+      token::display::<impl std::fmt::Display for token::PartialToken<NumericTypes>>::fmt  (src/token/display.rs:62-81)
+          recurses at  src/token/display.rs:65  token.fmt(f)
+      error::display::<impl std::fmt::Display for error::EvalexprError<NumericTypes>>::fmt  (src/error/display.rs:6-157)
+          recurses at  src/error/display.rs:98  write!( f, "Found a partial token '{}' that should not be followed by '{}'.", first, second )
+          recurses at  src/error/display.rs:104  write!( f, "Found a partial token '{}' that should be followed by another partial \ token.", first )

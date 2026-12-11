@@ -3,7 +3,7 @@
 - **pov**: `SVG/mvn/batik/instances/02-wide-rects/pov`
 - **timestamp**: 2026-08-12T23:24:46+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.svg.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.svg.Main`)
 
 ## trace
 

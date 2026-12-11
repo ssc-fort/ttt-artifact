@@ -1,0 +1,467 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): System.Private.Xml@runtime-10.0.13
+assemblies: System.Private.Xml 10.0.0.0
+call graph: 17600 methods, 126892 edges (CHA)
+time: 2.8 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [33]
+  MS.Internal.Xml.XPath.Axis -> MS.Internal.Xml.XPath.AstNode [FIELD] (_input)
+  MS.Internal.Xml.XPath.BaseAxisQuery -> MS.Internal.Xml.XPath.Query [COLLECTION] (qyInput)
+  MS.Internal.Xml.XPath.BooleanExpr -> MS.Internal.Xml.XPath.Query [COLLECTION] (_opnd1)
+  MS.Internal.Xml.XPath.BooleanExpr -> MS.Internal.Xml.XPath.Query [COLLECTION] (_opnd2)
+  MS.Internal.Xml.XPath.BooleanFunctions -> MS.Internal.Xml.XPath.Query [COLLECTION] (_arg)
+  MS.Internal.Xml.XPath.CacheOutputQuery -> MS.Internal.Xml.XPath.Query [COLLECTION] (input)
+  MS.Internal.Xml.XPath.ExtensionQuery -> MS.Internal.Xml.XPath.ResettableIterator [COLLECTION] (_queryIterator)
+  MS.Internal.Xml.XPath.FunctionQuery -> MS.Internal.Xml.XPath.Query [COLLECTION] (_args)
+  MS.Internal.Xml.XPath.Filter -> MS.Internal.Xml.XPath.AstNode [FIELD] (_input)
+  MS.Internal.Xml.XPath.Filter -> MS.Internal.Xml.XPath.AstNode [FIELD] (_condition)
+  MS.Internal.Xml.XPath.FilterQuery -> MS.Internal.Xml.XPath.Query [COLLECTION] (_cond)
+  MS.Internal.Xml.XPath.Function -> MS.Internal.Xml.XPath.AstNode [COLLECTION] (_argumentList)
+  MS.Internal.Xml.XPath.Group -> MS.Internal.Xml.XPath.AstNode [FIELD] (_groupNode)
+  MS.Internal.Xml.XPath.LogicalExpr -> MS.Internal.Xml.XPath.Query [COLLECTION] (_opnd1)
+  MS.Internal.Xml.XPath.LogicalExpr -> MS.Internal.Xml.XPath.Query [COLLECTION] (_opnd2)
+  MS.Internal.Xml.XPath.MergeFilterQuery -> MS.Internal.Xml.XPath.Query [COLLECTION] (_child)
+  MS.Internal.Xml.XPath.NodeFunctions -> MS.Internal.Xml.XPath.Query [COLLECTION] (_arg)
+  MS.Internal.Xml.XPath.NumberFunctions -> MS.Internal.Xml.XPath.Query [COLLECTION] (_arg)
+  MS.Internal.Xml.XPath.NumericExpr -> MS.Internal.Xml.XPath.Query [COLLECTION] (_opnd1)
+  MS.Internal.Xml.XPath.NumericExpr -> MS.Internal.Xml.XPath.Query [COLLECTION] (_opnd2)
+  MS.Internal.Xml.XPath.Operator -> MS.Internal.Xml.XPath.AstNode [FIELD] (_opnd1)
+  MS.Internal.Xml.XPath.Operator -> MS.Internal.Xml.XPath.AstNode [FIELD] (_opnd2)
+  MS.Internal.Xml.XPath.UnionExpr -> MS.Internal.Xml.XPath.Query [COLLECTION] (qy1)
+  MS.Internal.Xml.XPath.UnionExpr -> MS.Internal.Xml.XPath.Query [COLLECTION] (qy2)
+  MS.Internal.Xml.XPath.SortQuery -> MS.Internal.Xml.XPath.Query [INDIRECT] (_comparer via XPathSortComparer)
+  MS.Internal.Xml.XPath.SortQuery -> MS.Internal.Xml.XPath.Query [COLLECTION] (_qyInput)
+  MS.Internal.Xml.XPath.StringFunctions -> MS.Internal.Xml.XPath.Query [COLLECTION] (_argList)
+  MS.Internal.Xml.XPath.XPathMultyIterator -> MS.Internal.Xml.XPath.ResettableIterator [ARRAY] (arr)
+  MS.Internal.Xml.Cache.XPathNode -> MS.Internal.Xml.Cache.XPathNode [INDIRECT] (_info via XPathNodeInfoAtom)
+  MS.Internal.Xml.Cache.XPathNodeInfoAtom -> MS.Internal.Xml.Cache.XPathNodeInfoAtom [INDIRECT] (_pageParent via XPathNode)
+  MS.Internal.Xml.Cache.XPathNodeInfoAtom -> MS.Internal.Xml.Cache.XPathNodeInfoAtom [INDIRECT] (_pageSibling via XPathNode)
+  MS.Internal.Xml.Cache.XPathNodeInfoAtom -> MS.Internal.Xml.Cache.XPathNodeInfoAtom [INDIRECT] (_pageSimilar via XPathNode)
+  MS.Internal.Xml.Cache.XPathNodeInfoAtom -> MS.Internal.Xml.Cache.XPathNodeInfoAtom [FIELD] (_next)
+
+METHODS with a composite-typed parameter  [382]
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder/NodePageFactory: System.Void AllocateSlot(MS.Internal.Xml.Cache.XPathNode[]&,System.Int32&)>
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: MS.Internal.Xml.Cache.XPathNodeRef LinkSimilarElements(MS.Internal.Xml.Cache.XPathNode[],System.Int32,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNamespaceNode(MS.Internal.Xml.Cache.XPathNode[]&,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNode(MS.Internal.Xml.Cache.XPathNode[]&,System.Xml.XPath.XPathNodeType,System.String,System.String,System.String,System.String)>
+  <MS.Internal.Xml.Cache.XPathDocumentNavigator: System.Int32 GetFollowingEnd(MS.Internal.Xml.Cache.XPathDocumentNavigator,System.Boolean,MS.Internal.Xml.Cache.XPathNode[]&)>
+  <MS.Internal.Xml.Cache.XPathDocumentNavigator: System.Void .ctor(MS.Internal.Xml.Cache.XPathNode[],System.Int32,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>
+  <MS.Internal.Xml.Cache.XPathNode: MS.Internal.Xml.Cache.XPathNodePageInfo get_PageInfo()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean ElementMatch(System.String,System.String)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean NameMatch(System.String,System.String)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_AllowShortcutTag()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_HasAttribute()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_HasCollapsedText()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_HasContentChild()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_HasElementChild()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_HasNamespaceDecls()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_HasSibling()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_IsAttrNmsp()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_IsText()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Boolean get_IsXmlNamespaceNode()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Int32 GetParent(MS.Internal.Xml.Cache.XPathNode[]&)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Int32 GetRoot(MS.Internal.Xml.Cache.XPathNode[]&)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Int32 GetSibling(MS.Internal.Xml.Cache.XPathNode[]&)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Int32 GetSimilarElement(MS.Internal.Xml.Cache.XPathNode[]&)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Int32 get_CollapsedLinePosition()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Int32 get_LineNumber()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Int32 get_LinePosition()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Int32 get_LocalNameHashCode()>
+  <MS.Internal.Xml.Cache.XPathNode: System.String get_BaseUri()>
+  <MS.Internal.Xml.Cache.XPathNode: System.String get_LocalName()>
+  <MS.Internal.Xml.Cache.XPathNode: System.String get_Name()>
+  <MS.Internal.Xml.Cache.XPathNode: System.String get_NamespaceUri()>
+  <MS.Internal.Xml.Cache.XPathNode: System.String get_Prefix()>
+  <MS.Internal.Xml.Cache.XPathNode: System.String get_Value()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void Create(MS.Internal.Xml.Cache.XPathNodeInfoAtom,System.Xml.XPath.XPathNodeType,System.Int32)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void Create(MS.Internal.Xml.Cache.XPathNodePageInfo)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetCollapsedLineInfoOffset(System.Int32)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetCollapsedValue(System.String)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetEmptyValue(System.Boolean)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetLineInfoOffsets(System.Int32,System.Int32)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetParentProperties(System.Xml.XPath.XPathNodeType)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetSibling(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetSimilarElement(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetValue(System.String)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Void set_HasNamespaceDecls(System.Boolean)>
+  <MS.Internal.Xml.Cache.XPathNode: System.Xml.XPath.XPathDocument get_Document()>
+  <MS.Internal.Xml.Cache.XPathNode: System.Xml.XPath.XPathNodeType get_NodeType()>
+  <MS.Internal.Xml.Cache.XPathNodeHelper: System.Boolean GetAttribute(MS.Internal.Xml.Cache.XPathNode[]&,System.Int32&,System.String,System.String)>
+  <MS.Internal.Xml.Cache.XPathNodeHelper: System.Boolean GetContentChild(MS.Internal.Xml.Cache.XPathNode[]&,System.Int32&)>
+  <MS.Internal.Xml.Cache.XPathNodeHelper: System.Boolean GetContentChild(MS.Internal.Xml.Cache.XPathNode[]&,System.Int32&,System.Xml.XPath.XPathNodeType)>
+  <MS.Internal.Xml.Cache.XPathNodeHelper: System.Boolean GetContentFollowing(MS.Internal.Xml.Cache.XPathNode[]&,System.Int32&,MS.Internal.Xml.Cache.XPathNode[],System.Int32,System.Xml.XPath.XPathNodeType)>
+  ... (332 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [122]
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Void .ctor(MS.Internal.Xml.XPath.BaseAxisQuery)>   (component MS.Internal.Xml.XPath.BaseAxisQuery) [confirmed]
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Void Reset()>   (component MS.Internal.Xml.XPath.BaseAxisQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.BaseAxisQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Boolean matches(System.Xml.XPath.XPathNavigator)>   (component MS.Internal.Xml.XPath.BaseAxisQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.BaseAxisQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.BooleanExpr: System.Void .ctor(MS.Internal.Xml.XPath.BooleanExpr)>   (component MS.Internal.Xml.XPath.BooleanExpr) [confirmed]
+  <MS.Internal.Xml.XPath.BooleanExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.BooleanExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.BooleanExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.BooleanExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Void .ctor(MS.Internal.Xml.XPath.BooleanFunctions)>   (component MS.Internal.Xml.XPath.BooleanFunctions) [confirmed]
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.BooleanFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.BooleanFunctions) [confirmed]
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Boolean toBoolean(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.BooleanFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Boolean Not(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.BooleanFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Boolean Lang(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.BooleanFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.CacheOutputQuery: System.Void .ctor(MS.Internal.Xml.XPath.CacheOutputQuery)>   (component MS.Internal.Xml.XPath.CacheOutputQuery) [confirmed]
+  <MS.Internal.Xml.XPath.CacheOutputQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.CacheOutputQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.CacheOutputQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.CacheOutputQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Void .ctor(MS.Internal.Xml.XPath.ExtensionQuery)>   (component MS.Internal.Xml.XPath.ExtensionQuery) [confirmed]
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Void Reset()>   (component MS.Internal.Xml.XPath.ExtensionQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Xml.XPath.XPathNavigator get_Current()>   (component MS.Internal.Xml.XPath.ExtensionQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Xml.XPath.XPathNavigator Advance()>   (component MS.Internal.Xml.XPath.ExtensionQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Int32 get_CurrentPosition()>   (component MS.Internal.Xml.XPath.ExtensionQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Object ProcessResult(System.Object)>   (component MS.Internal.Xml.XPath.ExtensionQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Int32 get_Count()>   (component MS.Internal.Xml.XPath.ExtensionQuery) [confirmed]
+  <MS.Internal.Xml.XPath.FunctionQuery: System.Void .ctor(MS.Internal.Xml.XPath.FunctionQuery)>   (component MS.Internal.Xml.XPath.FunctionQuery) [confirmed]
+  <MS.Internal.Xml.XPath.FunctionQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.FunctionQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.FunctionQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.FunctionQuery) [confirmed]
+  <MS.Internal.Xml.XPath.FunctionQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)>   (component MS.Internal.Xml.XPath.FunctionQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.FilterQuery: System.Void .ctor(MS.Internal.Xml.XPath.FilterQuery)>   (component MS.Internal.Xml.XPath.FilterQuery) [confirmed]
+  <MS.Internal.Xml.XPath.FilterQuery: System.Void Reset()>   (component MS.Internal.Xml.XPath.FilterQuery) [confirmed]
+  <MS.Internal.Xml.XPath.FilterQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.FilterQuery) [confirmed]
+  <MS.Internal.Xml.XPath.FilterQuery: System.Xml.XPath.XPathNavigator Advance()>   (component MS.Internal.Xml.XPath.FilterQuery) [confirmed]
+  <MS.Internal.Xml.XPath.FilterQuery: System.Boolean EvaluatePredicate()>   (component MS.Internal.Xml.XPath.FilterQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.FilterQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)>   (component MS.Internal.Xml.XPath.FilterQuery) [confirmed]
+  <MS.Internal.Xml.XPath.FilterQuery: MS.Internal.Xml.XPath.QueryProps get_Properties()>   (component MS.Internal.Xml.XPath.FilterQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.Query: System.Boolean MoveNext()>   (component MS.Internal.Xml.XPath.Query) [unconfirmed]
+  <MS.Internal.Xml.XPath.Query: System.Int32 get_Count()>   (component MS.Internal.Xml.XPath.Query) [unconfirmed]
+  <MS.Internal.Xml.XPath.LogicalExpr: System.Void .ctor(MS.Internal.Xml.XPath.LogicalExpr)>   (component MS.Internal.Xml.XPath.LogicalExpr) [confirmed]
+  <MS.Internal.Xml.XPath.LogicalExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.LogicalExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.LogicalExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.LogicalExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.MergeFilterQuery: System.Void .ctor(MS.Internal.Xml.XPath.MergeFilterQuery)>   (component MS.Internal.Xml.XPath.MergeFilterQuery) [confirmed]
+  <MS.Internal.Xml.XPath.MergeFilterQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.MergeFilterQuery) [confirmed]
+  <MS.Internal.Xml.XPath.MergeFilterQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.MergeFilterQuery) [confirmed]
+  <MS.Internal.Xml.XPath.MergeFilterQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)>   (component MS.Internal.Xml.XPath.MergeFilterQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.NodeFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.NodeFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.NodeFunctions: System.Xml.XPath.XPathNavigator EvaluateArg(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NodeFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.NodeFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NodeFunctions) [confirmed]
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Void .ctor(MS.Internal.Xml.XPath.NumberFunctions)>   (component MS.Internal.Xml.XPath.NumberFunctions) [confirmed]
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.NumberFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NumberFunctions) [confirmed]
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Number(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NumberFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Sum(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NumberFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Floor(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NumberFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Ceiling(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NumberFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Round(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NumberFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.NumericExpr: System.Void .ctor(MS.Internal.Xml.XPath.NumericExpr)>   (component MS.Internal.Xml.XPath.NumericExpr) [confirmed]
+  <MS.Internal.Xml.XPath.NumericExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.NumericExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.NumericExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.NumericExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessAxis(MS.Internal.Xml.XPath.Axis,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   (component MS.Internal.Xml.XPath.Axis) [confirmed]
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessFilter(MS.Internal.Xml.XPath.Filter,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   (component MS.Internal.Xml.XPath.Filter) [confirmed]
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessOperator(MS.Internal.Xml.XPath.Operator,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   (component MS.Internal.Xml.XPath.Operator) [confirmed]
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessFunction(MS.Internal.Xml.XPath.Function,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   (component MS.Internal.Xml.XPath.Function) [confirmed]
+  <MS.Internal.Xml.XPath.QueryBuilder: System.Collections.Generic.List`1<MS.Internal.Xml.XPath.Query> ProcessArguments(System.Collections.Generic.List`1<MS.Internal.Xml.XPath.AstNode>,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessNode(MS.Internal.Xml.XPath.AstNode,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.UnionExpr: System.Void .ctor(MS.Internal.Xml.XPath.UnionExpr)>   (component MS.Internal.Xml.XPath.UnionExpr) [confirmed]
+  <MS.Internal.Xml.XPath.UnionExpr: System.Void Reset()>   (component MS.Internal.Xml.XPath.UnionExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.UnionExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.UnionExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.UnionExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.UnionExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.UnionExpr: System.Xml.XPath.XPathNavigator Advance()>   (component MS.Internal.Xml.XPath.UnionExpr) [confirmed]
+  <MS.Internal.Xml.XPath.UnionExpr: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)>   (component MS.Internal.Xml.XPath.UnionExpr) [unconfirmed]
+  <MS.Internal.Xml.XPath.SortQuery: System.Void .ctor(MS.Internal.Xml.XPath.SortQuery)>   (component MS.Internal.Xml.XPath.SortQuery) [confirmed]
+  <MS.Internal.Xml.XPath.SortQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.SortQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.SortQuery: System.Void BuildResultsList()>   (component MS.Internal.Xml.XPath.SortQuery) [unconfirmed]
+  <MS.Internal.Xml.XPath.SortQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.SortQuery) [confirmed]
+  <MS.Internal.Xml.XPath.XPathSortComparer: System.Void AddSort(MS.Internal.Xml.XPath.Query,System.Collections.IComparer)>   (component MS.Internal.Xml.XPath.XPathSortComparer) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.Void .ctor(MS.Internal.Xml.XPath.StringFunctions)>   (component MS.Internal.Xml.XPath.StringFunctions) [confirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [confirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.String toString(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.String Concat(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.Boolean StartsWith(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.Boolean Contains(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.String SubstringBefore(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.String SubstringAfter(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.String Substring(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.Double StringLength(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.String Normalize(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.StringFunctions: System.String Translate(System.Xml.XPath.XPathNodeIterator)>   (component MS.Internal.Xml.XPath.StringFunctions) [unconfirmed]
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Void .ctor(System.Collections.ArrayList)>   (component MS.Internal.Xml.XPath.XPathMultyIterator) [confirmed]
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Void Init()>   (component MS.Internal.Xml.XPath.XPathMultyIterator) [confirmed]
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean Advance(System.Int32)>   (component MS.Internal.Xml.XPath.XPathMultyIterator) [unconfirmed]
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean SiftItem(System.Int32)>   (component MS.Internal.Xml.XPath.XPathMultyIterator) [confirmed]
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Void Reset()>   (component MS.Internal.Xml.XPath.XPathMultyIterator) [confirmed]
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Xml.XPath.XPathNavigator get_Current()>   (component MS.Internal.Xml.XPath.XPathMultyIterator) [unconfirmed]
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean MoveNext()>   (component MS.Internal.Xml.XPath.XPathMultyIterator) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseExpression(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseOrExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseAndExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseEqualityExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelationalExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseAdditiveExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseMultiplicativeExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseUnaryExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseUnionExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePathExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseFilterExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePredicate(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseLocationPath(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelativeLocationPath(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseStep(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.Axis ParseNodeTest(MS.Internal.Xml.XPath.AstNode,MS.Internal.Xml.XPath.Axis/AxisType,System.Xml.XPath.XPathNodeType)>   (component MS.Internal.Xml.XPath.AstNode) [unconfirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePrimaryExpr(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.Function ParseMethod(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [confirmed]
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelativePathPattern(MS.Internal.Xml.XPath.AstNode)>   (component MS.Internal.Xml.XPath.AstNode) [unconfirmed]
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: MS.Internal.Xml.Cache.XPathNodeRef LinkSimilarElements(MS.Internal.Xml.Cache.XPathNode[],System.Int32,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>   (component MS.Internal.Xml.Cache.XPathNode) [confirmed]
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNamespaceNode(MS.Internal.Xml.Cache.XPathNode[]&,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>   (component MS.Internal.Xml.Cache.XPathNode) [confirmed]
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNode(MS.Internal.Xml.Cache.XPathNode[]&,System.Xml.XPath.XPathNodeType,System.String,System.String,System.String,System.String)>   (component MS.Internal.Xml.Cache.XPathNode) [unconfirmed]
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetSibling(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>   (component MS.Internal.Xml.Cache.XPathNode) [confirmed]
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetSimilarElement(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>   (component MS.Internal.Xml.Cache.XPathNode) [confirmed]
+  <MS.Internal.Xml.Cache.XPathNodeInfoTable: MS.Internal.Xml.Cache.XPathNodeInfoAtom Create(System.String,System.String,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],MS.Internal.Xml.Cache.XPathNode[],MS.Internal.Xml.Cache.XPathNode[],System.Xml.XPath.XPathDocument,System.Int32,System.Int32)>   (component MS.Internal.Xml.Cache.XPathNode) [unconfirmed]
+  <MS.Internal.Xml.Cache.XPathNodeInfoTable: MS.Internal.Xml.Cache.XPathNodeInfoAtom Atomize(MS.Internal.Xml.Cache.XPathNodeInfoAtom)>   (component MS.Internal.Xml.Cache.XPathNodeInfoAtom) [confirmed]
+  <MS.Internal.Xml.Cache.XPathNodeInfoTable: System.Void AddInfo(MS.Internal.Xml.Cache.XPathNodeInfoAtom)>   (component MS.Internal.Xml.Cache.XPathNodeInfoAtom) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [122]
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Void .ctor(MS.Internal.Xml.XPath.BaseAxisQuery)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> AttributeQuery.Clone -> AttributeQuery..ctor -> BaseAxisQuery..ctor
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Void Reset()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BaseAxisQuery.Evaluate -> BaseAxisQuery.Reset
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> BaseAxisQuery.SetXsltContext
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Boolean matches(System.Xml.XPath.XPathNavigator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.get_Current -> ExtensionQuery.get_Current -> AttributeQuery.Advance -> BaseAxisQuery.matches
+  <MS.Internal.Xml.XPath.BaseAxisQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BaseAxisQuery.Evaluate
+  <MS.Internal.Xml.XPath.BooleanExpr: System.Void .ctor(MS.Internal.Xml.XPath.BooleanExpr)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> BooleanExpr.Clone -> BooleanExpr..ctor
+  <MS.Internal.Xml.XPath.BooleanExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> BooleanExpr.SetXsltContext
+  <MS.Internal.Xml.XPath.BooleanExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BooleanExpr.Evaluate
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Void .ctor(MS.Internal.Xml.XPath.BooleanFunctions)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> BooleanFunctions.Clone -> BooleanFunctions..ctor
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> BooleanFunctions.SetXsltContext
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BooleanFunctions.Evaluate
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Boolean toBoolean(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BooleanFunctions.Evaluate -> BooleanFunctions.toBoolean
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Boolean Not(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BooleanFunctions.Evaluate -> BooleanFunctions.Not
+  <MS.Internal.Xml.XPath.BooleanFunctions: System.Boolean Lang(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BooleanFunctions.Evaluate -> BooleanFunctions.Lang
+  <MS.Internal.Xml.XPath.CacheOutputQuery: System.Void .ctor(MS.Internal.Xml.XPath.CacheOutputQuery)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> DocumentOrderQuery.Clone -> DocumentOrderQuery..ctor -> CacheOutputQuery..ctor
+  <MS.Internal.Xml.XPath.CacheOutputQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> CacheOutputQuery.SetXsltContext
+  <MS.Internal.Xml.XPath.CacheOutputQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> CacheOutputQuery.Evaluate
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Void .ctor(MS.Internal.Xml.XPath.ExtensionQuery)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> FunctionQuery.Clone -> FunctionQuery..ctor -> ExtensionQuery..ctor
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Void Reset()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BaseAxisQuery.Evaluate -> ExtensionQuery.Reset
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Xml.XPath.XPathNavigator get_Current()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.get_Current -> ExtensionQuery.get_Current
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Xml.XPath.XPathNavigator Advance()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.get_Current -> ExtensionQuery.get_Current -> ExtensionQuery.Advance
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Int32 get_CurrentPosition()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.get_Current -> ExtensionQuery.get_Current -> ExtensionQuery.get_CurrentPosition
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Object ProcessResult(System.Object)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> FunctionQuery.Evaluate -> ExtensionQuery.ProcessResult
+  <MS.Internal.Xml.XPath.ExtensionQuery: System.Int32 get_Count()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NodeFunctions.Evaluate -> ExtensionQuery.get_Count
+  <MS.Internal.Xml.XPath.FunctionQuery: System.Void .ctor(MS.Internal.Xml.XPath.FunctionQuery)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> FunctionQuery.Clone -> FunctionQuery..ctor
+  <MS.Internal.Xml.XPath.FunctionQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> FunctionQuery.SetXsltContext
+  <MS.Internal.Xml.XPath.FunctionQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> FunctionQuery.Evaluate
+  <MS.Internal.Xml.XPath.FunctionQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> NumberAction.Execute -> NumberAction.numberAny -> Processor.Matches -> FunctionQuery.MatchNode
+  <MS.Internal.Xml.XPath.FilterQuery: System.Void .ctor(MS.Internal.Xml.XPath.FilterQuery)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> FilterQuery.Clone -> FilterQuery..ctor
+  <MS.Internal.Xml.XPath.FilterQuery: System.Void Reset()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BaseAxisQuery.Evaluate -> FilterQuery.Reset
+  <MS.Internal.Xml.XPath.FilterQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> FilterQuery.SetXsltContext
+  <MS.Internal.Xml.XPath.FilterQuery: System.Xml.XPath.XPathNavigator Advance()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.get_Current -> ExtensionQuery.get_Current -> FilterQuery.Advance
+  <MS.Internal.Xml.XPath.FilterQuery: System.Boolean EvaluatePredicate()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.get_Current -> ExtensionQuery.get_Current -> FilterQuery.Advance -> FilterQuery.EvaluatePredicate
+  <MS.Internal.Xml.XPath.FilterQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> NumberAction.Execute -> NumberAction.numberAny -> Processor.Matches -> FilterQuery.MatchNode
+  <MS.Internal.Xml.XPath.FilterQuery: MS.Internal.Xml.XPath.QueryProps get_Properties()>   <- entry <System.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)>
+      path: XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Compile -> Compiler.Compile -> Compiler.CreateRootAction -> SortAction.Compile -> Compiler.AddQuery -> Compiler.AddQuery -> QueryBuilder.Build -> QueryBuilder.Build -> QueryBuilder.ProcessNode -> QueryBuilder.ProcessFilter -> FilterQuery.get_Properties
+  <MS.Internal.Xml.XPath.Query: System.Boolean MoveNext()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> Query.MoveNext
+  <MS.Internal.Xml.XPath.Query: System.Int32 get_Count()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NodeFunctions.Evaluate -> Query.get_Count
+  <MS.Internal.Xml.XPath.LogicalExpr: System.Void .ctor(MS.Internal.Xml.XPath.LogicalExpr)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> LogicalExpr.Clone -> LogicalExpr..ctor
+  <MS.Internal.Xml.XPath.LogicalExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> LogicalExpr.SetXsltContext
+  <MS.Internal.Xml.XPath.LogicalExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> LogicalExpr.Evaluate
+  <MS.Internal.Xml.XPath.MergeFilterQuery: System.Void .ctor(MS.Internal.Xml.XPath.MergeFilterQuery)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> MergeFilterQuery.Clone -> MergeFilterQuery..ctor
+  <MS.Internal.Xml.XPath.MergeFilterQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> MergeFilterQuery.SetXsltContext
+  <MS.Internal.Xml.XPath.MergeFilterQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> MergeFilterQuery.Evaluate
+  <MS.Internal.Xml.XPath.MergeFilterQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> NumberAction.Execute -> NumberAction.numberAny -> Processor.Matches -> MergeFilterQuery.MatchNode
+  <MS.Internal.Xml.XPath.NodeFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> NodeFunctions.SetXsltContext
+  <MS.Internal.Xml.XPath.NodeFunctions: System.Xml.XPath.XPathNavigator EvaluateArg(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NodeFunctions.Evaluate -> NodeFunctions.EvaluateArg
+  <MS.Internal.Xml.XPath.NodeFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NodeFunctions.Evaluate
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Void .ctor(MS.Internal.Xml.XPath.NumberFunctions)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> NumberFunctions.Clone -> NumberFunctions..ctor
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> NumberFunctions.SetXsltContext
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NumberFunctions.Evaluate
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Number(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NumberFunctions.Evaluate -> NumberFunctions.Number
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Sum(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NumberFunctions.Evaluate -> NumberFunctions.Sum
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Floor(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NumberFunctions.Evaluate -> NumberFunctions.Floor
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Ceiling(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NumberFunctions.Evaluate -> NumberFunctions.Ceiling
+  <MS.Internal.Xml.XPath.NumberFunctions: System.Double Round(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NumberFunctions.Evaluate -> NumberFunctions.Round
+  <MS.Internal.Xml.XPath.NumericExpr: System.Void .ctor(MS.Internal.Xml.XPath.NumericExpr)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> NumericExpr.Clone -> NumericExpr..ctor
+  <MS.Internal.Xml.XPath.NumericExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> NumericExpr.SetXsltContext
+  <MS.Internal.Xml.XPath.NumericExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> NumericExpr.Evaluate
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessAxis(MS.Internal.Xml.XPath.Axis,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   <- entry <System.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)>
+      path: XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Compile -> Compiler.Compile -> Compiler.CreateRootAction -> SortAction.Compile -> Compiler.AddQuery -> Compiler.AddQuery -> QueryBuilder.Build -> QueryBuilder.Build -> QueryBuilder.ProcessNode -> QueryBuilder.ProcessAxis
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessFilter(MS.Internal.Xml.XPath.Filter,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   <- entry <System.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)>
+      path: XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Compile -> Compiler.Compile -> Compiler.CreateRootAction -> SortAction.Compile -> Compiler.AddQuery -> Compiler.AddQuery -> QueryBuilder.Build -> QueryBuilder.Build -> QueryBuilder.ProcessNode -> QueryBuilder.ProcessFilter
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessOperator(MS.Internal.Xml.XPath.Operator,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   <- entry <System.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)>
+      path: XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Compile -> Compiler.Compile -> Compiler.CreateRootAction -> SortAction.Compile -> Compiler.AddQuery -> Compiler.AddQuery -> QueryBuilder.Build -> QueryBuilder.Build -> QueryBuilder.ProcessNode -> QueryBuilder.ProcessOperator
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessFunction(MS.Internal.Xml.XPath.Function,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   <- entry <System.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)>
+      path: XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Compile -> Compiler.Compile -> Compiler.CreateRootAction -> SortAction.Compile -> Compiler.AddQuery -> Compiler.AddQuery -> QueryBuilder.Build -> QueryBuilder.Build -> QueryBuilder.ProcessNode -> QueryBuilder.ProcessFunction
+  <MS.Internal.Xml.XPath.QueryBuilder: System.Collections.Generic.List`1<MS.Internal.Xml.XPath.Query> ProcessArguments(System.Collections.Generic.List`1<MS.Internal.Xml.XPath.AstNode>,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   <- entry <System.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)>
+      path: XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Compile -> Compiler.Compile -> Compiler.CreateRootAction -> SortAction.Compile -> Compiler.AddQuery -> Compiler.AddQuery -> QueryBuilder.Build -> QueryBuilder.Build -> QueryBuilder.ProcessNode -> QueryBuilder.ProcessFunction -> QueryBuilder.ProcessArguments
+  <MS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessNode(MS.Internal.Xml.XPath.AstNode,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props&)>   <- entry <System.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)>
+      path: XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Compile -> Compiler.Compile -> Compiler.CreateRootAction -> SortAction.Compile -> Compiler.AddQuery -> Compiler.AddQuery -> QueryBuilder.Build -> QueryBuilder.Build -> QueryBuilder.ProcessNode
+  <MS.Internal.Xml.XPath.UnionExpr: System.Void .ctor(MS.Internal.Xml.XPath.UnionExpr)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> UnionExpr.Clone -> UnionExpr..ctor
+  <MS.Internal.Xml.XPath.UnionExpr: System.Void Reset()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BaseAxisQuery.Evaluate -> UnionExpr.Reset
+  <MS.Internal.Xml.XPath.UnionExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> UnionExpr.SetXsltContext
+  <MS.Internal.Xml.XPath.UnionExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> UnionExpr.Evaluate
+  <MS.Internal.Xml.XPath.UnionExpr: System.Xml.XPath.XPathNavigator Advance()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.get_Current -> ExtensionQuery.get_Current -> UnionExpr.Advance
+  <MS.Internal.Xml.XPath.UnionExpr: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> NumberAction.Execute -> NumberAction.numberAny -> Processor.Matches -> UnionExpr.MatchNode
+  <MS.Internal.Xml.XPath.SortQuery: System.Void .ctor(MS.Internal.Xml.XPath.SortQuery)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> SortQuery.Clone -> SortQuery..ctor
+  <MS.Internal.Xml.XPath.SortQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> SortQuery.SetXsltContext
+  <MS.Internal.Xml.XPath.SortQuery: System.Void BuildResultsList()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> SortQuery.Evaluate -> SortQuery.BuildResultsList
+  <MS.Internal.Xml.XPath.SortQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> SortQuery.Evaluate
+  <MS.Internal.Xml.XPath.XPathSortComparer: System.Void AddSort(MS.Internal.Xml.XPath.Query,System.Collections.IComparer)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> ActionFrame.SortNewNodeSet -> XPathSortComparer.AddSort
+  <MS.Internal.Xml.XPath.StringFunctions: System.Void .ctor(MS.Internal.Xml.XPath.StringFunctions)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> StringFunctions.Clone -> StringFunctions..ctor
+  <MS.Internal.Xml.XPath.StringFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> ApplyTemplatesAction.Execute -> Processor.StartQuery -> Processor.GetCompiledQuery -> StringFunctions.SetXsltContext
+  <MS.Internal.Xml.XPath.StringFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate
+  <MS.Internal.Xml.XPath.StringFunctions: System.String toString(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.toString
+  <MS.Internal.Xml.XPath.StringFunctions: System.String Concat(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.Concat
+  <MS.Internal.Xml.XPath.StringFunctions: System.Boolean StartsWith(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.StartsWith
+  <MS.Internal.Xml.XPath.StringFunctions: System.Boolean Contains(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.Contains
+  <MS.Internal.Xml.XPath.StringFunctions: System.String SubstringBefore(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.SubstringBefore
+  <MS.Internal.Xml.XPath.StringFunctions: System.String SubstringAfter(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.SubstringAfter
+  <MS.Internal.Xml.XPath.StringFunctions: System.String Substring(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.Substring
+  <MS.Internal.Xml.XPath.StringFunctions: System.Double StringLength(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.StringLength
+  <MS.Internal.Xml.XPath.StringFunctions: System.String Normalize(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.Normalize
+  <MS.Internal.Xml.XPath.StringFunctions: System.String Translate(System.Xml.XPath.XPathNodeIterator)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> StringFunctions.Evaluate -> StringFunctions.Translate
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Void .ctor(System.Collections.ArrayList)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> FunctionQuery.Evaluate -> FuncKey.Invoke -> XPathMultyIterator..ctor
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Void Init()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BaseAxisQuery.Evaluate -> XPathMultyIterator.Reset -> XPathMultyIterator.Init
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean Advance(System.Int32)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> XPathMultyIterator.MoveNext -> XPathMultyIterator.Advance
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean SiftItem(System.Int32)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> XPathMultyIterator.MoveNext -> XPathMultyIterator.SiftItem
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Void Reset()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> ActionFrame.Execute -> CopyOfAction.Execute -> BaseAxisQuery.Evaluate -> XPathMultyIterator.Reset
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Xml.XPath.XPathNavigator get_Current()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.get_Current -> XPathMultyIterator.get_Current
+  <MS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean MoveNext()>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> Enumerator.MoveNext -> XPathMultyIterator.MoveNext
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseExpression(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseOrExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseAndExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseEqualityExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelationalExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseAdditiveExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseMultiplicativeExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseUnaryExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseUnionExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePathExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseFilterExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr -> XPathParser.ParseFilterExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePredicate(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr -> XPathParser.ParseFilterExpr -> XPathParser.ParsePredicate
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseLocationPath(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr -> XPathParser.ParseLocationPath
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelativeLocationPath(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr -> XPathParser.ParseRelativeLocationPath
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseStep(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr -> XPathParser.ParseRelativeLocationPath -> XPathParser.ParseStep
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.Axis ParseNodeTest(MS.Internal.Xml.XPath.AstNode,MS.Internal.Xml.XPath.Axis/AxisType,System.Xml.XPath.XPathNodeType)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr -> XPathParser.ParseRelativeLocationPath -> XPathParser.ParseStep -> XPathParser.ParseNodeTest
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePrimaryExpr(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr -> XPathParser.ParseFilterExpr -> XPathParser.ParsePrimaryExpr
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.Function ParseMethod(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> XsdValidatingReader.Read -> XsdValidatingReader.ProcessInlineSchema -> XmlSchemaValidator.AddSchema -> XmlSchemaValidator.RecompileSchemaSet -> XmlSchemaSet.Compile -> Compiler.Execute -> Compiler.Compile -> Compiler.CompileIdentityConstraint -> CompiledIdentityConstraint..ctor -> Asttree..ctor -> Asttree.CompileXPath -> XPathParser.ParseXPathExpression -> XPathParser.ParseExpression -> XPathParser.ParseOrExpr -> XPathParser.ParseAndExpr -> XPathParser.ParseEqualityExpr -> XPathParser.ParseRelationalExpr -> XPathParser.ParseAdditiveExpr -> XPathParser.ParseMultiplicativeExpr -> XPathParser.ParseUnaryExpr -> XPathParser.ParseUnionExpr -> XPathParser.ParsePathExpr -> XPathParser.ParseFilterExpr -> XPathParser.ParsePrimaryExpr -> XPathParser.ParseMethod
+  <MS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelativePathPattern(MS.Internal.Xml.XPath.AstNode)>   <- entry <System.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)>
+      path: XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Load -> XslTransform.Compile -> Compiler.Compile -> Compiler.CreateRootAction -> SortAction.Compile -> Compiler.AddQuery -> Compiler.AddQuery -> QueryBuilder.BuildPatternQuery -> XPathParser.ParseXPathPattern -> XPathParser.ParsePattern -> XPathParser.ParseLocationPathPattern -> XPathParser.ParseRelativePathPattern
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: MS.Internal.Xml.Cache.XPathNodeRef LinkSimilarElements(MS.Internal.Xml.Cache.XPathNode[],System.Int32,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> RecordBuilder.TheEnd -> NavigatorOutput.RecordDone -> XPathDocumentBuilder.WriteStartElement -> XPathDocumentBuilder.WriteStartElement -> XPathDocumentBuilder.LinkSimilarElements
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNamespaceNode(MS.Internal.Xml.Cache.XPathNode[]&,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> RecordBuilder.TheEnd -> NavigatorOutput.RecordDone -> XPathDocumentBuilder.WriteNamespaceDeclaration -> XPathDocumentBuilder.NewNamespaceNode
+  <MS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNode(MS.Internal.Xml.Cache.XPathNode[]&,System.Xml.XPath.XPathNodeType,System.String,System.String,System.String,System.String)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlTextReader..ctor -> XmlTextReaderImpl..ctor -> NamespaceList.ToString -> XmlWriter.Dispose -> XmlWriter.Dispose -> XPathDocumentBuilder.Close -> XPathDocumentBuilder.AddSibling -> XPathDocumentBuilder.NewNode
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetSibling(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> RecordBuilder.TheEnd -> NavigatorOutput.RecordDone -> XPathDocumentBuilder.WriteNamespaceDeclaration -> XPathNode.SetSibling
+  <MS.Internal.Xml.Cache.XPathNode: System.Void SetSimilarElement(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> RecordBuilder.TheEnd -> NavigatorOutput.RecordDone -> XPathDocumentBuilder.WriteStartElement -> XPathDocumentBuilder.WriteStartElement -> XPathDocumentBuilder.LinkSimilarElements -> XPathNode.SetSimilarElement
+  <MS.Internal.Xml.Cache.XPathNodeInfoTable: MS.Internal.Xml.Cache.XPathNodeInfoAtom Create(System.String,System.String,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],MS.Internal.Xml.Cache.XPathNode[],MS.Internal.Xml.Cache.XPathNode[],System.Xml.XPath.XPathDocument,System.Int32,System.Int32)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> RecordBuilder.TheEnd -> NavigatorOutput.RecordDone -> XPathDocumentBuilder.WriteNamespaceDeclaration -> XPathDocumentBuilder.NewNamespaceNode -> XPathNodeInfoTable.Create
+  <MS.Internal.Xml.Cache.XPathNodeInfoTable: MS.Internal.Xml.Cache.XPathNodeInfoAtom Atomize(MS.Internal.Xml.Cache.XPathNodeInfoAtom)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> RecordBuilder.TheEnd -> NavigatorOutput.RecordDone -> XPathDocumentBuilder.WriteNamespaceDeclaration -> XPathDocumentBuilder.NewNamespaceNode -> XPathNodeInfoTable.Create -> XPathNodeInfoTable.Atomize
+  <MS.Internal.Xml.Cache.XPathNodeInfoTable: System.Void AddInfo(MS.Internal.Xml.Cache.XPathNodeInfoAtom)>   <- entry <System.Xml.XmlDocument: System.Void Load(System.String)>
+      path: XmlDocument.Load -> XmlSubtreeReader.Close -> ReaderOutput.Read -> Processor.Execute -> RecordBuilder.TheEnd -> NavigatorOutput.RecordDone -> XPathDocumentBuilder.WriteNamespaceDeclaration -> XPathDocumentBuilder.NewNamespaceNode -> XPathNodeInfoTable.Create -> XPathNodeInfoTable.Atomize -> XPathNodeInfoTable.AddInfo
+
+System.Private.Xml@runtime-10.0.13 time=  2.8s  topology=33    methods(composite)=382   traversals=122  triggered=122
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/XSLT-XPath/nuget/System.Xml.Xsl/results/findings.json

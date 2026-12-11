@@ -2,7 +2,7 @@
 
 > **kind = ttt** — traceable to a finding of the static analysis in
 > [`../../results/ttt-analysis.txt`](../../results/ttt-analysis.txt).
-> Go PoV on `regexp2` (regular expressions) via the shared harness (`go-ttt/escalate`): generate g(n), consume,
+> Go PoV on `regexp2` (regular expressions) via the shared harness (`ttt/go/escalate`): generate g(n), consume,
 > one line per level until the consumer dies or the 4 GB watchdog fires.
 > Run `cd pov && go run .`, or `./run-all-povs-go.sh regexp2`.
 

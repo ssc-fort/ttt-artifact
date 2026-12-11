@@ -1,0 +1,16 @@
+crate msgpacker
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut serde::deserializer::MsgpackDeserializer<'de> as serde::Deserializer<'de>>::deserialize_ignored_any
+      <&mut serde::deserializer::MsgpackDeserializer<'de> as serde::Deserializer<'de>>::deserialize_ignored_any  (src/serde/deserializer.rs:358-363)
+          recurses at  src/serde/deserializer.rs:362  self.deserialize_any(visitor)
+      <&mut serde::deserializer::MsgpackDeserializer<'de> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/serde/deserializer.rs:264-273)
+          recurses at  src/serde/deserializer.rs:272  visitor.visit_newtype_struct(self)
+      <&mut serde::deserializer::MsgpackDeserializer<'de> as serde::Deserializer<'de>>::deserialize_option  (src/serde/deserializer.rs:229-242)
+          recurses at  src/serde/deserializer.rs:240  visitor.visit_some(self)
+      <&mut serde::deserializer::MsgpackDeserializer<'de> as serde::Deserializer<'de>>::deserialize_any  (src/serde/deserializer.rs:25-65)
+          recurses at  src/serde/deserializer.rs:38  self.deserialize_option(visitor)

@@ -1,0 +1,125 @@
+TTT static analysis: league-commonmark-2.10.8
+========================================
+302 classes, 1020 callables, 2976 call edges, 545 entry points
+19 input-reachable recursion cycles, 9 Kind-C candidate types
+
+CYCLE #17  [B (recursive descent)]  mutual recursion  (7 members)
+    \League\CommonMark\Parser\Block\ParagraphParser::addLine   (ParagraphParser.php:55)
+    \League\CommonMark\Extension\Table\TableStartParser::tryStart   (TableStartParser.php:33)
+    \League\CommonMark\Parser\MarkdownParser::findBlockStart   (MarkdownParser.php:224)
+    \League\CommonMark\Parser\MarkdownParser::parseLine   (MarkdownParser.php:117)
+    \League\CommonMark\Parser\MarkdownParser::parse   (MarkdownParser.php:88)
+    \League\CommonMark\Parser\InlineParserEngine::parse   (InlineParserEngine.php:57)
+    \League\CommonMark\Extension\FrontMatter\FrontMatterParser::parse   (FrontMatterParser.php:36)
+  reachable from: \League\CommonMark\Parser\Block\ParagraphParser::addLine, \League\CommonMark\Extension\Table\TableStartParser::tryStart, \League\CommonMark\Parser\MarkdownParser::parse, \League\CommonMark\Parser\InlineParserEngine::parse
+  guard-like conditions:
+    L43: \count($columns) === 0
+    L52: \count($headerCells) !== \count($columns)
+
+CYCLE #12  [A (structure walk)]  mutual recursion  (3 members)
+    \League\CommonMark\Renderer\HtmlDecorator::render   (HtmlDecorator.php:41)
+    \League\CommonMark\Extension\TableOfContents\TableOfContentsRenderer::render   (TableOfContentsRenderer.php:39)
+    \League\CommonMark\Extension\DisallowedRawHtml\DisallowedRawHtmlRenderer::render   (DisallowedRawHtmlRenderer.php:35)
+  reachable from: \League\CommonMark\Renderer\HtmlDecorator::render, \League\CommonMark\Extension\TableOfContents\TableOfContentsRenderer::render, \League\CommonMark\Extension\DisallowedRawHtml\DisallowedRawHtmlRenderer::render
+  guard-like conditions:
+    L44: \count($tags) === 0
+
+CYCLE #11  [B (recursive descent)]  mutual recursion  (2 members)
+    \League\CommonMark\Util\Html5EntityDecoder::fromDecimal   (Html5EntityDecoder.php:49)
+    \League\CommonMark\Util\Html5EntityDecoder::fromHex   (Html5EntityDecoder.php:71)
+  reachable from: \League\CommonMark\Util\Html5EntityDecoder::decode
+  guard-like conditions: none found
+
+CYCLE #16  [B (recursive descent)]  mutual recursion  (2 members)
+    \League\CommonMark\Parser\MarkdownParserState::getParagraphContent   (MarkdownParserState.php:46)
+    \League\CommonMark\Parser\Block\ParagraphParser::getContentString   (ParagraphParser.php:73)
+  reachable from: \League\CommonMark\Parser\Block\ParagraphParser::parseInlines
+  guard-like conditions: none found
+
+CYCLE #0  [B (recursive descent)]  self-recursive  (1 members)
+    \League\CommonMark\Normalizer\UniqueSlugNormalizer::normalize   (UniqueSlugNormalizer.php:61)
+  reachable from: \League\CommonMark\Normalizer\UniqueSlugNormalizer::normalize
+  guard-like conditions: none found
+
+CYCLE #1  [A (structure walk)]  self-recursive  (1 members)
+    \League\CommonMark\Reference\MemoryLimitedReferenceMap::add   (MemoryLimitedReferenceMap.php:30)
+  reachable from: \League\CommonMark\Reference\MemoryLimitedReferenceMap::add
+  guard-like conditions: none found
+
+CYCLE #2  [A (structure walk)]  self-recursive  (1 members)
+    \League\CommonMark\Extension\DisallowedRawHtml\DisallowedRawHtmlRenderer::setConfiguration   (DisallowedRawHtmlRenderer.php:56)
+  reachable from: \League\CommonMark\Extension\DisallowedRawHtml\DisallowedRawHtmlRenderer::setConfiguration
+  guard-like conditions: none found
+
+CYCLE #3  [A (structure walk)]  self-recursive  (1 members)
+    \League\CommonMark\Delimiter\DelimiterStack::getIndex   (DelimiterStack.php:359)
+  reachable from: \League\CommonMark\Delimiter\DelimiterStack::removeAll
+  guard-like conditions: none found
+
+CYCLE #4  [B (recursive descent)]  self-recursive  (1 members)
+    \League\CommonMark\Reference\MemoryLimitedReferenceMap::get   (MemoryLimitedReferenceMap.php:40)
+  reachable from: \League\CommonMark\Reference\MemoryLimitedReferenceMap::get
+  guard-like conditions:
+    L49: $this->remaining < 0
+
+CYCLE #5  [A (structure walk)]  self-recursive  (1 members)
+    \League\CommonMark\Delimiter\Processor\StaggeredDelimiterProcessor::getDelimiterUse   (StaggeredDelimiterProcessor.php:86)
+  reachable from: \League\CommonMark\Delimiter\Processor\StaggeredDelimiterProcessor::getDelimiterUse
+  guard-like conditions: none found
+
+CYCLE #6  [B (recursive descent)]  self-recursive  (1 members)
+    \League\CommonMark\Node\NodeWalker::next   (NodeWalker.php:44)
+  reachable from: \League\CommonMark\Extension\CommonMark\Delimiter\Processor\EmphasisDelimiterProcessor::process
+  guard-like conditions: none found
+
+CYCLE #7  [A (structure walk)]  self-recursive  (1 members)
+    \League\CommonMark\Delimiter\Processor\StaggeredDelimiterProcessor::process   (StaggeredDelimiterProcessor.php:91)
+  reachable from: \League\CommonMark\Delimiter\Processor\StaggeredDelimiterProcessor::process
+  guard-like conditions: none found
+
+CYCLE #8  [B (recursive descent)]  self-recursive  (1 members)
+    \League\CommonMark\Reference\MemoryLimitedReferenceMap::count   (MemoryLimitedReferenceMap.php:64)
+  reachable from: \League\CommonMark\Environment\Environment::getRenderersForClass
+  guard-like conditions: none found
+
+CYCLE #9  [B (recursive descent)]  self-recursive  (1 members)
+    \League\CommonMark\Reference\MemoryLimitedReferenceMap::getIterator   (MemoryLimitedReferenceMap.php:59)
+  reachable from: \League\CommonMark\Parser\MarkdownParser::parse
+  guard-like conditions: none found
+
+CYCLE #10  [A (structure walk)]  self-recursive  (1 members)
+    \League\CommonMark\Environment\Environment::dispatch   (Environment.php:333)
+  reachable from: \League\CommonMark\Environment\Environment::dispatch
+  guard-like conditions: none found
+
+CYCLE #13  [A (structure walk)]  self-recursive  (1 members)
+    \League\CommonMark\Extension\Embed\DomainFilteringAdapter::updateEmbeds   (DomainFilteringAdapter.php:35)
+  reachable from: \League\CommonMark\Extension\Embed\DomainFilteringAdapter::updateEmbeds
+  guard-like conditions: none found
+
+CYCLE #14  [B (recursive descent)]  self-recursive  (1 members)
+    \League\CommonMark\Reference\MemoryLimitedReferenceMap::contains   (MemoryLimitedReferenceMap.php:35)
+  reachable from: \League\CommonMark\Reference\MemoryLimitedReferenceMap::contains
+  guard-like conditions: none found
+
+CYCLE #15  [B (recursive descent)]  self-recursive  (1 members)
+    \League\CommonMark\Parser\Block\ParagraphParser::getReferences   (ParagraphParser.php:81)
+  reachable from: \League\CommonMark\Parser\MarkdownParser::parse
+  guard-like conditions: none found
+
+CYCLE #18  [A (structure walk)]  self-recursive  (1 members)
+    \League\CommonMark\Extension\TableOfContents\TableOfContentsRenderer::getXmlAttributes   (TableOfContentsRenderer.php:52)
+  reachable from: \League\CommonMark\Extension\TableOfContents\TableOfContentsRenderer::getXmlAttributes
+  guard-like conditions: none found
+
+KIND C — recursive data structures (recursive free / __destruct can overflow):
+    \League\CommonMark\Delimiter\Bracket  { previous:?\League\CommonMark\Delimiter\Bracket }
+    \League\CommonMark\Delimiter\Delimiter  { previous:?\League\CommonMark\Delimiter\DelimiterInterface, next:?\League\CommonMark\Delimiter\DelimiterInterface }
+    \League\CommonMark\Environment\Environment  { eventDispatcher:?\Psr\EventDispatcher\EventDispatcherInterface }
+    \League\CommonMark\Extension\DisallowedRawHtml\DisallowedRawHtmlRenderer  { innerRenderer:\League\CommonMark\Renderer\NodeRendererInterface }
+    \League\CommonMark\Extension\Embed\DomainFilteringAdapter  { decorated:\League\CommonMark\Extension\Embed\EmbedAdapterInterface }
+    \League\CommonMark\Node\Node  { parent:?\League\CommonMark\Node\Node, previous:?\League\CommonMark\Node\Node, next:?\League\CommonMark\Node\Node, firstChild:?\League\CommonMark\Node\Node, lastChild:?\League\CommonMark\Node\Node }
+    \League\CommonMark\Normalizer\UniqueSlugNormalizer  { innerNormalizer:\League\CommonMark\Normalizer\TextNormalizerInterface }
+    \League\CommonMark\Reference\MemoryLimitedReferenceMap  { decorated:\League\CommonMark\Reference\ReferenceMapInterface }
+    \League\CommonMark\Renderer\HtmlDecorator  { inner:\League\CommonMark\Renderer\NodeRendererInterface }
+

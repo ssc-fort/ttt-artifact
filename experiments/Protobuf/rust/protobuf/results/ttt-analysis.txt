@@ -1,0 +1,437 @@
+crate protobuf
+
+TOPOLOGY: types that can contain themselves
+  descriptor::DescriptorProto
+      via nested_type: std::vec::Vec<descriptor::DescriptorProto> -> descriptor::DescriptorProto
+      drop: compiler-generated, recursive
+      returned by public: <descriptor::DescriptorProto as std::clone::Clone>::clone, <descriptor::DescriptorProto as std::default::Default>::default, <&'a descriptor::DescriptorProto as std::default::Default>::default, descriptor::DescriptorProto::new, <descriptor::DescriptorProto as message::Message>::new (+2 more in the json)
+  coded_input_stream::CodedInputStream
+      via source: coded_input_stream::buf_read_iter::BufReadIter<'a> -> coded_input_stream::buf_read_iter::BufReadIter
+      drop: compiler-generated, recursive
+      returned by public: coded_input_stream::CodedInputStream::<'a>::new, coded_input_stream::CodedInputStream::<'a>::from_buf_read, coded_input_stream::CodedInputStream::<'a>::from_bytes
+  coded_input_stream::buf_read_or_reader::BufReadOrReader
+      via BufReader.0: std::io::BufReader<&'a mut (dyn std::io::Read + 'a)> -> coded_input_stream::buf_read_or_reader::BufReadOrReader
+      via BufReader.0: std::io::BufReader<&'a mut (dyn std::io::Read + 'a)> -> coded_input_stream::CodedInputStream
+      via BufRead.0: &'a mut (dyn std::io::BufRead + 'a) -> coded_input_stream::buf_read_or_reader::BufReadOrReader
+      via BufRead.0: &'a mut (dyn std::io::BufRead + 'a) -> coded_input_stream::CodedInputStream
+      drop: compiler-generated, recursive
+  coded_input_stream::input_source::InputSource
+      via Read.0: coded_input_stream::buf_read_or_reader::BufReadOrReader<'a> -> coded_input_stream::buf_read_or_reader::BufReadOrReader
+      drop: compiler-generated, recursive
+  coded_input_stream::buf_read_iter::BufReadIter
+      via input_source: coded_input_stream::input_source::InputSource<'a> -> coded_input_stream::input_source::InputSource
+      drop: custom Drop impl (check whether it is iterative)
+  coded_output_stream::CodedOutputStream
+      via target: coded_output_stream::output_target::OutputTarget<'a> -> coded_output_stream::output_target::OutputTarget
+      drop: custom Drop impl (check whether it is iterative)
+      returned by public: coded_output_stream::CodedOutputStream::<'a>::new, coded_output_stream::CodedOutputStream::<'a>::bytes, coded_output_stream::CodedOutputStream::<'a>::vec
+  coded_output_stream::output_target::OutputTarget
+      via Write.0: &'a mut (dyn std::io::Write + 'a) -> coded_output_stream::CodedOutputStream
+      drop: compiler-generated, recursive
+  reflect::file::dynamic::DynamicFileDescriptor
+      via common: reflect::file::index::FileDescriptorCommon -> reflect::file::index::FileDescriptorCommon
+      drop: compiler-generated, recursive
+  reflect::dynamic::map::Maps
+      via U32.0: std::collections::HashMap<u32, reflect::value::value_box::ReflectValueBox> -> reflect::value::value_box::ReflectValueBox
+      via I32.0: std::collections::HashMap<i32, reflect::value::value_box::ReflectValueBox> -> reflect::value::value_box::ReflectValueBox
+      via U64.0: std::collections::HashMap<u64, reflect::value::value_box::ReflectValueBox> -> reflect::value::value_box::ReflectValueBox
+      via I64.0: std::collections::HashMap<i64, reflect::value::value_box::ReflectValueBox> -> reflect::value::value_box::ReflectValueBox
+      via Bool.0: std::collections::HashMap<bool, reflect::value::value_box::ReflectValueBox> -> reflect::value::value_box::ReflectValueBox
+      via String.0: std::collections::HashMap<std::string::String, reflect::value::value_box::ReflectValueBox> -> reflect::value::value_box::ReflectValueBox
+      drop: compiler-generated, recursive
+      returned by public: <reflect::dynamic::map::Maps as std::clone::Clone>::clone
+  reflect::dynamic::map::DynamicMap
+      via value: reflect::runtime_type_box::RuntimeType -> reflect::runtime_type_box::RuntimeType
+      via maps: reflect::dynamic::map::Maps -> reflect::dynamic::map::Maps
+      drop: compiler-generated, recursive
+      returned by public: <reflect::dynamic::map::DynamicMap as std::clone::Clone>::clone
+  reflect::dynamic::optional::DynamicOptional
+      via elem: reflect::runtime_type_box::RuntimeType -> reflect::runtime_type_box::RuntimeType
+      via value: std::option::Option<reflect::value::value_box::ReflectValueBox> -> reflect::value::value_box::ReflectValueBox
+      drop: compiler-generated, recursive
+      returned by public: <reflect::dynamic::optional::DynamicOptional as std::clone::Clone>::clone
+  reflect::dynamic::DynamicFieldValue
+      via Singular.0: reflect::dynamic::optional::DynamicOptional -> reflect::dynamic::optional::DynamicOptional
+      via Repeated.0: reflect::dynamic::repeated::DynamicRepeated -> reflect::dynamic::repeated::DynamicRepeated
+      via Map.0: reflect::dynamic::map::DynamicMap -> reflect::dynamic::map::DynamicMap
+      drop: compiler-generated, recursive
+      returned by public: <reflect::dynamic::DynamicFieldValue as std::clone::Clone>::clone
+  reflect::dynamic::DynamicMessage
+      via descriptor: reflect::message::MessageDescriptor -> reflect::message::MessageDescriptor
+      via fields: std::boxed::Box<[reflect::dynamic::DynamicFieldValue]> -> reflect::dynamic::DynamicFieldValue
+      drop: compiler-generated, recursive
+      returned by public: <reflect::dynamic::DynamicMessage as std::clone::Clone>::clone
+  reflect::value::value_box::ReflectValueBox
+      via Enum.0: reflect::enums::EnumDescriptor -> reflect::enums::EnumDescriptor
+      via Message.0: std::boxed::Box<(dyn message_dyn::MessageDyn + 'static)> -> reflect::dynamic::DynamicMessage
+      drop: compiler-generated, recursive
+      returned by public: <reflect::value::value_box::ReflectValueBox as std::clone::Clone>::clone, <reflect::value::value_box::ReflectValueBox as std::convert::From<u32>>::from, <reflect::value::value_box::ReflectValueBox as std::convert::From<u64>>::from, <reflect::value::value_box::ReflectValueBox as std::convert::From<i32>>::from, <reflect::value::value_box::ReflectValueBox as std::convert::From<i64>>::from (+32 more in the json)
+  reflect::field::index::FieldDefaultValue
+      via ReflectValueBox.0: reflect::value::value_box::ReflectValueBox -> reflect::value::value_box::ReflectValueBox
+      drop: compiler-generated, recursive
+  reflect::field::index::ForwardProtobufFieldType
+      via Singular.0: reflect::field::index::ForwardProtobufTypeBox -> reflect::field::index::ForwardProtobufTypeBox
+      via Repeated.0: reflect::field::index::ForwardProtobufTypeBox -> reflect::field::index::ForwardProtobufTypeBox
+      via Map.0: reflect::field::index::ForwardProtobufTypeBox -> reflect::field::index::ForwardProtobufTypeBox
+      via Map.1: reflect::field::index::ForwardProtobufTypeBox -> reflect::field::index::ForwardProtobufTypeBox
+      drop: compiler-generated, recursive
+  reflect::field::index::FieldKind
+      via Extension.1: reflect::field::index::ForwardProtobufTypeBox -> reflect::field::index::ForwardProtobufTypeBox
+      drop: compiler-generated, recursive
+  reflect::field::index::FieldIndex
+      via kind: reflect::field::index::FieldKind -> reflect::field::index::FieldKind
+      via field_type: reflect::field::index::ForwardProtobufFieldType -> reflect::field::index::ForwardProtobufFieldType
+      via default_value: std::option::Option<reflect::field::index::FieldDefaultValue> -> reflect::field::index::FieldDefaultValue
+      drop: compiler-generated, recursive
+  reflect::message::MessageDescriptor
+      via file_descriptor: reflect::file::FileDescriptor -> reflect::file::FileDescriptor
+      drop: compiler-generated, recursive
+      returned by public: <descriptor::FileDescriptorSet as message_full::MessageFull>::descriptor, <descriptor::FileDescriptorProto as message_full::MessageFull>::descriptor, <descriptor::DescriptorProto as message_full::MessageFull>::descriptor, <descriptor::descriptor_proto::ExtensionRange as message_full::MessageFull>::descriptor, <descriptor::descriptor_proto::ReservedRange as message_full::MessageFull>::descriptor (+64 more in the json)
+  reflect::runtime_type_box::RuntimeType
+      via Enum.0: reflect::enums::EnumDescriptor -> reflect::enums::EnumDescriptor
+      via Message.0: reflect::message::MessageDescriptor -> reflect::message::MessageDescriptor
+      drop: compiler-generated, recursive
+      returned by public: <reflect::acc::v2::map::MapFieldAccessorImpl<M, std::collections::HashMap<K, V>> as reflect::acc::v2::map::MapFieldAccessor>::_element_type, <reflect::acc::v2::map::MapFieldAccessorImpl<M, std::collections::BTreeMap<K, V>> as reflect::acc::v2::map::MapFieldAccessor>::_element_type, <reflect::acc::v2::repeated::RepeatedFieldAccessorImpl<M, V> as reflect::acc::v2::repeated::RepeatedFieldAccessor>::_element_type, <reflect::dynamic::map::DynamicMapIterImpl<'a, K> as reflect::map::ReflectMapIterTrait<'a>>::_key_type, <reflect::dynamic::map::DynamicMapIterImpl<'a, K> as reflect::map::ReflectMapIterTrait<'a>>::_value_type (+34 more in the json)
+  reflect::protobuf_type_box::ProtobufType
+      via runtime: reflect::runtime_type_box::RuntimeType -> reflect::runtime_type_box::RuntimeType
+      drop: compiler-generated, recursive
+      returned by public: <reflect::protobuf_type_box::ProtobufType as std::clone::Clone>::clone
+  reflect::field::index::ForwardProtobufTypeBox
+      via ProtobufTypeBox.0: reflect::protobuf_type_box::ProtobufType -> reflect::protobuf_type_box::ProtobufType
+      drop: compiler-generated, recursive
+  reflect::service::index::MethodIndex
+      via input_type: reflect::field::index::ForwardProtobufTypeBox -> reflect::field::index::ForwardProtobufTypeBox
+      via output_type: reflect::field::index::ForwardProtobufTypeBox -> reflect::field::index::ForwardProtobufTypeBox
+      drop: compiler-generated, recursive
+  reflect::service::index::ServiceIndex
+      via methods: std::vec::Vec<reflect::service::index::MethodIndex> -> reflect::service::index::MethodIndex
+      drop: compiler-generated, recursive
+  reflect::file::index::FileDescriptorCommon
+      via dependencies: std::vec::Vec<reflect::file::FileDescriptor> -> reflect::file::FileDescriptor
+      via services: std::vec::Vec<reflect::service::index::ServiceIndex> -> reflect::service::index::ServiceIndex
+      via fields: std::vec::Vec<reflect::field::index::FieldIndex> -> reflect::field::index::FieldIndex
+      drop: compiler-generated, recursive
+  reflect::acc::v2::AccessorV2
+      via Repeated.0: reflect::acc::v2::repeated::RepeatedFieldAccessorHolder -> reflect::acc::v2::repeated::RepeatedFieldAccessorHolder
+      drop: compiler-generated, recursive
+  reflect::acc::GeneratedFieldAccessor
+      via V2.0: reflect::acc::v2::AccessorV2 -> reflect::acc::v2::AccessorV2
+      drop: compiler-generated, recursive
+  reflect::acc::FieldAccessor
+      via accessor: reflect::acc::GeneratedFieldAccessor -> reflect::acc::GeneratedFieldAccessor
+      drop: compiler-generated, recursive
+      returned by public: reflect::acc::v2::map::make_map_simpler_accessor, reflect::acc::v2::map::make_map_simpler_accessor_new, reflect::acc::v2::repeated::make_vec_simpler_accessor, reflect::acc::v2::singular::oneof::make_oneof_message_has_get_mut_set_accessor, reflect::acc::v2::singular::oneof::make_oneof_copy_has_get_set_simpler_accessors (+5 more in the json)
+  reflect::message::generated::NonMapMessageDescriptor
+      via fields: std::vec::Vec<reflect::acc::FieldAccessor> -> reflect::acc::FieldAccessor
+      drop: compiler-generated, recursive
+  reflect::message::generated::GeneratedMessageDescriptor
+      via non_map: std::option::Option<reflect::message::generated::NonMapMessageDescriptor> -> reflect::message::generated::NonMapMessageDescriptor
+      drop: compiler-generated, recursive
+  reflect::file::generated::GeneratedFileDescriptor
+      via messages: std::vec::Vec<reflect::message::generated::GeneratedMessageDescriptor> -> reflect::message::generated::GeneratedMessageDescriptor
+      via common: reflect::file::index::FileDescriptorCommon -> reflect::file::index::FileDescriptorCommon
+      drop: compiler-generated, recursive
+      returned by public: reflect::file::generated::GeneratedFileDescriptor::new_generated
+  reflect::file::FileDescriptorImpl
+      via Generated.0: &'static reflect::file::generated::GeneratedFileDescriptor -> reflect::file::generated::GeneratedFileDescriptor
+      via Dynamic.0: std::sync::Arc<reflect::file::dynamic::DynamicFileDescriptor> -> reflect::file::dynamic::DynamicFileDescriptor
+      drop: compiler-generated, recursive
+      returned by public: <reflect::file::FileDescriptorImpl as std::clone::Clone>::clone
+  reflect::file::FileDescriptor
+      via imp: reflect::file::FileDescriptorImpl -> reflect::file::FileDescriptorImpl
+      drop: compiler-generated, recursive
+      returned by public: descriptor::file_descriptor, plugin::file_descriptor, rustproto::file_descriptor, <reflect::file::FileDescriptor as std::clone::Clone>::clone, reflect::file::FileDescriptor::new_generated_2 (+14 more in the json)
+  reflect::enums::EnumDescriptor
+      via file_descriptor: reflect::file::FileDescriptor -> reflect::file::FileDescriptor
+      drop: compiler-generated, recursive
+      returned by public: <descriptor::field_descriptor_proto::Type as enum_full::EnumFull>::enum_descriptor, <descriptor::field_descriptor_proto::Label as enum_full::EnumFull>::enum_descriptor, <descriptor::file_options::OptimizeMode as enum_full::EnumFull>::enum_descriptor, <descriptor::field_options::CType as enum_full::EnumFull>::enum_descriptor, <descriptor::field_options::JSType as enum_full::EnumFull>::enum_descriptor (+12 more in the json)
+  reflect::dynamic::repeated::DynamicRepeated
+      via Enum.0: reflect::enums::EnumDescriptor -> reflect::enums::EnumDescriptor
+      via Message.0: reflect::message::MessageDescriptor -> reflect::message::MessageDescriptor
+      via Message.1: std::vec::Vec<std::boxed::Box<(dyn message_dyn::MessageDyn + 'static)>> -> reflect::dynamic::DynamicMessage
+      drop: compiler-generated, recursive
+      returned by public: <reflect::dynamic::repeated::DynamicRepeated as std::clone::Clone>::clone
+  reflect::acc::v2::repeated::RepeatedFieldAccessorImpl
+      via fns: std::boxed::Box<(dyn reflect::acc::v2::repeated::RepeatedFieldGetMut<M, (dyn reflect::repeated::ReflectRepeated + 'static)> + 'static)> -> reflect::dynamic::repeated::DynamicRepeated
+      drop: compiler-generated, recursive
+  reflect::acc::v2::repeated::RepeatedFieldAccessorHolder
+      via accessor: std::boxed::Box<(dyn reflect::acc::v2::repeated::RepeatedFieldAccessor + 'static)> -> reflect::acc::v2::repeated::RepeatedFieldAccessorImpl
+      drop: compiler-generated, recursive
+  reflect::repeated::iter::ReflectRepeatedIter
+      via imp: std::boxed::Box<(dyn std::iter::Iterator<Item = reflect::value::value_ref::ReflectValueRef<'a>> + 'a)> -> reflect::repeated::drain_iter::ReflectRepeatedDrainIter
+      via imp: std::boxed::Box<(dyn std::iter::Iterator<Item = reflect::value::value_ref::ReflectValueRef<'a>> + 'a)> -> reflect::repeated::iter::ReflectRepeatedIter
+      drop: compiler-generated, recursive
+      returned by public: <reflect::dynamic::repeated::DynamicRepeated as reflect::repeated::ReflectRepeated>::reflect_iter, <std::vec::Vec<V> as reflect::repeated::ReflectRepeated>::reflect_iter
+  reflect::repeated::drain_iter::ReflectRepeatedDrainIter
+      via imp: std::boxed::Box<(dyn std::iter::Iterator<Item = reflect::value::value_box::ReflectValueBox> + 'a)> -> reflect::repeated::drain_iter::ReflectRepeatedDrainIter
+      via imp: std::boxed::Box<(dyn std::iter::Iterator<Item = reflect::value::value_box::ReflectValueBox> + 'a)> -> reflect::repeated::iter::ReflectRepeatedIter
+      drop: compiler-generated, recursive
+      returned by public: <reflect::dynamic::repeated::DynamicRepeated as reflect::repeated::ReflectRepeated>::reflect_drain_iter, <reflect::repeated::drain_iter::ReflectRepeatedDrainIter<'a> as std::iter::Iterator>::next, <std::vec::Vec<V> as reflect::repeated::ReflectRepeated>::reflect_drain_iter
+  well_known_types::struct_::ListValue
+      via values: std::vec::Vec<well_known_types::struct_::Value> -> well_known_types::struct_::Value
+      drop: compiler-generated, recursive
+      returned by public: well_known_types::struct_::Value::list_value, well_known_types::struct_::Value::mut_list_value, well_known_types::struct_::Value::take_list_value, <well_known_types::struct_::ListValue as std::clone::Clone>::clone, <well_known_types::struct_::ListValue as std::default::Default>::default (+4 more in the json)
+  well_known_types::struct_::value::Kind
+      via StructValue.0: well_known_types::struct_::Struct -> well_known_types::struct_::Struct
+      via ListValue.0: well_known_types::struct_::ListValue -> well_known_types::struct_::ListValue
+      drop: compiler-generated, recursive
+      returned by public: <well_known_types::struct_::value::Kind as std::clone::Clone>::clone
+  well_known_types::struct_::Value
+      via kind: std::option::Option<well_known_types::struct_::value::Kind> -> well_known_types::struct_::value::Kind
+      drop: compiler-generated, recursive
+      returned by public: <well_known_types::struct_::Value as std::clone::Clone>::clone, <well_known_types::struct_::Value as std::default::Default>::default, <&'a well_known_types::struct_::Value as std::default::Default>::default, well_known_types::struct_::Value::new, <well_known_types::struct_::Value as message::Message>::new (+1 more in the json)
+  well_known_types::struct_::Struct
+      via fields: std::collections::HashMap<std::string::String, well_known_types::struct_::Value> -> well_known_types::struct_::Value
+      drop: compiler-generated, recursive
+      returned by public: <well_known_types::struct_::Struct as std::clone::Clone>::clone, <well_known_types::struct_::Struct as std::default::Default>::default, <&'a well_known_types::struct_::Struct as std::default::Default>::default, well_known_types::struct_::Struct::new, <well_known_types::struct_::Struct as message::Message>::new (+4 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: <descriptor::DescriptorProto as message::Message>::is_initialized passes a part of its argument to <descriptor::DescriptorProto as message::Message>::is_initialized
+      trigger (input-taking entry): message::Message::check_initialized -> <descriptor::DescriptorProto as message::Message>::is_initialized
+      <descriptor::DescriptorProto as message::Message>::is_initialized  (src/descriptor.rs:778-820)
+          recurses at  src/descriptor.rs:790  v.is_initialized()
+  #2 [A: child-passing traversal]
+      evidence: <descriptor::DescriptorProto as message::Message>::compute_size passes a part of its argument to <descriptor::DescriptorProto as message::Message>::compute_size
+      trigger (input-taking entry): message::Message::write_to -> <descriptor::DescriptorProto as message::Message>::compute_size
+      <descriptor::DescriptorProto as message::Message>::compute_size  (src/descriptor.rs:865-908)
+          recurses at  src/descriptor.rs:879  value.compute_size()
+  #3 [A: child-passing traversal]
+      evidence: <well_known_types::struct_::ListValue as message::Message>::write_to_with_cached_sizes passes a part of its argument to rt::message::write_message_field_with_cached_size
+      trigger (input-taking entry): message::Message::write_to -> <well_known_types::type_::Option as message::Message>::write_to_with_cached_sizes
+      <well_known_types::type_::Option as message::Message>::write_to_with_cached_sizes  (src/well_known_types/type_.rs:1228-1237)
+          recurses at  src/well_known_types/type_.rs:1233  crate::rt::write_message_field_with_cached_size(2, v, os)
+      <well_known_types::type_::EnumValue as message::Message>::write_to_with_cached_sizes  (src/well_known_types/type_.rs:1072-1084)
+          recurses at  src/well_known_types/type_.rs:1080  crate::rt::write_message_field_with_cached_size(3, v, os)
+      <well_known_types::type_::Enum as message::Message>::write_to_with_cached_sizes  (src/well_known_types/type_.rs:899-917)
+          recurses at  src/well_known_types/type_.rs:904  crate::rt::write_message_field_with_cached_size(2, v, os)
+          recurses at  src/well_known_types/type_.rs:907  crate::rt::write_message_field_with_cached_size(3, v, os)
+          recurses at  src/well_known_types/type_.rs:910  crate::rt::write_message_field_with_cached_size(4, v, os)
+      <well_known_types::type_::Field as message::Message>::write_to_with_cached_sizes  (src/well_known_types/type_.rs:447-480)
+          recurses at  src/well_known_types/type_.rs:470  crate::rt::write_message_field_with_cached_size(9, v, os)
+      <well_known_types::type_::Type as message::Message>::write_to_with_cached_sizes  (src/well_known_types/type_.rs:169-190)
+          recurses at  src/well_known_types/type_.rs:174  crate::rt::write_message_field_with_cached_size(2, v, os)
+          recurses at  src/well_known_types/type_.rs:180  crate::rt::write_message_field_with_cached_size(4, v, os)
+          recurses at  src/well_known_types/type_.rs:183  crate::rt::write_message_field_with_cached_size(5, v, os)
+      <well_known_types::struct_::ListValue as message::Message>::write_to_with_cached_sizes  (src/well_known_types/struct_.rs:736-742)
+          recurses at  src/well_known_types/struct_.rs:738  crate::rt::write_message_field_with_cached_size(1, v, os)
+      <well_known_types::struct_::Value as message::Message>::write_to_with_cached_sizes  (src/well_known_types/struct_.rs:547-572)
+          recurses at  src/well_known_types/struct_.rs:566  crate::rt::write_message_field_with_cached_size(6, v, os)
+          recurses at  src/well_known_types/struct_.rs:563  crate::rt::write_message_field_with_cached_size(5, v, os)
+      <well_known_types::struct_::Struct as message::Message>::write_to_with_cached_sizes  (src/well_known_types/struct_.rs:119-132)
+          recurses at  src/well_known_types/struct_.rs:128  crate::rt::write_message_field_with_cached_size(2, v, os)
+      (+28 more functions in the json)
+          in callee    coded_output_stream::CodedOutputStream::<'a>::write_raw_varint32  src/coded_output_stream/mod.rs:266  self.buffer.unfilled_len() >= 5
+  #4 [A: child-passing traversal]
+      evidence: <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::merge_from_dyn::{closure#1} passes a part of its argument to reflect::protobuf_type_box::ProtobufType::read
+      trigger (input-taking entry): coded_input_stream::CodedInputStream::<'a>::merge_message_dyn -> <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::merge_from_dyn -> reflect::protobuf_type_box::ProtobufType::read_repeated_into
+      reflect::protobuf_type_box::ProtobufType::read_repeated_into  (src/reflect/protobuf_type_box.rs:111-224)
+          recurses at  src/reflect/protobuf_type_box.rs:118  self.read(is, wire_type)
+      <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::merge_from_dyn::{closure#1}  (src/reflect/dynamic/mod.rs:381-384)
+          recurses at  src/reflect/dynamic/mod.rs:382  value_type.read(is, wire_type)
+      coded_input_stream::CodedInputStream::<'a>::read_message_dyn  (src/coded_input_stream/mod.rs:672-680)
+          recurses at  src/coded_input_stream/mod.rs:677  self.merge_message_dyn(&mut *r)
+      reflect::protobuf_type_box::ProtobufType::read  (src/reflect/protobuf_type_box.rs:72-109)
+          recurses at  src/reflect/protobuf_type_box.rs:105  is.read_message_dyn(m)
+      <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::merge_from_dyn::{closure#0}  (src/reflect/dynamic/mod.rs:377-380)
+          recurses at  src/reflect/dynamic/mod.rs:378  key_type.read(is, wire_type)
+      <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::merge_from_dyn  (src/reflect/dynamic/mod.rs:343-391)
+          recurses at  src/reflect/dynamic/mod.rs:361  pt.read(is, wire_type)
+          recurses at  src/reflect/dynamic/mod.rs:367  pt.read_repeated_into(is, wire_type, &mut repeated)
+      coded_input_stream::CodedInputStream::<'a>::merge_message_dyn  (src/coded_input_stream/mod.rs:655-661)
+          recurses at  src/coded_input_stream/mod.rs:658  message.merge_from_dyn(self)
+  #5 [A: child-passing traversal]
+      evidence: <well_known_types::struct_::ListValue as message::Message>::compute_size passes a part of its argument to <well_known_types::struct_::Value as message::Message>::compute_size
+      trigger (input-taking entry): message::Message::write_to -> <well_known_types::struct_::ListValue as message::Message>::compute_size
+      <well_known_types::struct_::ListValue as message::Message>::compute_size  (src/well_known_types/struct_.rs:725-734)
+          recurses at  src/well_known_types/struct_.rs:728  value.compute_size()
+      <well_known_types::struct_::Value as message::Message>::compute_size  (src/well_known_types/struct_.rs:516-545)
+          recurses at  src/well_known_types/struct_.rs:537  v.compute_size()
+          recurses at  src/well_known_types/struct_.rs:533  v.compute_size()
+      <well_known_types::struct_::Struct as message::Message>::compute_size  (src/well_known_types/struct_.rs:105-117)
+          recurses at  src/well_known_types/struct_.rs:110  v.compute_size()
+  #6 [A: child-passing traversal]
+      evidence: text_format::parse::Parser::<'a>::read_value_of_type passes a part of its argument to text_format::parse::Parser::<'a>::read_message
+      trigger (input-taking entry): text_format::parse::merge_from_str -> text_format::parse::Parser::<'a>::merge -> text_format::parse::Parser::<'a>::merge_inner -> text_format::parse::Parser::<'a>::merge_field -> text_format::parse::Parser::<'a>::read_value_of_type
+      text_format::parse::Parser::<'a>::read_value_of_type  (src/text_format/parse.rs:226-243)
+          recurses at  src/text_format/parse.rs:241  self.read_message(&m)
+      text_format::parse::Parser::<'a>::read_map_entry  (src/text_format/parse.rs:185-224)
+          recurses at  src/text_format/parse.rs:210  self.read_value_of_type(field_type)
+      text_format::parse::Parser::<'a>::merge_field  (src/text_format/parse.rs:245-276)
+          recurses at  src/text_format/parse.rs:270  self.read_map_entry(&k, &v)
+          recurses at  src/text_format/parse.rs:266  self.read_value_of_type(&t)
+          recurses at  src/text_format/parse.rs:262  self.read_value_of_type(&t)
+      text_format::parse::Parser::<'a>::read_message  (src/text_format/parse.rs:172-183)
+          recurses at  src/text_format/parse.rs:178  self.merge_field(&mut *message, descriptor)
+          in callee    text_format::parse::Parser::<'a>::read_i64  src/text_format/parse.rs:109  int_lit > i64::MAX as u64
+          in callee    text_format::parse::Parser::<'a>::read_i32  src/text_format/parse.rs:118  value < i32::min_value() as i64
+          in callee    text_format::parse::Parser::<'a>::read_i32  src/text_format/parse.rs:118  value > i32::max_value() as i64
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): message_field::MessageField::<M>::mut_or_insert_default -> <well_known_types::type_::Enum as std::default::Default>::default
+      <well_known_types::type_::Enum as std::default::Default>::default  (src/well_known_types/type_.rs:769-769)
+          recurses at  src/well_known_types/type_.rs:769  Default
+      <well_known_types::type_::Field as std::default::Default>::default  (src/well_known_types/type_.rs:247-247)
+          recurses at  src/well_known_types/type_.rs:247  Default
+      <well_known_types::type_::Type as std::default::Default>::default  (src/well_known_types/type_.rs:25-25)
+          recurses at  src/well_known_types/type_.rs:25  Default
+      <well_known_types::api::Method as std::default::Default>::default  (src/well_known_types/api.rs:297-297)
+          recurses at  src/well_known_types/api.rs:297  Default
+      <enum_or_unknown::EnumOrUnknown<E> as std::default::Default>::default  (src/enum_or_unknown.rs:88-90)
+          recurses at  src/enum_or_unknown.rs:89  E::default()
+      <well_known_types::api::Api as std::default::Default>::default  (src/well_known_types/api.rs:33-33)
+          recurses at  src/well_known_types/api.rs:33  Default
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): message::Message::merge_from_bytes -> <well_known_types::struct_::Struct as message::Message>::merge_from -> rt::unknown_or_group::skip_field_for_tag -> coded_input_stream::CodedInputStream::<'a>::skip_field
+      coded_input_stream::CodedInputStream::<'a>::skip_field  (src/coded_input_stream/mod.rs:554-568)
+          recurses at  src/coded_input_stream/mod.rs:563  self.skip_group()
+      coded_input_stream::CodedInputStream::<'a>::skip_group_no_depth_check  (src/coded_input_stream/mod.rs:520-529)
+          recurses at  src/coded_input_stream/mod.rs:526  self.skip_field(wire_type)
+      coded_input_stream::CodedInputStream::<'a>::skip_group  (src/coded_input_stream/mod.rs:513-518)
+          recurses at  src/coded_input_stream/mod.rs:515  self.skip_group_no_depth_check()
+          in callee    coded_input_stream::CodedInputStream::<'a>::incr_recursion  src/coded_input_stream/mod.rs:112  self.recursion_level >= self.recursion_limit
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): message::Message::merge_from_bytes -> <well_known_types::type_::Option as message::Message>::merge_from
+      <well_known_types::type_::Option as message::Message>::merge_from  (src/well_known_types/type_.rs:1195-1210)
+          recurses at  src/well_known_types/type_.rs:1202  crate::rt::read_singular_message_into_field(is, &mut self.value)
+      <well_known_types::type_::EnumValue as message::Message>::merge_from  (src/well_known_types/type_.rs:1033-1051)
+          recurses at  src/well_known_types/type_.rs:1043  is.read_message()
+      <well_known_types::type_::Enum as message::Message>::merge_from  (src/well_known_types/type_.rs:846-870)
+          recurses at  src/well_known_types/type_.rs:859  crate::rt::read_singular_message_into_field(is, &mut self.source_context)
+          recurses at  src/well_known_types/type_.rs:856  is.read_message()
+          recurses at  src/well_known_types/type_.rs:853  is.read_message()
+      <well_known_types::type_::Field as message::Message>::merge_from  (src/well_known_types/type_.rs:366-405)
+          recurses at  src/well_known_types/type_.rs:391  is.read_message()
+      <well_known_types::type_::Type as message::Message>::merge_from  (src/well_known_types/type_.rs:110-137)
+          recurses at  src/well_known_types/type_.rs:126  crate::rt::read_singular_message_into_field(is, &mut self.source_context)
+          recurses at  src/well_known_types/type_.rs:123  is.read_message()
+          recurses at  src/well_known_types/type_.rs:117  is.read_message()
+      <well_known_types::struct_::ListValue as message::Message>::merge_from  (src/well_known_types/struct_.rs:709-721)
+          recurses at  src/well_known_types/struct_.rs:713  is.read_message()
+      <well_known_types::struct_::Value as message::Message>::merge_from  (src/well_known_types/struct_.rs:485-512)
+          recurses at  src/well_known_types/struct_.rs:504  is.read_message()
+          recurses at  src/well_known_types/struct_.rs:501  is.read_message()
+      <well_known_types::struct_::Struct as message::Message>::merge_from  (src/well_known_types/struct_.rs:77-101)
+          recurses at  src/well_known_types/struct_.rs:88  is.read_message()
+      (+31 more functions in the json)
+          in callee    coded_input_stream::CodedInputStream::<'a>::incr_recursion  src/coded_input_stream/mod.rs:112  self.recursion_level >= self.recursion_limit
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <reflect::map::generated::GeneratedMapIterImpl<'a, K, V, I> as reflect::map::ReflectMapIterTrait<'a>>::next
+      <reflect::map::generated::GeneratedMapIterImpl<'a, K, V, I> as reflect::map::ReflectMapIterTrait<'a>>::next  (src/reflect/map/generated.rs:110-115)
+          recurses at  src/reflect/map/generated.rs:111  self.iter.next()
+      <reflect::map::ReflectMapIter<'a> as std::iter::Iterator>::next  (src/reflect/map/mod.rs:53-55)
+          recurses at  src/reflect/map/mod.rs:54  self.imp.next()
+      <reflect::map::ReflectMapRefIter<'a> as std::iter::Iterator>::next  (src/reflect/map/mod.rs:262-264)
+          recurses at  src/reflect/map/mod.rs:263  self.iter.next()
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): text_format::print::print_to -> text_format::print::print_to_internal -> text_format::print::print_field
+      text_format::print::print_field  (src/text_format/print.rs:50-109)
+          recurses at  src/text_format/print.rs:66  print_to_internal(&m, buf, pretty, indent + 1)
+      text_format::print::print_to_internal  (src/text_format/print.rs:111-160)
+          recurses at  src/text_format/print.rs:126  print_field(buf, pretty, indent + 1, &mut entry_first, "key", k)
+          recurses at  src/text_format/print.rs:127  print_field(buf, pretty, indent + 1, &mut entry_first, "value", v)
+          recurses at  src/text_format/print.rs:135  print_field(buf, pretty, indent, &mut first, f.name(), v)
+          recurses at  src/text_format/print.rs:140  print_field(buf, pretty, indent, &mut first, f.name(), v)
+          recurses at  src/text_format/print.rs:151  print_field( buf, pretty, indent, &mut first, field_number, value.to_reflect_value_ref(), )
+          in callee    text_format::print::do_indent  src/text_format/print.rs:18  indent > 0
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <(dyn message_dyn::MessageDyn + 'static)>::check_initialized_dyn -> <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::is_initialized_dyn -> reflect::value::value_ref::ReflectValueRef::<'a>::is_initialized
+      reflect::value::value_ref::ReflectValueRef::<'a>::is_initialized  (src/reflect/value/value_ref.rs:108-114)
+          recurses at  src/reflect/value/value_ref.rs:110  m.is_initialized_dyn()
+      <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::is_initialized_dyn  (src/reflect/dynamic/mod.rs:303-341)
+          recurses at  src/reflect/dynamic/mod.rs:318  v.is_initialized()
+          recurses at  src/reflect/dynamic/mod.rs:325  v.is_initialized()
+          recurses at  src/reflect/dynamic/mod.rs:333  v.is_initialized()
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <reflect::message::generated::MessageFactoryImpl<M> as reflect::message::generated::MessageFactory>::clone -> <reflect::value::value_box::ReflectValueBox as std::clone::Clone>::clone
+      <reflect::value::value_box::ReflectValueBox as std::clone::Clone>::clone  (src/reflect/value/value_box.rs:12-12)
+          recurses at  src/reflect/value/value_box.rs:12  Clone
+      message_dyn::<impl std::clone::Clone for std::boxed::Box<(dyn message_dyn::MessageDyn + 'static)>>::clone  (src/message_dyn.rs:255-257)
+          recurses at  src/message_dyn.rs:256  (*self).clone_box()
+      <reflect::message::generated::MessageFactoryImpl<M> as reflect::message::generated::MessageFactory>::clone  (src/reflect/message/generated.rs:45-48)
+          recurses at  src/reflect/message/generated.rs:47  m.clone()
+      reflect::message::MessageDescriptor::clone_message  (src/reflect/message/mod.rs:162-171)
+          recurses at  src/reflect/message/mod.rs:165  g.non_map().factory.clone(message)
+      <(dyn message_dyn::MessageDyn + 'static)>::clone_box  (src/message_dyn.rs:244-246)
+          recurses at  src/message_dyn.rs:245  self.descriptor_dyn().clone_message(self)
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): coded_output_stream::CodedOutputStream::<'a>::write_message_no_tag_dyn -> <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::compute_size_dyn -> reflect::dynamic::DynamicMessage::for_each_field_to_write -> <<reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::compute_size_dyn::Handler as reflect::dynamic::ForEachSingularFieldToWrite>::map_field_entry
+      <<reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::compute_size_dyn::Handler as reflect::dynamic::ForEachSingularFieldToWrite>::map_field_entry  (src/reflect/dynamic/mod.rs:469-482)
+          recurses at  src/reflect/dynamic/mod.rs:477  compute_map_entry_field_data_size(key, kt, value, vt)
+      <<reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::compute_size_dyn::Handler as reflect::dynamic::ForEachSingularFieldToWrite>::field  (src/reflect/dynamic/mod.rs:449-457)
+          recurses at  src/reflect/dynamic/mod.rs:455  compute_singular_size(t, number, value)
+      <reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::compute_size_dyn  (src/reflect/dynamic/mod.rs:443-496)
+          recurses at  src/reflect/dynamic/mod.rs:492  self.for_each_field_to_write(&mut handler)
+      reflect::dynamic::compute_singular_size  (src/reflect/dynamic/mod.rs:545-599)
+          recurses at  src/reflect/dynamic/mod.rs:553  msg_v.compute_size_dyn()
+      reflect::dynamic::compute_map_entry_field_data_size  (src/reflect/dynamic/mod.rs:656-665)
+          recurses at  src/reflect/dynamic/mod.rs:662  compute_singular_size(kt, 1, key)
+          recurses at  src/reflect/dynamic/mod.rs:663  compute_singular_size(vt, 2, value)
+      <<reflect::dynamic::DynamicMessage as message_dyn::MessageDyn>::write_to_with_cached_sizes_dyn::Handler<'a, 'o> as reflect::dynamic::ForEachSingularFieldToWrite>::map_field_entry  (src/reflect/dynamic/mod.rs:417-431)
+          recurses at  src/reflect/dynamic/mod.rs:425  compute_map_entry_field_data_size(key, kt, value, vt)
+          recurses at  src/reflect/dynamic/mod.rs:428  singular_write_to(kt, 1, key, self.os)
+          recurses at  src/reflect/dynamic/mod.rs:429  singular_write_to(vt, 2, value, self.os)
+      coded_output_stream::CodedOutputStream::<'a>::write_message_dyn  (src/coded_output_stream/mod.rs:990-998)
+          recurses at  src/coded_output_stream/mod.rs:996  self.write_message_no_tag_dyn(msg)
+      reflect::dynamic::singular_write_to  (src/reflect/dynamic/mod.rs:508-542)
+          recurses at  src/reflect/dynamic/mod.rs:521  os.write_message_dyn(field_number, &*msg_v)
+      (+5 more functions in the json)
+          in callee    rt::tag_size  src/rt/mod.rs:61  (field_number as u64) << 3
+          in callee    coded_output_stream::CodedOutputStream::<'a>::write_raw_varint32  src/coded_output_stream/mod.rs:266  self.buffer.unfilled_len() >= 5
+          in callee    wire_format::check_message_size  src/wire_format.rs:17  size <= MAX_MESSAGE_SIZE
+          in callee    coded_output_stream::CodedOutputStream::<'a>::reserve_additional  src/coded_output_stream/mod.rs:101  additional as usize <= self.buffer.unfilled_len()
+          in callee    coded_output_stream::CodedOutputStream::<'a>::reserve_additional  src/coded_output_stream/mod.rs:107  (additional as usize) .checked_add(self.buffer.pos_within_buf())
+  #15 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <owning_ref::OwningRef<A, B> as std::fmt::Debug>::fmt
+      <owning_ref::OwningRef<A, B> as std::fmt::Debug>::fmt  (src/owning_ref.rs:60-62)
+          recurses at  src/owning_ref.rs:61  Debug::fmt(&**self, f)
+      <reflect::repeated::ReflectRepeatedMut<'a> as std::fmt::Debug>::fmt  (src/reflect/repeated/mod.rs:482-484)
+          recurses at  src/reflect/repeated/mod.rs:483  fmt::Debug::fmt(self.repeated, f)
+      <enum_or_unknown::EnumOrUnknown<E> as std::fmt::Debug>::fmt  (src/enum_or_unknown.rs:94-99)
+          recurses at  src/enum_or_unknown.rs:96  fmt::Debug::fmt(&e, f)
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <(dyn message_dyn::MessageDyn + 'static)>::reflect_eq_dyn -> reflect::message::MessageDescriptor::reflect_eq_maybe_unrelated -> reflect::message::MessageDescriptor::reflect_eq -> <reflect::field::ReflectFieldRef<'a> as reflect::reflect_eq::ReflectEq>::reflect_eq -> <reflect::repeated::ReflectRepeatedRef<'a> as reflect::reflect_eq::ReflectEq>::reflect_eq
+      <reflect::repeated::ReflectRepeatedRef<'a> as reflect::reflect_eq::ReflectEq>::reflect_eq  (src/reflect/repeated/mod.rs:299-319)
+          recurses at  src/reflect/repeated/mod.rs:313  a.reflect_eq(&b, mode)
+      <reflect::message::message_ref::MessageRef<'a> as reflect::reflect_eq::ReflectEq>::reflect_eq  (src/reflect/message/message_ref.rs:46-50)
+          recurses at  src/reflect/message/message_ref.rs:49  ad.reflect_eq(&**self, &**that, mode)
+      <reflect::value::value_ref::ReflectValueRef<'a> as reflect::reflect_eq::ReflectEq>::reflect_eq  (src/reflect/value/value_ref.rs:232-260)
+          recurses at  src/reflect/value/value_ref.rs:257  a.reflect_eq(b, mode)
+      <reflect::map::ReflectMapRef<'a> as reflect::reflect_eq::ReflectEq>::reflect_eq  (src/reflect/map/mod.rs:166-192)
+          recurses at  src/reflect/map/mod.rs:186  va.reflect_eq(&vb, mode)
+      <reflect::field::ReflectFieldRef<'a> as reflect::reflect_eq::ReflectEq>::reflect_eq  (src/reflect/field/mod.rs:66-79)
+          recurses at  src/reflect/field/mod.rs:76  a.reflect_eq(b, mode)
+          recurses at  src/reflect/field/mod.rs:75  a.reflect_eq(b, mode)
+          recurses at  src/reflect/field/mod.rs:70  av.reflect_eq(&bv, mode)
+      reflect::message::MessageDescriptor::reflect_eq  (src/reflect/message/mod.rs:190-208)
+          recurses at  src/reflect/message/mod.rs:203  af.reflect_eq(&bf, mode)
+  #17 [A: child-passing traversal]
+      evidence: <reflect::repeated::ReflectRepeatedRef<'a> as std::cmp::PartialEq<std::vec::Vec<reflect::value::value_box::ReflectValueBox>>>::eq passes a part of its argument to <reflect::repeated::ReflectRepeatedRef<'a> as std::cmp::PartialEq<std::vec::Vec<reflect::value::value_box::ReflectValueBox>>>::eq
+      trigger (public entry): <reflect::repeated::ReflectRepeatedRef<'a> as std::cmp::PartialEq<std::vec::Vec<reflect::value::value_box::ReflectValueBox>>>::eq
+      <reflect::repeated::ReflectRepeatedRef<'a> as std::cmp::PartialEq<std::vec::Vec<reflect::value::value_box::ReflectValueBox>>>::eq  (src/reflect/repeated/mod.rs:351-353)
+          recurses at  src/reflect/repeated/mod.rs:352  self == other.as_slice()
+  #18 [A: child-passing traversal]
+      evidence: <reflect::repeated::ReflectRepeatedMut<'a> as std::cmp::PartialEq<std::vec::Vec<reflect::value::value_box::ReflectValueBox>>>::eq passes a part of its argument to <reflect::repeated::ReflectRepeatedMut<'a> as std::cmp::PartialEq<std::vec::Vec<reflect::value::value_box::ReflectValueBox>>>::eq
+      trigger (public entry): <reflect::repeated::ReflectRepeatedMut<'a> as std::cmp::PartialEq<std::vec::Vec<reflect::value::value_box::ReflectValueBox>>>::eq
+      <reflect::repeated::ReflectRepeatedMut<'a> as std::cmp::PartialEq<std::vec::Vec<reflect::value::value_box::ReflectValueBox>>>::eq  (src/reflect/repeated/mod.rs:512-514)
+          recurses at  src/reflect/repeated/mod.rs:513  self == other.as_slice()
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): reflect::file::generated::GeneratedFileDescriptor::new_generated -> reflect::file::index::FileDescriptorCommon::new -> reflect::file::index::FileDescriptorCommon::index_message_and_inners
+      reflect::file::index::FileDescriptorCommon::index_message_and_inners  (src/reflect/file/index.rs:256-321)
+          recurses at  src/reflect/file/index.rs:308  Self::index_message_and_inners( file, nested, Some(message_index), &name_to_package, messages, enums, oneofs, )
+  #20 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <text_format::parse::ParseErrorWithoutLoc as std::error::Error>::source
+      <text_format::parse::ParseErrorWithoutLoc as std::error::Error>::source  (src/text_format/parse.rs:19-19)
+          recurses at  src/text_format/parse.rs:21  transparent
+          recurses at  src/text_format/parse.rs:23  transparent
+      <error::Error as std::error::Error>::source  (src/error.rs:76-76)
+          recurses at  src/error.rs:77  transparent
+      <error::ProtobufError as std::error::Error>::source  (src/error.rs:44-44)
+          recurses at  src/error.rs:47  transparent
+          recurses at  src/error.rs:50  transparent
+          recurses at  src/error.rs:52  transparent
+  #21 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <reflect::value::value_ref::ReflectValueRef<'a> as std::fmt::Display>::fmt
+      <reflect::value::value_ref::ReflectValueRef<'a> as std::fmt::Display>::fmt  (src/reflect/value/value_ref.rs:52-70)
+          recurses at  src/reflect/value/value_ref.rs:68  write!(f, "{}", msg)
+      <reflect::message::message_ref::MessageRef<'a> as std::fmt::Display>::fmt  (src/reflect/message/message_ref.rs:24-26)
+          recurses at  src/reflect/message/message_ref.rs:25  fmt::Display::fmt(self.deref(), f)

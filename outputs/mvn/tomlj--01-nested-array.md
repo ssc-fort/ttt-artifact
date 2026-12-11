@@ -3,7 +3,7 @@
 - **pov**: `TOML/mvn/tomlj/instances/01-nested-array/pov`
 - **timestamp**: 2026-08-12T23:25:48+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.toml.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.toml.Main`)
 
 ## trace
 

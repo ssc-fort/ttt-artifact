@@ -1,0 +1,19 @@
+[package]
+name = "pov-msgpacker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+msgpacker = "=0.7.2"
+serde = "1"
+
+[[bin]]
+name = "pov-01-bigalloc"
+path = "instances/01-bigalloc/pov/main.rs"
+
+[[bin]]
+name = "pov-02-nest"
+path = "instances/02-nest/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

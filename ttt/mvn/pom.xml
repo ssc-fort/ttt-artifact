@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>io.github.ssc_fort</groupId>
+    <artifactId>ttt-analysis</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <name>TTT Analysis</name>
+    <description>
+        Static analysis for a class of algorithmic-complexity DoS vulnerabilities in
+        parsers for structured data, following the TTT model (Topology, Traversal, Trigger)
+        of Rasheed, Dietrich and Tahir, "Caught in the Web: DoS Vulnerabilities in Parsers
+        for Structured Data", ESORICS 2021. Re-implemented as a Java/Maven analysis on top
+        of the Soot static-analysis framework.
+    </description>
+
+    <properties>
+        <maven.compiler.release>17</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <soot.version>4.6.0</soot.version>
+        <junit.version>5.10.2</junit.version>
+        <picocli.version>4.7.6</picocli.version>
+        <!-- Force a newer ASM than Soot 4.6.0 pulls transitively. ASM 9.8 raises the ClassReader
+             class-file cap to major 69 (Java 25), so analysing jars that ship Java-25 multi-release
+             classes (e.g. bcprov-jdk18on 1.84) no longer fails with
+             "Unsupported class file major version 69". -->
+        <asm.version>9.8</asm.version>
+        <!-- Soot uses deep reflection into java.base; opened for both the tests (surefire) and the
+             runnable fat jar (shade manifest) so it works without manual flags. -->
+        <soot.addopens>--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.lang.invoke=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED --add-opens java.base/java.nio=ALL-UNNAMED</soot.addopens>
+    </properties>
+
+    <!-- Override the ASM version Soot brings in transitively so the bytecode reader accepts the
+         newest class-file versions (see asm.version above). All five ASM modules are pinned so the
+         shaded ttt-analysis.jar is internally consistent. -->
+    <dependencyManagement>
+        <dependencies>
+            <dependency><groupId>org.ow2.asm</groupId><artifactId>asm</artifactId><version>${asm.version}</version></dependency>
+            <dependency><groupId>org.ow2.asm</groupId><artifactId>asm-tree</artifactId><version>${asm.version}</version></dependency>
+            <dependency><groupId>org.ow2.asm</groupId><artifactId>asm-analysis</artifactId><version>${asm.version}</version></dependency>
+            <dependency><groupId>org.ow2.asm</groupId><artifactId>asm-commons</artifactId><version>${asm.version}</version></dependency>
+            <dependency><groupId>org.ow2.asm</groupId><artifactId>asm-util</artifactId><version>${asm.version}</version></dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <dependencies>
+        <!-- SOTA whole-program static analysis framework for Java bytecode.
+             Provides the type hierarchy (type graph), call graph (CHA/Spark) and
+             points-to (Spark) models used by the TTT analysis. -->
+        <dependency>
+            <groupId>org.soot-oss</groupId>
+            <artifactId>soot</artifactId>
+            <version>${soot.version}</version>
+        </dependency>
+
+        <!-- Small, dependency-light CLI parser for the analysis driver. -->
+        <dependency>
+            <groupId>info.picocli</groupId>
+            <artifactId>picocli</artifactId>
+            <version>${picocli.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>ttt-analysis</finalName>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+            </plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+                <configuration>
+                    <argLine>${soot.addopens}</argLine>
+                </configuration>
+            </plugin>
+
+            <!-- Builds a runnable fat jar: java -jar target/ttt-analysis.jar ... -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.5.3</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals><goal>shade</goal></goals>
+                        <configuration>
+                            <transformers>
+                                <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+                                    <mainClass>io.github.ssc_fort.ttt.TTTAnalysis</mainClass>
+                                    <manifestEntries>
+                                        <!-- so `java -jar ttt-analysis.jar` opens java.base to Soot on JDK 17/21 automatically -->
+                                        <Add-Opens>java.base/java.lang java.base/java.util java.base/java.lang.invoke java.base/java.lang.reflect java.base/java.io java.base/java.nio</Add-Opens>
+                                    </manifestEntries>
+                                </transformer>
+                                <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
+                            </transformers>
+                            <filters>
+                                <filter>
+                                    <artifact>*:*</artifact>
+                                    <excludes>
+                                        <exclude>META-INF/*.SF</exclude>
+                                        <exclude>META-INF/*.DSA</exclude>
+                                        <exclude>META-INF/*.RSA</exclude>
+                                    </excludes>
+                                </filter>
+                            </filters>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>

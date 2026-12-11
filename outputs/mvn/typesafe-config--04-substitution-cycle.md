@@ -3,7 +3,7 @@
 - **pov**: `HOCON/mvn/typesafe-config/instances/04-substitution-cycle/pov`
 - **timestamp**: 2026-08-12T22:45:46+1200
 - **result**: other error (com.typesafe.config.ConfigException$UnresolvedSubstitution)
-- **runner**: java (`anon.pov.hocon.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.hocon.Main`)
 
 ## trace
 
@@ -56,8 +56,8 @@ com.typesafe.config.ConfigException$UnresolvedSubstitution: String: 1: Could not
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:69)
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:64)
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:42)
-	at anon.pov.hocon.Main.consume(Main.java:133)
-	at anon.pov.hocon.Main.main(Main.java:99)
+	at io.github.ssc_fort.pov.hocon.Main.consume(Main.java:133)
+	at io.github.ssc_fort.pov.hocon.Main.main(Main.java:99)
 Caused by: com.typesafe.config.impl.AbstractConfigValue$NotPossibleToResolve: was not possible to resolve
 --- other exception stacktrace ends here --- 
 other error: com.typesafe.config.ConfigException$UnresolvedSubstitution (first seen at level 1, consumption)
@@ -80,8 +80,8 @@ com.typesafe.config.ConfigException$UnresolvedSubstitution: String: 1: Could not
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:69)
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:64)
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:42)
-	at anon.pov.hocon.Main.consume(Main.java:133)
-	at anon.pov.hocon.Main.main(Main.java:99)
+	at io.github.ssc_fort.pov.hocon.Main.consume(Main.java:133)
+	at io.github.ssc_fort.pov.hocon.Main.main(Main.java:99)
 Caused by: com.typesafe.config.impl.AbstractConfigValue$NotPossibleToResolve: was not possible to resolve
 --- other exception stacktrace ends here --- 
 other error: com.typesafe.config.ConfigException$UnresolvedSubstitution (first seen at level 1, consumption)

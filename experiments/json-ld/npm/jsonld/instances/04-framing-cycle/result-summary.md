@@ -1,7 +1,7 @@
 # 04 — framing-cycle  (NPM PoV)
 
 > **kind = ported** — ported from the Java instance `experiments/json-ld/mvn/titanium-json-ld/instances/04-framing-cycle`.
-> Node PoV on `jsonld` via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `jsonld` via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or `./run-all-povs-npm.sh jsonld`.
 
 ## 1. What it does

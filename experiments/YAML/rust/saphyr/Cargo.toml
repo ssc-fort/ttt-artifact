@@ -1,0 +1,14 @@
+[package]
+name = "pov-saphyr"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+saphyr = "=0.4.0"
+
+[[bin]]
+name = "pov-01-block"
+path = "instances/01-block/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

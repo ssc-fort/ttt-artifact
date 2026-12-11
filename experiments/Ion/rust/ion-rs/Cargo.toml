@@ -1,0 +1,22 @@
+[package]
+name = "pov-ion-rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ion-rs = "=1.2.0"
+
+[[bin]]
+name = "pov-01-list"
+path = "instances/01-list/pov/main.rs"
+
+[[bin]]
+name = "pov-02-sexp"
+path = "instances/02-sexp/pov/main.rs"
+
+[[bin]]
+name = "pov-03-struct"
+path = "instances/03-struct/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

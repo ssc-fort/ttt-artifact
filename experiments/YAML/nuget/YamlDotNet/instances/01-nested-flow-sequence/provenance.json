@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/YAML/nuget/YamlDotNet/results/ttt-analysis.txt",
+  "match": "Triggered traversal NodeValueDeserializer.DeserializeValue -> CollectionNodeDeserializer.DeserializeHelper, reachable from Deserializer.Deserialize — the frame the nested flow sequence recurses through.",
+  "note": "Built from the .NET TTT finding above on YamlDotNet 18.1.0: a YAML flow sequence nested n deep ([[[...]]]), deserialized via DeserializerBuilder().Build().Deserialize<object>. RESULT: guarded — the deserializer caps recursion and throws a caught MaximumRecursionLevelReachedException at depth 131 rather than overflowing the stack. Same nested-flow-sequence payload family as the js-yaml / snakeyaml / PyYAML / go-yaml instances of this name."
+}

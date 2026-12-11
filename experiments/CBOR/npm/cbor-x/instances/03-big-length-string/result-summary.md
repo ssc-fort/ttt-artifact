@@ -1,7 +1,7 @@
 # 03 — big-length-string  (NPM PoV)
 
 > **kind = ttt** — traceable to the Jelly-backed TTT analysis (`experiments/CBOR/npm/cbor-x/results/findings.json`): Decoder.decode / readObject (recursive CBOR value decode), reachable from decode.
-> Node PoV on `cbor-x` via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `cbor-x` via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or `./run-all-povs-npm.sh cbor-x`.
 
 ## 1. What it does

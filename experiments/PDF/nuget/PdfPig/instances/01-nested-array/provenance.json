@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/PDF/nuget/PdfPig/results/ttt-analysis.txt",
+  "match": "composite UglyToad.PdfPig.Tokens.ArrayToken -> IToken [COLLECTION]; triggered object-tokenizer traversal reachable from PdfDocument.Open that descends once per nested array.",
+  "note": "Built from the .NET TTT finding above on PdfPig 0.1.16: a valid PDF-1.4 file whose Catalog carries /X with an array nested n deep ([[[...0...]]]), opened by PdfDocument.Open. RESULT: guarded — PdfPig enforces an explicit nesting-depth limit and throws a caught PdfDocumentStackDepthException at depth 255 rather than overflowing the stack; levels below 255 parse cleanly. Same nested-array payload family as the mvn pdfbox / npm pdf-lib / pypi pypdf / go pdfcpu instances."
+}

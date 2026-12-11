@@ -1,0 +1,132 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): json-ld.net@1.0.7
+assemblies: json-ld.net 1.0.7.0
+call graph: 604 methods, 1479 edges (CHA)
+time: 0.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [9]
+  JsonLD.Impl.TurtleRDFParser/State/_Dictionary_126 -> System.Collections.Generic.IDictionary`2 [INDIRECT] (_enclosing via State)
+  JsonLD.Core.Context -> Newtonsoft.Json.Linq.JObject [INDIRECT] (options via JsonLdOptions)
+  JsonLD.Core.Context -> Newtonsoft.Json.Linq.JObject [COLLECTION] (termDefinitions)
+  JsonLD.Core.Context -> Newtonsoft.Json.Linq.JObject [COLLECTION] (inverse)
+  JsonLD.Core.JsonLdApi/UsagesNode -> JsonLD.Core.JsonLdApi/UsagesNode [INDIRECT] (node via NodeMapNode)
+  JsonLD.Core.JsonLdApi/NodeMapNode -> JsonLD.Core.JsonLdApi/NodeMapNode [INDIRECT] (usages via UsagesNode)
+  JsonLD.Core.JsonLdApi/NodeMapNode -> System.Collections.Generic.IList`1 [COLLECTION] (usages)
+  JsonLD.Core.JsonLdApi/NodeMapNode -> Newtonsoft.Json.Linq.JToken [INDIRECT] (_enclosing via JsonLdApi)
+  JsonLD.Core.RDFDataset -> System.Collections.Generic.IDictionary`2 [COLLECTION] (context)
+
+METHODS with a composite-typed parameter  [362]
+  <JsonLD.Collections/<>c__10`1: Newtonsoft.Json.Linq.JToken <SortInPlace>b__10_0(Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Collections/<>c__11`1: Newtonsoft.Json.Linq.JToken <SortInPlace>b__11_0(Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Collections/<>c__8`1: Newtonsoft.Json.Linq.JToken <Reverse>b__8_0(Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Collections/<>c__DisplayClass11_0`1: Newtonsoft.Json.Linq.JToken <SortInPlace>b__1(Newtonsoft.Json.Linq.JToken,System.Int32)>
+  <JsonLD.Collections/JTokenStringCompare: System.Int32 Compare(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Collections: Newtonsoft.Json.Linq.JToken Remove(Newtonsoft.Json.Linq.JObject,System.String)>
+  <JsonLD.Collections: System.Boolean IsEmpty(Newtonsoft.Json.Linq.JObject)>
+  <JsonLD.Collections: System.Collections.Generic.IEnumerable`1<System.String> GetKeys(Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Collections: System.Int32 LastIndexOf(System.Collections.Generic.IList`1<T>,T)>
+  <JsonLD.Collections: System.Void PutAll(System.Collections.Generic.IDictionary`2<System.String,Newtonsoft.Json.Linq.JToken>,System.Collections.Generic.IDictionary`2<System.String,System.String>)>
+  <JsonLD.Collections: System.Void Remove(System.Collections.Generic.IList`1<T>,T)>
+  <JsonLD.Collections: System.Void Reverse(System.Collections.Generic.IList`1<T>)>
+  <JsonLD.Collections: System.Void SortInPlace(System.Collections.Generic.IList`1<T>)>
+  <JsonLD.Collections: System.Void SortInPlace(System.Collections.Generic.IList`1<T>,System.Collections.Generic.IComparer`1<T>)>
+  <JsonLD.Collections: TValue Remove(System.Collections.Generic.IDictionary`2<TKey,TValue>,TKey)>
+  <JsonLD.Core.Context/_IComparer_794: System.Int32 Compare(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Core.Context: JsonLD.Core.Context Parse(Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Core.Context: JsonLD.Core.Context Parse(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List`1<System.String>)>
+  <JsonLD.Core.Context: Newtonsoft.Json.Linq.JObject GetContextValue(System.String,System.String)>
+  <JsonLD.Core.Context: Newtonsoft.Json.Linq.JObject GetInverse()>
+  <JsonLD.Core.Context: Newtonsoft.Json.Linq.JObject GetTermDefinition(System.String)>
+  <JsonLD.Core.Context: Newtonsoft.Json.Linq.JObject Serialize()>
+  <JsonLD.Core.Context: Newtonsoft.Json.Linq.JToken CompactValue(System.String,Newtonsoft.Json.Linq.JObject)>
+  <JsonLD.Core.Context: Newtonsoft.Json.Linq.JToken ExpandValue(System.String,Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Core.Context: System.Boolean IsReverseProperty(System.String)>
+  <JsonLD.Core.Context: System.Object Clone()>
+  <JsonLD.Core.Context: System.String CompactIri(System.String)>
+  <JsonLD.Core.Context: System.String CompactIri(System.String,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean)>
+  <JsonLD.Core.Context: System.String CompactIri(System.String,System.Boolean)>
+  <JsonLD.Core.Context: System.String ExpandIri(System.String,System.Boolean,System.Boolean,Newtonsoft.Json.Linq.JObject,System.Collections.Generic.IDictionary`2<System.String,System.Boolean>)>
+  <JsonLD.Core.Context: System.String GetContainer(System.String)>
+  <JsonLD.Core.Context: System.String GetLanguageMapping(System.String)>
+  <JsonLD.Core.Context: System.String GetTypeMapping(System.String)>
+  <JsonLD.Core.Context: System.String SelectTerm(System.String,Newtonsoft.Json.Linq.JArray,System.String,Newtonsoft.Json.Linq.JArray)>
+  <JsonLD.Core.Context: System.Void .ctor()>
+  <JsonLD.Core.Context: System.Void .ctor(JsonLD.Core.JsonLdOptions)>
+  <JsonLD.Core.Context: System.Void .ctor(Newtonsoft.Json.Linq.JObject)>
+  <JsonLD.Core.Context: System.Void .ctor(Newtonsoft.Json.Linq.JObject,JsonLD.Core.JsonLdOptions)>
+  <JsonLD.Core.Context: System.Void .ctor(Newtonsoft.Json.Linq.JToken,JsonLD.Core.JsonLdOptions)>
+  <JsonLD.Core.Context: System.Void CreateTermDefinition(Newtonsoft.Json.Linq.JObject,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Boolean>)>
+  <JsonLD.Core.Context: System.Void Init(JsonLD.Core.JsonLdOptions)>
+  <JsonLD.Core.IJSONLDTripleCallback: System.Object Call(JsonLD.Core.RDFDataset)>
+  <JsonLD.Core.IRDFParser: JsonLD.Core.RDFDataset Parse(Newtonsoft.Json.Linq.JToken)>
+  <JsonLD.Core.JsonLdApi/EmbedNode: System.Void .ctor(JsonLD.Core.JsonLdApi)>
+  <JsonLD.Core.JsonLdApi/FramingContext: System.Void .ctor(JsonLD.Core.JsonLdApi)>
+  <JsonLD.Core.JsonLdApi/NodeMapNode: Newtonsoft.Json.Linq.JObject Serialize()>
+  <JsonLD.Core.JsonLdApi/NodeMapNode: System.Boolean IsWellFormedListNode()>
+  <JsonLD.Core.JsonLdApi/NodeMapNode: System.Void .ctor(JsonLD.Core.JsonLdApi,System.String)>
+  <JsonLD.Core.JsonLdApi/UsagesNode: System.Void .ctor(JsonLD.Core.JsonLdApi,JsonLD.Core.JsonLdApi/NodeMapNode,System.String,Newtonsoft.Json.Linq.JObject)>
+  <JsonLD.Core.JsonLdApi: JsonLD.Core.RDFDataset ToRDF()>
+  ... (312 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [21]
+  <JsonLD.Impl.TurtleTripleCallback: System.String GenerateTurtle(Newtonsoft.Json.Linq.JObject,System.Int32,System.Int32,System.Boolean)>   (component Newtonsoft.Json.Linq.JObject) [confirmed]
+  <JsonLD.Core.Context: JsonLD.Core.Context Parse(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List`1<System.String>)>   (component JsonLD.Core.Context) [confirmed]
+  <JsonLD.Core.Context: System.Void CreateTermDefinition(Newtonsoft.Json.Linq.JObject,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Boolean>)>   (component JsonLD.Core.Context) [confirmed]
+  <JsonLD.Core.Context: System.String ExpandIri(System.String,System.Boolean,System.Boolean,Newtonsoft.Json.Linq.JObject,System.Collections.Generic.IDictionary`2<System.String,System.Boolean>)>   (component JsonLD.Core.Context) [confirmed]
+  <JsonLD.Core.Context: System.String CompactIri(System.String,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean)>   (component JsonLD.Core.Context) [confirmed]
+  <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)>   (component JsonLD.Core.JsonLdApi) [confirmed]
+  <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)>   (component JsonLD.Core.JsonLdApi) [confirmed]
+  <JsonLD.Core.JsonLdApi: System.Void GenerateNodeMap(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.String,Newtonsoft.Json.Linq.JObject)>   (component JsonLD.Core.JsonLdApi) [confirmed]
+  <JsonLD.Core.JsonLdApi: System.Void GenerateNodeMap(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.String,Newtonsoft.Json.Linq.JObject,System.Boolean)>   (component JsonLD.Core.JsonLdApi) [confirmed]
+  <JsonLD.Core.JsonLdApi: System.Void Frame(JsonLD.Core.JsonLdApi/FramingContext,Newtonsoft.Json.Linq.JObject,Newtonsoft.Json.Linq.JObject,Newtonsoft.Json.Linq.JToken,System.String)>   (component JsonLD.Core.JsonLdApi) [confirmed]
+  <JsonLD.Core.JsonLdApi: System.Void RemoveDependents(System.Collections.Generic.IDictionary`2<System.String,JsonLD.Core.JsonLdApi/EmbedNode>,System.String)>   (component System.Collections.Generic.IDictionary`2) [confirmed]
+  <JsonLD.Core.JsonLdApi: System.Void EmbedValues(JsonLD.Core.JsonLdApi/FramingContext,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken)>   (component JsonLD.Core.JsonLdApi) [confirmed]
+  <JsonLD.Core.JsonLdUtils: System.Boolean DeepCompare(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken,System.Boolean)>   (component Newtonsoft.Json.Linq.JToken) [confirmed]
+  <JsonLD.Core.JsonLdUtils: System.Void AddValue(Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean)>   (component Newtonsoft.Json.Linq.JObject) [confirmed]
+  <JsonLD.Core.JsonLdUtils: Newtonsoft.Json.Linq.JToken RemovePreserve(JsonLD.Core.Context,Newtonsoft.Json.Linq.JToken,JsonLD.Core.JsonLdOptions)>   (component JsonLD.Core.Context) [confirmed]
+  <JsonLD.Core.JsonLdUtils: System.Void Resolve(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject)>   (component Newtonsoft.Json.Linq.JToken) [unconfirmed]
+  <JsonLD.Core.JsonLdUtils: System.Boolean FindContextUrls(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.Boolean)>   (component Newtonsoft.Json.Linq.JToken) [confirmed]
+  <JsonLD.Core.NormalizeUtils: JsonLD.Core.NormalizeUtils/HashResult HashPaths(System.String,System.Collections.Generic.IDictionary`2<System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>>,JsonLD.Core.UniqueNamer,JsonLD.Core.UniqueNamer)>   (component System.Collections.Generic.IDictionary`2) [confirmed]
+  <JsonLD.Core.RDFDataset: System.Void ParseContext(Newtonsoft.Json.Linq.JObject)>   (component JsonLD.Core.RDFDataset) [confirmed]
+  <Newtonsoft.Json.Linq.JObject: System.Void WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[])>   (component Newtonsoft.Json.Linq.JObject) [unconfirmed]
+  <Newtonsoft.Json.Linq.JToken: System.Dynamic.DynamicMetaObject System.Dynamic.IDynamicMetaObjectProvider.GetMetaObject(System.Linq.Expressions.Expression)>   (component Newtonsoft.Json.Linq.JToken) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [17]
+  <JsonLD.Impl.TurtleTripleCallback: System.String GenerateTurtle(Newtonsoft.Json.Linq.JObject,System.Int32,System.Int32,System.Boolean)>   <- entry <JsonLD.Core.JsonLdProcessor: System.Object ToRDF(Newtonsoft.Json.Linq.JToken,JsonLD.Core.IJSONLDTripleCallback,JsonLD.Core.JsonLdOptions)>
+      path: JsonLdProcessor.ToRDF -> TurtleTripleCallback.Call -> TurtleTripleCallback.GenerateTurtle
+  <JsonLD.Core.Context: JsonLD.Core.Context Parse(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List`1<System.String>)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)>
+      path: JsonLdApi.Expand -> Context.Parse -> Context.Parse
+  <JsonLD.Core.Context: System.Void CreateTermDefinition(Newtonsoft.Json.Linq.JObject,System.String,System.Collections.Generic.IDictionary`2<System.String,System.Boolean>)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)>
+      path: JsonLdApi.Expand -> Context.ExpandIri -> Context.CreateTermDefinition
+  <JsonLD.Core.Context: System.String ExpandIri(System.String,System.Boolean,System.Boolean,Newtonsoft.Json.Linq.JObject,System.Collections.Generic.IDictionary`2<System.String,System.Boolean>)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)>
+      path: JsonLdApi.Expand -> Context.ExpandIri
+  <JsonLD.Core.Context: System.String CompactIri(System.String,Newtonsoft.Json.Linq.JToken,System.Boolean,System.Boolean)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)>
+      path: JsonLdApi.Compact -> Context.CompactIri
+  <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)>
+      path: JsonLdApi.Compact
+  <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Expand(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken)>
+      path: JsonLdApi.Expand
+  <JsonLD.Core.JsonLdApi: System.Void GenerateNodeMap(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.String,Newtonsoft.Json.Linq.JObject)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)>
+      path: JsonLdApi.Frame -> JsonLdApi.GenerateNodeMap -> JsonLdApi.GenerateNodeMap
+  <JsonLD.Core.JsonLdApi: System.Void GenerateNodeMap(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken,System.String,Newtonsoft.Json.Linq.JObject,System.Boolean)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)>
+      path: JsonLdApi.Frame -> JsonLdApi.GenerateNodeMap -> JsonLdApi.GenerateNodeMap -> JsonLdApi.GenerateNodeMap
+  <JsonLD.Core.JsonLdApi: System.Void Frame(JsonLD.Core.JsonLdApi/FramingContext,Newtonsoft.Json.Linq.JObject,Newtonsoft.Json.Linq.JObject,Newtonsoft.Json.Linq.JToken,System.String)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)>
+      path: JsonLdApi.Frame -> JsonLdApi.Frame
+  <JsonLD.Core.JsonLdApi: System.Void RemoveDependents(System.Collections.Generic.IDictionary`2<System.String,JsonLD.Core.JsonLdApi/EmbedNode>,System.String)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)>
+      path: JsonLdApi.Frame -> JsonLdApi.Frame -> JsonLdApi.RemoveEmbed -> JsonLdApi.RemoveDependents
+  <JsonLD.Core.JsonLdApi: System.Void EmbedValues(JsonLD.Core.JsonLdApi/FramingContext,Newtonsoft.Json.Linq.JObject,System.String,Newtonsoft.Json.Linq.JToken)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)>
+      path: JsonLdApi.Frame -> JsonLdApi.Frame -> JsonLdApi.EmbedValues
+  <JsonLD.Core.JsonLdUtils: System.Boolean DeepCompare(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken,System.Boolean)>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JArray Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JArray)>
+      path: JsonLdApi.Frame -> JsonLdApi.GenerateNodeMap -> JsonLdApi.GenerateNodeMap -> JsonLdApi.GenerateNodeMap -> JsonLdUtils.DeepCompare -> JsonLdUtils.DeepCompare
+  <JsonLD.Core.JsonLdUtils: Newtonsoft.Json.Linq.JToken RemovePreserve(JsonLD.Core.Context,Newtonsoft.Json.Linq.JToken,JsonLD.Core.JsonLdOptions)>   <- entry <JsonLD.Core.JsonLdProcessor: Newtonsoft.Json.Linq.JObject Frame(Newtonsoft.Json.Linq.JToken,Newtonsoft.Json.Linq.JToken,JsonLD.Core.JsonLdOptions)>
+      path: JsonLdProcessor.Frame -> JsonLdUtils.RemovePreserve
+  <JsonLD.Core.NormalizeUtils: JsonLD.Core.NormalizeUtils/HashResult HashPaths(System.String,System.Collections.Generic.IDictionary`2<System.String,System.Collections.Generic.IDictionary`2<System.String,System.Object>>,JsonLD.Core.UniqueNamer,JsonLD.Core.UniqueNamer)>   <- entry <JsonLD.Core.JsonLdApi: System.Object Normalize(JsonLD.Core.RDFDataset)>
+      path: JsonLdApi.Normalize -> NormalizeUtils.HashBlankNodes -> NormalizeUtils.HashPaths
+  <JsonLD.Core.RDFDataset: System.Void ParseContext(Newtonsoft.Json.Linq.JObject)>   <- entry <JsonLD.Core.JsonLdProcessor: System.Object ToRDF(Newtonsoft.Json.Linq.JToken,JsonLD.Core.IJSONLDTripleCallback,JsonLD.Core.JsonLdOptions)>
+      path: JsonLdProcessor.ToRDF -> RDFDataset.ParseContext
+  <Newtonsoft.Json.Linq.JObject: System.Void WriteTo(Newtonsoft.Json.JsonWriter,Newtonsoft.Json.JsonConverter[])>   <- entry <JsonLD.Core.JsonLdApi: Newtonsoft.Json.Linq.JToken Compact(JsonLD.Core.Context,System.String,Newtonsoft.Json.Linq.JToken,System.Boolean)>
+      path: JsonLdApi.Compact -> JsonLdError..ctor -> JToken.ToString -> JToken.ToString -> JObject.WriteTo
+
+json-ld.net@1.0.7        time=  0.2s  topology=9     methods(composite)=362   traversals=21   triggered=17 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/json-ld/nuget/json-ld.net/results/findings.json

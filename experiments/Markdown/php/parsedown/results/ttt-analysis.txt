@@ -1,0 +1,30 @@
+TTT static analysis: erusev-parsedown-1.8.0
+========================================
+1 classes, 67 callables, 232 call edges, 9 entry points
+3 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #2  [B (recursive descent)]  mutual recursion  (12 members)
+    \Parsedown::parse   (Parsedown.php:1855)
+    \Parsedown::li   (Parsedown.php:1801)
+    \Parsedown::unmarkedText   (Parsedown.php:1579)
+    \Parsedown::lineElements   (Parsedown.php:1135)
+    \Parsedown::line   (Parsedown.php:1130)
+    \Parsedown::handle   (Parsedown.php:1589)
+    \Parsedown::element   (Parsedown.php:1687)
+    \Parsedown::elements   (Parsedown.php:1771)
+    ... +4 more
+  reachable from: \Parsedown::parse, \Parsedown::line, \Parsedown::text
+  guard-like conditions: none found
+
+CYCLE #0  [B (recursive descent)]  mutual recursion  (2 members)
+    \Parsedown::elementsApplyRecursive   (Parsedown.php:1667)
+    \Parsedown::elementApplyRecursive   (Parsedown.php:1635)
+  reachable from: \Parsedown::line
+  guard-like conditions: none found
+
+CYCLE #1  [B (recursive descent)]  mutual recursion  (2 members)
+    \Parsedown::elementsApplyRecursiveDepthFirst   (Parsedown.php:1677)
+    \Parsedown::elementApplyRecursiveDepthFirst   (Parsedown.php:1651)
+  reachable from: \Parsedown::line
+  guard-like conditions: none found
+

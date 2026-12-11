@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/srwiley/oksvg v0.0.0-20221011165216-be6e8873101c
-	go-ttt v0.0.0
+	github.com/ssc-fort/go-ttt v0.0.0
 )
 
 require (
@@ -14,4 +14,4 @@ require (
 	golang.org/x/text v0.3.6 // indirect
 )
 
-replace go-ttt => ../../../../../../../go-ttt
+replace github.com/ssc-fort/go-ttt => ../../../../../../../ttt/go

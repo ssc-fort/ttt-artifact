@@ -1,0 +1,190 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): NJsonSchema@11.6.2
+assemblies: NJsonSchema 11.6.2.0
+call graph: 1227 methods, 2117 edges (CHA)
+time: 0.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [16]
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [COLLECTION] (_definitions)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [COLLECTION] (_allOf)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [COLLECTION] (_anyOf)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [COLLECTION] (_oneOf)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [FIELD] (_not)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [FIELD] (_dictionaryKey)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [FIELD] (_item)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [COLLECTION] (_items)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [FIELD] (_additionalItemsSchema)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [FIELD] (_additionalPropertiesSchema)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [INDIRECT] (_xmlObject via JsonXmlObject)
+  NJsonSchema.JsonSchema -> NJsonSchema.JsonSchema [INDIRECT] (DiscriminatorObject via OpenApiDiscriminator)
+  NJsonSchema.JsonXmlObject -> NJsonSchema.JsonXmlObject [INDIRECT] (ParentSchema via JsonSchema)
+  NJsonSchema.OpenApiDiscriminator -> NJsonSchema.OpenApiDiscriminator [INDIRECT] (Mapping via JsonSchema)
+  NJsonSchema.Validation.ChildSchemaValidationError -> NJsonSchema.Validation.ValidationError [COLLECTION] (Errors)
+  NJsonSchema.Validation.MultiTypeValidationError -> NJsonSchema.Validation.ValidationError [COLLECTION] (Errors)
+
+METHODS with a composite-typed parameter  [348]
+  <NJsonSchema.DefaultTypeNameGenerator: System.String Generate(NJsonSchema.JsonSchema,System.String)>
+  <NJsonSchema.DefaultTypeNameGenerator: System.String Generate(NJsonSchema.JsonSchema,System.String,System.Collections.Generic.IEnumerable`1<System.String>)>
+  <NJsonSchema.Generation.IReflectionService: System.Void GenerateProperties(NJsonSchema.JsonSchema,Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaGeneratorSettings,NJsonSchema.Generation.JsonSchemaGenerator,NJsonSchema.Generation.JsonSchemaResolver)>
+  <NJsonSchema.Generation.JsonSchemaGenerator/<>c__DisplayClass24_0`1: System.Void <GenerateArray>b__0(NJsonSchema.JsonSchema,NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.JsonSchemaGenerator/<>c__DisplayClass40_0: System.Void <AddProperty>b__0(NJsonSchema.JsonSchemaProperty,NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: NJsonSchema.JsonSchema GenerateInheritance(Namotion.Reflection.ContextualType,NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonSchemaResolver)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void AddProperty(NJsonSchema.JsonSchema,Namotion.Reflection.ContextualAccessorInfo,NJsonSchema.Generation.JsonTypeDescription,System.String,System.Attribute,System.Boolean,System.Boolean,System.Object,NJsonSchema.Generation.JsonSchemaResolver)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void ApplyDataAnnotations(NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonTypeDescription)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void ApplyRangeAttribute(NJsonSchema.JsonSchema,System.Collections.Generic.IEnumerable`1<System.Attribute>)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void ApplySchemaProcessors(NJsonSchema.JsonSchema,Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaResolver)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void ApplyTypeExtensionDataAttributes(NJsonSchema.JsonSchema,NJsonSchema.Annotations.IJsonSchemaExtensionDataAttribute[])>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void ApplyTypeExtensionDataAttributes(NJsonSchema.JsonSchema,Namotion.Reflection.ContextualType)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void GenerateEnum(NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonTypeDescription)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void GenerateInheritanceDiscriminator(System.Type,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void GenerateObject(NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonTypeDescription,NJsonSchema.Generation.JsonSchemaResolver)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReference(Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaResolver,System.Action`2<TSchemaType,NJsonSchema.JsonSchema>)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReferenceAndNullability(Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaResolver,System.Action`2<TSchemaType,NJsonSchema.JsonSchema>)>
+  <NJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReferenceAndNullability(Namotion.Reflection.ContextualType,System.Boolean,NJsonSchema.Generation.JsonSchemaResolver,System.Action`2<TSchemaType,NJsonSchema.JsonSchema>)>
+  <NJsonSchema.Generation.JsonSchemaResolver: System.Void AddSchema(System.Type,System.Boolean,NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.JsonTypeDescription: System.Void ApplyType(NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.ReflectionServiceBase`1: System.Void GenerateProperties(NJsonSchema.JsonSchema,Namotion.Reflection.ContextualType,TSettings,NJsonSchema.Generation.JsonSchemaGenerator,NJsonSchema.Generation.JsonSchemaResolver)>
+  <NJsonSchema.Generation.ReflectionServiceBase`1: System.Void NJsonSchema.Generation.IReflectionService.GenerateProperties(NJsonSchema.JsonSchema,Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaGeneratorSettings,NJsonSchema.Generation.JsonSchemaGenerator,NJsonSchema.Generation.JsonSchemaResolver)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator/<>c: NJsonSchema.JsonSchema <Generate>b__4_1(NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator/<>c__DisplayClass4_0: System.Boolean <Generate>b__0(NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator: Newtonsoft.Json.Linq.JToken Generate(NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator: Newtonsoft.Json.Linq.JToken Generate(NJsonSchema.JsonSchema,System.Collections.Generic.Stack`1<NJsonSchema.JsonSchema>)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator: Newtonsoft.Json.Linq.JToken HandleIntegerType(NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator: Newtonsoft.Json.Linq.JToken HandleNumberType(NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator: Newtonsoft.Json.Linq.JToken HandleStringType(NJsonSchema.JsonSchema,NJsonSchema.JsonSchemaProperty)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator: System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.String,NJsonSchema.JsonSchemaProperty>> GetPropertiesToGenerate(NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.SampleJsonDataGenerator: System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.String,NJsonSchema.JsonSchemaProperty>> GetPropertiesToGenerate(System.Collections.Generic.IEnumerable`1<NJsonSchema.JsonSchema>)>
+  <NJsonSchema.Generation.SchemaProcessorContext: System.Void .ctor(Namotion.Reflection.ContextualType,NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonSchemaResolver,NJsonSchema.Generation.JsonSchemaGenerator,NJsonSchema.Generation.JsonSchemaGeneratorSettings)>
+  <NJsonSchema.Generation.SystemTextJsonReflectionService: System.Void GenerateProperties(NJsonSchema.JsonSchema,Namotion.Reflection.ContextualType,NJsonSchema.Generation.SystemTextJsonSchemaGeneratorSettings,NJsonSchema.Generation.JsonSchemaGenerator,NJsonSchema.Generation.JsonSchemaResolver)>
+  <NJsonSchema.Generation.TypeMappers.ITypeMapper: System.Void GenerateSchema(NJsonSchema.JsonSchema,NJsonSchema.Generation.TypeMappers.TypeMapperContext)>
+  <NJsonSchema.Generation.TypeMappers.ObjectTypeMapper: System.Void .ctor(System.Type,NJsonSchema.JsonSchema)>
+  <NJsonSchema.Generation.TypeMappers.ObjectTypeMapper: System.Void .ctor(System.Type,System.Func`3<NJsonSchema.Generation.JsonSchemaGenerator,NJsonSchema.Generation.JsonSchemaResolver,NJsonSchema.JsonSchema>)>
+  <NJsonSchema.Generation.TypeMappers.ObjectTypeMapper: System.Void GenerateSchema(NJsonSchema.JsonSchema,NJsonSchema.Generation.TypeMappers.TypeMapperContext)>
+  <NJsonSchema.Generation.TypeMappers.PrimitiveTypeMapper: System.Void .ctor(System.Type,System.Action`1<NJsonSchema.JsonSchema>)>
+  <NJsonSchema.Generation.TypeMappers.PrimitiveTypeMapper: System.Void GenerateSchema(NJsonSchema.JsonSchema,NJsonSchema.Generation.TypeMappers.TypeMapperContext)>
+  <NJsonSchema.ITypeNameGenerator: System.String Generate(NJsonSchema.JsonSchema,System.String,System.Collections.Generic.IEnumerable`1<System.String>)>
+  <NJsonSchema.Infrastructure.XmlObjectExtension: System.Void GenerateXmlObject(System.String,System.String,System.Boolean,System.Boolean,NJsonSchema.JsonSchema)>
+  <NJsonSchema.Infrastructure.XmlObjectExtension: System.Void GenerateXmlObjectForArrayType(NJsonSchema.JsonSchema)>
+  <NJsonSchema.Infrastructure.XmlObjectExtension: System.Void GenerateXmlObjectForItemType(NJsonSchema.JsonSchema,Namotion.Reflection.CachedType)>
+  <NJsonSchema.Infrastructure.XmlObjectExtension: System.Void GenerateXmlObjectForType(NJsonSchema.JsonSchema,System.Type)>
+  <NJsonSchema.JsonReferenceResolver/<>c__DisplayClass4_0: NJsonSchema.JsonReferenceResolver <CreateJsonReferenceResolverFactory>g__ReferenceResolverFactory|0(NJsonSchema.JsonSchema)>
+  <NJsonSchema.JsonReferenceResolver: NJsonSchema.JsonReferenceResolver <ResolveFileReferenceAsync>b__10_0(NJsonSchema.JsonSchema)>
+  <NJsonSchema.JsonReferenceResolver: NJsonSchema.JsonReferenceResolver <ResolveUrlReferenceAsync>b__11_0(NJsonSchema.JsonSchema)>
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_ActualTypeSchema>b__255_0(NJsonSchema.JsonSchema)>
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_ActualTypeSchema>b__255_1(NJsonSchema.JsonSchema)>
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_ActualTypeSchema>b__255_2(NJsonSchema.JsonSchema)>
+  ... (298 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [48]
+  <NJsonSchema.JsonSchema: System.Collections.Generic.IReadOnlyCollection`1<NJsonSchema.JsonSchema> get_AllInheritedSchemas()>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: System.Boolean Inherits(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: NJsonSchema.OpenApiDiscriminator get_ResponsibleDiscriminatorObject()>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.JsonSchema: System.Boolean get_HasActualProperties()>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: System.Collections.Generic.IReadOnlyDictionary`2<System.String,NJsonSchema.JsonSchemaProperty> get_ActualProperties()>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.JsonSchema: System.Void set_AllowAdditionalItems(System.Boolean)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: System.Void set_AdditionalItemsSchema(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: System.Void set_AllowAdditionalProperties(System.Boolean)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: System.Void set_AdditionalPropertiesSchema(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: System.Boolean IsNullable(NJsonSchema.SchemaType)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: NJsonSchema.JsonSchema get_ActualTypeSchema()>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.JsonSchema: System.Boolean get_HasReference()>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: System.Boolean get_HasAllOfSchemaReference()>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.JsonSchema: System.Boolean get_HasOneOfSchemaReference()>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.JsonSchema: System.Boolean get_HasAnyOfSchemaReference()>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.JsonSchema: NJsonSchema.JsonSchema GetActualSchema(NJsonSchema.JsonSchema/CheckedSchemaContainer&)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema: NJsonSchema.JsonSchema GetActualSchemaReferences(NJsonSchema.JsonSchema/CheckedSchemaContainer&)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema/<>c: System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.String,NJsonSchema.JsonSchemaProperty>> <get_ActualProperties>b__53_1(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_ActualTypeSchema>b__255_2(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_HasAllOfSchemaReference>b__259_0(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_HasOneOfSchemaReference>b__261_0(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_HasAnyOfSchemaReference>b__263_0(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.SampleJsonSchemaGenerator: System.Void Generate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema,System.String)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.SampleJsonSchemaGenerator: System.Void GenerateWithoutReference(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema,System.String)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.SampleJsonSchemaGenerator: System.Void GenerateObject(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.SampleJsonSchemaGenerator: System.Void GenerateArray(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.JsonSchema,System.String)>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateType(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAnyOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAllOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateOneOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateNot(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateProperties(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidatePatternProperties(System.Collections.Generic.List`1<Newtonsoft.Json.Linq.JProperty>,System.Collections.Generic.List`1<Newtonsoft.Json.Linq.JProperty>,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAdditionalProperties(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List`1<Newtonsoft.Json.Linq.JProperty>,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateArray(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,NJsonSchema.JsonObjectType,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAdditionalItems(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.Int32,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator: NJsonSchema.Validation.ChildSchemaValidationError TryCreateChildSchemaError(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,NJsonSchema.Validation.ValidationErrorKind,System.String,System.String)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator/<>c__DisplayClass10_0: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> <ValidateAllOf>b__1(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator/<>c__DisplayClass11_0: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> <ValidateOneOf>b__1(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Validation.JsonSchemaValidator/<>c__DisplayClass9_0: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> <ValidateAnyOf>b__1(NJsonSchema.JsonSchema)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReference(Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaResolver,System.Action`2<TSchemaType,NJsonSchema.JsonSchema>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReferenceAndNullability(Namotion.Reflection.ContextualType,NJsonSchema.Generation.JsonSchemaResolver,System.Action`2<TSchemaType,NJsonSchema.JsonSchema>)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Generation.JsonSchemaGenerator: TSchemaType GenerateWithReferenceAndNullability(Namotion.Reflection.ContextualType,System.Boolean,NJsonSchema.Generation.JsonSchemaResolver,System.Action`2<TSchemaType,NJsonSchema.JsonSchema>)>   (component NJsonSchema.JsonSchema) [unconfirmed]
+  <NJsonSchema.Generation.JsonSchemaGenerator: System.Void GenerateObject(NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonTypeDescription,NJsonSchema.Generation.JsonSchemaResolver)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Generation.JsonSchemaGenerator: NJsonSchema.JsonSchema GenerateInheritance(Namotion.Reflection.ContextualType,NJsonSchema.JsonSchema,NJsonSchema.Generation.JsonSchemaResolver)>   (component NJsonSchema.JsonSchema) [confirmed]
+  <NJsonSchema.Generation.SampleJsonDataGenerator: Newtonsoft.Json.Linq.JToken Generate(NJsonSchema.JsonSchema,System.Collections.Generic.Stack`1<NJsonSchema.JsonSchema>)>   (component NJsonSchema.JsonSchema) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [29]
+  <NJsonSchema.JsonSchema: System.Boolean get_HasActualProperties()>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateType -> JsonSchema.IsNullable -> JsonSchema.get_ActualTypeSchema -> <>c.<get_ActualTypeSchema>b__255_0 -> JsonSchema.get_IsDictionary -> JsonSchema.get_HasActualProperties
+  <NJsonSchema.JsonSchema: System.Boolean IsNullable(NJsonSchema.SchemaType)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateType -> JsonSchema.IsNullable
+  <NJsonSchema.JsonSchema: NJsonSchema.JsonSchema get_ActualTypeSchema()>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateType -> JsonSchema.IsNullable -> JsonSchema.get_ActualTypeSchema
+  <NJsonSchema.JsonSchema: System.Boolean get_HasReference()>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema -> JsonSchema.get_HasReference
+  <NJsonSchema.JsonSchema: System.Boolean get_HasAllOfSchemaReference()>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema -> JsonSchema.get_HasReference -> JsonSchema.get_HasAllOfSchemaReference
+  <NJsonSchema.JsonSchema: System.Boolean get_HasOneOfSchemaReference()>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema -> JsonSchema.get_HasReference -> JsonSchema.get_HasOneOfSchemaReference
+  <NJsonSchema.JsonSchema: System.Boolean get_HasAnyOfSchemaReference()>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema -> JsonSchema.get_HasReference -> JsonSchema.get_HasAnyOfSchemaReference
+  <NJsonSchema.JsonSchema: NJsonSchema.JsonSchema GetActualSchema(NJsonSchema.JsonSchema/CheckedSchemaContainer&)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema
+  <NJsonSchema.JsonSchema: NJsonSchema.JsonSchema GetActualSchemaReferences(NJsonSchema.JsonSchema/CheckedSchemaContainer&)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema -> JsonSchema.GetActualSchemaReferences
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_ActualTypeSchema>b__255_2(NJsonSchema.JsonSchema)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateType -> JsonSchema.IsNullable -> JsonSchema.get_ActualTypeSchema -> <>c.<get_ActualTypeSchema>b__255_2
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_HasAllOfSchemaReference>b__259_0(NJsonSchema.JsonSchema)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema -> JsonSchema.get_HasReference -> JsonSchema.get_HasAllOfSchemaReference -> <>c.<get_HasAllOfSchemaReference>b__259_0
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_HasOneOfSchemaReference>b__261_0(NJsonSchema.JsonSchema)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema -> JsonSchema.get_HasReference -> JsonSchema.get_HasOneOfSchemaReference -> <>c.<get_HasOneOfSchemaReference>b__261_0
+  <NJsonSchema.JsonSchema/<>c: System.Boolean <get_HasAnyOfSchemaReference>b__263_0(NJsonSchema.JsonSchema)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchema.get_ActualSchema -> JsonSchema.GetActualSchema -> JsonSchema.get_HasReference -> JsonSchema.get_HasAnyOfSchemaReference -> <>c.<get_HasAnyOfSchemaReference>b__263_0
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateType(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateType
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAnyOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateAnyOf
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAllOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateAllOf
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateOneOf(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateOneOf
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateNot(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateNot
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateProperties(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateProperties
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidatePatternProperties(System.Collections.Generic.List`1<Newtonsoft.Json.Linq.JProperty>,System.Collections.Generic.List`1<Newtonsoft.Json.Linq.JProperty>,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateProperties -> JsonSchemaValidator.ValidatePatternProperties
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAdditionalProperties(Newtonsoft.Json.Linq.JToken,System.Collections.Generic.List`1<Newtonsoft.Json.Linq.JProperty>,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateProperties -> JsonSchemaValidator.ValidateAdditionalProperties
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateArray(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,NJsonSchema.JsonObjectType,System.String,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateType -> JsonSchemaValidator.ValidateArray
+  <NJsonSchema.Validation.JsonSchemaValidator: System.Void ValidateAdditionalItems(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,System.Int32,System.String,System.Collections.Generic.List`1<NJsonSchema.Validation.ValidationError>)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateType -> JsonSchemaValidator.ValidateArray -> JsonSchemaValidator.ValidateAdditionalItems
+  <NJsonSchema.Validation.JsonSchemaValidator: NJsonSchema.Validation.ChildSchemaValidationError TryCreateChildSchemaError(Newtonsoft.Json.Linq.JToken,NJsonSchema.JsonSchema,NJsonSchema.SchemaType,NJsonSchema.Validation.ValidationErrorKind,System.String,System.String)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateType -> JsonSchemaValidator.ValidateArray -> JsonSchemaValidator.TryCreateChildSchemaError
+  <NJsonSchema.Validation.JsonSchemaValidator/<>c__DisplayClass10_0: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> <ValidateAllOf>b__1(NJsonSchema.JsonSchema)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateAllOf -> <>c__DisplayClass10_0.<ValidateAllOf>b__1
+  <NJsonSchema.Validation.JsonSchemaValidator/<>c__DisplayClass11_0: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> <ValidateOneOf>b__1(NJsonSchema.JsonSchema)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateOneOf -> <>c__DisplayClass11_0.<ValidateOneOf>b__1
+  <NJsonSchema.Validation.JsonSchemaValidator/<>c__DisplayClass9_0: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> <ValidateAnyOf>b__1(NJsonSchema.JsonSchema)>   <- entry <NJsonSchema.JsonSchema: System.Collections.Generic.ICollection`1<NJsonSchema.Validation.ValidationError> Validate(System.String,NJsonSchema.Validation.JsonSchemaValidatorSettings)>
+      path: JsonSchema.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.Validate -> JsonSchemaValidator.ValidateAnyOf -> <>c__DisplayClass9_0.<ValidateAnyOf>b__1
+
+NJsonSchema@11.6.2       time=  0.2s  topology=16    methods(composite)=348   traversals=48   triggered=29 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/JSONSchema/nuget/NJsonSchema/results/findings.json

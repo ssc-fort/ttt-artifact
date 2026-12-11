@@ -3,7 +3,7 @@
 - **pov**: `CBOR/pypi/cbor2/instances/01-nested-array/pov`
 - **timestamp**: 2026-08-13T10:23:20+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/.venv/bin/python`)
 
 ## trace
 
@@ -26,10 +26,10 @@ reached level 179689
 --- other exception stacktrace started here --- 
 at input level 401 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/instances/01-nested-array/pov/main.py", line 89, in main
+  File "/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/instances/01-nested-array/pov/main.py", line 89, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/instances/01-nested-array/pov/main.py", line 32, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/instances/01-nested-array/pov/main.py", line 32, in consume
     cbor2.loads(data)
     ~~~~~~~~~~~^^^^^^
 cbor2.CBORDecodeError: maximum container nesting depth (400) exceeded

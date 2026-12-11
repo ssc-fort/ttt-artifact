@@ -1,0 +1,285 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): Google.Protobuf@3.36.2
+assemblies: Google.Protobuf 3.36.2.0
+call graph: 3880 methods, 19351 edges (CHA)
+time: 1.0 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [54]
+  Google.Protobuf.FieldMaskTree/Node -> Google.Protobuf.FieldMaskTree/Node [COLLECTION] (Children)
+  Google.Protobuf.JsonTokenizer/JsonReplayTokenizer -> Google.Protobuf.JsonTokenizer [FIELD] (nextTokenizer)
+  Google.Protobuf.UnknownField -> Google.Protobuf.UnknownField [INDIRECT] (groupList via UnknownFieldSet)
+  Google.Protobuf.UnknownFieldSet -> Google.Protobuf.UnknownFieldSet [INDIRECT] (fields via UnknownField)
+  Google.Protobuf.UnknownFieldSet -> Google.Protobuf.UnknownFieldSet [INDIRECT] (lastField via UnknownField)
+  Google.Protobuf.Reflection.FileDescriptorSet -> Google.Protobuf.Reflection.FileDescriptorSet [FIELD] (_extensions)
+  Google.Protobuf.Reflection.DescriptorProto -> Google.Protobuf.Reflection.DescriptorProto [COLLECTION] (nestedType_)
+  Google.Protobuf.Reflection.ExtensionRangeOptions -> Google.Protobuf.Reflection.ExtensionRangeOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.FileOptions -> Google.Protobuf.Reflection.FileOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.MessageOptions -> Google.Protobuf.Reflection.MessageOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.FieldOptions -> Google.Protobuf.Reflection.FieldOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.OneofOptions -> Google.Protobuf.Reflection.OneofOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.EnumOptions -> Google.Protobuf.Reflection.EnumOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.EnumValueOptions -> Google.Protobuf.Reflection.EnumValueOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.ServiceOptions -> Google.Protobuf.Reflection.ServiceOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.MethodOptions -> Google.Protobuf.Reflection.MethodOptions [FIELD] (_extensions)
+  Google.Protobuf.Reflection.FeatureSet -> Google.Protobuf.Reflection.FeatureSet [FIELD] (_extensions)
+  Google.Protobuf.Reflection.SourceCodeInfo -> Google.Protobuf.Reflection.SourceCodeInfo [FIELD] (_extensions)
+  Google.Protobuf.Reflection.DescriptorBase -> Google.Protobuf.Reflection.IDescriptor [INDIRECT] (File via FileDescriptor)
+  Google.Protobuf.Reflection.DescriptorPool -> Google.Protobuf.Reflection.DescriptorPool [INDIRECT] (dependencies via FileDescriptor)
+  Google.Protobuf.Reflection.EnumDescriptor -> Google.Protobuf.Reflection.EnumDescriptor [INDIRECT] (ContainingType via MessageDescriptor)
+  Google.Protobuf.Reflection.EnumDescriptor -> Google.Protobuf.Reflection.EnumDescriptor [INDIRECT] (Values via EnumValueDescriptor)
+  Google.Protobuf.Reflection.EnumValueDescriptor -> Google.Protobuf.Reflection.EnumValueDescriptor [INDIRECT] (EnumDescriptor via EnumDescriptor)
+  Google.Protobuf.Reflection.ExtensionAccessor -> Google.Protobuf.Reflection.IFieldAccessor [INDIRECT] (Descriptor via FieldDescriptor)
+  Google.Protobuf.Reflection.ExtensionCollection -> Google.Protobuf.Reflection.ExtensionCollection [INDIRECT] (extensionsByTypeInDeclarationOrder via MessageDescriptor)
+  Google.Protobuf.Reflection.ExtensionCollection -> Google.Protobuf.Reflection.ExtensionCollection [INDIRECT] (extensionsByTypeInNumberOrder via MessageDescriptor)
+  Google.Protobuf.Reflection.FieldAccessorBase -> Google.Protobuf.Reflection.IFieldAccessor [INDIRECT] (Descriptor via FieldDescriptor)
+  Google.Protobuf.Reflection.FieldDescriptor -> Google.Protobuf.Reflection.FieldDescriptor [INDIRECT] (extendeeType via MessageDescriptor)
+  Google.Protobuf.Reflection.FieldDescriptor -> Google.Protobuf.Reflection.FieldDescriptor [INDIRECT] (messageType via MessageDescriptor)
+  Google.Protobuf.Reflection.FieldDescriptor -> Google.Protobuf.Reflection.FieldDescriptor [INDIRECT] (ContainingType via MessageDescriptor)
+  Google.Protobuf.Reflection.FieldDescriptor -> Google.Protobuf.Reflection.FieldDescriptor [INDIRECT] (ContainingOneof via OneofDescriptor)
+  Google.Protobuf.Reflection.FileDescriptor -> Google.Protobuf.Reflection.IDescriptor [FIELD] (declarations)
+  Google.Protobuf.Reflection.FileDescriptor -> Google.Protobuf.Reflection.IDescriptor [INDIRECT] (declarations via DescriptorDeclaration)
+  Google.Protobuf.Reflection.FileDescriptor -> Google.Protobuf.Reflection.FileDescriptor [COLLECTION] (Dependencies)
+  Google.Protobuf.Reflection.FileDescriptor -> Google.Protobuf.Reflection.FileDescriptor [COLLECTION] (PublicDependencies)
+  Google.Protobuf.Reflection.FileDescriptor -> Google.Protobuf.Reflection.IDescriptor [INDIRECT] (DescriptorPool via DescriptorPool)
+  Google.Protobuf.Reflection.GeneratedClrTypeInfo -> Google.Protobuf.Reflection.GeneratedClrTypeInfo [ARRAY] (NestedTypes)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [INDIRECT] (fieldsInDeclarationOrder via FieldDescriptor)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [INDIRECT] (fieldsInNumberOrder via FieldDescriptor)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [INDIRECT] (jsonFieldMap via FieldDescriptor)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [FIELD] (ContainingType)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [INDIRECT] (Fields via FieldCollection)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [INDIRECT] (Extensions via ExtensionCollection)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [COLLECTION] (NestedTypes)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [INDIRECT] (EnumTypes via EnumDescriptor)
+  Google.Protobuf.Reflection.MessageDescriptor -> Google.Protobuf.Reflection.MessageDescriptor [INDIRECT] (Oneofs via OneofDescriptor)
+  Google.Protobuf.Reflection.MessageDescriptor/FieldCollection -> Google.Protobuf.Reflection.MessageDescriptor/FieldCollection [INDIRECT] (messageDescriptor via MessageDescriptor)
+  Google.Protobuf.Reflection.MethodDescriptor -> Google.Protobuf.Reflection.MethodDescriptor [INDIRECT] (Service via ServiceDescriptor)
+  Google.Protobuf.Reflection.OneofAccessor -> Google.Protobuf.Reflection.OneofAccessor [INDIRECT] (Descriptor via OneofDescriptor)
+  Google.Protobuf.Reflection.OneofDescriptor -> Google.Protobuf.Reflection.OneofDescriptor [INDIRECT] (containingType via MessageDescriptor)
+  Google.Protobuf.Reflection.OneofDescriptor -> Google.Protobuf.Reflection.OneofDescriptor [INDIRECT] (fields via FieldDescriptor)
+  Google.Protobuf.Reflection.OneofDescriptor -> Google.Protobuf.Reflection.OneofDescriptor [INDIRECT] (accessor via OneofAccessor)
+  Google.Protobuf.Reflection.PackageDescriptor -> Google.Protobuf.Reflection.IDescriptor [INDIRECT] (File via FileDescriptor)
+  Google.Protobuf.Reflection.ServiceDescriptor -> Google.Protobuf.Reflection.ServiceDescriptor [INDIRECT] (Methods via MethodDescriptor)
+
+METHODS with a composite-typed parameter  [915]
+  <Google.Protobuf.FieldMaskTree/Node: System.Collections.Generic.Dictionary`2<System.String,Google.Protobuf.FieldMaskTree/Node> get_Children()>
+  <Google.Protobuf.FieldMaskTree/Node: System.Void .ctor()>
+  <Google.Protobuf.FieldMaskTree: System.Void GetFieldPaths(Google.Protobuf.FieldMaskTree/Node,System.String,System.Collections.Generic.List`1<System.String>)>
+  <Google.Protobuf.FieldMaskTree: System.Void Merge(Google.Protobuf.FieldMaskTree/Node,System.String,Google.Protobuf.IMessage,Google.Protobuf.IMessage,Google.Protobuf.WellKnownTypes.FieldMask/MergeOptions)>
+  <Google.Protobuf.JsonFormatter: System.Boolean IsDefaultValue(Google.Protobuf.Reflection.FieldDescriptor,System.Object)>
+  <Google.Protobuf.JsonFormatter: System.Boolean ShouldFormatFieldValue(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,System.Object)>
+  <Google.Protobuf.JsonFormatter: System.String GetJsonName(Google.Protobuf.Reflection.EnumValueDescriptor)>
+  <Google.Protobuf.JsonFormatter: System.Void WriteDictionary(System.IO.TextWriter,System.Collections.IDictionary,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)>
+  <Google.Protobuf.JsonFormatter: System.Void WriteEnumValue(System.IO.TextWriter,Google.Protobuf.Reflection.FieldDescriptor,System.Object)>
+  <Google.Protobuf.JsonFormatter: System.Void WriteList(System.IO.TextWriter,System.Collections.IList,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)>
+  <Google.Protobuf.JsonFormatter: System.Void WriteWellKnownTypeValue(System.IO.TextWriter,Google.Protobuf.Reflection.MessageDescriptor,System.Object,System.Int32)>
+  <Google.Protobuf.JsonParser/<>c: System.Boolean <.cctor>b__44_0(Google.Protobuf.Reflection.EnumDescriptor)>
+  <Google.Protobuf.JsonParser/<>c: System.Lazy`1<System.Collections.Generic.Dictionary`2<System.String,Google.Protobuf.Reflection.EnumValueDescriptor>> <TryParseEnumStringValue>b__35_0(Google.Protobuf.Reflection.EnumDescriptor)>
+  <Google.Protobuf.JsonParser/<>c: System.Void <.cctor>b__44_1(Google.Protobuf.JsonParser,Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser/<>c: System.Void <.cctor>b__44_2(Google.Protobuf.JsonParser,Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser/<>c: System.Void <.cctor>b__44_3(Google.Protobuf.JsonParser,Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser/<>c: System.Void <.cctor>b__44_4(Google.Protobuf.JsonParser,Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser/<>c: System.Void <.cctor>b__44_5(Google.Protobuf.JsonParser,Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser/<>c: System.Void <.cctor>b__44_6(Google.Protobuf.JsonParser,Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser/<>c: System.Void <.cctor>b__44_7(Google.Protobuf.JsonParser,Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: Google.Protobuf.IMessage NewMessageForField(Google.Protobuf.Reflection.FieldDescriptor)>
+  <Google.Protobuf.JsonParser: Google.Protobuf.IMessage Parse(System.IO.TextReader,Google.Protobuf.Reflection.MessageDescriptor)>
+  <Google.Protobuf.JsonParser: Google.Protobuf.IMessage Parse(System.String,Google.Protobuf.Reflection.MessageDescriptor)>
+  <Google.Protobuf.JsonParser: System.Boolean IsGoogleProtobufNullValueField(Google.Protobuf.Reflection.FieldDescriptor)>
+  <Google.Protobuf.JsonParser: System.Boolean IsGoogleProtobufValueField(Google.Protobuf.Reflection.FieldDescriptor)>
+  <Google.Protobuf.JsonParser: System.Boolean TryParseEnumStringValue(Google.Protobuf.Reflection.FieldDescriptor,System.String,System.Object&)>
+  <Google.Protobuf.JsonParser: System.Boolean TryParseSingleValue(Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer,System.Object&)>
+  <Google.Protobuf.JsonParser: System.Collections.Generic.Dictionary`2<System.String,Google.Protobuf.Reflection.EnumValueDescriptor> CreateCustomJsonNameMap(Google.Protobuf.Reflection.EnumDescriptor)>
+  <Google.Protobuf.JsonParser: System.Object ParseMapKey(Google.Protobuf.Reflection.FieldDescriptor,System.String)>
+  <Google.Protobuf.JsonParser: System.Object ParseSingleNumberValue(Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonToken)>
+  <Google.Protobuf.JsonParser: System.Object ParseSingleStringValue(Google.Protobuf.Reflection.FieldDescriptor,System.String)>
+  <Google.Protobuf.JsonParser: System.Void Merge(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: System.Void MergeAny(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: System.Void MergeField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: System.Void MergeMapField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: System.Void MergeRepeatedField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: System.Void MergeStruct(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: System.Void MergeStructValue(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: System.Void MergeWellKnownTypeAnyBody(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonParser: System.Void MergeWrapperField(Google.Protobuf.JsonParser,Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonTokenizer/JsonReplayTokenizer: Google.Protobuf.JsonToken NextImpl()>
+  <Google.Protobuf.JsonTokenizer/JsonReplayTokenizer: System.Void .ctor(System.Collections.Generic.IList`1<Google.Protobuf.JsonToken>,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonTokenizer: Google.Protobuf.JsonToken Next()>
+  <Google.Protobuf.JsonTokenizer: Google.Protobuf.JsonToken NextImpl()>
+  <Google.Protobuf.JsonTokenizer: Google.Protobuf.JsonTokenizer FromReplayedTokens(System.Collections.Generic.IList`1<Google.Protobuf.JsonToken>,Google.Protobuf.JsonTokenizer)>
+  <Google.Protobuf.JsonTokenizer: System.Int32 get_ObjectDepth()>
+  <Google.Protobuf.JsonTokenizer: System.Int32 get_RecursionDepth()>
+  <Google.Protobuf.JsonTokenizer: System.Void .ctor()>
+  <Google.Protobuf.JsonTokenizer: System.Void PushBack(Google.Protobuf.JsonToken)>
+  <Google.Protobuf.JsonTokenizer: System.Void SkipValue()>
+  ... (865 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [87]
+  <Google.Protobuf.FieldMaskTree: System.Void GetFieldPaths(Google.Protobuf.FieldMaskTree/Node,System.String,System.Collections.Generic.List`1<System.String>)>   (component Google.Protobuf.FieldMaskTree/Node) [confirmed]
+  <Google.Protobuf.FieldMaskTree: System.Void Merge(Google.Protobuf.FieldMaskTree/Node,System.String,Google.Protobuf.IMessage,Google.Protobuf.IMessage,Google.Protobuf.WellKnownTypes.FieldMask/MergeOptions)>   (component Google.Protobuf.FieldMaskTree/Node) [confirmed]
+  <Google.Protobuf.JsonFormatter: System.Void WriteEnumValue(System.IO.TextWriter,Google.Protobuf.Reflection.FieldDescriptor,System.Object)>   (component Google.Protobuf.Reflection.FieldDescriptor) [unconfirmed]
+  <Google.Protobuf.JsonFormatter: System.Void WriteWellKnownTypeValue(System.IO.TextWriter,Google.Protobuf.Reflection.MessageDescriptor,System.Object,System.Int32)>   (component Google.Protobuf.Reflection.MessageDescriptor) [confirmed]
+  <Google.Protobuf.JsonFormatter: System.Void WriteList(System.IO.TextWriter,System.Collections.IList,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)>   (component Google.Protobuf.Reflection.FieldDescriptor) [confirmed]
+  <Google.Protobuf.JsonFormatter: System.Void WriteDictionary(System.IO.TextWriter,System.Collections.IDictionary,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)>   (component Google.Protobuf.Reflection.FieldDescriptor) [confirmed]
+  <Google.Protobuf.JsonParser: System.Void Merge(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>   (component Google.Protobuf.JsonTokenizer) [confirmed]
+  <Google.Protobuf.JsonParser: System.Void MergeField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>   (component Google.Protobuf.Reflection.FieldDescriptor) [confirmed]
+  <Google.Protobuf.JsonParser: System.Void MergeRepeatedField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>   (component Google.Protobuf.Reflection.FieldDescriptor) [confirmed]
+  <Google.Protobuf.JsonParser: System.Void MergeMapField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>   (component Google.Protobuf.Reflection.FieldDescriptor) [confirmed]
+  <Google.Protobuf.JsonParser: System.Boolean TryParseSingleValue(Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer,System.Object&)>   (component Google.Protobuf.Reflection.FieldDescriptor) [confirmed]
+  <Google.Protobuf.JsonTokenizer: Google.Protobuf.JsonToken Next()>   (component Google.Protobuf.JsonTokenizer) [unconfirmed]
+  <Google.Protobuf.JsonTokenizer/JsonReplayTokenizer: Google.Protobuf.JsonToken NextImpl()>   (component Google.Protobuf.JsonTokenizer/JsonReplayTokenizer) [confirmed]
+  <Google.Protobuf.MessageExtensions/<>c__DisplayClass14_0: System.Boolean <IsInitialized>b__0(Google.Protobuf.Reflection.FieldDescriptor)>   (component Google.Protobuf.Reflection.FieldDescriptor) [confirmed]
+  <Google.Protobuf.ParsingPrimitivesMessages: System.Void ReadGroup(Google.Protobuf.ParseContext&,System.Int32,Google.Protobuf.UnknownFieldSet)>   (component Google.Protobuf.UnknownFieldSet) [confirmed]
+  <Google.Protobuf.UnknownField: System.Void WriteTo(System.Int32,Google.Protobuf.WriteContext&)>   (component Google.Protobuf.UnknownField) [confirmed]
+  <Google.Protobuf.UnknownField: System.Int32 GetSerializedSize(System.Int32)>   (component Google.Protobuf.UnknownField) [confirmed]
+  <Google.Protobuf.UnknownFieldSet: System.Void WriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.UnknownFieldSet) [confirmed]
+  <Google.Protobuf.UnknownFieldSet: System.Int32 CalculateSize()>   (component Google.Protobuf.UnknownFieldSet) [confirmed]
+  <Google.Protobuf.UnknownFieldSet: System.Boolean MergeFieldFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.UnknownFieldSet) [unconfirmed]
+  <Google.Protobuf.UnknownFieldSet: System.Void MergeGroupFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.UnknownFieldSet) [confirmed]
+  <Google.Protobuf.Reflection.FileDescriptorSet: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.FileDescriptorSet) [confirmed]
+  <Google.Protobuf.Reflection.FileDescriptorSet: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.FileDescriptorSet) [confirmed]
+  <Google.Protobuf.Reflection.DescriptorProto: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.DescriptorProto) [confirmed]
+  <Google.Protobuf.Reflection.DescriptorProto: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.DescriptorProto) [confirmed]
+  <Google.Protobuf.Reflection.DescriptorProto: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.DescriptorProto) [confirmed]
+  <Google.Protobuf.Reflection.DescriptorProto: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.DescriptorProto) [confirmed]
+  <Google.Protobuf.Reflection.DescriptorProto: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.DescriptorProto) [confirmed]
+  <Google.Protobuf.Reflection.ExtensionRangeOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.ExtensionRangeOptions) [confirmed]
+  <Google.Protobuf.Reflection.ExtensionRangeOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.ExtensionRangeOptions) [confirmed]
+  <Google.Protobuf.Reflection.ExtensionRangeOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.ExtensionRangeOptions) [confirmed]
+  <Google.Protobuf.Reflection.ExtensionRangeOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.ExtensionRangeOptions) [confirmed]
+  <Google.Protobuf.Reflection.ExtensionRangeOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.ExtensionRangeOptions) [confirmed]
+  <Google.Protobuf.Reflection.FileOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.FileOptions) [confirmed]
+  <Google.Protobuf.Reflection.FileOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.FileOptions) [confirmed]
+  <Google.Protobuf.Reflection.FileOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.FileOptions) [confirmed]
+  <Google.Protobuf.Reflection.FileOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.FileOptions) [confirmed]
+  <Google.Protobuf.Reflection.FileOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.FileOptions) [confirmed]
+  <Google.Protobuf.Reflection.MessageOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.MessageOptions) [confirmed]
+  <Google.Protobuf.Reflection.MessageOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.MessageOptions) [confirmed]
+  <Google.Protobuf.Reflection.MessageOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.MessageOptions) [confirmed]
+  <Google.Protobuf.Reflection.MessageOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.MessageOptions) [confirmed]
+  <Google.Protobuf.Reflection.MessageOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.MessageOptions) [confirmed]
+  <Google.Protobuf.Reflection.FieldOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.FieldOptions) [confirmed]
+  <Google.Protobuf.Reflection.FieldOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.FieldOptions) [confirmed]
+  <Google.Protobuf.Reflection.FieldOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.FieldOptions) [confirmed]
+  <Google.Protobuf.Reflection.FieldOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.FieldOptions) [confirmed]
+  <Google.Protobuf.Reflection.FieldOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.FieldOptions) [confirmed]
+  <Google.Protobuf.Reflection.OneofOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.OneofOptions) [confirmed]
+  <Google.Protobuf.Reflection.OneofOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.OneofOptions) [confirmed]
+  <Google.Protobuf.Reflection.OneofOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.OneofOptions) [confirmed]
+  <Google.Protobuf.Reflection.OneofOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.OneofOptions) [confirmed]
+  <Google.Protobuf.Reflection.OneofOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.OneofOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.EnumOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.EnumOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.EnumOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.EnumOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.EnumOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumValueOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.EnumValueOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumValueOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.EnumValueOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumValueOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.EnumValueOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.EnumValueOptions) [confirmed]
+  <Google.Protobuf.Reflection.EnumValueOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.EnumValueOptions) [confirmed]
+  <Google.Protobuf.Reflection.ServiceOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.ServiceOptions) [confirmed]
+  <Google.Protobuf.Reflection.ServiceOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.ServiceOptions) [confirmed]
+  <Google.Protobuf.Reflection.ServiceOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.ServiceOptions) [confirmed]
+  <Google.Protobuf.Reflection.ServiceOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.ServiceOptions) [confirmed]
+  <Google.Protobuf.Reflection.ServiceOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.ServiceOptions) [confirmed]
+  <Google.Protobuf.Reflection.MethodOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.MethodOptions) [confirmed]
+  <Google.Protobuf.Reflection.MethodOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext&)>   (component Google.Protobuf.Reflection.MethodOptions) [confirmed]
+  <Google.Protobuf.Reflection.MethodOptions: System.Int32 CalculateSize()>   (component Google.Protobuf.Reflection.MethodOptions) [confirmed]
+  <Google.Protobuf.Reflection.MethodOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.MethodOptions) [confirmed]
+  <Google.Protobuf.Reflection.MethodOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   (component Google.Protobuf.Reflection.MethodOptions) [confirmed]
+  <Google.Protobuf.Reflection.FeatureSet: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.FeatureSet) [confirmed]
+  <Google.Protobuf.Reflection.FeatureSet: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.FeatureSet) [confirmed]
+  <Google.Protobuf.Reflection.SourceCodeInfo: System.Void WriteTo(Google.Protobuf.CodedOutputStream)>   (component Google.Protobuf.Reflection.SourceCodeInfo) [confirmed]
+  <Google.Protobuf.Reflection.SourceCodeInfo: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   (component Google.Protobuf.Reflection.SourceCodeInfo) [confirmed]
+  <Google.Protobuf.Reflection.DescriptorPool: System.Void ImportPublicDependencies(Google.Protobuf.Reflection.FileDescriptor)>   (component Google.Protobuf.Reflection.DescriptorPool) [confirmed]
+  <Google.Protobuf.Reflection.DescriptorPool: System.Void AddPackage(System.String,Google.Protobuf.Reflection.FileDescriptor)>   (component Google.Protobuf.Reflection.DescriptorPool) [confirmed]
+  <Google.Protobuf.Reflection.FileDescriptor: System.Collections.Generic.IEnumerable`1<Google.Protobuf.Extension> GetAllGeneratedExtensions(Google.Protobuf.Reflection.GeneratedClrTypeInfo)>   (component Google.Protobuf.Reflection.GeneratedClrTypeInfo) [unconfirmed]
+  <Google.Protobuf.Reflection.FileDescriptor: System.Collections.Generic.IEnumerable`1<Google.Protobuf.Extension> GetAllDependedExtensions(Google.Protobuf.Reflection.FileDescriptor)>   (component Google.Protobuf.Reflection.FileDescriptor) [unconfirmed]
+  <Google.Protobuf.Reflection.FileDescriptor: System.Collections.Generic.IEnumerable`1<Google.Protobuf.Extension> GetAllDependedExtensionsFromMessage(Google.Protobuf.Reflection.MessageDescriptor)>   (component Google.Protobuf.Reflection.MessageDescriptor) [unconfirmed]
+  <Google.Protobuf.Reflection.MessageDescriptor: System.Void .ctor(Google.Protobuf.Reflection.DescriptorProto,Google.Protobuf.Reflection.FileDescriptor,Google.Protobuf.Reflection.MessageDescriptor,System.Int32,Google.Protobuf.Reflection.GeneratedClrTypeInfo)>   (component Google.Protobuf.Reflection.MessageDescriptor) [unconfirmed]
+  <Google.Protobuf.Reflection.MessageDescriptor: System.Void CrossLink()>   (component Google.Protobuf.Reflection.MessageDescriptor) [confirmed]
+  <Google.Protobuf.Reflection.MessageDescriptor/<>c__DisplayClass5_0: Google.Protobuf.Reflection.MessageDescriptor <.ctor>b__1(Google.Protobuf.Reflection.DescriptorProto,System.Int32)>   (component Google.Protobuf.Reflection.DescriptorProto) [unconfirmed]
+  <Google.Protobuf.Reflection.TypeRegistry/Builder: System.Void AddFile(Google.Protobuf.Reflection.FileDescriptor)>   (component Google.Protobuf.Reflection.FileDescriptor) [confirmed]
+  <Google.Protobuf.Reflection.TypeRegistry/Builder: System.Void AddMessage(Google.Protobuf.Reflection.MessageDescriptor)>   (component Google.Protobuf.Reflection.MessageDescriptor) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [38]
+  <Google.Protobuf.FieldMaskTree: System.Void GetFieldPaths(Google.Protobuf.FieldMaskTree/Node,System.String,System.Collections.Generic.List`1<System.String>)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> FieldMaskTree.ToString -> FieldMaskTree.ToFieldMask -> FieldMaskTree.GetFieldPaths
+  <Google.Protobuf.JsonFormatter: System.Void WriteEnumValue(System.IO.TextWriter,Google.Protobuf.Reflection.FieldDescriptor,System.Object)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> MapField`2.ToString -> JsonFormatter.WriteDictionary -> JsonFormatter.WriteDictionary -> JsonFormatter.WriteEnumValue
+  <Google.Protobuf.JsonFormatter: System.Void WriteWellKnownTypeValue(System.IO.TextWriter,Google.Protobuf.Reflection.MessageDescriptor,System.Object,System.Int32)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> JsonEnumValueOptions.ToString -> JsonFormatter.ToDiagnosticString -> JsonFormatter.Format -> JsonFormatter.Format -> JsonFormatter.Format -> JsonFormatter.WriteWellKnownTypeValue
+  <Google.Protobuf.JsonFormatter: System.Void WriteList(System.IO.TextWriter,System.Collections.IList,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> RepeatedField`1.ToString -> JsonFormatter.WriteList -> JsonFormatter.WriteList
+  <Google.Protobuf.JsonFormatter: System.Void WriteDictionary(System.IO.TextWriter,System.Collections.IDictionary,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> MapField`2.ToString -> JsonFormatter.WriteDictionary -> JsonFormatter.WriteDictionary
+  <Google.Protobuf.JsonParser: System.Void Merge(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge
+  <Google.Protobuf.JsonParser: System.Void MergeField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> JsonParser.MergeField
+  <Google.Protobuf.JsonParser: System.Void MergeRepeatedField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> JsonParser.MergeField -> JsonParser.MergeRepeatedField
+  <Google.Protobuf.JsonParser: System.Void MergeMapField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> JsonParser.MergeField -> JsonParser.MergeMapField
+  <Google.Protobuf.JsonParser: System.Boolean TryParseSingleValue(Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer,System.Object&)>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonParser.Merge -> JsonParser.MergeField -> JsonParser.TryParseSingleValue
+  <Google.Protobuf.JsonTokenizer: Google.Protobuf.JsonToken Next()>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonTokenizer.Next
+  <Google.Protobuf.JsonTokenizer/JsonReplayTokenizer: Google.Protobuf.JsonToken NextImpl()>   <- entry <Google.Protobuf.JsonParser: T Parse(System.String)>
+      path: JsonParser.Parse -> JsonParser.Parse -> JsonParser.Merge -> JsonTokenizer.Next -> JsonReplayTokenizer.NextImpl
+  <Google.Protobuf.ParsingPrimitivesMessages: System.Void ReadGroup(Google.Protobuf.ParseContext&,System.Int32,Google.Protobuf.UnknownFieldSet)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> JsonEnumValueOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom -> UnknownFieldSet.MergeFieldFrom -> UnknownFieldSet.MergeFieldFrom -> ParsingPrimitivesMessages.ReadGroup
+  <Google.Protobuf.UnknownFieldSet: System.Boolean MergeFieldFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> JsonEnumValueOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom -> UnknownFieldSet.MergeFieldFrom -> UnknownFieldSet.MergeFieldFrom
+  <Google.Protobuf.UnknownFieldSet: System.Void MergeGroupFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> JsonEnumValueOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom -> UnknownFieldSet.MergeFieldFrom -> UnknownFieldSet.MergeFieldFrom -> ParsingPrimitivesMessages.ReadGroup -> UnknownFieldSet.MergeGroupFrom
+  <Google.Protobuf.Reflection.FileDescriptorSet: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> FileDescriptorSet.MergeFrom
+  <Google.Protobuf.Reflection.DescriptorProto: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> DescriptorProto.MergeFrom
+  <Google.Protobuf.Reflection.DescriptorProto: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> DescriptorProto.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.ExtensionRangeOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> ExtensionRangeOptions.MergeFrom
+  <Google.Protobuf.Reflection.ExtensionRangeOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> ExtensionRangeOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.FileOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> FileOptions.MergeFrom
+  <Google.Protobuf.Reflection.FileOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> FileOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.MessageOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> MessageOptions.MergeFrom
+  <Google.Protobuf.Reflection.MessageOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> MessageOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.FieldOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> FieldOptions.MergeFrom
+  <Google.Protobuf.Reflection.FieldOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> FieldOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.OneofOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> OneofOptions.MergeFrom
+  <Google.Protobuf.Reflection.OneofOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> OneofOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.EnumOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> EnumOptions.MergeFrom
+  <Google.Protobuf.Reflection.EnumOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> EnumOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.EnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> EnumValueOptions.MergeFrom
+  <Google.Protobuf.Reflection.EnumValueOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> EnumValueOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.ServiceOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> ServiceOptions.MergeFrom
+  <Google.Protobuf.Reflection.ServiceOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> ServiceOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.MethodOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> MethodOptions.MergeFrom
+  <Google.Protobuf.Reflection.MethodOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext&)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> MethodOptions.pb::Google.Protobuf.IBufferMessage.InternalMergeFrom
+  <Google.Protobuf.Reflection.FeatureSet: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> FeatureSet.MergeFrom
+  <Google.Protobuf.Reflection.SourceCodeInfo: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>   <- entry <Pb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)>
+      path: JsonEnumValueOptions.MergeFrom -> CodedInputStream.ReadRawMessage -> ParsingPrimitivesMessages.ReadRawMessage -> SourceCodeInfo.MergeFrom
+
+Google.Protobuf@3.36.2   time=  1.0s  topology=54    methods(composite)=915   traversals=87   triggered=38 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/Protobuf/nuget/Google.Protobuf/results/findings.json

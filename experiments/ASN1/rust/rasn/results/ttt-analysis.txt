@@ -1,0 +1,230 @@
+crate rasn
+
+TOPOLOGY: types that can contain themselves
+  error::decode::DecodeErrorKind
+      via InnerSubtypeConstraintNotSatisfied.reason: error::components::InnerSubtypeConstraintError -> error::components::InnerSubtypeConstraintError
+      via ChoiceIndexExceedsPlatformWidth.present: error::decode::DecodeError -> error::decode::DecodeError
+      via FieldError.nested: alloc::boxed::Box<error::decode::DecodeError> -> error::decode::DecodeError
+      drop: compiler-generated, recursive
+      returned by public: <error::decode::PermittedAlphabetSnafu<__T0> as snafu::IntoError<error::decode::DecodeErrorKind>>::into_error, <error::decode::SizeConstraintNotSatisfiedSnafu<__T0, __T1> as snafu::IntoError<error::decode::DecodeErrorKind>>::into_error, <error::decode::ValueConstraintNotSatisfiedSnafu<__T0, __T1> as snafu::IntoError<error::decode::DecodeErrorKind>>::into_error, <error::decode::InnerSubtypeConstraintNotSatisfiedSnafu<__T0> as snafu::IntoError<error::decode::DecodeErrorKind>>::into_error, <error::decode::CodecSpecificSnafu<__T0> as snafu::IntoError<error::decode::DecodeErrorKind>>::into_error (+33 more in the json)
+  error::decode::DecodeError
+      via kind: alloc::boxed::Box<error::decode::DecodeErrorKind> -> error::decode::DecodeErrorKind
+      drop: compiler-generated, recursive
+      returned by public: codec::Codec::decode_from_binary, codec::Codec::decode_from_binary_with_remainder, codec::Codec::decode_from_str, <error::decode::DecodeError as core::convert::From<error::decode::BerDecodeErrorKind>>::from, <error::decode::DecodeError as core::convert::From<error::decode::CerDecodeErrorKind>>::from (+161 more in the json)
+  error::components::InnerSubtypeConstraintError
+      via InvalidInnerContaining.err: error::decode::DecodeError -> error::decode::DecodeError
+      drop: compiler-generated, recursive
+      returned by public: <error::components::SubtypeConstraintViolationSnafu<__T0, __T1> as snafu::IntoError<error::components::InnerSubtypeConstraintError>>::into_error, <error::components::MissingRequiredComponentSnafu<__T0, __T1> as snafu::IntoError<error::components::InnerSubtypeConstraintError>>::into_error, <error::components::MutuallyExclusiveViolationSnafu<__T0, __T1> as snafu::IntoError<error::components::InnerSubtypeConstraintError>>::into_error, <error::components::InvalidComponentValueSnafu<__T0, __T1, __T2> as snafu::IntoError<error::components::InnerSubtypeConstraintError>>::into_error, <error::components::InvalidComponentVariantSnafu<__T0, __T1, __T2> as snafu::IntoError<error::components::InnerSubtypeConstraintError>>::into_error (+4 more in the json)
+  types::tag::TagTree
+      via Choice.0: &'static [types::tag::TagTree] -> types::tag::TagTree
+      drop: compiler-generated, recursive
+      returned by public: <types::tag::TagTree as core::clone::Clone>::clone, types::tag::TagTree::empty
+  types::open::Open
+      via InstanceOf.0: alloc::boxed::Box<types::instance::InstanceOf<types::open::Open>> -> types::open::Open
+      drop: compiler-generated, recursive
+      returned by public: <types::open::Open as core::clone::Clone>::clone, <types::open::Open as types::DecodeChoice>::from_tag, <types::open::Open as de::Decode>::decode_with_tag_and_constraints, <types::open::Open as de::Decode>::decode
+  avn::value::AvnValue
+      via Sequence.0: alloc::vec::Vec<(alloc::string::String, core::option::Option<avn::value::AvnValue>)> -> avn::value::AvnValue
+      via SequenceOf.0: alloc::vec::Vec<avn::value::AvnValue> -> avn::value::AvnValue
+      via Choice.value: alloc::boxed::Box<avn::value::AvnValue> -> avn::value::AvnValue
+      drop: compiler-generated, recursive
+      returned by public: avn::enc::Encoder::to_avn, <avn::value::AvnValue as core::clone::Clone>::clone
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: types::tag::TagTree::leaf_count passes a part of its argument to types::tag::TagTree::leaf_count
+      trigger (input-taking entry): <per::enc::Encoder<RFC, EFC> as enc::Encoder<'_>>::encode_choice -> types::tag::TagTree::leaf_count
+      types::tag::TagTree::leaf_count  (src/types/tag.rs:338-349)
+          recurses at  src/types/tag.rs:343  Self::leaf_count(nodes)
+          condition    src/types/tag.rs:341  index < nodes.len()
+  #2 [A: child-passing traversal]
+      evidence: types::tag::TagTree::leaf_position passes a part of its argument to types::tag::TagTree::leaf_position
+      trigger (input-taking entry): <per::enc::Encoder<RFC, EFC> as enc::Encoder<'_>>::encode_choice -> types::tag::TagTree::leaf_position
+      types::tag::TagTree::leaf_position  (src/types/tag.rs:354-371)
+          recurses at  src/types/tag.rs:358  Self::leaf_position(needle, nodes)
+          in callee    types::tag::TagTree::leaf_count  src/types/tag.rs:341  index < nodes.len()
+  #3 [A: child-passing traversal]
+      evidence: types::tag::TagTree::tag_contains passes a part of its argument to types::tag::TagTree::tag_contains
+      trigger (input-taking entry): <per::enc::Encoder<RFC, EFC> as enc::Encoder<'_>>::encode_choice -> types::tag::TagTree::tag_contains
+      types::tag::TagTree::tag_contains  (src/types/tag.rs:399-421)
+          recurses at  src/types/tag.rs:405  Self::tag_contains(needle, nodes)
+          condition    src/types/tag.rs:402  index < nodes.len()
+  #4 [A: child-passing traversal]
+      evidence: <types::open::Open as enc::Encode>::encode_with_identifier::{closure#0} passes a part of its argument to <alloc::boxed::Box<E> as enc::Encode>::encode_with_identifier
+      trigger (input-taking entry): types::date::<impl enc::Encode for chrono::NaiveDate>::encode_with_tag_and_constraints -> <per::enc::Encoder<RFC, EFC> as enc::Encoder<'_>>::encode_date
+      <per::enc::Encoder<RFC, EFC> as enc::Encoder<'_>>::encode_date  (src/per/enc.rs:1052-1060)
+          recurses at  src/per/enc.rs:1059  super::DateEncoding::from(*value).encode(self)
+      types::date::<impl enc::Encode for chrono::NaiveDate>::encode_with_tag_and_constraints  (src/types/date.rs:23-31)
+          recurses at  src/types/date.rs:30  encoder.encode_date(tag, self, identifier)
+      <xer::enc::Encoder as enc::Encoder<'_>>::encode_explicit_prefix  (src/xer/enc.rs:455-510)
+          recurses at  src/xer/enc.rs:462  value.encode(self)
+          recurses at  src/xer/enc.rs:466  value.encode_with_tag_and_constraints( self, V::TAG, &V::CONSTRAINTS, identifier, )
+          recurses at  src/xer/enc.rs:488  value.encode(&mut inner_encoder)
+          recurses at  src/xer/enc.rs:502  value.encode(&mut inner_encoder)
+      <oer::enc::Encoder<'buffer, RFC, EFC> as enc::Encoder<'buffer>>::encode_explicit_prefix  (src/oer/enc.rs:945-957)
+          recurses at  src/oer/enc.rs:953  value.encode(self)
+          recurses at  src/oer/enc.rs:955  value.encode_with_tag(self, tag)
+      <jer::enc::Encoder as enc::Encoder<'_>>::encode_explicit_prefix  (src/jer/enc.rs:373-380)
+          recurses at  src/jer/enc.rs:379  value.encode(self)
+      <ber::enc::Encoder as enc::Encoder<'_>>::encode_explicit_prefix  (src/ber/enc.rs:891-903)
+          recurses at  src/ber/enc.rs:899  value.encode(self)
+      <avn::enc::Encoder as enc::Encoder<'_>>::encode_explicit_prefix  (src/avn/enc.rs:362-369)
+          recurses at  src/avn/enc.rs:368  value.encode(self)
+      <types::open::Open as enc::Encode>::encode_with_tag_and_constraints  (src/types/open.rs:8-8)
+          recurses at  src/types/open.rs:8  Encode
+      (+32 more functions in the json)
+          in callee    per::enc::Encoder::<RCL, ECL>::encode_length  src/per/enc.rs:520  upper >= SIXTY_FOUR_K as usize
+          in callee    per::enc::Encoder::<RCL, ECL>::encode_length  src/per/enc.rs:528  range > 1
+          in callee    per::enc::Encoder::<RCL, ECL>::encode_length  src/per/enc.rs:533  range >= 256
+          in callee    per::enc::Encoder::<RCL, ECL>::encode_length  src/per/enc.rs:542  length > 0
+  #5 [A: child-passing traversal]
+      evidence: types::tag::TagTree::leaf_at passes a part of its argument to types::tag::TagTree::leaf_at
+      trigger (input-taking entry): <per::YearEncoding as de::Decode>::decode -> <per::de::Decoder<'input, RFC, EFC> as de::Decoder>::decode_choice -> types::tag::TagTree::leaf_at
+      types::tag::TagTree::leaf_at  (src/types/tag.rs:376-395)
+          recurses at  src/types/tag.rs:382  Self::leaf_at(nodes, position)
+          condition    src/types/tag.rs:381  position < count
+          in callee    types::tag::TagTree::leaf_count  src/types/tag.rs:341  index < nodes.len()
+  #6 [A: child-passing traversal]
+      evidence: types::tag::TagTree::smallest_tag passes a part of its argument to types::tag::TagTree::smallest_tag
+      trigger (input-taking entry): <types::instance::InstanceOf<T> as core::cmp::Ord>::cmp -> <types::tag::TagTree as core::cmp::Ord>::cmp -> types::tag::TagTree::smallest_tag
+      types::tag::TagTree::smallest_tag  (src/types/tag.rs:237-256)
+          recurses at  src/types/tag.rs:245  tree[i].smallest_tag()
+          condition    src/types/tag.rs:244  i < tree.len()
+          in callee    types::tag::Tag::const_less_than  src/types/tag.rs:204  (self.class as u8) < (rhs.class as u8)
+          in callee    types::tag::Tag::const_less_than  src/types/tag.rs:204  self.value < rhs.value
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <per::enc::Encoder<RFC, EFC> as enc::Encoder<'_>>::encode_sequence -> per::enc::Encoder::<RCL, ECL>::encode_length -> per::enc::Encoder::<RCL, ECL>::encode_unconstrained_length
+      per::enc::Encoder::<RCL, ECL>::encode_unconstrained_length  (src/per/enc.rs:548-608)
+          recurses at  src/per/enc.rs:584  self.encode_unconstrained_length( buffer, length, Some(min), encode_fn, )
+          condition    src/per/enc.rs:558  length <= 127
+          condition    src/per/enc.rs:561  length < SIXTEEN_K.into()
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <types::prefix::Implicit<T, V> as core::clone::Clone>::clone
+      <types::prefix::Implicit<T, V> as core::clone::Clone>::clone  (src/types/prefix.rs:12-12)
+          recurses at  src/types/prefix.rs:12  Clone
+      <types::open::Open as core::clone::Clone>::clone  (src/types/open.rs:8-8)
+          recurses at  src/types/open.rs:8  Clone
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <types::strings::octet::OctetString as de::Decode>::decode_with_tag_and_constraints -> <ber::de::Decoder<'input> as de::Decoder>::decode_octet_string -> ber::de::parser::Parser::<'input>::string_contents -> ber::de::parser::Parser::<'input>::append_string -> ber::de::parser::Parser::<'input>::append_segments
+      ber::de::parser::Parser::<'input>::append_segments  (src/ber/de/parser.rs:324-330)
+          recurses at  src/ber/de/parser.rs:327  self.append_string(segment, segment_tag, string)
+      ber::de::parser::Parser::<'input>::append_string  (src/ber/de/parser.rs:294-320)
+          recurses at  src/ber/de/parser.rs:309  segments.append_segments(segment_tag, string)
+          recurses at  src/ber/de/parser.rs:314  segments.append_segments(segment_tag, string)
+          in callee    <bitvec::vec::BitVec<u8, bitvec::order::Msb0> as ber::de::parser::Segmented>::append_segment  src/ber/de/parser.rs:65  unused_bits > 7
+          in callee    <bitvec::vec::BitVec<u8, bitvec::order::Msb0> as ber::de::parser::Segmented>::append_segment  src/ber/de/parser.rs:68  (octets.len() * 8) .checked_sub(usize::from(unused_bits))
+          in callee    ber::de::parser::Parser::<'input>::nested  src/ber/de/parser.rs:334  self .depth .checked_sub(1)
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <types::constraints::Bounded<T> as core::fmt::Display>::fmt -> <avn::value::AvnFmt<'_> as core::fmt::Display>::fmt
+      <avn::value::AvnFmt<'_> as core::fmt::Display>::fmt  (src/avn/value.rs:62-186)
+          recurses at  src/avn/value.rs:144  writeln!( f, "{inner_indent}{name} {val}{comma}", val = AvnFmt::new(val, depth + 1) )
+          recurses at  src/avn/value.rs:160  writeln!( f, "{inner_indent}{val}{comma}", val = AvnFmt::new(item, depth + 1) )
+          recurses at  src/avn/value.rs:170  write!(f, "{identifier} : {}", AvnFmt::new(value, depth))
+          condition    src/avn/value.rs:143  idx + 1 < present.len()
+          condition    src/avn/value.rs:159  idx + 1 < items.len()
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): types::date::<impl de::Decode for chrono::NaiveDate>::decode_with_tag_and_constraints -> <per::de::Decoder<'input, RFC, EFC> as de::Decoder>::decode_date
+      <per::de::Decoder<'input, RFC, EFC> as de::Decoder>::decode_date  (src/per/de.rs:965-971)
+          recurses at  src/per/de.rs:967  super::DateEncoding::decode(self)
+      types::date::<impl de::Decode for chrono::NaiveDate>::decode_with_tag_and_constraints  (src/types/date.rs:13-19)
+          recurses at  src/types/date.rs:18  decoder.decode_date(tag)
+      <types::open::Open as de::Decode>::decode_with_tag_and_constraints  (src/types/open.rs:8-8)
+          recurses at  src/types/open.rs:8  Decode
+      types::json::<impl de::Decode for serde_json::Value>::decode_with_tag_and_constraints  (src/types/json.rs:202-209)
+          recurses at  src/types/json.rs:208  Self::decode(decoder)
+      <per::NearPastYear as de::Decode>::decode_with_tag_and_constraints  (src/per.rs:98-98)
+          recurses at  src/per.rs:98  crate::Decode
+      <per::NearFutureYear as de::Decode>::decode_with_tag_and_constraints  (src/per.rs:94-94)
+          recurses at  src/per.rs:94  crate::Decode
+      <per::ImmediateYear as de::Decode>::decode_with_tag_and_constraints  (src/per.rs:90-90)
+          recurses at  src/per.rs:90  crate::Decode
+      <xer::de::Decoder as de::Decoder>::decode_explicit_prefix  (src/xer/de.rs:742-744)
+          recurses at  src/xer/de.rs:743  D::decode(self)
+      (+38 more functions in the json)
+          in callee    oer::de::Decoder::<'input, RFC, EFC>::decode_length  src/oer/de.rs:157  possible_length < 128
+          in callee    oer::de::Decoder::<'input, RFC, EFC>::decode_length  src/oer/de.rs:188  length < 128
+          in callee    types::tag::TagTree::tag_contains  src/types/tag.rs:402  index < nodes.len()
+          in callee    oer::de::Decoder::<'input, RFC, EFC>::parse_tag  src/oer/de.rs:116  first_byte >> 6
+          in callee    oer::de::Decoder::<'input, RFC, EFC>::parse_tag  src/oer/de.rs:129  next_byte.trailing_zeros() >= 7
+          in callee    oer::de::Decoder::<'input, RFC, EFC>::parse_tag  src/oer/de.rs:136  tag_number .checked_shl(7)
+          in callee    <ber::de::Decoder<'input> as de::Decoder>::decode_integer  src/ber/de.rs:350  contents.len() > I::BYTE_WIDTH
+          in callee    types::tag::TagTree::leaf_count  src/types/tag.rs:341  index < nodes.len()
+          (+1 more callee conditions in the json)
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): avn::de::Decoder::new -> avn::de::parse_value -> avn::de::parse_value_depth -> avn::de::parse_value_depth::{closure#1} -> avn::de::parse_identifier_or_choice
+      avn::de::parse_identifier_or_choice  (src/avn/de.rs:136-157)
+          recurses at  src/avn/de.rs:140  parse_value_depth(rest, depth + 1)
+      avn::de::parse_value_depth::{closure#1}  (src/avn/de.rs:132-132)
+          recurses at  src/avn/de.rs:132  parse_identifier_or_choice(i, depth)
+      avn::de::parse_brace  (src/avn/de.rs:159-280)
+          recurses at  src/avn/de.rs:183  parse_value_depth(after_colon, depth)
+          recurses at  src/avn/de.rs:201  parse_value_depth(after_ws2, depth)
+          recurses at  src/avn/de.rs:207  parse_value_depth(current, depth)
+      avn::de::parse_value_depth::{closure#0}  (src/avn/de.rs:131-131)
+          recurses at  src/avn/de.rs:131  parse_brace(i, depth + 1)
+      avn::de::parse_value_depth  (src/avn/de.rs:119-134)
+          condition    src/avn/de.rs:120  depth > 64
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): de::Decoder::decode_extension_addition_with_tag -> <xer::de::Decoder as de::Decoder>::decode_extension_addition_with_tag_and_constraints
+      <xer::de::Decoder as de::Decoder>::decode_extension_addition_with_tag_and_constraints  (src/xer/de.rs:960-969)
+          recurses at  src/xer/de.rs:968  self.decode_extension_addition()
+      de::Decoder::decode_extension_addition_with_constraints  (src/de.rs:450-458)
+          recurses at  src/de.rs:457  self.decode_extension_addition_with_tag_and_constraints(D::TAG, constraints)
+      de::Decoder::decode_extension_addition  (src/de.rs:427-432)
+          recurses at  src/de.rs:431  self.decode_extension_addition_with_constraints(&Constraints::default())
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <types::constraints::Bounded<T> as core::fmt::Display>::fmt -> <error::encode::EncodeErrorKind as core::fmt::Display>::fmt
+      <error::encode::EncodeErrorKind as core::fmt::Display>::fmt  (src/error/encode.rs:279-279)
+          recurses at  src/error/encode.rs:279  Snafu
+      <types::constraints::Bounded<T> as core::fmt::Display>::fmt  (src/types/constraints.rs:969-980)
+          recurses at  src/types/constraints.rs:977  value.fmt(f)
+      <error::decode::DecodeErrorKind as core::fmt::Display>::fmt  (src/error/decode.rs:448-448)
+          recurses at  src/error/decode.rs:448  Snafu
+          in callee    <avn::value::AvnFmt<'_> as core::fmt::Display>::fmt  src/avn/value.rs:143  idx + 1 < present.len()
+          in callee    <avn::value::AvnFmt<'_> as core::fmt::Display>::fmt  src/avn/value.rs:159  idx + 1 < items.len()
+  #15 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <types::constraints::Extensible<T> as core::cmp::PartialEq>::eq
+      <types::constraints::Extensible<T> as core::cmp::PartialEq>::eq  (src/types/constraints.rs:300-300)
+          recurses at  src/types/constraints.rs:300  PartialEq
+      <types::constraints::Constraint as core::cmp::PartialEq>::eq  (src/types/constraints.rs:196-196)
+          recurses at  src/types/constraints.rs:196  PartialEq
+      <types::prefix::Implicit<T, V> as core::cmp::PartialEq>::eq  (src/types/prefix.rs:12-12)
+          recurses at  src/types/prefix.rs:12  PartialEq
+      <types::open::Open as core::cmp::PartialEq>::eq  (src/types/open.rs:8-8)
+          recurses at  src/types/open.rs:8  PartialEq
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <types::instance::InstanceOf<T> as core::cmp::Ord>::cmp -> <types::constraints::Size as core::cmp::Ord>::cmp
+      <types::constraints::Size as core::cmp::Ord>::cmp  (src/types/constraints.rs:487-487)
+          recurses at  src/types/constraints.rs:487  Ord
+      <types::constraints::Bounded<T> as core::cmp::Ord>::cmp  (src/types/constraints.rs:574-574)
+          recurses at  src/types/constraints.rs:574  Ord
+      <types::constraints::Value as core::cmp::Ord>::cmp  (src/types/constraints.rs:388-388)
+          recurses at  src/types/constraints.rs:388  Ord
+      <types::prefix::Implicit<T, V> as core::cmp::Ord>::cmp  (src/types/prefix.rs:12-12)
+          recurses at  src/types/prefix.rs:12  Ord
+      <types::open::Open as core::cmp::Ord>::cmp  (src/types/open.rs:8-8)
+          recurses at  src/types/open.rs:8  Ord
+  #17 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <types::constraints::Size as core::hash::Hash>::hash
+      <types::constraints::Size as core::hash::Hash>::hash  (src/types/constraints.rs:487-487)
+          recurses at  src/types/constraints.rs:487  Hash
+      <types::constraints::Bounded<T> as core::hash::Hash>::hash  (src/types/constraints.rs:574-574)
+          recurses at  src/types/constraints.rs:574  Hash
+      <types::constraints::Value as core::hash::Hash>::hash  (src/types/constraints.rs:388-388)
+          recurses at  src/types/constraints.rs:388  Hash
+  #18 [A: child-passing traversal]
+      evidence: types::tag::TagTree::tree_contains passes a part of its argument to types::tag::TagTree::tree_contains
+      trigger (public entry): types::tag::TagTree::is_unique -> types::tag::TagTree::is_unique_set -> types::tag::TagTree::tree_contains
+      types::tag::TagTree::tree_contains  (src/types/tag.rs:311-333)
+          recurses at  src/types/tag.rs:316  Self::tree_contains(&inner_tags[inner_index], nodes)
+          condition    src/types/tag.rs:315  inner_index < inner_tags.len()
+          in callee    types::tag::TagTree::tag_contains  src/types/tag.rs:402  index < nodes.len()
+  #19 [A: child-passing traversal]
+      evidence: types::tag::TagTree::is_unique_set passes a part of its argument to types::tag::TagTree::is_unique_set
+      trigger (public entry): types::tag::TagTree::is_unique -> types::tag::TagTree::is_unique_set
+      types::tag::TagTree::is_unique_set  (src/types/tag.rs:268-308)
+          recurses at  src/types/tag.rs:274  Self::is_unique_set(inner_tags)
+          condition    src/types/tag.rs:271  index < nodes.len()
+          condition    src/types/tag.rs:279  inner_index < inner_tags.len()
+          in callee    types::tag::TagTree::tree_contains  src/types/tag.rs:315  inner_index < inner_tags.len()
+          in callee    types::tag::TagTree::tag_contains  src/types/tag.rs:402  index < nodes.len()

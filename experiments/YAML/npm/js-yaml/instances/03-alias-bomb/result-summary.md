@@ -1,7 +1,7 @@
 # 03 — alias-bomb  (NPM PoV)
 
 > **kind = ttt** — traceable to a traversal in `experiments/YAML/npm/js-yaml/results/ttt-analysis.txt`.
-> Node PoV on `js-yaml` via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `js-yaml` via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or `./run-all-povs-npm.sh js-yaml`.
 
 ## 1. What it does

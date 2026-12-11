@@ -3,7 +3,7 @@
 - **pov**: `CBOR/mvn/jackson-smile/instances/03-shared-string-backrefs/pov`
 - **timestamp**: 2026-08-12T22:27:05+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.smile.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.smile.Main`)
 
 ## trace
 

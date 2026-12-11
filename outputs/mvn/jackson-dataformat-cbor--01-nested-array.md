@@ -3,7 +3,7 @@
 - **pov**: `CBOR/mvn/jackson-cbor/instances/01-nested-array/pov`
 - **timestamp**: 2026-08-12T22:20:52+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.cbor.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.cbor.Main`)
 
 ## trace
 
@@ -38,8 +38,8 @@ com.fasterxml.jackson.core.exc.StreamConstraintsException: Document nesting dept
 	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
 	at com.fasterxml.jackson.databind.ObjectMapper._readTreeAndClose(ObjectMapper.java:5094)
 	at com.fasterxml.jackson.databind.ObjectMapper.readTree(ObjectMapper.java:3363)
-	at anon.pov.cbor.Main.consume(Main.java:132)
-	at anon.pov.cbor.Main.main(Main.java:99)
+	at io.github.ssc_fort.pov.cbor.Main.consume(Main.java:132)
+	at io.github.ssc_fort.pov.cbor.Main.main(Main.java:99)
 --- other exception stacktrace ends here --- 
 note: com.fasterxml.jackson.core.exc.StreamConstraintsException first seen at level 1001 (consumption); earlier level(s) consumed cleanly
 ```

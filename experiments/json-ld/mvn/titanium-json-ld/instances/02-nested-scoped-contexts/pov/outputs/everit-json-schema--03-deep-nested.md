@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/erosb/instances/03-deep-nested/pov`
 - **timestamp**: 2026-07-28T14:14:18+1200
 - **result**: other (rc=1)
-- **main**: `anon.pov.jsonschema.Main`
+- **main**: `io.github.ssc_fort.pov.jsonschema.Main`
 
 ## trace
 

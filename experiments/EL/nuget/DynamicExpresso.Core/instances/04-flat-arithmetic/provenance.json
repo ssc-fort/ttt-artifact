@@ -1,0 +1,6 @@
+{
+  "kind": "ported",
+  "param": "experiments/EL/mvn/commons-jexl3/instances/04-flat-arithmetic",
+  "match": null,
+  "note": "Ported from the mvn commons-jexl3 04-flat-arithmetic instance: a flat left-associative arithmetic expression '1+1+1+...+1' (n ones), parsed by new Interpreter().Parse. DynamicExpresso's grammar recursion is not a type composite (0 composites found), so this is a hand-designed amplifier for the expression format rather than a ttt finding. RESULT: timeout, no crash — unlike 01-nested-parens (which overflows the stack at ~641), the flat '+' chain parses without a stack overflow, but per-level parse cost rises with length (≈0ms short to ≈29ms at ~1,588 operands / ~3.2 KB), so total work is superlinear and the escalating run ends in the watchdog timeout."
+}

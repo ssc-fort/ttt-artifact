@@ -3,7 +3,7 @@
 - **pov**: `json-ld/instances/02-nested-scoped-contexts/pov`
 - **timestamp**: 2026-07-28T14:20:09+1200
 - **result**: timeout
-- **main**: `anon.pov.jsonld.Main`
+- **main**: `io.github.ssc_fort.pov.jsonld.Main`
 
 ## trace
 

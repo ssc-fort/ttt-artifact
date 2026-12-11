@@ -3,7 +3,7 @@
 - **pov**: `CBOR/pypi/cbor2/instances/03-big-length-string/pov`
 - **timestamp**: 2026-08-13T10:25:20+1200
 - **result**: other error (CBORDecodeEOF)
-- **runner**: python (`$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/.venv/bin/python`)
 
 ## trace
 
@@ -52,10 +52,10 @@ reached level 28750230
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/instances/03-big-length-string/pov/main.py", line 89, in main
+  File "/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/instances/03-big-length-string/pov/main.py", line 89, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/instances/03-big-length-string/pov/main.py", line 32, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/instances/03-big-length-string/pov/main.py", line 32, in consume
     cbor2.loads(data)
     ~~~~~~~~~~~^^^^^^
 cbor2.CBORDecodeEOF: premature end of stream (expected to read at least 65534 bytes, got 0 instead)
@@ -64,10 +64,10 @@ other error: CBORDecodeEOF (first seen at level 1, consumption)
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/instances/03-big-length-string/pov/main.py", line 89, in main
+  File "/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/instances/03-big-length-string/pov/main.py", line 89, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/instances/03-big-length-string/pov/main.py", line 32, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/instances/03-big-length-string/pov/main.py", line 32, in consume
     cbor2.loads(data)
     ~~~~~~~~~~~^^^^^^
 cbor2.CBORDecodeEOF: premature end of stream (expected to read at least 65534 bytes, got 0 instead)

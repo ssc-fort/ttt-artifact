@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential composite UnknownFieldSet -> groupList -> UnknownField; triggered traversal UnknownFieldSet.MergeFieldFrom -> ParsingPrimitivesMessages.ReadGroup -> UnknownFieldSet.MergeGroupFrom, reachable from a message's ParseFrom.",
+  "param": "experiments/Protobuf/nuget/Google.Protobuf/results/ttt-analysis.txt",
+  "note": "Built from the same .NET TTT finding as 01-nested-groups on Google.Protobuf 3.36.2, but with the default recursion limit (100) lifted via CodedInputStream.CreateWithLimits(stream, int.MaxValue, int.MaxValue). RESULT: DoS confirmed — with the guard removed the nested-group recursion overflows the stack (process aborts with 'Stack overflow.', exit 134) at about level 20 (~4000 groups). This is the unguarded form of the traversal the default limit protects; it mirrors the mvn 02-raised-limit instance (setRecursionLimit(Integer.MAX_VALUE))."
+}

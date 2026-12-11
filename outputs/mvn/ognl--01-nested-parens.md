@@ -3,7 +3,7 @@
 - **pov**: `EL/mvn/ognl/instances/01-nested-parens/pov`
 - **timestamp**: 2026-08-12T22:34:30+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.ognl.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.ognl.Main`)
 
 ## trace
 

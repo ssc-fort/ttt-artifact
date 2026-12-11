@@ -1,0 +1,22 @@
+[package]
+name = "pov-taplo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+taplo = "=0.14.0"
+
+[[bin]]
+name = "pov-01-arr"
+path = "instances/01-arr/pov/main.rs"
+
+[[bin]]
+name = "pov-02-format"
+path = "instances/02-format/pov/main.rs"
+
+[[bin]]
+name = "pov-03-tbl"
+path = "instances/03-tbl/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

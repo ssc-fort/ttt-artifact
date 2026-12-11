@@ -2,7 +2,7 @@
 
 > **kind = manual** — the *cost site* is not a finding of the static analysis, though the composite
 > it scans is; see `provenance.json`.
-> Node PoV on `yaml` (eemeli/yaml) via the shared harness (`npm/pov-runner.js`): worker-thread
+> Node PoV on `yaml` (eemeli/yaml) via the shared harness (`ttt/npm/pov-runner.js`): worker-thread
 > watchdog, `generate`/`consume` + escalating loop. Run `node pov/main.js` or
 > `./run-all-povs-npm.sh yaml`.
 
@@ -68,7 +68,7 @@ Recorded here because they affect every PoV, not just this one.
 2. **Early samples invert the verdict.** Including the warm-up region (n ≤ 128, where times *fall*
    from 1,783 µs to 235 µs as the JIT warms), the fit over all 17 points of the doubling sweep is
    `LINEAR, cost ~ size^0.85`. Any automated fit needs the warm-up excluded.
-3. **The trace's time unit is mislabelled.** `npm/pov-runner.js:96` prints `hrtime.bigint()/1000n` —
-   microseconds — under an `ms` label; `go-ttt/escalate/escalate.go:118` does the same with
+3. **The trace's time unit is mislabelled.** `ttt/npm/pov-runner.js:96` prints `hrtime.bigint()/1000n` —
+   microseconds — under an `ms` label; `ttt/go/escalate/escalate.go:118` does the same with
    `.Microseconds()`. Absolute times in `outputs/` are therefore 1000x too small. Slopes are
    unaffected, so no existing classification changes.

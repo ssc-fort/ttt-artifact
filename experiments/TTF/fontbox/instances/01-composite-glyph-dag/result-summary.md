@@ -1,0 +1,128 @@
+# 01 — Composite-glyph shared-component DAG (file payload)
+
+> **Status: PoV GENERATED ✅; DoS verdict CONFIRMED ✅ on `org.apache.pdfbox:fontbox:3.0.8`, the
+> current release.** A 2,216-byte font drives 70 s of CPU; a 2,608-byte font exhausts a 2 GB heap.
+> Run `cd pov && mvn -q test`.
+
+## 1. Is this a DoS vulnerability?
+
+**Yes.** TrueType composite glyphs reference component glyphs by index, and nothing forbids several
+components naming the same one. Outline resolution expands **per path**, not per node, so a font
+whose size grows linearly in *(N, L)* produces Nᴸ point resolutions.
+
+**Two guards are present and neither covers this mechanism** — which is what makes it interesting.
+fontbox's authors clearly considered the class: `GlyfCompositeDescript.beingResolved` stops
+re-entrancy, and `initDescriptions` throws `composite glyph maximum level (10) reached`. Both are
+**witness-scoped**. The DAG payloads sit at L ≤ 6, under the depth cap, with no cycle — every visit
+is structurally legitimate and sharing is simply never counted. This is `plan.md` §1.2b in one
+library, and sharper than CFB because here *two* guards were written and both miss.
+
+Sensitivity profile (§1.3b): insensitive to cycle, insensitive to depth, **sensitive to fan-out**.
+
+**Reachability: CONFIRMED through PDFBox.** fontbox ships inside PDFBox, and the realistic vector —
+a PDF with the font embedded, rendered by `PDFRenderer` — works. `PDType0Font.load(…, subset=false)`
+accepts the malicious font without complaint, and rendering resolves the outline:
+
+| embedded font | **PDF size** | render | outcome |
+|---|---|---|---|
+| `dag_N5_L4` (625 paths) | 1,891 B | 0.096 s | ok |
+| `dag_N20_L4` (160 K) | 2,011 B | 1.139 s | ok |
+| `dag_N20_L5` (3.2 M) | 2,062 B | **37.1 s** | ok |
+| `dag_N50_L4` (6.25 M) | 2,277 B | **79.8 s** | ok |
+| `dag_N50_L5` (312 M) | 2,386 B | 0.094 s | **OutOfMemoryError** (`-Xmx2g`) |
+
+**Every PDF is between 1.9 KB and 2.4 KB** — a 26 % spread in input size spanning 0.1 s to heap
+exhaustion. A **2,277-byte PDF pins a core for 80 seconds**; a **2,386-byte PDF exhausts a 2 GB heap
+in 0.09 s**. PDF construction is flat at ~0.09 s, so the attacker pays nothing.
+
+**But the path matters, and only one of the two reaches it.** Tested both PDFBox consumption paths:
+
+| path | API | result |
+|---|---|---|
+| **render** | `PDFRenderer.renderImageWithDPI` | **VULNERABLE** (table above) |
+| text extract | `PDFTextStripper.getText` | **safe** — flat ~0.074 s on every payload, including the one that OOMs the renderer |
+
+Text extraction resolves cmap and widths, never outlines, so it never enters `getPath`.
+
+**Apache Tika, Solr and Elasticsearch ingest-attachment are an open question.** They cannot be
+excluded on the grounds that they extract rather than render: Tika renders pages through PDFBox when
+OCR runs, and `OcrConfig` on Tika `main` defaults to `Strategy.AUTO` (dpi 300, rendering strategy
+ALL) rather than to no-OCR. Whether that path reaches `PDFRenderer`, what condition `AUTO` fires on,
+and whether a payload can steer it there are unchecked — not read in the code, not tested. Tracked
+separately; assert nothing in either direction upstream until it is settled.
+
+The real surface is **PDF rasterisation of untrusted input**: thumbnail and preview generation,
+PDF→image conversion (including `pdfbox-tools PDFToImage`), render-then-OCR pipelines, and document
+management or file-sharing services that generate previews on upload. Still unauthenticated and
+still remote, but narrower than "anything that parses a PDF".
+
+`analysis/EmbedProbe.java` reproduces it (needs `pdfbox:3.0.8` on the classpath alongside the PoV's
+`fontbox`).
+
+## 2. The TTT instance
+
+- **Topology (composite):** `Composite[cont=GlyfCompositeDescript, comp=GlyphDescription,
+  field=descriptions, kind=COLLECTION]` — container is a subtype of the component it holds.
+- **Traversal:** `GlyfCompositeDescript.getXCoordinate(int)` / `getFlags(int)` / `getPointCount()`,
+  recursive over `descriptions`. (`resolve()` memoizes via `resolved`, so the blow-up is in the
+  per-point accessors, not in `resolve`.)
+- **Trigger:** reachable from `getPath` at depth 5.
+
+All three recovered by the analyzer — see `../../results/ttt-analysis.txt`.
+
+> **Entry-point caveat, recorded because it is a trap.** With
+> `--entry-class org.apache.fontbox.ttf.TTFParser` the analysis reports 17 traversals and **misses
+> this entirely**: fontbox parses lazily, so outline resolution is not reachable from `parse`. With
+> `org.apache.fontbox.ttf.TrueTypeFont` (which exposes `getPath`) it is found. A wrong entry class
+> yields a confident negative, not an error — the same mistake explains the POI/CFB miss.
+
+## 3. The generated input `g(n)`  ✅ GENERATED
+
+TrueType fonts whose composite glyph at each level names the same component *N* times, nested *L*
+deep, so the outline has Nᴸ paths while the file grows linearly. Generated by
+`~/foo/ttf/make_dag_ttf.py`; committed under `input/` and on the PoV classpath at
+`pov/src/main/resources/payloads/`. `g(n)` is the *n*-th payload by path count.
+
+`circular.ttf` is the control: a true cycle, which fontbox guards.
+
+## 4. Test-harness results
+
+Measured on fontbox 3.0.8 (glyph `'A'`, `GlyphData.getPath()`):
+
+| payload | bytes | paths (Nᴸ) | resolve | segments |
+|---|---|---|---|---|
+| `circular.ttf` | 620 | cycle | 0.002 s | 0 — **guarded** |
+| `dag_N10_L4.ttf` | 980 | 10,000 | 0.057 s | 60,000 |
+| `dag_N20_L4.ttf` | 1,256 | 160,000 | 0.900 s | 960,000 |
+| `dag_N20_L5.ttf` | 1,408 | 3,200,000 | **32.4 s** | 19,200,000 |
+| `dag_N50_L4.ttf` | 2,216 | 6,250,000 | **70.5 s** | 37,500,000 |
+| `dag_N50_L5.ttf` | 2,608 | 312,500,000 | — | **OutOfMemoryError** (`-Xmx2g`) |
+
+**Segments equal paths × 6 on every row** — exact, so there is no deduplication at all. Parse time
+stays flat at ~0.035 s; the entire cost is in outline resolution.
+
+`Main` escalates through the payloads and ends at the 60 s watchdog. Note the analyzer reports
+`resolve()` as `(flow unconfirmed)`, so `--only-confirmed` would discard this finding: the
+`descriptions` map is populated in a separate method (`initDescriptions`), which the
+intra-procedural flow check cannot follow — `plan.md` Refinement 2.
+
+## 5. PoV project structure (this folder)
+
+`pov/` is a self-contained Maven project:
+
+```
+pov/
+  pom.xml                                   pins org.apache.pdfbox:fontbox:3.0.8 + JUnit 5
+  src/main/resources/payloads/*.ttf         11 DAG payloads + the circular control
+  src/main/java/.../Main.java               escalating runner, 60s watchdog (run-all-povs.sh shape)
+  src/test/java/.../CompositeGlyphDagPoVTest.java
+                                            opens each payload under a runtime cap; passes IFF
+                                            resolution blows up, and asserts the circular control
+                                            is handled fast
+```
+
+`cd pov && mvn -q test` — **passes** on fontbox 3.0.8.
+
+Same payload family as tracker entries 5 and 6 (`fontkit`, `opentype.js`); this is the Java cell of
+that row, and the profile differs — the JS libraries fall to both cycle and DAG, fontbox only to
+the DAG.

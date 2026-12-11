@@ -3,7 +3,7 @@
 - **pov**: `Templating/pypi/jinja2/instances/04-wide-interpolation/pov`
 - **timestamp**: 2026-08-13T10:58:28+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/Templating/pypi/jinja2/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/Templating/pypi/jinja2/.venv/bin/python`)
 
 ## trace
 

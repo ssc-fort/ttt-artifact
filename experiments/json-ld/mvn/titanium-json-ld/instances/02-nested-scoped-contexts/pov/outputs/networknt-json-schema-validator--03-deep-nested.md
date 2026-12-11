@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/networknt/instances/03-deep-nested/pov`
 - **timestamp**: 2026-07-28T14:17:53+1200
 - **result**: timeout
-- **main**: `anon.pov.jsonschema.Main`
+- **main**: `io.github.ssc_fort.pov.jsonschema.Main`
 
 ## trace
 

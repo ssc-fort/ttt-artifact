@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/YAML/npm/js-yaml/instances/03-alias-bomb",
+  "note": "Ported from the js-yaml alias-bomb instance (the anchor/alias payload family shared by the snakeyaml / PyYAML / go-yaml instances), retargeted at YamlDotNet's DeserializerBuilder().Build().Deserialize<object>. The payload is built from YAML format knowledge (nested anchors each referencing the previous twice), not from a finding of this analysis, so it is ported, not ttt. RESULT: no DoS — YamlDotNet shares anchored nodes by reference rather than expanding them, so there is no billion-laughs amplification; input and per-level cost grow only linearly and the escalating run ends in the watchdog timeout (reached depth ~4335, ~125 KB, ~10ms per level) with no crash or out-of-memory."
+}

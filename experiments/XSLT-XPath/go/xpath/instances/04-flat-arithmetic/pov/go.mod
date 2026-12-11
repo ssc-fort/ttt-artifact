@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/antchfx/xpath v1.3.8
-	go-ttt v0.0.0
+	github.com/ssc-fort/go-ttt v0.0.0
 )
 
-replace go-ttt => ../../../../../../../go-ttt
+replace github.com/ssc-fort/go-ttt => ../../../../../../../ttt/go

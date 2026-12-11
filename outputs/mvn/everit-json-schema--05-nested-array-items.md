@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/mvn/erosb/instances/05-nested-array-items/pov`
 - **timestamp**: 2026-08-12T22:55:12+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.jsonschema.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonschema.Main`)
 
 ## trace
 

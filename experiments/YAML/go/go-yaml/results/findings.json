@@ -12,11 +12,11 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1241:13",
-        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1257:13",
-        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1257:13"
+        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1241:13",
+        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1257:13",
+        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1257:13"
       ],
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1941:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1941:2"
     },
     {
       "container": "github.com/goccy/go-yaml/ast.MappingNode",
@@ -28,11 +28,11 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/goccy/go-yaml/ast.MappingNode).Merge (load) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1212:6",
-        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseFlowMap (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:366:9",
-        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseFlowMap (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:384:10"
+        "ALIASED: (*github.com/goccy/go-yaml/ast.MappingNode).Merge (load) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1212:6",
+        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseFlowMap (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:366:9",
+        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseFlowMap (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:384:10"
       ],
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1187:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1187:2"
     },
     {
       "container": "github.com/goccy/go-yaml/ast.SequenceMergeValueNode",
@@ -44,9 +44,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: github.com/goccy/go-yaml/ast.SequenceMergeValue (parameter) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1766:9"
+        "ALIASED: github.com/goccy/go-yaml/ast.SequenceMergeValue (parameter) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1766:9"
       ],
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1772:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1772:2"
     },
     {
       "container": "github.com/goccy/go-yaml/ast.SequenceNode",
@@ -58,11 +58,11 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/goccy/go-yaml.Encoder).encodeArray (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:635:12",
-        "ALIASED: (*github.com/goccy/go-yaml.Encoder).encodeSlice (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:618:12",
-        "ALIASED: (*github.com/goccy/go-yaml.recursiveNode).filterNode (load) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:769:13"
+        "ALIASED: (*github.com/goccy/go-yaml.Encoder).encodeArray (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:635:12",
+        "ALIASED: (*github.com/goccy/go-yaml.Encoder).encodeSlice (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:618:12",
+        "ALIASED: (*github.com/goccy/go-yaml.recursiveNode).filterNode (load) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:769:13"
       ],
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1552:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1552:2"
     },
     {
       "container": "github.com/goccy/go-yaml/parser.TokenGroup",
@@ -74,11 +74,11 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDocument (phi/phi/load) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:155:9",
-        "ALIASED: github.com/goccy/go-yaml/parser.createDocumentTokens (parameter) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:625:31",
-        "ALIASED: github.com/goccy/go-yaml/parser.createDocumentTokens (load) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:661:18"
+        "ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDocument (phi/phi/load) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:155:9",
+        "ALIASED: github.com/goccy/go-yaml/parser.createDocumentTokens (parameter) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:625:31",
+        "ALIASED: github.com/goccy/go-yaml/parser.createDocumentTokens (load) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:661:18"
       ],
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:149:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:149:2"
     }
   ],
   "traversals": [
@@ -87,721 +87,721 @@
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1228:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1228:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1088:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1088:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).decodeArray",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1532:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1532:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).decodeMap",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1716:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1716:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).decodeMapItem",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1620:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1620:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).decodeMapSlice",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1669:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1669:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).decodeSlice",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1577:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1577:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).decodeStruct",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1311:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1311:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).decodeValue",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:893:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:893:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).deleteStructKeys",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:670:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:670:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).getMapNode",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:547:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:547:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).keyToNodeMap",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1125:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1125:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).nodeToValue",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:345:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:345:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).setToMapValue",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:133:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:133:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).setToOrderedMapValue",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:178:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:178:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).unmarshalableText",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:704:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:704:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml.indexAllNode).String",
       "componentType": "github.com/goccy/go-yaml.indexAllNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:691:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:691:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml.indexAllNode).filter",
       "componentType": "github.com/goccy/go-yaml.indexAllNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:699:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:699:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml.indexAllNode).replace",
       "componentType": "github.com/goccy/go-yaml.indexAllNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:719:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:719:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml.indexNode).String",
       "componentType": "github.com/goccy/go-yaml.indexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:673:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:673:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml.indexNode).filter",
       "componentType": "github.com/goccy/go-yaml.indexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:634:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:634:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml.indexNode).replace",
       "componentType": "github.com/goccy/go-yaml.indexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:653:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:653:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml.recursiveNode).String",
       "componentType": "github.com/goccy/go-yaml.recursiveNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:752:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:752:25"
     },
     {
       "method": "(*github.com/goccy/go-yaml.recursiveNode).filterNode",
       "componentType": "github.com/goccy/go-yaml.recursiveNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:760:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:760:25"
     },
     {
       "method": "(*github.com/goccy/go-yaml.recursiveNode).replaceNode",
       "componentType": "github.com/goccy/go-yaml.recursiveNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:802:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:802:25"
     },
     {
       "method": "(*github.com/goccy/go-yaml.selectorNode).String",
       "componentType": "github.com/goccy/go-yaml.selectorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:612:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:612:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml.selectorNode).filter",
       "componentType": "github.com/goccy/go-yaml.selectorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:523:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:523:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml.selectorNode).replace",
       "componentType": "github.com/goccy/go-yaml.selectorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:593:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:593:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml.selectorNode).replaceMapValue",
       "componentType": "github.com/goccy/go-yaml.selectorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:576:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:576:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.AliasNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.AliasNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1911:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1911:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.AliasNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.AliasNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1919:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1919:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.AliasNode).stringWithoutComment",
       "componentType": "github.com/goccy/go-yaml/ast.AliasNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1877:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1877:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.AnchorNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.AnchorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1827:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1827:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.AnchorNode).IsMergeKey",
       "componentType": "github.com/goccy/go-yaml/ast.AnchorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1859:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1859:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.AnchorNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.AnchorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1838:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1838:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.AnchorNode).stringWithoutComment",
       "componentType": "github.com/goccy/go-yaml/ast.AnchorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1793:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1793:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.DirectiveNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.DirectiveNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1958:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1958:25"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.DirectiveNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.DirectiveNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1968:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1968:25"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.DocumentNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.DocumentNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:573:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:573:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.DocumentNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.DocumentNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:580:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:580:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingKeyNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.MappingKeyNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1330:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1330:26"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingKeyNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.MappingKeyNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1338:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1338:26"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingKeyNode).stringWithoutComment",
       "componentType": "github.com/goccy/go-yaml/ast.MappingKeyNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1342:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1342:26"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.MappingNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1239:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1239:23"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingNode).SetIsFlowStyle",
       "componentType": "github.com/goccy/go-yaml/ast.MappingNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1218:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1218:23"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.MappingNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1281:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1281:23"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingNode).blockStyleString",
       "componentType": "github.com/goccy/go-yaml/ast.MappingNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1259:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1259:23"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingNode).flowStyleString",
       "componentType": "github.com/goccy/go-yaml/ast.MappingNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1247:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1247:23"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingValueNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.MappingValueNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1396:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1396:28"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingValueNode).SetIsFlowStyle",
       "componentType": "github.com/goccy/go-yaml/ast.MappingValueNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1407:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1407:28"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingValueNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.MappingValueNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1420:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1420:28"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.MappingValueNode).toString",
       "componentType": "github.com/goccy/go-yaml/ast.MappingValueNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1437:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1437:28"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.SequenceMergeValueNode).MapRange",
       "componentType": "github.com/goccy/go-yaml/ast.SequenceMergeValueNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1776:34"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1776:34"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.SequenceNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.SequenceNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1613:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1613:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.SequenceNode).SetIsFlowStyle",
       "componentType": "github.com/goccy/go-yaml/ast.SequenceNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1585:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1585:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.SequenceNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.SequenceNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1684:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1684:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.SequenceNode).blockStyleString",
       "componentType": "github.com/goccy/go-yaml/ast.SequenceNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1633:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1633:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.SequenceNode).flowStyleString",
       "componentType": "github.com/goccy/go-yaml/ast.SequenceNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1621:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1621:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.TagNode).AddColumn",
       "componentType": "github.com/goccy/go-yaml/ast.TagNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2015:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2015:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.TagNode).ArrayRange",
       "componentType": "github.com/goccy/go-yaml/ast.TagNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2051:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2051:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.TagNode).GetValue",
       "componentType": "github.com/goccy/go-yaml/ast.TagNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1989:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1989:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.TagNode).IsMergeKey",
       "componentType": "github.com/goccy/go-yaml/ast.TagNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2040:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2040:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.TagNode).String",
       "componentType": "github.com/goccy/go-yaml/ast.TagNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2023:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2023:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.TagNode).stringWithoutComment",
       "componentType": "github.com/goccy/go-yaml/ast.TagNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1997:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1997:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml/ast.parentFinder).walk",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2252:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2252:24"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias",
       "componentType": "github.com/goccy/go-yaml/ast.AliasNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:405:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:405:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAnchor",
       "componentType": "github.com/goccy/go-yaml/ast.AnchorNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:401:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:401:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatDirective",
       "componentType": "github.com/goccy/go-yaml/ast.DirectiveNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:342:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:342:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatDocument",
       "componentType": "github.com/goccy/go-yaml/ast.DocumentNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:296:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:296:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatMapping",
       "componentType": "github.com/goccy/go-yaml/ast.MappingNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:350:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:350:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatMappingKey",
       "componentType": "github.com/goccy/go-yaml/ast.MappingKeyNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:374:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:374:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatMappingValue",
       "componentType": "github.com/goccy/go-yaml/ast.MappingValueNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:336:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:336:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatNode",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:423:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:423:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatSequence",
       "componentType": "github.com/goccy/go-yaml/ast.SequenceNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:378:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:378:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatSequenceEntry",
       "componentType": "github.com/goccy/go-yaml/ast.SequenceEntryNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:397:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:397:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatTag",
       "componentType": "github.com/goccy/go-yaml/ast.TagNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:370:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:370:21"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.Token).Column",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:108:17"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:108:17"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.Token).Line",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:98:17"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:98:17"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.Token).RawToken",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:68:17"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:68:17"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.Token).Type",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:78:17"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:78:17"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.Token).dump",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:135:17"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:135:17"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.TokenGroup).Column",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:190:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:190:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.TokenGroup).Line",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:183:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:183:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.TokenGroup).RawToken",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:176:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:176:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.TokenGroup).TokenType",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:197:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:197:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.TokenGroup).dump",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:166:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:166:22"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).mapKeyText",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:704:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:704:18"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseAnchor",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:846:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:846:18"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseDirective",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1214:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1214:18"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseMapKey",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:587:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:587:18"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseMapKeyValue",
       "componentType": "github.com/goccy/go-yaml/parser.TokenGroup",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:566:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:566:18"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseScalarValue",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:271:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:271:18"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseTagValue",
       "componentType": "github.com/goccy/go-yaml/token.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:985:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:985:18"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseToken",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:176:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:176:18"
     },
     {
       "method": "github.com/goccy/go-yaml/ast.Merge",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2354:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2354:6"
     },
     {
       "method": "github.com/goccy/go-yaml/ast.Walk",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2161:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2161:6"
     },
     {
       "method": "github.com/goccy/go-yaml/ast.walkComment",
       "componentType": "github.com/goccy/go-yaml/ast.BaseNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2226:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2226:6"
     },
     {
       "method": "github.com/goccy/go-yaml/internal/format.getFirstToken",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:134:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:134:6"
     },
     {
       "method": "github.com/goccy/go-yaml/internal/format.hasComment",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:48:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:48:6"
     },
     {
       "method": "github.com/goccy/go-yaml/parser.createDocumentTokens",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:617:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:617:6"
     },
     {
       "method": "(*github.com/goccy/go-yaml.Decoder).decodeByUnmarshaler",
       "componentType": "github.com/goccy/go-yaml/ast.Node",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:766:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:766:19"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseMapValue",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:721:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:721:18"
     },
     {
       "method": "(*github.com/goccy/go-yaml/parser.parser).parseSequenceValue",
       "componentType": "github.com/goccy/go-yaml/parser.Token",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1129:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1129:18"
     }
   ],
   "triggeredTraversals": [
@@ -2023,878 +2023,878 @@
       "func": "(*github.com/goccy/go-yaml.Decoder).DecodeContext",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1968:27",
-        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1973:42"
+        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1968:27",
+        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1973:42"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1999:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1999:21"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).castToTime",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37",
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26"
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37",
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1232:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1232:25"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1093:28",
-        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1100:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
+        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1093:28",
+        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1100:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1118:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1118:26"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).decode",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1968:27",
-        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1973:42",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
+        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1968:27",
+        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1973:42",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1975:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1975:25"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).decodeArray",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getArrayNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:605:26",
-        "(*github.com/goccy/go-yaml/ast.ArrayNodeIter).Value (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1538:17",
-        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1093:28",
-        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1100:36"
+        "(*github.com/goccy/go-yaml.Decoder).getArrayNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:605:26",
+        "(*github.com/goccy/go-yaml/ast.ArrayNodeIter).Value (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1538:17",
+        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1093:28",
+        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1100:36"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1559:44"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1559:44"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).decodeMap",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17",
-        "(*github.com/goccy/go-yaml.Decoder).validateDuplicateKey (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1661:25"
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17",
+        "(*github.com/goccy/go-yaml.Decoder).validateDuplicateKey (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1661:25"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1738:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1738:25"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).decodeMapItem",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36"
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1638:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1638:28"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).decodeMapSlice",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36"
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1688:30"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1688:30"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).decodeSlice",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getArrayNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:605:26",
-        "(*github.com/goccy/go-yaml/ast.ArrayNodeIter).Value (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1538:17",
-        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1093:28",
-        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1100:36"
+        "(*github.com/goccy/go-yaml.Decoder).getArrayNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:605:26",
+        "(*github.com/goccy/go-yaml/ast.ArrayNodeIter).Value (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1538:17",
+        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1093:28",
+        "(*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1100:36"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1604:43"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1604:43"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).decodeStruct",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1418:28",
-        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1363:39",
-        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1365:94",
-        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1477:43"
+        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1418:28",
+        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1363:39",
+        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1365:94",
+        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1477:43"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1387:49"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1387:49"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).decodeValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37",
-        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1418:28"
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37",
+        "(*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1418:28"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:906:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:906:26"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).deleteStructKeys",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/goccy/go-yaml.structFieldMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/struct.go:121:32"
+        "github.com/goccy/go-yaml.structFieldMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/struct.go:121:32"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:691:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:691:26"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).getMapNode",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26"
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:560:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:560:22"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).keyToNodeMap",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1145:35"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1145:35"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).mapKeyNodeToString",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37",
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26"
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37",
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:120:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:120:27"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).nodeToValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37",
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26"
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37",
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:370:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:370:27"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).setToMapValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).KeyValue (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1178:17",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).KeyValue (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1178:17",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:150:30"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:150:30"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Decoder).setToOrderedMapValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).KeyValue (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1178:17",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
-        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
+        "(*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).KeyValue (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1178:17",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36",
+        "(*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:195:37"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:195:37"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).encodeArray",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:631:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:631:29"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).encodeByMarshaler",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:305:46",
-        "(*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:311:50",
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
+        "(*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:305:46",
+        "(*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:311:50",
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:390:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:390:23"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).encodeMap",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
-        "(*github.com/goccy/go-yaml.Encoder).getSmartAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:1072:39"
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
+        "(*github.com/goccy/go-yaml.Encoder).getSmartAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:1072:39"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:694:32"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:694:32"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).encodeMapItem",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:643:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:643:29"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).encodeMapSlice",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:663:34"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:663:34"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).encodeSlice",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:614:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:614:29"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).encodeStruct",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
-        "github.com/goccy/go-yaml.structFieldMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/struct.go:121:32",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
-        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17"
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
+        "github.com/goccy/go-yaml.structFieldMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/struct.go:121:32",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17",
+        "(*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:907:33"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:907:33"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).encodeValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
-        "(*github.com/goccy/go-yaml.Encoder).existsTypeInCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:292:38",
-        "(*github.com/goccy/go-yaml.Encoder).existsTypeInCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:298:42",
-        "(*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:305:46"
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
+        "(*github.com/goccy/go-yaml.Encoder).existsTypeInCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:292:38",
+        "(*github.com/goccy/go-yaml.Encoder).existsTypeInCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:298:42",
+        "(*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:305:46"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:448:35"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:448:35"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).isOmittedByOmitEmptyTag",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:830:33"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:830:33"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).isOmittedByOmitZero",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:765:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:765:29"
     },
     {
       "func": "(*github.com/goccy/go-yaml.Encoder).toPointer",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:1007:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:1007:21"
     },
     {
       "func": "(*github.com/goccy/go-yaml.indexAllNode).filter",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:710:34"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:710:34"
     },
     {
       "func": "(*github.com/goccy/go-yaml.indexAllNode).replace",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:733:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:733:28"
     },
     {
       "func": "(*github.com/goccy/go-yaml.indexNode).filter",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:646:33"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:646:33"
     },
     {
       "func": "(*github.com/goccy/go-yaml.indexNode).replace",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:667:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:667:27"
     },
     {
       "func": "(*github.com/goccy/go-yaml.recursiveNode).filterNode",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:765:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:765:28"
     },
     {
       "func": "(*github.com/goccy/go-yaml.recursiveNode).replaceNode",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:806:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:806:27"
     },
     {
       "func": "(*github.com/goccy/go-yaml.selectorNode).filter",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.selectorNode).filter (array index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:541:28"
+        "(*github.com/goccy/go-yaml.selectorNode).filter (array index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:541:28"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:550:36"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:550:36"
     },
     {
       "func": "(*github.com/goccy/go-yaml.selectorNode).replace",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:597:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:597:31"
     },
     {
       "func": "(*github.com/goccy/go-yaml.selectorNode).replaceMapValue",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:586:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:586:28"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.MappingNode).AddColumn",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1243:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1243:18"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.MappingNode).SetIsFlowStyle",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1221:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1221:23"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.MappingNode).blockStyleString",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1262:39"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1262:39"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.MappingNode).flowStyleString",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1250:56"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1250:56"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.MappingValueNode).AddColumn",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1399:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1399:18"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.MappingValueNode).SetIsFlowStyle",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1411:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1411:23"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.MappingValueNode).String",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1426:14"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1426:14"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.SequenceNode).AddColumn",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1617:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1617:18"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.SequenceNode).SetIsFlowStyle",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1590:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1590:24"
     },
     {
       "func": "(*github.com/goccy/go-yaml/ast.parentFinder).walk",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2276:16"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2276:16"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAnchor",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:402:41"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:402:41"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatDirective",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:343:41"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:343:41"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatDocument",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:297:41"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:297:41"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatMapping",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:361:30"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:361:30"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatMappingKey",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:375:41"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:375:41"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatMappingValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:338:93"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:338:93"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatNode",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:426:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:426:26"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatSequence",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:387:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:387:22"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatSequenceEntry",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:398:117"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:398:117"
     },
     {
       "func": "(*github.com/goccy/go-yaml/internal/format.Formatter).formatTag",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
-        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27",
+        "(*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:371:41"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:371:41"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.Token).Column",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:115:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:115:23"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.Token).Line",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:105:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:105:21"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.Token).RawToken",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:75:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:75:25"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.Token).Type",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:85:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:85:26"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.Token).dump",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:140:14"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:140:14"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.TokenGroup).Column",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:194:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:194:27"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.TokenGroup).Line",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:187:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:187:25"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.TokenGroup).RawToken",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:180:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:180:29"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.TokenGroup).TokenType",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:201:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:201:25"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.TokenGroup).dump",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:171:10"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:171:10"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).mapKeyText",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:710:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:710:22"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseAlias",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:899:38"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:899:38"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseAnchor",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
-        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
+        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:848:34"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:848:34"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseAnchorName",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:878:39"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:878:39"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseComment",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
-        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
+        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1298:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1298:27"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseDirective",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
+        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1216:40"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1216:40"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseDirectiveName",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1282:42"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1282:42"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseFlowMap",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26",
-        "(*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17",
-        "(*github.com/goccy/go-yaml/parser.parser).validateMapKey (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:643:28"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26",
+        "(*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17",
+        "(*github.com/goccy/go-yaml/parser.parser).validateMapKey (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:643:28"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:362:36"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:362:36"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseFlowSequence",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
-        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
+        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1057:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1057:29"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseLiteral",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:926:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:926:28"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseMap",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17",
-        "(*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26"
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17",
+        "(*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:449:34"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:449:34"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseMapKey",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17",
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.parser).validateMapKey (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:643:28"
+        "(*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17",
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.parser).validateMapKey (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:643:28"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:605:36"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:605:36"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseMapKeyValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17",
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.parser).validateMapKey (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:643:28",
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18"
+        "(*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17",
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.parser).validateMapKey (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:643:28",
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:574:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:574:27"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseMapValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26",
-        "(*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26",
-        "(*github.com/goccy/go-yaml/parser.context).addToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:178:22"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26",
+        "(*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26",
+        "(*github.com/goccy/go-yaml/parser.context).addToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:178:22"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:760:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:760:31"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseScalarTag",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:939:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:939:24"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseScalarValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
-        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
+        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:275:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:275:24"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseSequence",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47",
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26",
-        "(*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26"
+        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47",
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26",
+        "(*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1097:37"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1097:37"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseSequenceValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26",
-        "(*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26",
-        "(*github.com/goccy/go-yaml/parser.context).addToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:178:22"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26",
+        "(*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26",
+        "(*github.com/goccy/go-yaml/parser.context).addToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:178:22"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1159:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1159:31"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseTag",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:972:32"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:972:32"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseTagValue",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47",
-        "github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47",
+        "github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26",
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:995:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:995:25"
     },
     {
       "func": "(*github.com/goccy/go-yaml/parser.parser).parseToken",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
-        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
-        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
-        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
+        "(*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18",
+        "(*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32",
+        "(*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26",
+        "(*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:179:20"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:179:20"
     },
     {
       "func": "github.com/goccy/go-yaml.JSONToYAML",
       "via": "input buffer",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:256:32"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:256:32"
     },
     {
       "func": "github.com/goccy/go-yaml.Unmarshal",
       "via": "input buffer",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:195:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:195:29"
     },
     {
       "func": "github.com/goccy/go-yaml.UnmarshalContext",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1968:27",
-        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1973:42"
+        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1968:27",
+        "(*github.com/goccy/go-yaml.Decoder).decode (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1973:42"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:207:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:207:29"
     },
     {
       "func": "github.com/goccy/go-yaml.UnmarshalWithOptions",
       "via": "input buffer",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:201:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:201:25"
     },
     {
       "func": "github.com/goccy/go-yaml.YAMLToJSON",
       "via": "input buffer",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:243:32"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:243:32"
     },
     {
       "func": "github.com/goccy/go-yaml/ast.Walk",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2169:14"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2169:14"
     },
     {
       "func": "github.com/goccy/go-yaml/ast.walkComment",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2233:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2233:6"
     },
     {
       "func": "github.com/goccy/go-yaml/internal/format.getFirstToken",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:143:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:143:23"
     },
     {
       "func": "github.com/goccy/go-yaml/internal/format.hasComment",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:54:20"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:54:20"
     },
     {
       "func": "github.com/goccy/go-yaml/parser.createDocumentTokens",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:655:36"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:655:36"
     }
   ],
   "entryPoints": 451

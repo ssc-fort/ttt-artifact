@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/PDF/nuget/PDFsharp/results/ttt-analysis.txt",
+  "match": "composite PdfSharp.Pdf.PdfArray -> PdfItem [INDIRECT] (_elements via ArrayElements); triggered object-parser traversal reachable from PdfReader.Open that descends once per nested array.",
+  "note": "Built from the .NET TTT finding above on PDFsharp 6.5.0: a valid PDF-1.4 file whose Catalog carries /X with an array nested n deep ([[[...0...]]]), opened by PdfReader.Open (AGPL license accepted via PdfSharpLicense.SetAgplLicense). RESULT: CRASH — PDFsharp's object parser recurses once per array nesting level with no depth cap and overflows the stack (uncatchable StackOverflowException, process abort, exit 134) at ~level 9,447. This is an unguarded recursive descent: a real denial-of-service. Same nested-array payload family as the mvn pdfbox / npm pdf-lib / pypi pypdf / go pdfcpu instances."
+}

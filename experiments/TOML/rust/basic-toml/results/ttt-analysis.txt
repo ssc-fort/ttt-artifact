@@ -1,0 +1,66 @@
+crate basic_toml
+
+TOPOLOGY: types that can contain themselves
+  de::E
+      via Array.0: std::vec::Vec<de::Value<'a>> -> de::Value
+      via InlineTable.0: std::vec::Vec<((tokens::Span, std::borrow::Cow<'a, str>), de::Value<'a>)> -> de::Value
+      via DottedTable.0: std::vec::Vec<((tokens::Span, std::borrow::Cow<'a, str>), de::Value<'a>)> -> de::Value
+      drop: compiler-generated, recursive
+  de::Value
+      via e: de::E<'a> -> de::E
+      drop: compiler-generated, recursive
+      returned by public: <de::Value<'de> as serde::de::IntoDeserializer<'de, std::boxed::Box<de::Error>>>::into_deserializer
+  ser::State
+      via Table.parent: &'a ser::State<'a> -> ser::State
+      via Array.parent: &'a ser::State<'a> -> ser::State
+      drop: compiler-generated, recursive
+      returned by public: <ser::State<'a> as std::clone::Clone>::clone
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: de::Deserializer::<'a>::add_dotted_key passes a part of its argument to de::Deserializer::<'a>::add_dotted_key
+      trigger (input-taking entry): <&mut de::Deserializer<'de> as serde::Deserializer<'de>>::deserialize_any -> de::Deserializer::<'a>::tables -> de::Deserializer::<'a>::add_dotted_key
+      de::Deserializer::<'a>::add_dotted_key  (src/de.rs:1325-1370)
+          recurses at  src/de.rs:1344  self.add_dotted_key(key_parts, value, v)
+          recurses at  src/de.rs:1367  self.add_dotted_key(key_parts, value, v)
+  #2 [A: child-passing traversal]
+      evidence: ser::Serializer::<'a>::emit_key_part passes a part of its argument to ser::Serializer::<'a>::emit_key_part
+      trigger (input-taking entry): <&'b mut ser::Serializer<'a> as serde::Serializer>::serialize_str -> ser::Serializer::<'a>::emit_key -> ser::Serializer::<'a>::do_emit_key -> ser::Serializer::<'a>::emit_table_header -> ser::Serializer::<'a>::emit_key_part
+      ser::Serializer::<'a>::emit_key_part  (src/ser.rs:265-284)
+          recurses at  src/ser.rs:267  self.emit_key_part(parent)
+          recurses at  src/ser.rs:276  self.emit_key_part(parent)
+  #3 [A: child-passing traversal]
+      evidence: ser::Serializer::<'a>::emit_table_header passes a part of its argument to ser::Serializer::<'a>::emit_table_header
+      trigger (input-taking entry): <&'b mut ser::Serializer<'a> as serde::Serializer>::serialize_str -> ser::Serializer::<'a>::emit_key -> ser::Serializer::<'a>::do_emit_key -> ser::Serializer::<'a>::emit_table_header
+      ser::Serializer::<'a>::emit_table_header  (src/ser.rs:201-263)
+          recurses at  src/ser.rs:226  self.emit_table_header(parent)
+  #4 [A: child-passing traversal]
+      evidence: ser::Serializer::<'a>::do_emit_key passes a part of its argument to ser::Serializer::<'a>::do_emit_key
+      trigger (input-taking entry): <&'b mut ser::Serializer<'a> as serde::Serializer>::serialize_str -> ser::Serializer::<'a>::emit_key -> ser::Serializer::<'a>::do_emit_key
+      ser::Serializer::<'a>::do_emit_key  (src/ser.rs:112-146)
+          recurses at  src/ser.rs:123  self.do_emit_key(parent)
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::Deserializer<'de> as serde::Deserializer<'de>>::deserialize_any -> de::Deserializer::<'a>::tables -> de::Deserializer::<'a>::line -> de::Deserializer::<'a>::key_value -> de::Deserializer::<'a>::value -> de::Deserializer::<'a>::array
+      de::Deserializer::<'a>::array  (src/de.rs:1267-1295)
+          recurses at  src/de.rs:1285  self.value()
+      de::Deserializer::<'a>::inline_table  (src/de.rs:1242-1263)
+          recurses at  src/de.rs:1253  self.value()
+      de::Deserializer::<'a>::value  (src/de.rs:996-1042)
+          recurses at  src/de.rs:1024  self.array()
+          recurses at  src/de.rs:1017  self.inline_table()
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <de::MapVisitor<'de, 'b> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <de::MapVisitor<'de, 'b> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:505-514)
+          recurses at  src/de.rs:513  visitor.visit_newtype_struct(self)
+      <de::MapVisitor<'de, 'b> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:498-503)
+          recurses at  src/de.rs:502  visitor.visit_some(self)
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <de::ValueDeserializer<'de> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <de::ValueDeserializer<'de> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:689-698)
+          recurses at  src/de.rs:697  visitor.visit_newtype_struct(self)
+      <de::ValueDeserializer<'de> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:661-666)
+          recurses at  src/de.rs:665  visitor.visit_some(self)
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&'b mut ser::Serializer<'a> as serde::Serializer>::serialize_bytes
+      <&'b mut ser::Serializer<'a> as serde::Serializer>::serialize_bytes  (src/ser.rs:380-382)
+          recurses at  src/ser.rs:381  value.serialize(self)

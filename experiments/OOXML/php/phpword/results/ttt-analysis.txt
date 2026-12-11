@@ -1,0 +1,235 @@
+TTT static analysis: phpoffice-phpword-1.4.0
+========================================
+322 classes, 1852 callables, 9108 call edges, 720 entry points
+38 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #34  [A (structure walk)]  mutual recursion  (86 members)
+    \PhpOffice\PhpWord\Writer\ODText\Part\Styles::writeMaster   (Styles.php:253)
+    \PhpOffice\PhpWord\Writer\Word2007\Part\WebSettings::write   (WebSettings.php:31)
+    \PhpOffice\PhpWord\Writer\Word2007\Part\Styles::writeParagraphStyle   (Styles.php:238)
+    \PhpOffice\PhpWord\Writer\Word2007\Part\Styles::writeFontStyle   (Styles.php:172)
+    \PhpOffice\PhpWord\Writer\Word2007\Part\Styles::writeDefaultStyles   (Styles.php:83)
+    \PhpOffice\PhpWord\Writer\Word2007\Part\Styles::write   (Styles.php:44)
+    \PhpOffice\PhpWord\Writer\Word2007\Part\Settings::writeSetting   (Settings.php:77)
+    \PhpOffice\PhpWord\Writer\Word2007\Part\Settings::write   (Settings.php:45)
+    ... +78 more
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions:
+    L187: count($arrStyle) > 1
+    L58: count($styles) > 0
+    L108: count($cells) === 0
+    L124: count($styles) > 0
+    L51: $depth > 0
+
+CYCLE #4  [B (recursive descent)]  mutual recursion  (59 members)
+    \PhpOffice\PhpWord\Style\TablePosition::__construct   (TablePosition.php:160)
+    \PhpOffice\PhpWord\Style\Table::setPosition   (Table.php:724)
+    \PhpOffice\PhpWord\Style\Table::setShading   (Table.php:556)
+    \PhpOffice\PhpWord\Style\Table::setBgColor   (Table.php:240)
+    \PhpOffice\PhpWord\Style\Table::__construct   (Table.php:178)
+    \PhpOffice\PhpWord\Style\Spacing::__construct   (Spacing.php:64)
+    \PhpOffice\PhpWord\Style\Shape::setExtrusion   (Shape.php:258)
+    \PhpOffice\PhpWord\Style\Shape::setShadow   (Shape.php:234)
+    ... +51 more
+  reachable from: \PhpOffice\PhpWord\Style\TablePosition::__construct, \PhpOffice\PhpWord\Style\Table::setPosition, \PhpOffice\PhpWord\Style\Table::setShading, \PhpOffice\PhpWord\Style\Table::setBgColor
+  guard-like conditions: none found
+
+CYCLE #14  [B (recursive descent)]  mutual recursion  (8 members)
+    \PhpOffice\PhpWord\Reader\RTF\Document::markNewline   (Document.php:221)
+    \PhpOffice\PhpWord\Reader\RTF\Document::markBackslash   (Document.php:206)
+    \PhpOffice\PhpWord\Reader\RTF\Document::markClosing   (Document.php:197)
+    \PhpOffice\PhpWord\Reader\RTF\Document::parseControl   (Document.php:316)
+    \PhpOffice\PhpWord\Reader\RTF\Document::flushControl   (Document.php:247)
+    \PhpOffice\PhpWord\Reader\RTF\Document::flush   (Document.php:233)
+    \PhpOffice\PhpWord\Reader\RTF\Document::markOpening   (Document.php:188)
+    \PhpOffice\PhpWord\Reader\RTF\Document::read   (Document.php:137)
+  reachable from: \PhpOffice\PhpWord\Reader\RTF\Document::read
+  guard-like conditions: none found
+
+CYCLE #18  [A (structure walk)]  mutual recursion  (4 members)
+    \PhpOffice\PhpWord\Reader\Word2007\Document::readWSectPrNode   (Document.php:166)
+    \PhpOffice\PhpWord\Reader\Word2007\Document::readWPNode   (Document.php:143)
+    \PhpOffice\PhpWord\Reader\Word2007\Document::readHeaderFooter   (Document.php:69)
+    \PhpOffice\PhpWord\Reader\Word2007\Document::read   (Document.php:45)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Document::read
+  guard-like conditions: none found
+
+CYCLE #6  [A (structure walk)]  mutual recursion  (2 members)
+    \PhpOffice\PhpWord\Element\Comment::setStartElement   (Comment.php:84)
+    \PhpOffice\PhpWord\Element\AbstractElement::setCommentRangeStart   (AbstractElement.php:314)
+  reachable from: \PhpOffice\PhpWord\Element\Comment::setStartElement, \PhpOffice\PhpWord\Element\AbstractElement::setCommentRangeStart
+  guard-like conditions: none found
+
+CYCLE #7  [A (structure walk)]  mutual recursion  (2 members)
+    \PhpOffice\PhpWord\Element\Comment::setEndElement   (Comment.php:103)
+    \PhpOffice\PhpWord\Element\AbstractElement::setCommentRangeEnd   (AbstractElement.php:358)
+  reachable from: \PhpOffice\PhpWord\Element\Comment::setEndElement, \PhpOffice\PhpWord\Element\AbstractElement::setCommentRangeEnd
+  guard-like conditions: none found
+
+CYCLE #8  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpWord\Element\TextRun::getText   (TextRun.php:83)
+    \PhpOffice\PhpWord\Element\ListItem::getText   (ListItem.php:109)
+  reachable from: \PhpOffice\PhpWord\IOFactory::extractVariables
+  guard-like conditions: none found
+
+CYCLE #11  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpWord\Shared\Html::parseChildNodes   (Html.php:287)
+    \PhpOffice\PhpWord\Shared\Html::parseNode   (Html.php:195)
+  reachable from: \PhpOffice\PhpWord\Shared\Html::addHtml
+  guard-like conditions: none found
+
+CYCLE #16  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpWord\Reader\Word2007\AbstractPart::readRunChild   (AbstractPart.php:498)
+    \PhpOffice\PhpWord\Reader\Word2007\AbstractPart::readRun   (AbstractPart.php:464)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Document::read, \PhpOffice\PhpWord\Reader\Word2007\Comments::read
+  guard-like conditions: none found
+
+CYCLE #27  [A (structure walk)]  mutual recursion  (2 members)
+    \PhpOffice\PhpWord\Writer\EPub3\Part\ContentXhtml::writeTextElement   (ContentXhtml.php:94)
+    \PhpOffice\PhpWord\Writer\EPub3\Part\ContentXhtml::writeTextRun   (ContentXhtml.php:111)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions: none found
+
+CYCLE #36  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpWord\Writer\PDF::save   (PDF.php:79)
+    \PhpOffice\PhpWord\PhpWord::save   (PhpWord.php:337)
+  reachable from: \PhpOffice\PhpWord\Writer\PDF::save, \PhpOffice\PhpWord\PhpWord::save
+  guard-like conditions: none found
+
+CYCLE #0  [B (recursive descent)]  self-recursive  (1 members)
+    \PclZip::privDirCheck   (pclzip.lib.php:4736)
+  reachable from: \PclZip::privDirCheck
+  guard-like conditions: none found
+
+CYCLE #1  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Shared\ZipArchive::extractTo   (ZipArchive.php:194)
+  reachable from: \PhpOffice\PhpWord\Shared\ZipArchive::extractTo
+  guard-like conditions: none found
+
+CYCLE #2  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Shared\ZipArchive::close   (ZipArchive.php:168)
+  reachable from: \PhpOffice\PhpWord\Writer\EPub3::save
+  guard-like conditions: none found
+
+CYCLE #3  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Style\Font::getLineHeight   (Font.php:792)
+  reachable from: \PhpOffice\PhpWord\Style\AbstractStyle::setStyleValue
+  guard-like conditions: none found
+
+CYCLE #5  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Shared\ZipArchive::getFromName   (ZipArchive.php:214)
+  reachable from: \PhpOffice\PhpWord\Shared\ZipArchive::getFromName
+  guard-like conditions: none found
+
+CYCLE #9  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Element\TOC::getTitles   (TOC.php:90)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions:
+    L100: $this->minDepth > $depth
+    L103: $this->maxDepth != 0 && $this->maxDepth < $depth
+
+CYCLE #10  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Element\Table::addCell   (Table.php:84)
+  reachable from: \PhpOffice\PhpWord\Element\Table::addCell
+  guard-like conditions: none found
+
+CYCLE #12  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Shared\XMLReader::getAttribute   (XMLReader.php:171)
+  reachable from: \PhpOffice\PhpWord\Shared\XMLReader::getAttribute
+  guard-like conditions: none found
+
+CYCLE #13  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Reader\ODText\Content::processNodes   (Content.php:57)
+  reachable from: \PhpOffice\PhpWord\Reader\ODText\Content::processNodes
+  guard-like conditions: none found
+
+CYCLE #15  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Shared\XMLReader::registerNamespace   (XMLReader.php:134)
+  reachable from: \PhpOffice\PhpWord\Shared\XMLReader::registerNamespace
+  guard-like conditions: none found
+
+CYCLE #17  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Reader\Word2007\AbstractPart::readTable   (AbstractPart.php:639)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Document::read
+  guard-like conditions: none found
+
+CYCLE #19  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Reader\Word2007\Settings::setThemeFontLang   (Settings.php:82)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Settings::read
+  guard-like conditions: none found
+
+CYCLE #20  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Reader\Word2007\Settings::setZoom   (Settings.php:130)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Settings::read
+  guard-like conditions: none found
+
+CYCLE #21  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Reader\Word2007\Settings::setRevisionView   (Settings.php:143)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Settings::read
+  guard-like conditions: none found
+
+CYCLE #22  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Reader\Word2007\Settings::setConsecutiveHyphenLimit   (Settings.php:154)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Settings::read
+  guard-like conditions: none found
+
+CYCLE #23  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Reader\Word2007\Settings::setHyphenationZone   (Settings.php:163)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Settings::read
+  guard-like conditions: none found
+
+CYCLE #24  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Reader\Word2007\Settings::read   (Settings.php:54)
+  reachable from: \PhpOffice\PhpWord\Reader\Word2007\Settings::read
+  guard-like conditions: none found
+
+CYCLE #25  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\IOFactory::load   (IOFactory.php:87)
+  reachable from: \PhpOffice\PhpWord\IOFactory::load
+  guard-like conditions: none found
+
+CYCLE #26  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Writer\HTML\Element\Text::getParagraphStyle   (Text.php:214)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions: none found
+
+CYCLE #28  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Writer\ODText\Part\Content::getContainerStyle   (Content.php:266)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions: none found
+
+CYCLE #29  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Writer\Word2007\Part\Settings::getSettings   (Settings.php:101)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions: none found
+
+CYCLE #30  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Writer\RTF::getColorTable   (RTF.php:99)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions: none found
+
+CYCLE #31  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Writer\RTF::getFontTable   (RTF.php:89)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions: none found
+
+CYCLE #32  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Writer\RTF\Element\Field::write   (Field.php:33)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions: none found
+
+CYCLE #33  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Writer\ODText\Part\Content::collectTrackedChanges   (Content.php:408)
+  reachable from: \PhpOffice\PhpWord\TemplateProcessor::setComplexValue
+  guard-like conditions: none found
+
+CYCLE #35  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpWord\Writer\AbstractWriter::deleteDir   (AbstractWriter.php:396)
+  reachable from: \PhpOffice\PhpWord\Writer\EPub3::save
+  guard-like conditions: none found
+
+CYCLE #38  [B (recursive descent)]  self-recursive  (1 members)
+    \PclZip::privFileDescrExpand   (pclzip.lib.php:1961)
+  reachable from: \PclZip::privFileDescrExpand
+  guard-like conditions: none found
+

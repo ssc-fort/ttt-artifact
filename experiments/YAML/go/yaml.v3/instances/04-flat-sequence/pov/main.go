@@ -19,7 +19,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

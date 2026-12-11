@@ -3,7 +3,7 @@
 - **pov**: `TTF/mvn/fontbox/instances/01-composite-glyph-dag/pov`
 - **timestamp**: 2026-09-21T20:25:08+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.fontbox.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.fontbox.Main`)
 
 ## trace
 

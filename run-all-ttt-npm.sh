@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # run-all-ttt-npm.sh — run every experiments/<format>/npm/<pkg>/run-ttt.sh, i.e. the Jelly-backed
-# JS TTT analysis (npm/ttt_js.js) for each npm package, writing each package's
+# JS TTT analysis (ttt/npm/ttt_js.js) for each npm package, writing each package's
 # results/ttt-analysis.txt + results/findings.json in place. Needs node + npm; skips gracefully (exit 0) if node is
 # absent. Each per-package run-ttt.sh exits non-zero when it finds a triggered traversal — that is a
 # RESULT, not a failure — so this orchestrator does not abort on it; it reports per package from the

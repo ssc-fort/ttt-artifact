@@ -1,7 +1,7 @@
 # 01 — nested-groups  (NPM PoV)
 
 > **kind = manual** — hand-crafted for the net-new SVG format.
-> Node PoV on `svgson` via the shared harness (`npm/pov-runner.js`). Run `node pov/main.js`
+> Node PoV on `svgson` via the shared harness (`ttt/npm/pov-runner.js`). Run `node pov/main.js`
 > or `./run-all-povs-npm.sh svgson`.
 
 ## 1. What it does

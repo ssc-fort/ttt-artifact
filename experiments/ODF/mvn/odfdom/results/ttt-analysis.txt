@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/ODF/mvn/odfdom/lib/odfdom-java-0.12.0.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/ODF/mvn/odfdom/lib/odfdom-java-0.12.0.jar
 time: 73.9 s
 ==================================================================
 
@@ -3067,5 +3067,5 @@ TRIGGER   — traversals reachable from the entry point  [863]
   TriggeredTraversal[<com.github.benmanes.caffeine.cache.BoundedLocalCache$ValueSpliterator$lambda_forEachRemaining_0__194: void accept(java.lang.Object)>  reachable from loadDocument  (depth 21)]
       path: loadDocument -> loadPackage -> <init> -> close -> close -> next -> getTail -> as -> asInternal -> findExistingView -> isValid -> getTriple -> contains -> contains -> graphBaseContains -> containsMatch -> containsMatch -> tryAdvance -> accept -> lambda$tryAdvance$1 -> accept
 
-$ARTIFACT_ROOT/experiments/ODF/mvn/odfdom/lib/odfdom-java-0.12.0.jar time= 73.9s  topology=413   methods(composite)=8612  traversals=863  triggered=863
-wrote findings JSON to $ARTIFACT_ROOT/experiments/ODF/mvn/odfdom/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/ODF/mvn/odfdom/lib/odfdom-java-0.12.0.jar time= 73.9s  topology=413   methods(composite)=8612  traversals=863  triggered=863
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/ODF/mvn/odfdom/results/findings.json

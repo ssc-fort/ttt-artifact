@@ -5,7 +5,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$HERE/../../../.." && pwd)"
-cd "$ROOT"
+cd "$ROOT/ttt/mvn"
 
 echo "[1/3] building + installing the analyzer (if needed)…"
 [ -f target/ttt-analysis.jar ] || mvn -q -DskipTests package

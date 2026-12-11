@@ -3,7 +3,7 @@
 - **pov**: `ODF/pypi/odfpy/instances/02-wide-paragraphs/pov`
 - **timestamp**: 2026-08-13T10:48:21+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/ODF/pypi/odfpy/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/ODF/pypi/odfpy/.venv/bin/python`)
 
 ## trace
 

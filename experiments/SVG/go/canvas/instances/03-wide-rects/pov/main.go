@@ -20,7 +20,7 @@ import (
 
 	"github.com/tdewolff/canvas"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

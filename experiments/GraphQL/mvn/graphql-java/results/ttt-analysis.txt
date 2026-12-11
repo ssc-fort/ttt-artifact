@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/GraphQL/mvn/graphql-java/lib/graphql-java-24.1.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/GraphQL/mvn/graphql-java/lib/graphql-java-24.1.jar
 time: 88.3 s
 ==================================================================
 
@@ -8399,5 +8399,5 @@ TRIGGER   — traversals reachable from the entry point  [2643]
   TriggeredTraversal[<graphql.schema.idl.SchemaGeneratorDirectiveHelper$lambda_onScalar_14__743: graphql.schema.idl.SchemaDirectiveWiringEnvironment apply(graphql.schema.GraphQLDirectiveContainer,java.util.List,java.util.List,graphql.schema.GraphQLAppliedDirective,graphql.schema.GraphQLDirective)>  reachable from transform  (depth 28)]
       path: transform -> preparsedDocumentProvider -> assertNotNull -> get -> apply -> apply -> apply -> lambda$executeAsync$9 -> parseValidateAndExecute -> getDocumentAsync -> apply -> lambda$parseValidateAndExecute$13 -> execute -> execute -> executeOperation -> beginExecuteOperation -> reducePreOrder -> visitPreOrder -> visitImpl -> depthFirst -> doTraverse -> traverse -> enter -> accept -> visitGraphQLScalarType -> onScalar -> wireDirectives -> apply
 
-$ARTIFACT_ROOT/experiments/GraphQL/mvn/graphql-java/lib/graphql-java-24.1.jar time= 88.3s  topology=405   methods(composite)=8620  traversals=2643  triggered=2643
-wrote findings JSON to $ARTIFACT_ROOT/experiments/GraphQL/mvn/graphql-java/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/GraphQL/mvn/graphql-java/lib/graphql-java-24.1.jar time= 88.3s  topology=405   methods(composite)=8620  traversals=2643  triggered=2643
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/GraphQL/mvn/graphql-java/results/findings.json

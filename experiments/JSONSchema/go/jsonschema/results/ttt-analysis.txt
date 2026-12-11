@@ -9,13 +9,13 @@ TOPOLOGY — composites with a shareable child edge
   v6.ValidationError  Causes             v6.ValidationError  SELF  SLICE  ALIASABLE
 
   evidence for aliasable edges:
-    v6.OutputUnit.Errors  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.ValidationError).output (load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:206:9
-    v6.Schema.AllOf  UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.dialect).getSchema (phi/phi/cycle) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/draft.go:295:8
-    v6.Schema.PatternProperties  UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.objCompiler).compileDraft4 (other) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/objcompiler.go:124:24
-    v6.Schema.dynamicAnchors  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Compiler).compileValue (call returns non-fresh) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/compiler.go:233:23
-    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Schema).validate (phi/load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:46:10
-    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).addErrors (parameter) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:846:6
-    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).validate (load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:193:8
+    v6.OutputUnit.Errors  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.ValidationError).output (load) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:206:9
+    v6.Schema.AllOf  UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.dialect).getSchema (phi/phi/cycle) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/draft.go:295:8
+    v6.Schema.PatternProperties  UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.objCompiler).compileDraft4 (other) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/objcompiler.go:124:24
+    v6.Schema.dynamicAnchors  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Compiler).compileValue (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/compiler.go:233:23
+    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Schema).validate (phi/load) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:46:10
+    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).addErrors (parameter) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:846:6
+    v6.ValidationError.Causes  ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).validate (load) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:193:8
 
 TRAVERSAL / TRIGGER — recursive functions over those types
   FUNCTION                                                             ON                  HEAP-FLOW  TRIGGERED

@@ -31,8 +31,8 @@ import (
 	"golang.org/x/image/font/sfnt"
 	"golang.org/x/image/math/fixed"
 
-	"go-ttt/escalate"
-	"go-ttt/ttfgen"
+	"github.com/ssc-fort/go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/ttfgen"
 )
 
 var (

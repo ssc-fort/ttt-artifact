@@ -3,7 +3,7 @@
 - **pov**: `CBOR/mvn/jackson-cbor/instances/04-flat-array/pov`
 - **timestamp**: 2026-08-12T22:23:58+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.cbor.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.cbor.Main`)
 
 ## trace
 

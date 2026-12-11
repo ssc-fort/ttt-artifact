@@ -4,7 +4,7 @@
 # experiments/<format>/pypi/<pkg>/, skipping any already analysed.
 #
 # Each such folder ships a run-ttt.sh that creates a venv, installs the target package + PyCG, runs
-# the PyCG-based analyzer (pypi/ttt_pycg.py, --infer-topology) and writes
+# the PyCG-based analyzer (ttt/pypi/ttt_pycg.py, --infer-topology) and writes
 # results/ttt-analysis.txt (+ results/findings.json). Needs python3 (no JDK/Maven). If python3 is not
 # on PATH the script skips gracefully (exit 0).
 #

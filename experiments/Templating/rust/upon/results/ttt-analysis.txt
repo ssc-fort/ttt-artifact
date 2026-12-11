@@ -1,0 +1,117 @@
+crate upon
+
+TOPOLOGY: types that can contain themselves
+  fmt::Formatter
+      via buf: &'a mut (dyn std::fmt::Write + 'a) -> fmt::Formatter
+      drop: compiler-generated, recursive
+  value::Value
+      via List.0: std::vec::Vec<value::Value> -> value::Value
+      via Map.0: std::collections::BTreeMap<std::string::String, value::Value> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: functions::args::<impl functions::FunctionArg for std::vec::Vec<value::Value>>::from_value, functions::args::<impl functions::FunctionArg for std::collections::BTreeMap<std::string::String, value::Value>>::from_value, functions::args::<impl functions::FunctionArg for value::Value>::from_value, <T as functions::FunctionReturn>::to_value, <std::result::Result<T, E> as functions::FunctionReturn>::to_value (+26 more in the json)
+  types::ast::Filter
+      via args: std::option::Option<types::ast::Args> -> types::ast::Args
+      via receiver: std::boxed::Box<types::ast::Expr> -> types::ast::Expr
+      drop: compiler-generated, recursive
+  types::ast::Args
+      via values: std::vec::Vec<types::ast::BaseExpr> -> types::ast::BaseExpr
+      drop: compiler-generated, recursive
+  types::ast::Call
+      via args: std::option::Option<types::ast::Args> -> types::ast::Args
+      drop: compiler-generated, recursive
+  types::ast::Paren
+      via expr: std::boxed::Box<types::ast::Expr> -> types::ast::Expr
+      drop: compiler-generated, recursive
+  types::ast::Map
+      via items: std::vec::Vec<(types::ast::String, types::ast::BaseExpr)> -> types::ast::BaseExpr
+      drop: compiler-generated, recursive
+  types::ast::List
+      via items: std::vec::Vec<types::ast::BaseExpr> -> types::ast::BaseExpr
+      drop: compiler-generated, recursive
+  types::ast::BaseExpr
+      via List.0: types::ast::List -> types::ast::List
+      via Map.0: types::ast::Map -> types::ast::Map
+      via Paren.0: types::ast::Paren -> types::ast::Paren
+      via Call.0: types::ast::Call -> types::ast::Call
+      drop: compiler-generated, recursive
+  types::ast::Expr
+      via Base.0: types::ast::BaseExpr -> types::ast::BaseExpr
+      via Filter.0: types::ast::Filter -> types::ast::Filter
+      drop: compiler-generated, recursive
+  types::ast::With
+      via body: types::ast::Scope -> types::ast::Scope
+      drop: compiler-generated, recursive
+  types::ast::ForLoop
+      via body: types::ast::Scope -> types::ast::Scope
+      drop: compiler-generated, recursive
+  types::ast::IfElse
+      via then_branch: types::ast::Scope -> types::ast::Scope
+      via else_branch: std::option::Option<types::ast::Scope> -> types::ast::Scope
+      drop: compiler-generated, recursive
+  types::ast::Stmt
+      via IfElse.0: types::ast::IfElse -> types::ast::IfElse
+      via ForLoop.0: types::ast::ForLoop -> types::ast::ForLoop
+      via With.0: types::ast::With -> types::ast::With
+      drop: compiler-generated, recursive
+  types::ast::Scope
+      via stmts: std::vec::Vec<types::ast::Stmt> -> types::ast::Stmt
+      drop: compiler-generated, recursive
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: compile::Compiler::compile_base_expr passes a part of its argument to compile::Compiler::compile_base_expr
+      trigger (input-taking entry): Engine::<'engine>::add_template -> compile::template -> compile::Compiler::compile_template -> compile::Compiler::compile_scope -> compile::Compiler::compile_stmt -> compile::Compiler::compile_expr -> compile::Compiler::compile_base_expr
+      compile::Compiler::compile_base_expr  (src/compile/mod.rs:162-201)
+          recurses at  src/compile/mod.rs:173  self.compile_base_expr(item)
+          recurses at  src/compile/mod.rs:180  self.compile_base_expr(value)
+          recurses at  src/compile/mod.rs:193  self.compile_base_expr(arg)
+          recurses at  src/compile/mod.rs:185  self.compile_expr(*paren.expr)
+      compile::Compiler::compile_expr  (src/compile/mod.rs:134-160)
+          recurses at  src/compile/mod.rs:137  self.compile_base_expr(base_expr)
+          recurses at  src/compile/mod.rs:152  self.compile_base_expr(arg)
+          recurses at  src/compile/mod.rs:146  self.compile_expr(*receiver)
+  #2 [A: child-passing traversal]
+      evidence: compile::Compiler::compile_stmt passes a part of its argument to compile::Compiler::compile_scope
+      trigger (input-taking entry): Engine::<'engine>::add_template -> compile::template -> compile::Compiler::compile_template -> compile::Compiler::compile_scope -> compile::Compiler::compile_stmt
+      compile::Compiler::compile_stmt  (src/compile/mod.rs:59-132)
+          recurses at  src/compile/mod.rs:95  self.compile_scope(then_branch)
+          recurses at  src/compile/mod.rs:102  self.compile_scope(else_branch)
+          recurses at  src/compile/mod.rs:120  self.compile_scope(body)
+          recurses at  src/compile/mod.rs:128  self.compile_scope(body)
+      compile::Compiler::compile_scope  (src/compile/mod.rs:53-57)
+          recurses at  src/compile/mod.rs:55  self.compile_stmt(stmt)
+  #3 [A: child-passing traversal]
+      evidence: value::ser::<impl serde::Serialize for value::Value>::serialize passes a part of its argument to value::ser::<impl serde::Serialize for value::Value>::serialize
+      trigger (input-taking entry): value::ser::<impl serde::Serialize for value::Value>::serialize
+      value::ser::<impl serde::Serialize for value::Value>::serialize  (src/value/ser/mod.rs:24-44)
+          recurses at  src/value/ser/mod.rs:39  m.serialize_entry(k, v)
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <fmt::Formatter<'_> as std::fmt::Write>::write_str
+      <fmt::Formatter<'_> as std::fmt::Write>::write_str  (src/fmt.rs:117-119)
+          recurses at  src/fmt.rs:118  fmt::Write::write_str(self.buf, s)
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): Engine::<'engine>::add_template -> compile::template -> compile::parse::Parser::<'engine, 'source>::parse_template -> compile::parse::Parser::<'engine, 'source>::parse_expr -> compile::parse::Parser::<'engine, 'source>::parse_base_expr -> compile::parse::Parser::<'engine, 'source>::parse_map
+      compile::parse::Parser::<'engine, 'source>::parse_map  (src/compile/parse.rs:854-871)
+          recurses at  src/compile/parse.rs:862  self.parse_base_expr()
+      compile::parse::Parser::<'engine, 'source>::parse_list  (src/compile/parse.rs:836-851)
+          recurses at  src/compile/parse.rs:842  self.parse_base_expr()
+      compile::parse::Parser::<'engine, 'source>::parse_args  (src/compile/parse.rs:669-680)
+          recurses at  src/compile/parse.rs:672  self.parse_base_expr()
+      compile::parse::Parser::<'engine, 'source>::parse_call  (src/compile/parse.rs:580-591)
+          recurses at  src/compile/parse.rs:586  self.parse_args(span)
+      compile::parse::Parser::<'engine, 'source>::parse_base_expr  (src/compile/parse.rs:478-572)
+          recurses at  src/compile/parse.rs:558  self.parse_expr()
+          recurses at  src/compile/parse.rs:553  self.parse_map(span)
+          recurses at  src/compile/parse.rs:548  self.parse_list(span)
+          recurses at  src/compile/parse.rs:534  self.parse_call(span)
+      compile::parse::Parser::<'engine, 'source>::parse_expr  (src/compile/parse.rs:442-464)
+          recurses at  src/compile/parse.rs:443  self.parse_base_expr()
+          recurses at  src/compile/parse.rs:449  self.parse_args(span)
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <fmt::Formatter<'_> as std::fmt::Write>::write_char
+      <fmt::Formatter<'_> as std::fmt::Write>::write_char  (src/fmt.rs:122-124)
+          recurses at  src/fmt.rs:123  fmt::Write::write_char(self.buf, c)
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <fmt::Formatter<'_> as std::fmt::Write>::write_fmt
+      <fmt::Formatter<'_> as std::fmt::Write>::write_fmt  (src/fmt.rs:127-129)
+          recurses at  src/fmt.rs:128  fmt::Write::write_fmt(self.buf, args)

@@ -5,7 +5,7 @@ TOPOLOGY — composites with a shareable child edge
   ion.datagram  children  ion.bufnode  IFACE  SLICE  ALIASABLE
 
   evidence for aliasable edges:
-    ion.datagram.children  ALIASED: (*github.com/amazon-ion/ion-go/ion.datagram).Append (parameter) at $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:68:4
+    ion.datagram.children  ALIASED: (*github.com/amazon-ion/ion-go/ion.datagram).Append (parameter) at /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/buf.go:68:4
 
 TRAVERSAL / TRIGGER — recursive functions over those types
   FUNCTION                                                          ON             HEAP-FLOW  TRIGGERED
@@ -22,29 +22,29 @@ TRAVERSAL / TRIGGER — recursive functions over those types
 
 BUFFER TRAVERSAL — recursion driven by the input, not the heap
   FUNCTION                                                                  VIA                  TRIGGERED  SITE
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decode                        input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:185:21
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeBoolTo                  input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:367:40
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeDecimalTo               input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:498:40
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeFloatTo                 input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:471:40
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeIntTo                   input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:430:40
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeLobTo                   input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:622:40
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeMap                     input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:236:26
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeSlice                   input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:260:25
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeSliceTo                 input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:782:40
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeStringTo                input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:588:40
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructTo                input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:636:32
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToMap             input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:746:24
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToStruct          input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:679:25
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeSymbolTo                input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:563:40
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeTimestampTo             input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:531:41
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeTo                      input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:320:24
-  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeToStructWithAnnotation  input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:899:25
-  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeArray                   input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:357:26
-  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeMap                     input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:284:26
-  (*github.com/amazon-ion/ion-go/ion.Encoder).encodePtr                     input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:258:22
-  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeSlice                   input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:328:22
-  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeStruct                  input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:373:33
-  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeValue                   input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:233:21
-  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeWithAnnotation          input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:484:22
-  (*github.com/amazon-ion/ion-go/ion.textWriter).beginValue                 input-derived index  yes        $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/textwriter.go:315:24
-    resolves via (*github.com/amazon-ion/ion-go/ion.ctxstack).peek (slice index) at $GOMODCACHE/github.com/amazon-ion/ion-go@v1.5.0/ion/ctx.go:66:14
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decode                        input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:185:21
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeBoolTo                  input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:367:40
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeDecimalTo               input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:498:40
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeFloatTo                 input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:471:40
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeIntTo                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:430:40
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeLobTo                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:622:40
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeMap                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:236:26
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeSlice                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:260:25
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeSliceTo                 input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:782:40
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeStringTo                input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:588:40
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructTo                input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:636:32
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToMap             input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:746:24
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeStructToStruct          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:679:25
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeSymbolTo                input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:563:40
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeTimestampTo             input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:531:41
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeTo                      input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:320:24
+  (*github.com/amazon-ion/ion-go/ion.Decoder).decodeToStructWithAnnotation  input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/unmarshal.go:899:25
+  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeArray                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:357:26
+  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeMap                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:284:26
+  (*github.com/amazon-ion/ion-go/ion.Encoder).encodePtr                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:258:22
+  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeSlice                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:328:22
+  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeStruct                  input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:373:33
+  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeValue                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:233:21
+  (*github.com/amazon-ion/ion-go/ion.Encoder).encodeWithAnnotation          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/marshal.go:484:22
+  (*github.com/amazon-ion/ion-go/ion.textWriter).beginValue                 input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/textwriter.go:315:24
+    resolves via (*github.com/amazon-ion/ion-go/ion.ctxstack).peek (slice index) at /Users/rasheesh/go/pkg/mod/github.com/amazon-ion/ion-go@v1.5.0/ion/ctx.go:66:14

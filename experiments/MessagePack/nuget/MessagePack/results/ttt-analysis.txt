@@ -1,0 +1,133 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): MessagePack@3.1.12
+assemblies: MessagePack 3.1.12.0
+call graph: 2399 methods, 5963 edges (CHA)
+time: 0.3 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [19]
+  MessagePack.MessagePackSecurity/NonReflectiveObjectEqualityComparer -> System.Collections.Generic.IEqualityComparer`1 [INDIRECT] (security via MessagePackSecurity)
+  MessagePack.MessagePackSecurity/NonReflectiveObjectEqualityComparer -> System.Collections.IEqualityComparer [FIELD] (equalityComparerCache)
+  MessagePack.MessagePackSecurity/ObjectFallbackEqualityComparer -> System.Collections.Generic.IEqualityComparer`1 [INDIRECT] (security via MessagePackSecurity)
+  MessagePack.MessagePackSecurity/ObjectFallbackEqualityComparer -> System.Collections.IEqualityComparer [FIELD] (equalityComparerCache)
+  MessagePack.Resolvers.CompositeResolver/CachingResolver -> MessagePack.IFormatterResolver [ARRAY] (subResolvers)
+  MessagePack.Resolvers.StaticCompositeResolver -> MessagePack.IFormatterResolver [COLLECTION] (resolvers)
+  MessagePack.Resolvers.TypelessContractlessStandardResolver -> MessagePack.IFormatterResolver [INDIRECT] (resolverCache via ResolverCache)
+  MessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache -> MessagePack.IFormatterResolver [COLLECTION] (resolvers)
+  MessagePack.Internal.AsymmetricKeyHashTable`3/Entry -> MessagePack.Internal.AsymmetricKeyHashTable`3/Entry [FIELD] (Next)
+  MessagePack.Internal.AutomataDictionary/AutomataNode -> MessagePack.Internal.AutomataDictionary/AutomataNode [ARRAY] (nexts)
+  MessagePack.Internal.AutomataDictionary/<YieldCore>d__9 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (nexts)
+  MessagePack.Internal.AutomataDictionary/<YieldCore>d__9 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__nexts)
+  MessagePack.Internal.AutomataDictionary/<YieldCore>d__9 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  MessagePack.Internal.AutomataDictionary/<YieldCore>d__9 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap3)
+  MessagePack.Internal.ThreadsafeTypeKeyHashTable`1/Entry -> MessagePack.Internal.ThreadsafeTypeKeyHashTable`1/Entry [FIELD] (Next)
+  MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  MessagePack.Formatters.Grouping`2 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (elements)
+  MessagePack.Formatters.StaticNullableFormatter`1 -> MessagePack.Formatters.IMessagePackFormatter`1 [FIELD] (underlyingFormatter)
+
+METHODS with a composite-typed parameter  [124]
+  <MessagePack.FormatterResolverExtensions: MessagePack.Formatters.IMessagePackFormatter`1<T> GetFormatterWithVerify(MessagePack.IFormatterResolver)>
+  <MessagePack.FormatterResolverExtensions: System.Object GetFormatterDynamic(MessagePack.IFormatterResolver,System.Type)>
+  <MessagePack.FormatterResolverExtensions: System.Object GetFormatterDynamicWithVerify(MessagePack.IFormatterResolver,System.Type)>
+  <MessagePack.FormatterResolverExtensions: System.Void Throw(System.Type,MessagePack.IFormatterResolver)>
+  <MessagePack.Formatters.Grouping`2: System.Collections.Generic.IEnumerator`1<TElement> GetEnumerator()>
+  <MessagePack.Formatters.Grouping`2: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>
+  <MessagePack.Formatters.Grouping`2: System.Void .ctor(TKey,System.Collections.Generic.IEnumerable`1<TElement>)>
+  <MessagePack.Formatters.Grouping`2: TKey get_Key()>
+  <MessagePack.Formatters.IMessagePackFormatter`1: System.Void Serialize(MessagePack.MessagePackWriter&,T,MessagePack.MessagePackSerializerOptions)>
+  <MessagePack.Formatters.IMessagePackFormatter`1: T Deserialize(MessagePack.MessagePackReader&,MessagePack.MessagePackSerializerOptions)>
+  <MessagePack.Formatters.StaticNullableFormatter`1: System.Nullable`1<T> Deserialize(MessagePack.MessagePackReader&,MessagePack.MessagePackSerializerOptions)>
+  <MessagePack.Formatters.StaticNullableFormatter`1: System.Void .ctor(MessagePack.Formatters.IMessagePackFormatter`1<T>)>
+  <MessagePack.Formatters.StaticNullableFormatter`1: System.Void Serialize(MessagePack.MessagePackWriter&,System.Nullable`1<T>,MessagePack.MessagePackSerializerOptions)>
+  <MessagePack.IFormatterResolver: MessagePack.Formatters.IMessagePackFormatter`1<T> GetFormatter()>
+  <MessagePack.ImmutableCollection.FrozenDictionaryFormatter`2: System.Void .ctor(System.Collections.Generic.IEqualityComparer`1<TKey>)>
+  <MessagePack.ImmutableCollection.FrozenSetFormatter`1: System.Void .ctor(System.Collections.Generic.IEqualityComparer`1<T>)>
+  <MessagePack.Internal.AsymmetricKeyHashTable`3/Entry: System.Int32 get_Count()>
+  <MessagePack.Internal.AsymmetricKeyHashTable`3/Entry: System.String ToString()>
+  <MessagePack.Internal.AsymmetricKeyHashTable`3/Entry: System.Void .ctor(TKey1,TValue,System.Int32)>
+  <MessagePack.Internal.AsymmetricKeyHashTable`3: System.Boolean AddToBuckets(MessagePack.Internal.AsymmetricKeyHashTable`3/Entry<TKey1,TKey2,TValue>[],TKey1,MessagePack.Internal.AsymmetricKeyHashTable`3/Entry<TKey1,TKey2,TValue>,System.Func`2<TKey1,TValue>,TValue&)>
+  <MessagePack.Internal.AsymmetricKeyHashTable`3: System.Void VolatileWrite(MessagePack.Internal.AsymmetricKeyHashTable`3/Entry<TKey1,TKey2,TValue>[]&,MessagePack.Internal.AsymmetricKeyHashTable`3/Entry<TKey1,TKey2,TValue>[])>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Boolean MoveNext()>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Collections.Generic.IEnumerator`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Int32>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,System.Int32>>.GetEnumerator()>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Collections.Generic.KeyValuePair`2<System.String,System.Int32> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Int32>>.get_Current()>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Object System.Collections.IEnumerator.get_Current()>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void .ctor(System.Int32)>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void <>m__Finally1()>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void <>m__Finally2()>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void System.Collections.IEnumerator.Reset()>
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void System.IDisposable.Dispose()>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode/<>c: System.Boolean <EmitSearchNextCore>b__16_0(MessagePack.Internal.AutomataDictionary/AutomataNode)>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode/<>c: System.Boolean <EmitSearchNextCore>b__16_1(MessagePack.Internal.AutomataDictionary/AutomataNode)>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: MessagePack.Internal.AutomataDictionary/AutomataNode Add(System.UInt64)>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: MessagePack.Internal.AutomataDictionary/AutomataNode Add(System.UInt64,System.Int32,System.String)>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: MessagePack.Internal.AutomataDictionary/AutomataNode SearchNext(System.ReadOnlySpan`1<System.Byte>&)>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: System.Boolean get_HasChildren()>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: System.Collections.Generic.IEnumerable`1<MessagePack.Internal.AutomataDictionary/AutomataNode> YieldChildren()>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: System.Int32 CompareTo(MessagePack.Internal.AutomataDictionary/AutomataNode)>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: System.Void .ctor(System.UInt64)>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: System.Void EmitSearchNext(System.Reflection.Emit.ILGenerator,System.Reflection.Emit.LocalBuilder,System.Reflection.Emit.LocalBuilder,System.Action`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Int32>>,System.Action)>
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: System.Void EmitSearchNextCore(System.Reflection.Emit.ILGenerator,System.Reflection.Emit.LocalBuilder,System.Reflection.Emit.LocalBuilder,System.Action`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Int32>>,System.Action,MessagePack.Internal.AutomataDictionary/AutomataNode[],System.Int32)>
+  <MessagePack.Internal.AutomataDictionary: System.Collections.Generic.IEnumerable`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Int32>> YieldCore(System.Collections.Generic.IEnumerable`1<MessagePack.Internal.AutomataDictionary/AutomataNode>)>
+  <MessagePack.Internal.AutomataDictionary: System.Void ToStringCore(System.Collections.Generic.IEnumerable`1<MessagePack.Internal.AutomataDictionary/AutomataNode>,System.Text.StringBuilder,System.Int32)>
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Boolean MoveNext()>
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Collections.Generic.IEnumerator`1<System.Reflection.FieldInfo> System.Collections.Generic.IEnumerable<System.Reflection.FieldInfo>.GetEnumerator()>
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Object System.Collections.IEnumerator.get_Current()>
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Reflection.FieldInfo System.Collections.Generic.IEnumerator<System.Reflection.FieldInfo>.get_Current()>
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Void .ctor(System.Int32)>
+  ... (74 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [18]
+  <MessagePack.MessagePackSecurity/NonReflectiveObjectEqualityComparer: System.Boolean System.Collections.IEqualityComparer.Equals(System.Object,System.Object)>   (component MessagePack.MessagePackSecurity/NonReflectiveObjectEqualityComparer) [unconfirmed]
+  <MessagePack.MessagePackSecurity/ObjectFallbackEqualityComparer: System.Boolean System.Collections.IEqualityComparer.Equals(System.Object,System.Object)>   (component MessagePack.MessagePackSecurity/ObjectFallbackEqualityComparer) [unconfirmed]
+  <MessagePack.Resolvers.CompositeResolver/CachingResolver: MessagePack.Formatters.IMessagePackFormatter`1<T> GetFormatter()>   (component MessagePack.Resolvers.CompositeResolver/CachingResolver) [unconfirmed]
+  <MessagePack.Resolvers.TypelessContractlessStandardResolver: MessagePack.Formatters.IMessagePackFormatter`1<T> GetFormatter()>   (component MessagePack.Resolvers.TypelessContractlessStandardResolver) [confirmed]
+  <MessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache: MessagePack.Formatters.IMessagePackFormatter`1<T> GetFormatterCore()>   (component MessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache) [unconfirmed]
+  <MessagePack.Internal.AutomataDictionary: System.Void ToStringCore(System.Collections.Generic.IEnumerable`1<MessagePack.Internal.AutomataDictionary/AutomataNode>,System.Text.StringBuilder,System.Int32)>   (component MessagePack.Internal.AutomataDictionary/AutomataNode) [confirmed]
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: System.Void EmitSearchNext(System.Reflection.Emit.ILGenerator,System.Reflection.Emit.LocalBuilder,System.Reflection.Emit.LocalBuilder,System.Action`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Int32>>,System.Action)>   (component MessagePack.Internal.AutomataDictionary/AutomataNode) [confirmed]
+  <MessagePack.Internal.AutomataDictionary/AutomataNode: System.Void EmitSearchNextCore(System.Reflection.Emit.ILGenerator,System.Reflection.Emit.LocalBuilder,System.Reflection.Emit.LocalBuilder,System.Action`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Int32>>,System.Action,MessagePack.Internal.AutomataDictionary/AutomataNode[],System.Int32)>   (component MessagePack.Internal.AutomataDictionary/AutomataNode) [confirmed]
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void System.IDisposable.Dispose()>   (component MessagePack.Internal.AutomataDictionary/<YieldCore>d__9) [confirmed]
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Boolean MoveNext()>   (component MessagePack.Internal.AutomataDictionary/<YieldCore>d__9) [unconfirmed]
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void <>m__Finally1()>   (component MessagePack.Internal.AutomataDictionary/<YieldCore>d__9) [unconfirmed]
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void <>m__Finally2()>   (component MessagePack.Internal.AutomataDictionary/<YieldCore>d__9) [unconfirmed]
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Void System.IDisposable.Dispose()>   (component MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29) [confirmed]
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Boolean MoveNext()>   (component MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29) [unconfirmed]
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Void <>m__Finally1()>   (component MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29) [unconfirmed]
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30: System.Void System.IDisposable.Dispose()>   (component MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30) [confirmed]
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30: System.Boolean MoveNext()>   (component MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30) [unconfirmed]
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30: System.Void <>m__Finally1()>   (component MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [14]
+  <MessagePack.Resolvers.CompositeResolver/CachingResolver: MessagePack.Formatters.IMessagePackFormatter`1<T> GetFormatter()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> FormatterResolverExtensions.GetFormatterWithVerify -> CachingResolver.GetFormatter
+  <MessagePack.Resolvers.TypelessContractlessStandardResolver: MessagePack.Formatters.IMessagePackFormatter`1<T> GetFormatter()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> FormatterResolverExtensions.GetFormatterWithVerify -> TypelessContractlessStandardResolver.GetFormatter
+  <MessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache: MessagePack.Formatters.IMessagePackFormatter`1<T> GetFormatterCore()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> FormatterResolverExtensions.GetFormatterWithVerify -> CachingFormatterResolver.GetFormatter -> ResolverCache.GetFormatterCore
+  <MessagePack.Internal.AutomataDictionary: System.Void ToStringCore(System.Collections.Generic.IEnumerable`1<MessagePack.Internal.AutomataDictionary/AutomataNode>,System.Text.StringBuilder,System.Int32)>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> FormatterResolverExtensions.GetFormatterWithVerify -> FormatterResolverExtensions.Throw -> AutomataDictionary.ToString -> AutomataDictionary.ToStringCore
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void System.IDisposable.Dispose()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> <YieldCore>d__9.System.IDisposable.Dispose
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Boolean MoveNext()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> FormatterResolverExtensions.GetFormatterWithVerify -> CachingFormatterResolver.GetFormatter -> ResolverCache.GetFormatterCore -> <YieldCore>d__9.MoveNext
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void <>m__Finally1()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> <YieldCore>d__9.System.IDisposable.Dispose -> <YieldCore>d__9.<>m__Finally1
+  <MessagePack.Internal.AutomataDictionary/<YieldCore>d__9: System.Void <>m__Finally2()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> <YieldCore>d__9.System.IDisposable.Dispose -> <YieldCore>d__9.<>m__Finally2
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Void System.IDisposable.Dispose()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> <GetAllFields>d__29.System.IDisposable.Dispose
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Boolean MoveNext()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> FormatterResolverExtensions.GetFormatterWithVerify -> CachingFormatterResolver.GetFormatter -> ResolverCache.GetFormatterCore -> <GetAllFields>d__29.MoveNext
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllFields>d__29: System.Void <>m__Finally1()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> <GetAllFields>d__29.System.IDisposable.Dispose -> <GetAllFields>d__29.<>m__Finally1
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30: System.Void System.IDisposable.Dispose()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> <GetAllProperties>d__30.System.IDisposable.Dispose
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30: System.Boolean MoveNext()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> FormatterResolverExtensions.GetFormatterWithVerify -> CachingFormatterResolver.GetFormatter -> ResolverCache.GetFormatterCore -> <GetAllProperties>d__30.MoveNext
+  <MessagePack.Internal.ObjectSerializationInfo/<GetAllProperties>d__30: System.Void <>m__Finally1()>   <- entry <MessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence`1<System.Byte>&,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)>
+      path: MessagePackSerializer.Deserialize -> MessagePackSerializer.Deserialize -> <GetAllProperties>d__30.System.IDisposable.Dispose -> <GetAllProperties>d__30.<>m__Finally1
+
+MessagePack@3.1.12       time=  0.3s  topology=19    methods(composite)=124   traversals=18   triggered=14 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/MessagePack/nuget/MessagePack/results/findings.json

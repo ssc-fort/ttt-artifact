@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>pov</AssemblyName>
+    <RootNamespace>Ttt.Pov</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The library under test, at the version pinned by ../../../run-ttt.sh. -->
+    <PackageReference Include="JsonSchema.Net" Version="9.7.1" />
+    <!-- The shared harness: the escalation loop, the watchdog and the trace protocol. Reached by
+         ProjectReference so exercising a library never puts it on the analyser's dependency graph. -->
+    <ProjectReference Include="../../../../../../../ttt/nuget/Ttt.PovRunner/Ttt.PovRunner.csproj" />
+  </ItemGroup>
+
+</Project>

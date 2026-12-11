@@ -1,0 +1,2614 @@
+{
+  "target": "PdfPig@0.1.16",
+  "backend": "cecil",
+  "analysisMillis": 1073,
+  "assemblies": [
+    "UglyToad.PdfPig.Core 0.1.16.0",
+    "UglyToad.PdfPig.Fonts 0.1.16.0",
+    "UglyToad.PdfPig.Tokenization 0.1.16.0",
+    "UglyToad.PdfPig.Tokens 0.1.16.0",
+    "UglyToad.PdfPig 0.1.16.0"
+  ],
+  "callGraph": {
+    "methods": 6325,
+    "edges": 34871
+  },
+  "composites": [
+    {
+      "container": "UglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "path",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__path",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Tokens.ArrayToken",
+      "component": "UglyToad.PdfPig.Tokens.IToken",
+      "intermediate": null,
+      "field": "Data",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "component": "UglyToad.PdfPig.Tokens.IToken",
+      "intermediate": null,
+      "field": "Data",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Tokens.ObjectToken",
+      "component": "UglyToad.PdfPig.Tokens.IToken",
+      "intermediate": null,
+      "field": "Data",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Tokens.StreamToken",
+      "component": "UglyToad.PdfPig.Tokens.IToken",
+      "intermediate": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "field": "StreamDictionary",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "UglyToad.PdfPig.XObjects.XObjectImage",
+      "component": "UglyToad.PdfPig.Content.IPdfImage",
+      "intermediate": null,
+      "field": "MaskImage",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Writer.PdfDocumentBuilder",
+      "component": "UglyToad.PdfPig.Writer.PdfDocumentBuilder",
+      "intermediate": "UglyToad.PdfPig.Writer.PdfPageBuilder",
+      "field": "pages",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "UglyToad.PdfPig.Writer.PdfPageBuilder",
+      "component": "UglyToad.PdfPig.Writer.PdfPageBuilder",
+      "intermediate": "UglyToad.PdfPig.Writer.PdfDocumentBuilder",
+      "field": "documentBuilder",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "UglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap4",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.PdfFonts.FontDetails",
+      "component": "UglyToad.PdfPig.PdfFonts.FontDetails",
+      "intermediate": null,
+      "field": "_bold",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.PdfFonts.Parser.Handlers.TrueTypeFontHandler",
+      "component": "UglyToad.PdfPig.PdfFonts.Parser.Handlers.IFontHandler",
+      "intermediate": null,
+      "field": "type1FontHandler",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Outline.BookmarkNode",
+      "component": "UglyToad.PdfPig.Outline.BookmarkNode",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Graphics.ColorSpaceContext",
+      "component": "UglyToad.PdfPig.Graphics.IColorSpaceContext",
+      "intermediate": "UglyToad.PdfPig.Graphics.CurrentGraphicsState",
+      "field": "currentStateFunc",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "UglyToad.PdfPig.Graphics.PdfPath",
+      "component": "System.Collections.Generic.IReadOnlyList\u00601",
+      "intermediate": "UglyToad.PdfPig.Graphics.Core.LineDashPattern",
+      "field": "LineDashPattern",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "UglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails",
+      "component": "UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails",
+      "intermediate": null,
+      "field": "AlternateColorSpace",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails",
+      "component": "UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails",
+      "intermediate": null,
+      "field": "AlternateColorSpace",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails",
+      "component": "UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails",
+      "intermediate": null,
+      "field": "BaseColorSpace",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Graphics.Colors.PatternColorSpaceDetails",
+      "component": "UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails",
+      "intermediate": null,
+      "field": "UnderlyingColourSpace",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails",
+      "component": "UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails",
+      "intermediate": null,
+      "field": "AlternateColorSpace",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap4",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperLocalMinima",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperLocalMinima",
+      "intermediate": null,
+      "field": "Next",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperMaxima",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperMaxima",
+      "intermediate": null,
+      "field": "Next",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperMaxima",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperMaxima",
+      "intermediate": null,
+      "field": "Previous",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperOutPt",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperOutPt",
+      "intermediate": null,
+      "field": "Next",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperOutPt",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperOutPt",
+      "intermediate": null,
+      "field": "Prev",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperOutRec",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperOutRec",
+      "intermediate": null,
+      "field": "FirstLeft",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyTree",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode",
+      "intermediate": null,
+      "field": "AllPolys",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperScanbeam",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperScanbeam",
+      "intermediate": null,
+      "field": "Next",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "intermediate": null,
+      "field": "Next",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "intermediate": null,
+      "field": "Prev",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "intermediate": null,
+      "field": "NextInLML",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "intermediate": null,
+      "field": "NextInAEL",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "intermediate": null,
+      "field": "PrevInAEL",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "intermediate": null,
+      "field": "NextInSEL",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "component": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "intermediate": null,
+      "field": "PrevInSEL",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Functions.PdfFunctionType3",
+      "component": "UglyToad.PdfPig.Functions.PdfFunction",
+      "intermediate": null,
+      "field": "FunctionsArray",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Filters.FilterProviderWithLookup",
+      "component": "UglyToad.PdfPig.Filters.IFilterProvider",
+      "intermediate": null,
+      "field": "inner",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Filters.CcittFax.CcittFaxDecoderStream/Node",
+      "component": "UglyToad.PdfPig.Filters.CcittFax.CcittFaxDecoderStream/Node",
+      "intermediate": null,
+      "field": "Left",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Filters.CcittFax.CcittFaxDecoderStream/Node",
+      "component": "UglyToad.PdfPig.Filters.CcittFax.CcittFaxDecoderStream/Node",
+      "intermediate": null,
+      "field": "Right",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Content.InlineImage",
+      "component": "UglyToad.PdfPig.Content.IPdfImage",
+      "intermediate": null,
+      "field": "MaskImage",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Content.MarkedContentElement",
+      "component": "UglyToad.PdfPig.Content.MarkedContentElement",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Content.Page",
+      "component": "UglyToad.PdfPig.Content.Page",
+      "intermediate": "UglyToad.PdfPig.Content.Page/Experimental",
+      "field": "ExperimentalAccess",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "UglyToad.PdfPig.Content.Page/Experimental",
+      "component": "UglyToad.PdfPig.Content.Page/Experimental",
+      "intermediate": "UglyToad.PdfPig.Content.Page",
+      "field": "page",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "UglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Content.PageTreeNode",
+      "component": "UglyToad.PdfPig.Content.PageTreeNode",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UglyToad.PdfPig.Content.PageTreeNode",
+      "component": "UglyToad.PdfPig.Content.PageTreeNode",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Annotations.Annotation",
+      "component": "UglyToad.PdfPig.Annotations.Annotation",
+      "intermediate": null,
+      "field": "InReplyTo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "UglyToad.PdfPig.AcroForms.Fields.AcroNonTerminalField",
+      "component": "UglyToad.PdfPig.AcroForms.Fields.AcroFieldBase",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION"
+    }
+  ],
+  "compositeParamMethods": 1243,
+  "traversals": [
+    {
+      "method": "\u003CUglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.Type1.Parser.Type1ArrayTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.Type1.Parser.Type1NameTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.TrueType.Tables.GlyphDataTable: System.Void .ctor(UglyToad.PdfPig.Fonts.TrueType.TrueTypeHeaderTable,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.UInt32\u003E,UglyToad.PdfPig.Core.PdfRectangle,UglyToad.PdfPig.Fonts.TrueType.TrueTypeDataBytes)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.TrueType.Tables.KerningTable: System.Void .ctor(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Fonts.TrueType.Tables.Kerning.KerningSubTable\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatBuiltInEncoding: System.Void .ctor(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatBuiltInEncoding/Supplement\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatFormat0Encoding: System.Void .ctor(System.ReadOnlySpan\u00601\u003CSystem.ValueTuple\u00603\u003CSystem.Int32,System.Int32,System.String\u003E\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatBuiltInEncoding/Supplement\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatFormat1Encoding: System.Void .ctor(System.Int32,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.ValueTuple\u00603\u003CSystem.Int32,System.Int32,System.String\u003E\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatBuiltInEncoding/Supplement\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.ArrayTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.CommentTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.DictionaryTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.DictionaryTokenizer: System.Boolean TryTokenizeInternal(System.Byte,UglyToad.PdfPig.Core.IInputBytes,System.Boolean,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.DictionaryTokenizer: System.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.IToken\u003E ConvertToDictionary(System.Collections.Generic.List\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E,System.Boolean)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.HexTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.NameTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.NumericTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.PlainTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.StringTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: System.Boolean TryGet(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,T\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: T Get(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: System.Memory\u00601\u003CSystem.Byte\u003E Decode(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Filters.IFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: System.Memory\u00601\u003CSystem.Byte\u003E Decode(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Filters.ILookupFilterProvider,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: UglyToad.PdfPig.Tokens.IToken ResolveInternal(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,System.Collections.Generic.HashSet\u00601\u003CUglyToad.PdfPig.Core.IndirectReference\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.NoTextTokenWriter: System.Void WriteStream(UglyToad.PdfPig.Tokens.StreamToken,System.IO.Stream)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.NoTextTokenWriter: System.Boolean TryGetStreamWithoutText(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.StreamToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfABaselineRuleBuilder: System.Void Obey(System.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.IToken\u003E,System.Func\u00602\u003CUglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E,UglyToad.PdfPig.Writer.PdfDocumentBuilder/DocumentInformationBuilder,UglyToad.PdfPig.Writer.PdfAStandard,System.Double,System.Xml.Linq.XDocument)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDedupStreamWriter: UglyToad.PdfPig.Tokens.IndirectReferenceToken WriteToken(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDedupStreamWriter: UglyToad.PdfPig.Tokens.IndirectReferenceToken WriteToken(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.IndirectReferenceToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder: System.Void CompleteDocument()\u003E",
+      "componentType": "UglyToad.PdfPig.Writer.PdfDocumentBuilder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder: UglyToad.PdfPig.Tokens.IndirectReferenceToken[] CreateBookmarkTree(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Outline.BookmarkNode\u003E,System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E,UglyToad.PdfPig.Tokens.IndirectReferenceToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Writer.PdfDocumentBuilder",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder: UglyToad.PdfPig.Tokens.DictionaryToken CreateLinkAnnotationToken(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Actions.PdfAction,System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder/\u003C\u003Ec__DisplayClass48_0: UglyToad.PdfPig.Tokens.IndirectReferenceToken \u003CCompleteDocument\u003Eb__4(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder/\u003C\u003Ec__DisplayClass48_0: System.ValueTuple\u00602\u003CSystem.Int32,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E \u003CCompleteDocument\u003Eg__CreatePageTree|2(System.Collections.Generic.List\u00601\u003CSystem.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.IToken\u003E\u003E,UglyToad.PdfPig.Tokens.IndirectReferenceToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfStreamWriter: UglyToad.PdfPig.Tokens.IndirectReferenceToken WriteToken(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfStreamWriter: UglyToad.PdfPig.Tokens.IndirectReferenceToken WriteToken(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.IndirectReferenceToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteToken(UglyToad.PdfPig.Tokens.IToken,System.IO.Stream)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteArray(UglyToad.PdfPig.Tokens.ArrayToken,System.IO.Stream)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.ArrayToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteDictionary(UglyToad.PdfPig.Tokens.DictionaryToken,System.IO.Stream)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteObject(UglyToad.PdfPig.Tokens.ObjectToken,System.IO.Stream)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.ObjectToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteStream(UglyToad.PdfPig.Tokens.StreamToken,System.IO.Stream)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil: UglyToad.PdfPig.Tokens.IToken CopyToken(UglyToad.PdfPig.Writer.IPdfStreamWriter,UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,System.Collections.Generic.IDictionary\u00602\u003CUglyToad.PdfPig.Core.IndirectReference,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E,System.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Core.IndirectReference,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "UglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.Colors.OutputIntentsFactory: UglyToad.PdfPig.Tokens.ArrayToken GetOutputIntentsArray(System.Func\u00602\u003CUglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ColorSpaceDetailsParser: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails GetColorSpaceDetails(System.Nullable\u00601\u003CUglyToad.PdfPig.Graphics.Colors.ColorSpace\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Filters.ILookupFilterProvider,System.Boolean)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ColorSpaceDetailsParser: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails GetSecondaryColorSpace(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider,UglyToad.PdfPig.Content.IResourceStore)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ColorSpaceDetailsParser: System.Boolean TryGetColorSpaceArray(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Tokens.ArrayToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DictionaryTokenExtensions: System.Boolean TryGetOptionalTokenDirect(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,T\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DictionaryTokenExtensions: System.Boolean TryGetOptionalStringDirect(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,System.String\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ArrayTokenExtensions: UglyToad.PdfPig.Core.PdfRectangle ToRectangle(UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.ArrayToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PatternParser: UglyToad.PdfPig.Graphics.Colors.PatternColor Create(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PatternParser: UglyToad.PdfPig.Graphics.Colors.PatternColor CreateTilingPattern(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Core.TransformationMatrix\u0026,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PatternParser: UglyToad.PdfPig.Graphics.Colors.PatternColor CreateShadingPattern(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Core.TransformationMatrix\u0026,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunction Create(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunctionType0 CreatePdfFunctionType0(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunctionType2 CreatePdfFunctionType2(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunctionType3 CreatePdfFunctionType3(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunctionType4 CreatePdfFunctionType4(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.Shading Create(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Functions.PdfFunction[] GetFunctions(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.FunctionBasedShading CreateFunctionBasedShading(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.AxialShading CreateAxialShading(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.RadialShading CreateRadialShading(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.FreeFormGouraudShading CreateFreeFormGouraudShadedTriangleMeshesShading(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.LatticeFormGouraudShading CreateLatticeFormGouraudShadedTriangleMeshesShading(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.CoonsPatchMeshesShading CreateCoonsPatchMeshesShading(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.TensorProductPatchMeshesShading CreateTensorProductPatchMeshesShading(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.Scanner.PdfTokenScanner: System.Boolean TryReadStream(System.Int64,System.Boolean,UglyToad.PdfPig.Tokens.StreamToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.Scanner.PdfTokenScanner: System.Nullable\u00601\u003CSystem.Int64\u003E GetStreamLength(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.Scanner.PdfTokenScanner: System.Boolean TryBruteForceFileToFindReference(UglyToad.PdfPig.Core.IndirectReference,UglyToad.PdfPig.Tokens.ObjectToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.ObjectToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.Scanner.PdfTokenScanner: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.ObjectToken\u003E ParseObjectStream(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Core.XrefLocation)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.FontDetails: System.Void .ctor(System.String,System.Boolean,System.Int32,System.Boolean)\u003E",
+      "componentType": "UglyToad.PdfPig.PdfFonts.FontDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.FontDetails: System.Void SetFontDictionaryReference(UglyToad.PdfPig.Core.IndirectReference)\u003E",
+      "componentType": "UglyToad.PdfPig.PdfFonts.FontDetails",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.FontDetails: UglyToad.PdfPig.PdfFonts.FontDetails \u003C.ctor\u003Eb__19_1()\u003E",
+      "componentType": "UglyToad.PdfPig.PdfFonts.FontDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.FontFactory: UglyToad.PdfPig.PdfFonts.IFont Get(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.EncodingReader: UglyToad.PdfPig.Fonts.Encodings.Encoding Read(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.PdfFonts.FontDescriptor,UglyToad.PdfPig.Fonts.Encodings.Encoding)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.EncodingReader: UglyToad.PdfPig.Fonts.Encodings.Encoding ReadEncodingDictionary(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Fonts.Encodings.Encoding)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.EncodingReader: System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.ValueTuple\u00602\u003CSystem.Int32,System.String\u003E\u003E ProcessDifferences(UglyToad.PdfPig.Tokens.ArrayToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.ArrayToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.FontDictionaryAccessHelper: System.Double[] GetWidths(UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.FontDictionaryAccessHelper: UglyToad.PdfPig.PdfFonts.FontDescriptor GetFontDescriptor(UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.FontDictionaryAccessHelper: UglyToad.PdfPig.Tokens.NameToken GetName(UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.PdfFonts.FontDescriptor)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: UglyToad.PdfPig.PdfFonts.CidFonts.ICidFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: System.Boolean TryGetFontDescriptor(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.DictionaryToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.Int32,System.Double\u003E ReadWidths(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: UglyToad.PdfPig.PdfFonts.CidFonts.VerticalWritingMetrics ReadVerticalDisplacements(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: UglyToad.PdfPig.PdfFonts.CharacterIdentifierSystemInfo GetSystemInfo(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: UglyToad.PdfPig.PdfFonts.CidFonts.CharacterIdentifierToGlyphIndexMap GetCharacterIdentifierToGlyphIndexMap(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: System.String SafeKeyAccess(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.FontDescriptorFactory: UglyToad.PdfPig.PdfFonts.FontDescriptor Generate(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.FontDescriptorFactory: UglyToad.PdfPig.Tokens.NameToken GetFontName(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.FontDescriptorFactory: UglyToad.PdfPig.Core.PdfRectangle GetBoundingBox(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.TrueTypeFontHandler: UglyToad.PdfPig.PdfFonts.IFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.PdfFonts.Parser.Handlers.TrueTypeFontHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.TrueTypeFontHandler: UglyToad.PdfPig.Fonts.TrueType.TrueTypeFont ParseTrueTypeFont(UglyToad.PdfPig.PdfFonts.FontDescriptor,UglyToad.PdfPig.PdfFonts.Parser.Handlers.IFontHandler\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.PdfFonts.Parser.Handlers.TrueTypeFontHandler",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type0FontHandler: UglyToad.PdfPig.PdfFonts.IFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type0FontHandler: UglyToad.PdfPig.PdfFonts.CidFonts.ICidFont ParseDescendant(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type0FontHandler: UglyToad.PdfPig.PdfFonts.Cmap.CMap ReadEncoding(UglyToad.PdfPig.Tokens.DictionaryToken,System.Boolean\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type0FontHandler: System.ValueTuple\u00602\u003CUglyToad.PdfPig.PdfFonts.Cmap.CMap,System.Boolean\u003E GetUcs2CMap(UglyToad.PdfPig.Tokens.DictionaryToken,System.Boolean,UglyToad.PdfPig.PdfFonts.CidFonts.ICidFont)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type1FontHandler: UglyToad.PdfPig.PdfFonts.IFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type3FontHandler: UglyToad.PdfPig.PdfFonts.IFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type3FontHandler: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,UglyToad.PdfPig.Tokens.StreamToken\u003E ReadCharProcs(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type3FontHandler: UglyToad.PdfPig.Tokens.NameToken GetFontName(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type3FontHandler: UglyToad.PdfPig.Core.TransformationMatrix GetFontMatrix(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Cmap.CharacterMapBuilder: System.Collections.Generic.IReadOnlyList\u00601\u003CT\u003E Combine(System.Collections.Generic.IReadOnlyList\u00601\u003CT\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CT\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Cmap.CMap: System.Void .ctor(UglyToad.PdfPig.PdfFonts.CharacterIdentifierSystemInfo,System.Int32,System.Int32,System.String,System.String,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.Int32,System.String\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.PdfFonts.Cmap.CodespaceRange\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.PdfFonts.Cmap.CidRange\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.PdfFonts.Cmap.CidCharacterMapping\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Cmap.CMapLocalCache: System.Boolean TryGet(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.PdfFonts.Cmap.CMap\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Parser.Parts.DirectObjectFinder: System.Boolean TryGet(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,T\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Parser.Parts.DirectObjectFinder: T Get(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Parser.Parts.NameTreeParser: System.Void FlattenNameTree(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,System.Func\u00602\u003CUglyToad.PdfPig.Tokens.IToken,TResult\u003E,System.Collections.Generic.Dictionary\u00602\u003CSystem.String,TResult\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "UglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.BookmarksProvider: System.Void ReadBookmarksRecursively(UglyToad.PdfPig.Tokens.DictionaryToken,System.Int32,System.Boolean,System.Collections.Generic.HashSet\u00601\u003CUglyToad.PdfPig.Core.IndirectReference\u003E,UglyToad.PdfPig.Outline.Destinations.NamedDestinations,System.Collections.Generic.List\u00601\u003CUglyToad.PdfPig.Outline.BookmarkNode\u003E,System.Boolean)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Destinations.DestinationProvider: System.Boolean TryGetDestination(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Outline.Destinations.NamedDestinations,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Logging.ILog,System.Boolean,UglyToad.PdfPig.Outline.Destinations.ExplicitDestination\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Destinations.NamedDestinations: System.Boolean TryGetExplicitDestination(UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Logging.ILog,System.Boolean,UglyToad.PdfPig.Outline.Destinations.ExplicitDestination\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.ArrayToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Destinations.NamedDestinationsProvider: System.Boolean TryGetExplicitDestination(UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Content.Pages,UglyToad.PdfPig.Logging.ILog,System.Boolean,UglyToad.PdfPig.Outline.Destinations.ExplicitDestination\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.ArrayToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.BaseStreamProcessor\u00601: System.Void ProcessOperations(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Graphics.Operations.IGraphicsStateOperation\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.BaseStreamProcessor\u00601: System.Void ProcessFormXObject(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.NameToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory: System.Double[] TokensToDoubleArray(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E,System.Boolean)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory: UglyToad.PdfPig.Graphics.Operations.IGraphicsStateOperation Create(UglyToad.PdfPig.Tokens.OperatorToken,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory: System.Double[] GetExpectedDoubles(System.String,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E,System.Int32)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory: System.String PrintOperands(System.Collections.Generic.IEnumerable\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CCreate\u003Eb__6_0(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CCreate\u003Eb__6_1(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CCreate\u003Eb__6_5(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CCreate\u003Eb__6_9(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CPrintOperands\u003Eb__8_0(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails: System.Int32 get_BaseNumberOfColorComponents()\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails: System.Double[] Process(System.Double[])\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails: UglyToad.PdfPig.Graphics.Colors.IColor GetColor(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails: System.Void GetRgb(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E,System.Double\u0026,System.Double\u0026,System.Double\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.DeviceNColorSpaceDetails",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails: System.Double[] Process(System.Double[])\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails: UglyToad.PdfPig.Graphics.Colors.IColor GetColor(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails: System.Void GetRgb(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E,System.Double\u0026,System.Double\u0026,System.Double\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails: System.Span\u00601\u003CSystem.Byte\u003E Transform(System.Span\u00601\u003CSystem.Byte\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.ICCBasedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails: System.Int32 get_BaseNumberOfColorComponents()\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails: UglyToad.PdfPig.Graphics.Colors.IColor GetColor(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails: System.Double[] Process(System.Double[])\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails: System.Void GetRgb(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E,System.Double\u0026,System.Double\u0026,System.Double\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails: System.Span\u00601\u003CSystem.Byte\u003E Transform(System.Span\u00601\u003CSystem.Byte\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails: UglyToad.PdfPig.Graphics.Colors.IColor \u003CGetColor\u003Eb__18_0(System.Double)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.IndexedColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails: System.Int32 get_BaseNumberOfColorComponents()\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails: System.Double[] Process(System.Double[])\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails: UglyToad.PdfPig.Graphics.Colors.IColor GetColor(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails: System.Void GetRgb(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E,System.Double\u0026,System.Double\u0026,System.Double\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails: UglyToad.PdfPig.Graphics.Colors.IColor \u003CGetColor\u003Eb__16_0(System.Double)\u003E",
+      "componentType": "UglyToad.PdfPig.Graphics.Colors.SeparationColorSpaceDetails",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.TintColorSpaceDetailsHelper: System.Void GetRgbViaTint(UglyToad.PdfPig.Functions.PdfFunction,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.ReadOnlySpan\u00601\u003CSystem.Double\u003E,System.Double\u0026,System.Double\u0026,System.Double\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Functions.PdfFunction",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.Colors.TintColorSpaceDetailsHelper: UglyToad.PdfPig.Graphics.Colors.IColor GetColorViaTint(UglyToad.PdfPig.Functions.PdfFunction,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.ReadOnlySpan\u00601\u003CSystem.Double\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Functions.PdfFunction",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClipperLibrary.Clipper: System.Void AddPolyNodeToPaths(UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode,UglyToad.PdfPig.Geometry.ClipperLibrary.Clipper/NodeType,System.Collections.Generic.List\u00601\u003CSystem.Collections.Generic.List\u00601\u003CUglyToad.PdfPig.Geometry.ClipperLibrary.ClipperIntPoint\u003E\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClipperLibrary.ClipperBase: UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge ProcessBound(UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge,System.Boolean)\u003E",
+      "componentType": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperTEdge",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode: UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode GetNextSiblingUp()\u003E",
+      "componentType": "UglyToad.PdfPig.Geometry.ClipperLibrary.ClipperPolyNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Functions.PdfFunctionType3: System.Int32 get_MaxOutputComponentCount()\u003E",
+      "componentType": "UglyToad.PdfPig.Functions.PdfFunctionType3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Functions.PdfFunctionType3: System.Int32 Eval(System.ReadOnlySpan\u00601\u003CSystem.Double\u003E,System.Span\u00601\u003CSystem.Double\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Functions.PdfFunctionType3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Functions.PdfFunctionType4: System.Void .ctor(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.StreamToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.Ascii85Filter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.AsciiHexDecodeFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.BaseFilterProvider: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetNamedFilters(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.NameToken\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.CcittFaxDecodeFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FilterProviderWithLookup: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetFilters(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Filters.FilterProviderWithLookup",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FilterProviderWithLookup: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetNamedFilters(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.NameToken\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Filters.FilterProviderWithLookup",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FilterProviderWithLookup: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetAllFilters()\u003E",
+      "componentType": "UglyToad.PdfPig.Filters.FilterProviderWithLookup",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FilterProviderWithLookup: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetFilters(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Filters.FilterProviderWithLookup",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FlateFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FlateFilter: System.Byte[] Encode(System.IO.Stream,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.LzwFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.RunLengthFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Encryption.EncryptionHandler: UglyToad.PdfPig.Tokens.IToken Decrypt(UglyToad.PdfPig.Core.IndirectReference,UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Encryption.EncryptionHandler: UglyToad.PdfPig.Tokens.IToken DecryptInternal(UglyToad.PdfPig.Core.IndirectReference,UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.IToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.BasePageFactory\u00601: TPage Create(System.Int32,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.PageTreeMembers,UglyToad.PdfPig.Outline.Destinations.NamedDestinations)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.BasePageFactory\u00601: TPage ProcessPageInternal(System.Int32,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Outline.Destinations.NamedDestinations,UglyToad.PdfPig.Content.MediaBox,UglyToad.PdfPig.Content.CropBox,UglyToad.PdfPig.Geometry.UserSpaceUnit,UglyToad.PdfPig.Content.PageRotationDegrees,UglyToad.PdfPig.Core.TransformationMatrix\u0026,System.ReadOnlyMemory\u00601\u003CSystem.Byte\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.BasePageFactory\u00601: UglyToad.PdfPig.Content.CropBox GetCropBox(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.PageTreeMembers,UglyToad.PdfPig.Content.MediaBox)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.BasePageFactory\u00601: UglyToad.PdfPig.Content.MediaBox GetMediaBox(System.Int32,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.PageTreeMembers)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Page: System.Void GetOptionalContentsRecursively(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.MarkedContentElement\u003E,System.Collections.Generic.List\u00601\u003CUglyToad.PdfPig.Content.OptionalContentGroupElement\u003E\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Content.Page",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.PagesFactory: System.Void PopulatePageByNumberDictionary(UglyToad.PdfPig.Content.PageTreeNode,System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,UglyToad.PdfPig.Content.PageTreeNode\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Content.PageTreeNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Void LoadResourceDictionary(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: UglyToad.PdfPig.Content.ResourceStore/ResolvedResources ResolveResources(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Void LoadPatterns(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Void LoadShadings(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Void LoadFontDictionary(UglyToad.PdfPig.Tokens.DictionaryToken,System.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Core.IndirectReference\u003E,System.Collections.Generic.List\u00601\u003CSystem.ValueTuple\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.PdfFonts.IFont\u003E\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails GetColorSpaceDetails(UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Boolean TryGetCacheColorSpaceDefinition(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails GetColorSpaceDetailsInternal(UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails ResolveDefaultSubstitute(UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.Void .ctor(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBoxH(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBox180(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBox90(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBox270(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBoxOther(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IReadOnlyList\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider: UglyToad.PdfPig.Actions.PdfAction GetAction(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider: System.String GetNamedString(UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AppearanceStreamFactory: System.Boolean TryCreate(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Annotations.AppearanceStream\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: System.Boolean TryGetAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Outline.Destinations.NamedDestinations,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Logging.ILog,UglyToad.PdfPig.Actions.PdfAction\u0026)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.MovieAction GetMovieAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.RenditionAction GetRenditionAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.RichMediaExecuteAction GetRichMediaExecuteAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.TransAction GetTransAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.SetOcgStateAction GetSetOcgStateAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.GoTo3DViewAction GetGoTo3DViewAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.String\u003E GetFieldNames(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "UglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1: System.Boolean MoveNext()\u003E",
+      "componentType": "UglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "UglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "UglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormFactory: UglyToad.PdfPig.AcroForms.Fields.AcroFieldBase GetAcroField(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.Catalog,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.DictionaryToken\u003E)\u003E",
+      "componentType": "UglyToad.PdfPig.Tokens.DictionaryToken",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CUglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Core.TransformationMatrix/\u003CTransform\u003Ed__25: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.Type1.Parser.Type1ArrayTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.Type1.Parser.Type1NameTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.TrueType.Tables.GlyphDataTable: System.Void .ctor(UglyToad.PdfPig.Fonts.TrueType.TrueTypeHeaderTable,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.UInt32\u003E,UglyToad.PdfPig.Core.PdfRectangle,UglyToad.PdfPig.Fonts.TrueType.TrueTypeDataBytes)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 22
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.TrueType.Tables.KerningTable: System.Void .ctor(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Fonts.TrueType.Tables.Kerning.KerningSubTable\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 23
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatBuiltInEncoding: System.Void .ctor(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatBuiltInEncoding/Supplement\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 26
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatFormat0Encoding: System.Void .ctor(System.ReadOnlySpan\u00601\u003CSystem.ValueTuple\u00603\u003CSystem.Int32,System.Int32,System.String\u003E\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatBuiltInEncoding/Supplement\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 25
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatFormat1Encoding: System.Void .ctor(System.Int32,System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.ValueTuple\u00603\u003CSystem.Int32,System.Int32,System.String\u003E\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CompactFontFormatBuiltInEncoding/Supplement\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 25
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Fonts.CompactFontFormat.CharStrings.Type2CharStrings/CommandSequence/\u003CGetCommandsAt\u003Ed__7: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.ArrayTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.CommentTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.DictionaryTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.DictionaryTokenizer: System.Boolean TryTokenizeInternal(System.Byte,UglyToad.PdfPig.Core.IInputBytes,System.Boolean,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.DictionaryTokenizer: System.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.IToken\u003E ConvertToDictionary(System.Collections.Generic.List\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E,System.Boolean)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.HexTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.NameTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.NumericTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.PlainTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.StringTokenizer: System.Boolean TryTokenize(System.Byte,UglyToad.PdfPig.Core.IInputBytes,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: System.Boolean TryGet(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,T\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: T Get(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: System.Memory\u00601\u003CSystem.Byte\u003E Decode(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Filters.IFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: System.Memory\u00601\u003CSystem.Byte\u003E Decode(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Filters.ILookupFilterProvider,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfExtensions: UglyToad.PdfPig.Tokens.IToken ResolveInternal(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,System.Collections.Generic.HashSet\u00601\u003CUglyToad.PdfPig.Core.IndirectReference\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.NoTextTokenWriter: System.Void WriteStream(UglyToad.PdfPig.Tokens.StreamToken,System.IO.Stream)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.NoTextTokenWriter: System.Boolean TryGetStreamWithoutText(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.StreamToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfABaselineRuleBuilder: System.Void Obey(System.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.IToken\u003E,System.Func\u00602\u003CUglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E,UglyToad.PdfPig.Writer.PdfDocumentBuilder/DocumentInformationBuilder,UglyToad.PdfPig.Writer.PdfAStandard,System.Double,System.Xml.Linq.XDocument)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDedupStreamWriter: UglyToad.PdfPig.Tokens.IndirectReferenceToken WriteToken(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDedupStreamWriter: UglyToad.PdfPig.Tokens.IndirectReferenceToken WriteToken(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.IndirectReferenceToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder: System.Void CompleteDocument()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder: UglyToad.PdfPig.Tokens.IndirectReferenceToken[] CreateBookmarkTree(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Outline.BookmarkNode\u003E,System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E,UglyToad.PdfPig.Tokens.IndirectReferenceToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder: UglyToad.PdfPig.Tokens.DictionaryToken CreateLinkAnnotationToken(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Actions.PdfAction,System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder/\u003C\u003Ec__DisplayClass48_0: UglyToad.PdfPig.Tokens.IndirectReferenceToken \u003CCompleteDocument\u003Eb__4(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfDocumentBuilder/\u003C\u003Ec__DisplayClass48_0: System.ValueTuple\u00602\u003CSystem.Int32,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E \u003CCompleteDocument\u003Eg__CreatePageTree|2(System.Collections.Generic.List\u00601\u003CSystem.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.IToken\u003E\u003E,UglyToad.PdfPig.Tokens.IndirectReferenceToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfStreamWriter: UglyToad.PdfPig.Tokens.IndirectReferenceToken WriteToken(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.PdfStreamWriter: UglyToad.PdfPig.Tokens.IndirectReferenceToken WriteToken(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.IndirectReferenceToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteToken(UglyToad.PdfPig.Tokens.IToken,System.IO.Stream)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteArray(UglyToad.PdfPig.Tokens.ArrayToken,System.IO.Stream)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteDictionary(UglyToad.PdfPig.Tokens.DictionaryToken,System.IO.Stream)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteObject(UglyToad.PdfPig.Tokens.ObjectToken,System.IO.Stream)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.TokenWriter: System.Void WriteStream(UglyToad.PdfPig.Tokens.StreamToken,System.IO.Stream)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.WriterUtil/\u003CWalkTree\u003Ed__2: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Writer.Colors.OutputIntentsFactory: UglyToad.PdfPig.Tokens.ArrayToken GetOutputIntentsArray(System.Func\u00602\u003CUglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.IndirectReferenceToken\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ColorSpaceDetailsParser: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails GetColorSpaceDetails(System.Nullable\u00601\u003CUglyToad.PdfPig.Graphics.Colors.ColorSpace\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Filters.ILookupFilterProvider,System.Boolean)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ColorSpaceDetailsParser: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails GetSecondaryColorSpace(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider,UglyToad.PdfPig.Content.IResourceStore)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ColorSpaceDetailsParser: System.Boolean TryGetColorSpaceArray(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Tokens.ArrayToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DefaultWordExtractor/\u003CGetWords\u003Ed__0: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DictionaryTokenExtensions: System.Boolean TryGetOptionalTokenDirect(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,T\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.DictionaryTokenExtensions: System.Boolean TryGetOptionalStringDirect(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,System.String\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ArrayTokenExtensions: UglyToad.PdfPig.Core.PdfRectangle ToRectangle(UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PatternParser: UglyToad.PdfPig.Graphics.Colors.PatternColor Create(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PatternParser: UglyToad.PdfPig.Graphics.Colors.PatternColor CreateTilingPattern(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Core.TransformationMatrix\u0026,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PatternParser: UglyToad.PdfPig.Graphics.Colors.PatternColor CreateShadingPattern(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Core.TransformationMatrix\u0026,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunction Create(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunctionType0 CreatePdfFunctionType0(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunctionType2 CreatePdfFunctionType2(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunctionType3 CreatePdfFunctionType3(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.PdfFunctionParser: UglyToad.PdfPig.Functions.PdfFunctionType4 CreatePdfFunctionType4(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.Shading Create(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Content.IResourceStore,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Functions.PdfFunction[] GetFunctions(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.FunctionBasedShading CreateFunctionBasedShading(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.AxialShading CreateAxialShading(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.RadialShading CreateRadialShading(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.FreeFormGouraudShading CreateFreeFormGouraudShadedTriangleMeshesShading(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.LatticeFormGouraudShading CreateLatticeFormGouraudShadedTriangleMeshesShading(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.CoonsPatchMeshesShading CreateCoonsPatchMeshesShading(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Util.ShadingParser: UglyToad.PdfPig.Graphics.Colors.TensorProductPatchMeshesShading CreateTensorProductPatchMeshesShading(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails,System.Double[],System.Nullable\u00601\u003CUglyToad.PdfPig.Core.PdfRectangle\u003E,System.Boolean,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Filters.ILookupFilterProvider)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.Scanner.PdfTokenScanner: System.Boolean TryReadStream(System.Int64,System.Boolean,UglyToad.PdfPig.Tokens.StreamToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.Scanner.PdfTokenScanner: System.Nullable\u00601\u003CSystem.Int64\u003E GetStreamLength(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.Scanner.PdfTokenScanner: System.Boolean TryBruteForceFileToFindReference(UglyToad.PdfPig.Core.IndirectReference,UglyToad.PdfPig.Tokens.ObjectToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Tokenization.Scanner.PdfTokenScanner: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.ObjectToken\u003E ParseObjectStream(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Core.XrefLocation)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.FontDetails: System.Void .ctor(System.String,System.Boolean,System.Int32,System.Boolean)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 17
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.FontDetails: System.Void SetFontDictionaryReference(UglyToad.PdfPig.Core.IndirectReference)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.FontDetails: UglyToad.PdfPig.PdfFonts.FontDetails \u003C.ctor\u003Eb__19_1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.FontFactory: UglyToad.PdfPig.PdfFonts.IFont Get(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.EncodingReader: UglyToad.PdfPig.Fonts.Encodings.Encoding Read(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.PdfFonts.FontDescriptor,UglyToad.PdfPig.Fonts.Encodings.Encoding)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.EncodingReader: UglyToad.PdfPig.Fonts.Encodings.Encoding ReadEncodingDictionary(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Fonts.Encodings.Encoding)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 17
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.EncodingReader: System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.ValueTuple\u00602\u003CSystem.Int32,System.String\u003E\u003E ProcessDifferences(UglyToad.PdfPig.Tokens.ArrayToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.FontDictionaryAccessHelper: System.Double[] GetWidths(UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.FontDictionaryAccessHelper: UglyToad.PdfPig.PdfFonts.FontDescriptor GetFontDescriptor(UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.FontDictionaryAccessHelper: UglyToad.PdfPig.Tokens.NameToken GetName(UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.PdfFonts.FontDescriptor)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: UglyToad.PdfPig.PdfFonts.CidFonts.ICidFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 17
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: System.Boolean TryGetFontDescriptor(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.DictionaryToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.Int32,System.Double\u003E ReadWidths(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: UglyToad.PdfPig.PdfFonts.CidFonts.VerticalWritingMetrics ReadVerticalDisplacements(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: UglyToad.PdfPig.PdfFonts.CharacterIdentifierSystemInfo GetSystemInfo(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: UglyToad.PdfPig.PdfFonts.CidFonts.CharacterIdentifierToGlyphIndexMap GetCharacterIdentifierToGlyphIndexMap(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.CidFontFactory: System.String SafeKeyAccess(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 19
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.FontDescriptorFactory: UglyToad.PdfPig.PdfFonts.FontDescriptor Generate(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 17
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.FontDescriptorFactory: UglyToad.PdfPig.Tokens.NameToken GetFontName(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Parts.FontDescriptorFactory: UglyToad.PdfPig.Core.PdfRectangle GetBoundingBox(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.TrueTypeFontHandler: UglyToad.PdfPig.PdfFonts.IFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.TrueTypeFontHandler: UglyToad.PdfPig.Fonts.TrueType.TrueTypeFont ParseTrueTypeFont(UglyToad.PdfPig.PdfFonts.FontDescriptor,UglyToad.PdfPig.PdfFonts.Parser.Handlers.IFontHandler\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type0FontHandler: UglyToad.PdfPig.PdfFonts.IFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type0FontHandler: UglyToad.PdfPig.PdfFonts.CidFonts.ICidFont ParseDescendant(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type0FontHandler: UglyToad.PdfPig.PdfFonts.Cmap.CMap ReadEncoding(UglyToad.PdfPig.Tokens.DictionaryToken,System.Boolean\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type0FontHandler: System.ValueTuple\u00602\u003CUglyToad.PdfPig.PdfFonts.Cmap.CMap,System.Boolean\u003E GetUcs2CMap(UglyToad.PdfPig.Tokens.DictionaryToken,System.Boolean,UglyToad.PdfPig.PdfFonts.CidFonts.ICidFont)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type1FontHandler: UglyToad.PdfPig.PdfFonts.IFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type3FontHandler: UglyToad.PdfPig.PdfFonts.IFont Generate(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type3FontHandler: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,UglyToad.PdfPig.Tokens.StreamToken\u003E ReadCharProcs(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type3FontHandler: UglyToad.PdfPig.Tokens.NameToken GetFontName(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Parser.Handlers.Type3FontHandler: UglyToad.PdfPig.Core.TransformationMatrix GetFontMatrix(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Cmap.CharacterMapBuilder: System.Collections.Generic.IReadOnlyList\u00601\u003CT\u003E Combine(System.Collections.Generic.IReadOnlyList\u00601\u003CT\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 20
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Cmap.CMap: System.Void .ctor(UglyToad.PdfPig.PdfFonts.CharacterIdentifierSystemInfo,System.Int32,System.Int32,System.String,System.String,System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.Int32,System.String\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.PdfFonts.Cmap.CodespaceRange\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.PdfFonts.Cmap.CidRange\u003E,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.PdfFonts.Cmap.CidCharacterMapping\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 20
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.PdfFonts.Cmap.CMapLocalCache: System.Boolean TryGet(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.PdfFonts.Cmap.CMap\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Parser.Parts.DirectObjectFinder: System.Boolean TryGet(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,T\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Parser.Parts.DirectObjectFinder: T Get(UglyToad.PdfPig.Tokens.IToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Parser.Parts.NameTreeParser: System.Void FlattenNameTree(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,System.Func\u00602\u003CUglyToad.PdfPig.Tokens.IToken,TResult\u003E,System.Collections.Generic.Dictionary\u00602\u003CSystem.String,TResult\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__4: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Bookmarks/\u003CGetNodes\u003Ed__5: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Destinations.DestinationProvider: System.Boolean TryGetDestination(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Outline.Destinations.NamedDestinations,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Logging.ILog,System.Boolean,UglyToad.PdfPig.Outline.Destinations.ExplicitDestination\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Destinations.NamedDestinations: System.Boolean TryGetExplicitDestination(UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Logging.ILog,System.Boolean,UglyToad.PdfPig.Outline.Destinations.ExplicitDestination\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Outline.Destinations.NamedDestinationsProvider: System.Boolean TryGetExplicitDestination(UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Content.Pages,UglyToad.PdfPig.Logging.ILog,System.Boolean,UglyToad.PdfPig.Outline.Destinations.ExplicitDestination\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory: System.Double[] TokensToDoubleArray(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E,System.Boolean)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory: UglyToad.PdfPig.Graphics.Operations.IGraphicsStateOperation Create(UglyToad.PdfPig.Tokens.OperatorToken,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory: System.Double[] GetExpectedDoubles(System.String,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E,System.Int32)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory: System.String PrintOperands(System.Collections.Generic.IEnumerable\u00601\u003CUglyToad.PdfPig.Tokens.IToken\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CCreate\u003Eb__6_0(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CCreate\u003Eb__6_1(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CCreate\u003Eb__6_5(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CCreate\u003Eb__6_9(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Graphics.ReflectionGraphicsStateOperationFactory/\u003C\u003Ec: System.String \u003CPrintOperands\u003Eb__8_0(UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Geometry.ClippingExtensions/\u003CToClipperPolygon\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Functions.PdfFunctionType4: System.Void .ctor(UglyToad.PdfPig.Tokens.StreamToken,UglyToad.PdfPig.Tokens.ArrayToken,UglyToad.PdfPig.Tokens.ArrayToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.Ascii85Filter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.AsciiHexDecodeFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.BaseFilterProvider: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetNamedFilters(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.NameToken\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.CcittFaxDecodeFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FilterProviderWithLookup: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetFilters(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FilterProviderWithLookup: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetNamedFilters(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.NameToken\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FilterProviderWithLookup: System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Filters.IFilter\u003E GetFilters(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FlateFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.FlateFilter: System.Byte[] Encode(System.IO.Stream,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.LzwFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Filters.RunLengthFilter: System.Memory\u00601\u003CSystem.Byte\u003E Decode(System.Memory\u00601\u003CSystem.Byte\u003E,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Filters.IFilterProvider,System.Int32)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Encryption.EncryptionHandler: UglyToad.PdfPig.Tokens.IToken Decrypt(UglyToad.PdfPig.Core.IndirectReference,UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Encryption.EncryptionHandler: UglyToad.PdfPig.Tokens.IToken DecryptInternal(UglyToad.PdfPig.Core.IndirectReference,UglyToad.PdfPig.Tokens.IToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.BasePageFactory\u00601: TPage Create(System.Int32,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.PageTreeMembers,UglyToad.PdfPig.Outline.Destinations.NamedDestinations)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.BasePageFactory\u00601: TPage ProcessPageInternal(System.Int32,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Outline.Destinations.NamedDestinations,UglyToad.PdfPig.Content.MediaBox,UglyToad.PdfPig.Content.CropBox,UglyToad.PdfPig.Geometry.UserSpaceUnit,UglyToad.PdfPig.Content.PageRotationDegrees,UglyToad.PdfPig.Core.TransformationMatrix\u0026,System.ReadOnlyMemory\u00601\u003CSystem.Byte\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.BasePageFactory\u00601: UglyToad.PdfPig.Content.CropBox GetCropBox(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.PageTreeMembers,UglyToad.PdfPig.Content.MediaBox)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.BasePageFactory\u00601: UglyToad.PdfPig.Content.MediaBox GetMediaBox(System.Int32,UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.PageTreeMembers)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.PageContent/\u003CGetImages\u003Ed__17: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.PagesFactory: System.Void PopulatePageByNumberDictionary(UglyToad.PdfPig.Content.PageTreeNode,System.Collections.Generic.Dictionary\u00602\u003CSystem.Int32,UglyToad.PdfPig.Content.PageTreeNode\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Void LoadResourceDictionary(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: UglyToad.PdfPig.Content.ResourceStore/ResolvedResources ResolveResources(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Void LoadPatterns(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Void LoadShadings(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Void LoadFontDictionary(UglyToad.PdfPig.Tokens.DictionaryToken,System.Collections.Generic.Dictionary\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Core.IndirectReference\u003E,System.Collections.Generic.List\u00601\u003CSystem.ValueTuple\u00602\u003CUglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.PdfFonts.IFont\u003E\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails GetColorSpaceDetails(UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: System.Boolean TryGetCacheColorSpaceDefinition(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.IToken\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails GetColorSpaceDetailsInternal(UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.ResourceStore: UglyToad.PdfPig.Graphics.Colors.ColorSpaceDetails ResolveDefaultSubstitute(UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.Void .ctor(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBoxH(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBox180(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBox90(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBox270(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Content.Word: System.ValueTuple\u00602\u003CSystem.String,UglyToad.PdfPig.Core.PdfRectangle\u003E GetBoundingBoxOther(System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Content.Letter\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider: UglyToad.PdfPig.Actions.PdfAction GetAction(UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider: System.String GetNamedString(UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokens.DictionaryToken)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AnnotationProvider/\u003CGetAnnotations\u003Ed__6: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Annotations.AppearanceStreamFactory: System.Boolean TryCreate(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Annotations.AppearanceStream\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: System.Boolean TryGetAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Outline.Destinations.NamedDestinations,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner,UglyToad.PdfPig.Logging.ILog,UglyToad.PdfPig.Actions.PdfAction\u0026)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.MovieAction GetMovieAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.RenditionAction GetRenditionAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.RichMediaExecuteAction GetRichMediaExecuteAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.TransAction GetTransAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.SetOcgStateAction GetSetOcgStateAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: UglyToad.PdfPig.Actions.GoTo3DViewAction GetGoTo3DViewAction(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.Actions.ActionProvider: System.Collections.Generic.IReadOnlyList\u00601\u003CSystem.String\u003E GetFieldNames(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Tokens.NameToken,UglyToad.PdfPig.Tokenization.Scanner.IPdfTokenScanner)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroForm/\u003CGetFieldsForPage\u003Ed__14: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormExtensions/\u003CGetFields\u003Ed__1: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CUglyToad.PdfPig.AcroForms.AcroFormFactory: UglyToad.PdfPig.AcroForms.Fields.AcroFieldBase GetAcroField(UglyToad.PdfPig.Tokens.DictionaryToken,UglyToad.PdfPig.Content.Catalog,System.Collections.Generic.IReadOnlyList\u00601\u003CUglyToad.PdfPig.Tokens.DictionaryToken\u003E)\u003E",
+      "entryPoint": "\u003CUglyToad.PdfPig.PdfDocument: UglyToad.PdfPig.PdfDocument Open(System.Byte[],UglyToad.PdfPig.ParsingOptions)\u003E",
+      "callPathLength": 8
+    }
+  ]
+}

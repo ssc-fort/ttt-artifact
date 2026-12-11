@@ -1,0 +1,21 @@
+crate serde_json5
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::Deserializer<'de> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <&mut de::Deserializer<'de> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:385-393)
+          recurses at  src/de.rs:390  visitor.visit_newtype_struct(self)
+      <&mut de::Deserializer<'de> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:371-383)
+          recurses at  src/de.rs:379  visitor.visit_some(&mut Deserializer::from_pair(pair))
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut ser::Serializer<W> as serde::Serializer>::serialize_struct_variant
+      <&mut ser::Serializer<W> as serde::Serializer>::serialize_struct_variant  (src/ser.rs:266-277)
+          recurses at  src/ser.rs:274  variant.serialize(&mut *self)
+      <&mut ser::Serializer<W> as serde::Serializer>::serialize_tuple_variant  (src/ser.rs:244-255)
+          recurses at  src/ser.rs:252  variant.serialize(&mut *self)
+      <&mut ser::Serializer<W> as serde::Serializer>::serialize_newtype_variant  (src/ser.rs:209-225)
+          recurses at  src/ser.rs:220  variant.serialize(&mut *self)
+          in callee    <ser::InnerWriter<W> as std::io::Write>::write  src/ser.rs:63  written > 0

@@ -22,7 +22,7 @@ input at level 2979 is 8945 bytes, generated in 36ms and consumed in 257ms
 input at level 2980 started
 ...
 RangeError: Maximum call stack size exceeded
-    at Parser.parseSelectionSet ($ARTIFACT_ROOT/experiments/GraphQL/npm/graphql/node_modules/graphql/language/parser.js:470:20)
-    at Parser.parseField ($ARTIFACT_ROOT/experiments/GraphQL/npm/graphql/node_modules/graphql/language/parser.js:522:16)
-    at Parser.parseSelection ($ARTIFACT_ROOT/experiments/GraphQL/npm/graphql/node_modules/graphql/language/parser.js:492:14)
+    at Parser.parseSelectionSet (/Users/jens/Development/TTT2.0/experiments/GraphQL/npm/graphql/node_modules/graphql/language/parser.js:470:20)
+    at Parser.parseField (/Users/jens/Development/TTT2.0/experiments/GraphQL/npm/graphql/node_modules/graphql/language/parser.js:522:16)
+    at Parser.parseSelection (/Users/jens/Development/TTT2.0/experiments/GraphQL/npm/graphql/node_modules/graphql/language/parser.js:492:14)
 ```

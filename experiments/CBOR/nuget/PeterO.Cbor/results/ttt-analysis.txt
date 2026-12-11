@@ -1,0 +1,141 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): PeterO.Cbor@4.5.5
+assemblies: CBOR 4.5.5.0
+call graph: 1092 methods, 3223 edges (CHA)
+time: 0.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [6]
+  PeterO.Cbor.CharacterInputWithCount -> PeterO.Cbor.ICharacterInput [FIELD] (ci)
+  PeterO.Cbor.CharacterReader -> PeterO.Cbor.ICharacterInput [FIELD] (reader)
+  PeterO.Cbor.PropertyMap/OrderedDictionary`2 -> System.Collections.Generic.IDictionary`2 [COLLECTION] (dict)
+  PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1 -> System.Collections.Generic.ICollection`1 [COLLECTION] (o)
+  PeterO.Cbor.PropertyMap/<GetProperties>d__48 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+
+METHODS with a composite-typed parameter  [104]
+  <PeterO.Cbor.CBORJson: PeterO.Cbor.CBORObject ParseJSONValue(PeterO.Cbor.CharacterInputWithCount,PeterO.Cbor.JSONOptions,System.Int32[])>
+  <PeterO.Cbor.CBORJson: PeterO.Cbor.CBORObject[] ParseJSONSequence(PeterO.Cbor.CharacterInputWithCount,PeterO.Cbor.JSONOptions,System.Int32[])>
+  <PeterO.Cbor.CBORJson: System.Void .ctor(PeterO.Cbor.CharacterInputWithCount,PeterO.Cbor.JSONOptions)>
+  <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromRaw(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>)>
+  <PeterO.Cbor.CBORObject: System.Boolean CBORMapEquals(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>,System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>)>
+  <PeterO.Cbor.CBORObject: System.Int32 CBORMapHashCode(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>)>
+  <PeterO.Cbor.CBORObject: System.Int32 MapCompare(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>,System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>)>
+  <PeterO.Cbor.CBORObject: System.Void WriteObjectMap(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>,System.IO.Stream,PeterO.Cbor.CBOREncodeOptions)>
+  <PeterO.Cbor.CBORObject: System.Void WriteObjectMap(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>,System.IO.Stream,System.Collections.Generic.IList`1<System.Object>,PeterO.Cbor.CBOREncodeOptions)>
+  <PeterO.Cbor.CharacterInputWithCount: System.Int32 GetOffset()>
+  <PeterO.Cbor.CharacterInputWithCount: System.Int32 Read(System.Int32[],System.Int32,System.Int32)>
+  <PeterO.Cbor.CharacterInputWithCount: System.Int32 ReadChar()>
+  <PeterO.Cbor.CharacterInputWithCount: System.String NewErrorString(System.String)>
+  <PeterO.Cbor.CharacterInputWithCount: System.Void .ctor(PeterO.Cbor.ICharacterInput)>
+  <PeterO.Cbor.CharacterInputWithCount: System.Void RaiseError(System.Exception)>
+  <PeterO.Cbor.CharacterInputWithCount: System.Void RaiseError(System.String)>
+  <PeterO.Cbor.CharacterReader: System.Int32 DetectUnicodeEncoding()>
+  <PeterO.Cbor.CharacterReader: System.Int32 DetectUtf8Or16Or32(System.Int32)>
+  <PeterO.Cbor.CharacterReader: System.Int32 DetectUtf8OrUtf16(System.Int32)>
+  <PeterO.Cbor.CharacterReader: System.Int32 Read(System.Int32[],System.Int32,System.Int32)>
+  <PeterO.Cbor.CharacterReader: System.Int32 ReadChar()>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.IO.Stream)>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.IO.Stream,System.Int32)>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.IO.Stream,System.Int32,System.Boolean)>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.IO.Stream,System.Int32,System.Boolean,System.Boolean)>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.String)>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.String,System.Boolean)>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.String,System.Boolean,System.Boolean)>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.String,System.Int32,System.Int32)>
+  <PeterO.Cbor.CharacterReader: System.Void .ctor(System.String,System.Int32,System.Int32,System.Boolean,System.Boolean)>
+  <PeterO.Cbor.ICharacterInput: System.Int32 Read(System.Int32[],System.Int32,System.Int32)>
+  <PeterO.Cbor.ICharacterInput: System.Int32 ReadChar()>
+  <PeterO.Cbor.JSONPointer: System.Void GetPointersWithKey(PeterO.Cbor.CBORObject,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,PeterO.Cbor.CBORObject>,System.Boolean)>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Boolean MoveNext()>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Collections.Generic.IEnumerator`1<System.Collections.Generic.KeyValuePair`2<System.String,System.Object>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.GetEnumerator()>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Collections.Generic.KeyValuePair`2<System.String,System.Object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Current()>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Object System.Collections.IEnumerator.get_Current()>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Void .ctor(System.Int32)>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Void <>m__Finally1()>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Void System.Collections.IEnumerator.Reset()>
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Void System.IDisposable.Dispose()>
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Boolean MoveNext()>
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Collections.Generic.IEnumerator`1<System.String> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator()>
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Object System.Collections.IEnumerator.get_Current()>
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.String System.Collections.Generic.IEnumerator<System.String>.get_Current()>
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Void .ctor(System.Int32)>
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Void <>m__Finally1()>
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Void System.Collections.IEnumerator.Reset()>
+  ... (54 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [29]
+  <PeterO.Cbor.CBORObject: System.Boolean CBORMapEquals(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>,System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>)>   (component System.Collections.Generic.IDictionary`2) [confirmed]
+  <PeterO.Cbor.CBORObject: System.Int32 MapCompare(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>,System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>)>   (component System.Collections.Generic.IDictionary`2) [confirmed]
+  <PeterO.Cbor.CBORObject: System.Void WriteObjectMap(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>,System.IO.Stream,PeterO.Cbor.CBOREncodeOptions)>   (component System.Collections.Generic.IDictionary`2) [confirmed]
+  <PeterO.Cbor.CBORObject: System.Void WriteObjectMap(System.Collections.Generic.IDictionary`2<PeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject>,System.IO.Stream,System.Collections.Generic.IList`1<System.Object>,PeterO.Cbor.CBOREncodeOptions)>   (component System.Collections.Generic.IDictionary`2) [confirmed]
+  <PeterO.Cbor.CharacterInputWithCount: System.Int32 Read(System.Int32[],System.Int32,System.Int32)>   (component PeterO.Cbor.CharacterInputWithCount) [unconfirmed]
+  <PeterO.Cbor.CharacterInputWithCount: System.Int32 ReadChar()>   (component PeterO.Cbor.CharacterInputWithCount) [unconfirmed]
+  <PeterO.Cbor.CharacterReader: System.Int32 ReadChar()>   (component PeterO.Cbor.CharacterReader) [confirmed]
+  <PeterO.Cbor.CharacterReader: System.Int32 DetectUtf8Or16Or32(System.Int32)>   (component PeterO.Cbor.CharacterReader) [unconfirmed]
+  <PeterO.Cbor.CharacterReader: System.Int32 DetectUnicodeEncoding()>   (component PeterO.Cbor.CharacterReader) [confirmed]
+  <PeterO.Cbor.JSONPointer: System.Void GetPointersWithKey(PeterO.Cbor.CBORObject,System.String,System.String,System.Collections.Generic.IDictionary`2<System.String,PeterO.Cbor.CBORObject>,System.Boolean)>   (component System.Collections.Generic.IDictionary`2) [confirmed]
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Void Add(TKey,TValue)>   (component PeterO.Cbor.PropertyMap/OrderedDictionary`2) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Void set_Item(TKey,TValue)>   (component PeterO.Cbor.PropertyMap/OrderedDictionary`2) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Void Clear()>   (component PeterO.Cbor.PropertyMap/OrderedDictionary`2) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Boolean Remove(TKey)>   (component PeterO.Cbor.PropertyMap/OrderedDictionary`2) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Boolean ContainsKey(TKey)>   (component PeterO.Cbor.PropertyMap/OrderedDictionary`2) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Boolean TryGetValue(TKey,TValue&)>   (component PeterO.Cbor.PropertyMap/OrderedDictionary`2) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Int32 get_Count()>   (component PeterO.Cbor.PropertyMap/OrderedDictionary`2) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>   (component PeterO.Cbor.PropertyMap/OrderedDictionary`2) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1: System.Void CopyTo(T[],System.Int32)>   (component PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1: System.Boolean Contains(T)>   (component PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1: System.Int32 get_Count()>   (component PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1: System.Collections.Generic.IEnumerator`1<T> GetEnumerator()>   (component PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>   (component PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Void System.IDisposable.Dispose()>   (component PeterO.Cbor.PropertyMap/<GetProperties>d__48) [confirmed]
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Boolean MoveNext()>   (component PeterO.Cbor.PropertyMap/<GetProperties>d__48) [confirmed]
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Void <>m__Finally1()>   (component PeterO.Cbor.PropertyMap/<GetProperties>d__48) [unconfirmed]
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Void System.IDisposable.Dispose()>   (component PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47) [confirmed]
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Boolean MoveNext()>   (component PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47) [confirmed]
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Void <>m__Finally1()>   (component PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [19]
+  <PeterO.Cbor.CharacterInputWithCount: System.Int32 ReadChar()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromJSONBytes(System.Byte[])>
+      path: CBORObject.FromJSONBytes -> CBORObject.FromJSONBytes -> CBORObject.FromJSONBytes -> CBORObject.ReadJSON -> CBORJson.ParseJSONValue -> CBORJson.ParseJSON -> CBORJson.SkipWhitespaceJSON -> CBORJson.ReadChar -> CharacterInputWithCount.ReadChar
+  <PeterO.Cbor.CharacterReader: System.Int32 ReadChar()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromJSONBytes(System.Byte[])>
+      path: CBORObject.FromJSONBytes -> CBORObject.FromJSONBytes -> CBORObject.FromJSONBytes -> CBORObject.ReadJSON -> CBORJson.ParseJSONValue -> CBORJson.ParseJSON -> CBORJson.SkipWhitespaceJSON -> CBORJson.ReadChar -> CharacterInputWithCount.ReadChar -> CharacterReader.ReadChar
+  <PeterO.Cbor.CharacterReader: System.Int32 DetectUtf8Or16Or32(System.Int32)>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromJSONBytes(System.Byte[])>
+      path: CBORObject.FromJSONBytes -> CBORObject.FromJSONBytes -> CBORObject.FromJSONBytes -> CBORObject.ReadJSON -> CBORJson.ParseJSONValue -> CBORJson.ParseJSON -> CBORJson.SkipWhitespaceJSON -> CBORJson.ReadChar -> CharacterInputWithCount.ReadChar -> CharacterReader.ReadChar -> CharacterReader.DetectUnicodeEncoding -> CharacterReader.DetectUtf8Or16Or32
+  <PeterO.Cbor.CharacterReader: System.Int32 DetectUnicodeEncoding()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromJSONBytes(System.Byte[])>
+      path: CBORObject.FromJSONBytes -> CBORObject.FromJSONBytes -> CBORObject.FromJSONBytes -> CBORObject.ReadJSON -> CBORJson.ParseJSONValue -> CBORJson.ParseJSON -> CBORJson.SkipWhitespaceJSON -> CBORJson.ReadChar -> CharacterInputWithCount.ReadChar -> CharacterReader.ReadChar -> CharacterReader.DetectUnicodeEncoding
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Void Add(TKey,TValue)>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> CBORObject.set_Item -> OrderedDictionary`2.set_Item -> OrderedDictionary`2.Add
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Void set_Item(TKey,TValue)>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> CBORObject.set_Item -> OrderedDictionary`2.set_Item
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Boolean ContainsKey(TKey)>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> CBORObject.get_Item -> OrderedDictionary`2.ContainsKey
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Boolean TryGetValue(TKey,TValue&)>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> <Iterate>d__27.MoveNext -> OrderedDictionary`2.TryGetValue
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Int32 get_Count()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> SharedRefs.GetObject -> OrderedDictionary`2.get_Count
+  <PeterO.Cbor.PropertyMap/OrderedDictionary`2: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.GetFixedLengthObject -> CBORObject.FromObject -> CBORObject.FromObjectAndTag -> CBORObject.FromObject -> CBORObject.FromObject -> CBORObject.FromObject -> OrderedDictionary`2.System.Collections.IEnumerable.GetEnumerator
+  <PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1: System.Int32 get_Count()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> SharedRefs.GetObject -> ReadOnlyWrapper`1.get_Count
+  <PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1: System.Collections.Generic.IEnumerator`1<T> GetEnumerator()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> ReadOnlyWrapper`1.GetEnumerator
+  <PeterO.Cbor.PropertyMap/ReadOnlyWrapper`1: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.GetFixedLengthObject -> CBORObject.FromObject -> CBORObject.FromObjectAndTag -> CBORObject.FromObject -> CBORObject.FromObject -> CBORObject.FromObject -> ReadOnlyWrapper`1.System.Collections.IEnumerable.GetEnumerator
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Void System.IDisposable.Dispose()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> <GetProperties>d__48.System.IDisposable.Dispose
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Boolean MoveNext()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> <GetProperties>d__48.MoveNext
+  <PeterO.Cbor.PropertyMap/<GetProperties>d__48: System.Void <>m__Finally1()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> <GetProperties>d__48.System.IDisposable.Dispose -> <GetProperties>d__48.<>m__Finally1
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Void System.IDisposable.Dispose()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> <GetPropertyNames>d__47.System.IDisposable.Dispose
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Boolean MoveNext()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> CBORObject.Read -> CBORReader.Read -> CBORReader.ResolveSharedRefs -> <GetPropertyNames>d__47.MoveNext
+  <PeterO.Cbor.PropertyMap/<GetPropertyNames>d__47: System.Void <>m__Finally1()>   <- entry <PeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])>
+      path: CBORObject.DecodeFromBytes -> CBORObject.DecodeFromBytes -> <GetPropertyNames>d__47.System.IDisposable.Dispose -> <GetPropertyNames>d__47.<>m__Finally1
+
+PeterO.Cbor@4.5.5        time=  0.2s  topology=6     methods(composite)=104   traversals=29   triggered=19 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/CBOR/nuget/PeterO.Cbor/results/findings.json

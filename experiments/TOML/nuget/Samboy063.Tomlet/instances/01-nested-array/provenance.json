@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential composite TomlArray -> TomlValue (ArrayValues collection); triggered parse traversal reachable from TomlParser.Parse that recurses once per nested array.",
+  "param": "experiments/TOML/nuget/Samboy063.Tomlet/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on Samboy063.Tomlet 6.2.0: a TOML array nested n deep (a = [[[...1...]]]), parsed by new TomlParser().Parse. RESULT: DoS confirmed — the recursive-descent parser has no depth cap and overflows the stack (process aborts with 'Stack overflow.', exit 134) at about level 8268. Unlike Tomlyn (guarded at depth 64), Tomlet is unguarded. Same nested-array payload family as the smol-toml / tomlj / tomlkit / BurntSushi-toml instances of this name."
+}

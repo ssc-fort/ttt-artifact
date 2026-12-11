@@ -1,7 +1,7 @@
 # 01 — wide-csv-rows  (NPM PoV)
 
 > **kind = ttt** — traceable to the Jelly-backed TTT analysis (`experiments/OOXML/npm/exceljs/results/findings.json`): CSV.read / StringChunk.toBuffer (streaming CSV parse), reachable from read.
-> Node PoV on `exceljs` via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `exceljs` via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or `./run-all-povs-npm.sh exceljs`.
 
 ## 1. What it does

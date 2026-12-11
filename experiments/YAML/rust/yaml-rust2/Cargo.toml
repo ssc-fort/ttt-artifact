@@ -1,0 +1,18 @@
+[package]
+name = "pov-yaml-rust2"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+yaml-rust2 = "=0.13.2"
+
+[[bin]]
+name = "pov-01-alias"
+path = "instances/01-alias/pov/main.rs"
+
+[[bin]]
+name = "pov-02-block"
+path = "instances/02-block/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

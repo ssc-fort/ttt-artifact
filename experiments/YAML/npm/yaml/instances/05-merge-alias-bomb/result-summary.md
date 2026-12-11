@@ -4,7 +4,7 @@
 > `experiments/YAML/npm/yaml/results/ttt-analysis.txt`, both reported recursive and reachable from
 > `parse`. The payload shape itself was hand-derived from the library source and predates that run;
 > see `provenance.json`.
-> Node PoV on `yaml` (eemeli/yaml) via the shared harness (`npm/pov-runner.js`): worker-thread
+> Node PoV on `yaml` (eemeli/yaml) via the shared harness (`ttt/npm/pov-runner.js`): worker-thread
 > watchdog, `generate`/`consume` + escalating loop. Run `node pov/main.js` or
 > `./run-all-povs-npm.sh "npm/yaml/"`.
 

@@ -3,7 +3,7 @@
 - **pov**: `Markdown/mvn/flexmark/instances/04-wide-paragraphs/pov`
 - **timestamp**: 2026-08-12T23:08:00+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.flexmark.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.flexmark.Main`)
 
 ## trace
 

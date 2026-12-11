@@ -3,7 +3,7 @@
 - **pov**: `EL/mvn/commons-jexl3/instances/04-flat-arithmetic/pov`
 - **timestamp**: 2026-08-12T22:29:20+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.jexl.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jexl.Main`)
 
 ## trace
 

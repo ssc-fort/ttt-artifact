@@ -1,0 +1,290 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): GraphQL@8.8.5
+assemblies: GraphQL 8.8.5.0, GraphQLParser 9.5.0.0
+call graph: 7214 methods, 50361 edges (CHA)
+time: 1.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [50]
+  GraphQL.DocumentExecuter`1 -> GraphQL.IDocumentExecuter [FIELD] (_documentExecuter)
+  GraphQL.ExecutionErrors -> System.Collections.Generic.IEnumerable`1 [INDIRECT] (List via ExecutionError)
+  GraphQL.ExecutionOptions -> GraphQL.ExecutionOptions [INDIRECT] (UnhandledExceptionDelegate via UnhandledExceptionContext)
+  GraphQL.ExecutionResult -> GraphQL.ExecutionResult [COLLECTION] (Streams)
+  GraphQL.ReadonlyResolveFieldContext -> GraphQL.IResolveFieldContext [FIELD] (Parent)
+  GraphQL.ResolveFieldContext -> GraphQL.IResolveFieldContext [FIELD] (Parent)
+  GraphQL.ResolveFieldContextAdapter`1 -> GraphQL.IResolveFieldContext [FIELD] (_baseContext)
+  GraphQL.Validation.CompositeVariableVisitor -> GraphQL.Validation.IVariableVisitor [COLLECTION] (_visitors)
+  GraphQL.Validation.FieldArgumentsValidationContext -> GraphQL.Validation.FieldArgumentsValidationContext [INDIRECT] (FieldDefinition via FieldType)
+  GraphQL.Validation.NodeVisitors -> GraphQL.Validation.INodeVisitor [ARRAY] (_nodeVisitors)
+  GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason -> GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason [INDIRECT] (Message via Message)
+  GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message -> GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message [INDIRECT] (Msgs via ConflictReason)
+  GraphQL.Validation.Complexity.ComplexityOptions -> GraphQL.Validation.Complexity.ComplexityOptions [INDIRECT] (ValidateComplexityDelegate via ComplexityValidationContext)
+  GraphQL.Validation.Complexity.ComplexityValidationContext -> GraphQL.Validation.Complexity.ComplexityValidationContext [INDIRECT] (Configuration via ComplexityOptions)
+  GraphQL.Types.SchemaTypes -> System.Collections.Generic.IEnumerable`1 [INDIRECT] (_context via TypeCollectionContext)
+  GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap2)
+  GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (members)
+  GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__members)
+  GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  GraphQL.Types.InterfaceGraphType`1 -> GraphQL.Types.IInterfaceGraphType [INDIRECT] (ResolvedInterfaces via ResolvedInterfaces)
+  GraphQL.Types.ListGraphType -> GraphQL.Types.IGraphType [FIELD] (ResolvedType)
+  GraphQL.Types.NonNullGraphType -> GraphQL.Types.IGraphType [FIELD] (ResolvedType)
+  GraphQL.Types.FieldType -> GraphQL.Types.FieldType [INDIRECT] (ValidateArguments via FieldArgumentsValidationContext)
+  GraphQL.Types.Schema/<get_BuiltInTypeMappings>d__89 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  GraphQL.Types.TypeCollectionContext -> GraphQL.Types.TypeCollectionContext [FIELD] (AddType)
+  GraphQL.Telemetry.GraphQLTelemetryProvider/TelemetryListener -> GraphQL.Execution.IDocumentExecutionListener [INDIRECT] (_options via ExecutionOptions)
+  GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext -> GraphQL.IResolveFieldContext [FIELD] (_context)
+  GraphQL.Resolvers.ResolveFieldContextAccessorResolver -> GraphQL.Resolvers.IFieldResolver [FIELD] (_innerResolver)
+  GraphQL.Resolvers.ResolveFieldContextAccessorStreamResolver -> GraphQL.Resolvers.ISourceStreamResolver [FIELD] (_innerResolver)
+  GraphQL.Instrumentation.InstrumentFieldsMiddleware/CompleteDataLoaderResult -> GraphQL.DataLoader.IDataLoaderResult [FIELD] (_baseDataLoaderResult)
+  GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context -> GraphQL.IResolveFieldContext [FIELD] (_context)
+  GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context -> GraphQL.IResolveFieldContext [FIELD] (_context)
+  GraphQL.Execution.ErrorInfoProvider/<GetCodesForError>d__6 -> System.Collections.Generic.IEnumerable`1 [INDIRECT] (executionError via ExecutionError)
+  GraphQL.Execution.ErrorInfoProvider/<GetCodesForError>d__6 -> System.Collections.Generic.IEnumerable`1 [INDIRECT] (<>3__executionError via ExecutionError)
+  GraphQL.Execution.ExecutionContext -> GraphQL.Execution.IExecutionContext [INDIRECT] (UnhandledExceptionDelegate via UnhandledExceptionContext)
+  GraphQL.Execution.ArrayExecutionNode -> GraphQL.Execution.ExecutionNode [COLLECTION] (Items)
+  GraphQL.Execution.ExecutionNode -> GraphQL.Execution.ExecutionNode [FIELD] (Parent)
+  GraphQL.Execution.ObjectExecutionNode -> GraphQL.Execution.ExecutionNode [ARRAY] (SubFields)
+  GraphQL.Execution.SubscriptionExecutionStrategy -> GraphQL.Execution.IExecutionStrategy [FIELD] (_baseExecutionStrategy)
+  GraphQL.Execution.UnhandledExceptionContext -> GraphQL.Execution.UnhandledExceptionContext [INDIRECT] (ExecutionOptions via ExecutionOptions)
+  GraphQLParser.AST.GraphQLExecutableDefinition -> GraphQLParser.AST.ASTNode [INDIRECT] (SelectionSet via GraphQLSelectionSet)
+  GraphQLParser.AST.GraphQLDocument -> GraphQLParser.AST.ASTNode [COLLECTION] (Definitions)
+  GraphQLParser.AST.GraphQLField -> GraphQLParser.AST.ASTNode [INDIRECT] (SelectionSet via GraphQLSelectionSet)
+  GraphQLParser.AST.GraphQLInlineFragment -> GraphQLParser.AST.ASTNode [INDIRECT] (SelectionSet via GraphQLSelectionSet)
+  GraphQLParser.AST.GraphQLSelectionSet -> GraphQLParser.AST.ASTNode [COLLECTION] (Selections)
+  GraphQLParser.AST.GraphQLListType -> GraphQLParser.AST.GraphQLType [FIELD] (Type)
+  GraphQLParser.AST.GraphQLNonNullType -> GraphQLParser.AST.GraphQLType [FIELD] (Type)
+  GraphQLParser.AST.GraphQLListValue -> GraphQLParser.AST.GraphQLValue [COLLECTION] (Values)
+  GraphQLParser.AST.GraphQLObjectValue -> GraphQLParser.AST.GraphQLValue [INDIRECT] (Fields via GraphQLObjectField)
+
+METHODS with a composite-typed parameter  [1586]
+  <GraphQL.AllowAnonymousAttribute: System.Void Modify(GraphQL.Types.FieldType,System.Boolean)>
+  <GraphQL.AuthorizeAttribute: System.Void Modify(GraphQL.Types.FieldType,System.Boolean)>
+  <GraphQL.AuthorizeAttribute: System.Void Modify(GraphQL.Types.IGraphType)>
+  <GraphQL.Builders.ConnectionBuilder`1/<>c__DisplayClass33_0: System.Object <Resolve>b__0(GraphQL.IResolveFieldContext)>
+  <GraphQL.Builders.ConnectionBuilder`1/<>c__DisplayClass34_0: System.Threading.Tasks.ValueTask`1<System.Object> <ResolveAsync>b__0(GraphQL.IResolveFieldContext)>
+  <GraphQL.Builders.ConnectionBuilder`1: GraphQL.Builders.ConnectionBuilder`1<TSourceType> Configure(System.Action`1<GraphQL.Types.FieldType>)>
+  <GraphQL.Builders.ConnectionBuilder`1: System.Void .ctor(GraphQL.Types.FieldType)>
+  <GraphQL.Builders.ConnectionBuilder`1: System.Void set_FieldType(GraphQL.Types.FieldType)>
+  <GraphQL.Builders.ConnectionBuilder`2/<>c__DisplayClass26_0: TReturnType <Resolve>b__0(GraphQL.IResolveFieldContext)>
+  <GraphQL.Builders.ConnectionBuilder`2/<>c__DisplayClass27_0: System.Threading.Tasks.ValueTask`1<TReturnType> <ResolveAsync>b__0(GraphQL.IResolveFieldContext)>
+  <GraphQL.Builders.ConnectionBuilder`2: GraphQL.Builders.ConnectionBuilder`2<TSourceType,TReturnType> Configure(System.Action`1<GraphQL.Types.FieldType>)>
+  <GraphQL.Builders.ConnectionBuilder`2: System.Void .ctor(GraphQL.Types.FieldType)>
+  <GraphQL.Builders.ConnectionBuilder`2: System.Void set_FieldType(GraphQL.Types.FieldType)>
+  <GraphQL.Builders.FieldBuilder`2/<>c__DisplayClass16_0: System.Threading.Tasks.ValueTask <ValidateArguments>b__0(GraphQL.Validation.FieldArgumentsValidationContext)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> Argument(GraphQL.Types.IGraphType,System.String,System.Action`1<GraphQL.Types.QueryArgument>)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> Arguments(System.Collections.Generic.IEnumerable`1<GraphQL.Types.QueryArgument>)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> Configure(System.Action`1<GraphQL.Types.FieldType>)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> Create(GraphQL.Types.IGraphType,System.String)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> Create(System.String,GraphQL.Types.IGraphType)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> Resolve(GraphQL.Resolvers.IFieldResolver)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> Type(GraphQL.Types.IGraphType)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> ValidateArguments(System.Action`1<GraphQL.Validation.FieldArgumentsValidationContext>)>
+  <GraphQL.Builders.FieldBuilder`2: GraphQL.Builders.FieldBuilder`2<TSourceType,TReturnType> ValidateArguments(System.Func`2<GraphQL.Validation.FieldArgumentsValidationContext,System.Threading.Tasks.ValueTask>)>
+  <GraphQL.Builders.FieldBuilder`2: System.Void .ctor(GraphQL.Types.FieldType)>
+  <GraphQL.Builders.ResolveConnectionContext`1: System.Void .ctor(GraphQL.IResolveFieldContext,System.Boolean,System.Nullable`1<System.Int32>)>
+  <GraphQL.ComplexityAnalayzerMetadataExtensions: System.Func`2<GraphQL.Validation.Complexity.FieldImpactContext,GraphQL.Validation.Complexity.FieldComplexityResult> GetComplexityImpactDelegate(GraphQL.Types.FieldType)>
+  <GraphQL.ComplexityAttribute: System.Void Modify(GraphQL.Types.FieldType,System.Boolean)>
+  <GraphQL.ComplexityAttribute`1: System.Void Modify(GraphQL.Types.FieldType,System.Boolean)>
+  <GraphQL.Conversion.CamelCaseNameConverter: System.String NameForArgument(System.String,GraphQL.Types.IComplexGraphType,GraphQL.Types.FieldType)>
+  <GraphQL.Conversion.DefaultNameConverter: System.String NameForArgument(System.String,GraphQL.Types.IComplexGraphType,GraphQL.Types.FieldType)>
+  <GraphQL.Conversion.DelegateListConverter`2: System.Void .ctor(System.Func`2<System.Collections.Generic.IEnumerable`1<TElementType>,TListType>)>
+  <GraphQL.Conversion.INameConverter: System.String NameForArgument(System.String,GraphQL.Types.IComplexGraphType,GraphQL.Types.FieldType)>
+  <GraphQL.Conversion.PascalCaseNameConverter: System.String NameForArgument(System.String,GraphQL.Types.IComplexGraphType,GraphQL.Types.FieldType)>
+  <GraphQL.DI.ConfigureExecution: System.Threading.Tasks.Task`1<GraphQL.ExecutionResult> ExecuteAsync(GraphQL.ExecutionOptions,GraphQL.DI.ExecutionDelegate)>
+  <GraphQL.DI.ConfigureExecution: System.Void .ctor(System.Func`3<GraphQL.ExecutionOptions,GraphQL.DI.ExecutionDelegate,System.Threading.Tasks.Task`1<GraphQL.ExecutionResult>>)>
+  <GraphQL.DI.ConfigureExecutionOptions/<>c__DisplayClass2_0: System.Threading.Tasks.Task <.ctor>b__0(GraphQL.ExecutionOptions)>
+  <GraphQL.DI.ConfigureExecutionOptions: System.Threading.Tasks.Task`1<GraphQL.ExecutionResult> <ExecuteAsync>g__Continuer|3_0(System.Threading.Tasks.Task,GraphQL.ExecutionOptions,GraphQL.DI.ExecutionDelegate)>
+  <GraphQL.DI.ConfigureExecutionOptions: System.Threading.Tasks.Task`1<GraphQL.ExecutionResult> ExecuteAsync(GraphQL.ExecutionOptions,GraphQL.DI.ExecutionDelegate)>
+  <GraphQL.DI.ConfigureExecutionOptions: System.Void .ctor(System.Action`1<GraphQL.ExecutionOptions>)>
+  <GraphQL.DI.ConfigureExecutionOptions: System.Void .ctor(System.Func`2<GraphQL.ExecutionOptions,System.Threading.Tasks.Task>)>
+  <GraphQL.DI.ExecutionDelegate: System.IAsyncResult BeginInvoke(GraphQL.ExecutionOptions,System.AsyncCallback,System.Object)>
+  <GraphQL.DI.ExecutionDelegate: System.Threading.Tasks.Task`1<GraphQL.ExecutionResult> Invoke(GraphQL.ExecutionOptions)>
+  <GraphQL.DI.GraphQLBuilderBase/<>c: System.Void <RegisterDefaultServices>b__0_2(GraphQL.ExecutionOptions)>
+  <GraphQL.DI.IConfigureExecution: System.Threading.Tasks.Task`1<GraphQL.ExecutionResult> ExecuteAsync(GraphQL.ExecutionOptions,GraphQL.DI.ExecutionDelegate)>
+  <GraphQL.DIExtensions: System.IServiceProvider RequestServicesOrThrow(GraphQL.Execution.IExecutionContext)>
+  <GraphQL.DIExtensions: System.IServiceProvider RequestServicesOrThrow(GraphQL.ExecutionOptions)>
+  <GraphQL.DIExtensions: System.IServiceProvider RequestServicesOrThrow(GraphQL.IResolveFieldContext)>
+  <GraphQL.DataLoader.IDataLoaderResult: System.Threading.Tasks.Task`1<System.Object> GetResultAsync(System.Threading.CancellationToken)>
+  <GraphQL.DefaultAstValueAttribute: System.Void Modify(GraphQL.Types.FieldType,System.Boolean)>
+  <GraphQL.DirectiveAttribute: System.Void Modify(GraphQL.Types.FieldType,System.Boolean)>
+  ... (1536 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [170]
+  <GraphQL.DocumentExecuter`1: System.Threading.Tasks.Task`1<GraphQL.ExecutionResult> ExecuteAsync(GraphQL.ExecutionOptions)>   (component GraphQL.DocumentExecuter`1) [unconfirmed]
+  <GraphQL.GraphQLExtensions: System.ValueTuple`2<GraphQL.Types.IGraphType,System.Type> GetNamedTypes(GraphQL.Types.IGraphType)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.GraphQLExtensions: System.Boolean IsSubtypeOf(GraphQL.Types.IGraphType,GraphQL.Types.IGraphType)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.GraphQLExtensions: System.Boolean IsSubtypeOf(GraphQL.Types.IGraphType,GraphQL.Types.IGraphType,System.Boolean)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.GraphQLExtensions: System.Boolean IsValidDefault(GraphQL.Types.IGraphType,System.Object)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.GraphQLExtensions: GraphQLParser.AST.GraphQLValue ToAST(GraphQL.Types.IGraphType,System.Object)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.GraphQLExtensions: System.Object ParseAnyLiteral(GraphQLParser.AST.GraphQLValue)>   (component GraphQLParser.AST.GraphQLValue) [confirmed]
+  <GraphQL.GraphQLExtensions: System.Collections.Generic.IDictionary`2<System.String,System.Object> ParseObject(GraphQLParser.AST.GraphQLObjectValue)>   (component GraphQLParser.AST.GraphQLObjectValue) [confirmed]
+  <GraphQL.GraphQLExtensions: System.Collections.Generic.IList`1<System.Object> ParseList(GraphQLParser.AST.GraphQLListValue)>   (component GraphQLParser.AST.GraphQLListValue) [confirmed]
+  <GraphQL.ObjectExtensions: System.Object ToObject(System.Collections.Generic.IDictionary`2<System.String,System.Object>,System.Type,GraphQL.Types.IGraphType)>   (component GraphQL.Types.IGraphType) [unconfirmed]
+  <GraphQL.ObjectExtensions: System.Object GetPropertyValue(System.Object,System.Type,GraphQL.Types.IGraphType)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.ObjectExtensions: System.Linq.Expressions.Expression <CompileToObject>g__CoerceExpression|1_4(System.Linq.Expressions.Expression,System.Type,GraphQL.Types.IGraphType,System.Boolean,System.String)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.ObjectExtensions: System.Linq.Expressions.Expression <CompileToObject>g__CoerceExpressionInternal|1_5(System.Linq.Expressions.Expression,System.Type,GraphQL.Types.IGraphType,System.Boolean,System.String)>   (component GraphQL.Types.IGraphType) [unconfirmed]
+  <GraphQL.ReadonlyResolveFieldContext: GraphQL.Types.IObjectGraphType get_ParentType()>   (component GraphQL.ReadonlyResolveFieldContext) [confirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQLParser.AST.GraphQLField get_FieldAst()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.Types.FieldType get_FieldDefinition()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.Types.IObjectGraphType get_ParentType()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.IResolveFieldContext get_Parent()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Collections.Generic.IDictionary`2<System.String,GraphQL.Execution.ArgumentValue> get_Arguments()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Collections.Generic.IDictionary`2<System.String,GraphQL.Execution.DirectiveInfo> get_Directives()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Object get_RootValue()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.Types.ISchema get_Schema()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQLParser.AST.GraphQLDocument get_Document()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQLParser.AST.GraphQLOperationDefinition get_Operation()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.Validation.Variables get_Variables()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Threading.CancellationToken get_CancellationToken()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.Instrumentation.Metrics get_Metrics()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.ExecutionErrors get_Errors()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Collections.Generic.IEnumerable`1<System.Object> get_Path()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Collections.Generic.IEnumerable`1<System.Object> get_ResponsePath()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Collections.Generic.Dictionary`2<System.String,System.ValueTuple`2<GraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType>> get_SubFields()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_UserContext()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Collections.Generic.IReadOnlyDictionary`2<System.String,System.Object> get_InputExtensions()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_OutputExtensions()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.IServiceProvider get_RequestServices()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.Execution.IExecutionArrayPool get_ArrayPool()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: System.Security.Claims.ClaimsPrincipal get_User()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextAdapter`1: GraphQL.Execution.IExecutionContext get_ExecutionContext()>   (component GraphQL.ResolveFieldContextAdapter`1) [unconfirmed]
+  <GraphQL.ResolveFieldContextExtensions: TType GetArgument(GraphQL.IResolveFieldContext,System.String,TType)>   (component GraphQL.IResolveFieldContext) [confirmed]
+  <GraphQL.ResolveFieldContextExtensions: System.Boolean TryGetArgument(GraphQL.IResolveFieldContext,System.Type,System.String,System.Object&)>   (component GraphQL.IResolveFieldContext) [unconfirmed]
+  <GraphQL.Validation.ValidationContext: System.String IsValidLiteralValue(GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLValue)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict FindConflict(GraphQL.Validation.ValidationContext,System.Collections.Generic.Dictionary`2<GraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField>,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,GraphQLParser.ROM,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair)>   (component GraphQLParser.AST.GraphQLSelectionSet) [unconfirmed]
+  <GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Collections.Generic.List`1<GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict> FindConflictsBetweenSubSelectionSets(GraphQL.Validation.ValidationContext,System.Collections.Generic.Dictionary`2<GraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField>,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLSelectionSet,GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLSelectionSet)>   (component GraphQLParser.AST.GraphQLSelectionSet) [confirmed]
+  <GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Void CollectConflictsBetweenFragments(GraphQL.Validation.ValidationContext,System.Collections.Generic.List`1<GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict>&,System.Collections.Generic.Dictionary`2<GraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField>,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,GraphQLParser.ROM,GraphQLParser.ROM)>   (component GraphQLParser.AST.GraphQLSelectionSet) [confirmed]
+  <GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Void CollectConflictsBetweenFieldsAndFragment(GraphQL.Validation.ValidationContext,System.Collections.Generic.List`1<GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict>&,System.Collections.Generic.Dictionary`2<GraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField>,System.Collections.Generic.HashSet`1<GraphQLParser.ROM>,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,System.Collections.Generic.Dictionary`2<GraphQLParser.ROM,System.Collections.Generic.List`1<GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair>>,GraphQLParser.ROM)>   (component GraphQLParser.AST.GraphQLSelectionSet) [confirmed]
+  <GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Void CollectConflictsBetween(GraphQL.Validation.ValidationContext,System.Collections.Generic.List`1<GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict>&,System.Collections.Generic.Dictionary`2<GraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField>,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,System.Collections.Generic.Dictionary`2<GraphQLParser.ROM,System.Collections.Generic.List`1<GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair>>,System.Collections.Generic.Dictionary`2<GraphQLParser.ROM,System.Collections.Generic.List`1<GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair>>)>   (component GraphQLParser.AST.GraphQLSelectionSet) [confirmed]
+  <GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Boolean DoTypesConflict(GraphQL.Types.IGraphType,GraphQL.Types.IGraphType)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Void CollectFieldsAndFragmentNames(GraphQL.Validation.ValidationContext,GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLSelectionSet,System.Collections.Generic.Dictionary`2<GraphQLParser.ROM,System.Collections.Generic.List`1<GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair>>,System.Collections.Generic.HashSet`1<GraphQLParser.ROM>)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Validation.Errors.OverlappingFieldsCanBeMergedError: System.String ReasonMessage(GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message)>   (component GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message) [unconfirmed]
+  <GraphQL.Validation.Errors.OverlappingFieldsCanBeMergedError/<>c: System.String <ReasonMessage>b__3_0(GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason)>   (component GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason) [confirmed]
+  <GraphQL.Utilities.SchemaBuilder: GraphQL.Types.IGraphType ToGraphType(GraphQLParser.AST.GraphQLType)>   (component GraphQLParser.AST.GraphQLType) [confirmed]
+  <GraphQL.Utilities.SchemaExporter: GraphQLParser.AST.GraphQLType ExportTypeReference(GraphQL.Types.IGraphType)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Utilities.SchemaPrinter: System.String FormatDefaultValue(System.Object,GraphQL.Types.IGraphType)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Utilities.SchemaValidationVisitor: System.Void <VisitInterface>g__CheckCyclicReferences|7_1(GraphQL.Types.IInterfaceGraphType,GraphQL.Utilities.SchemaValidationVisitor/<>c__DisplayClass7_0&,GraphQL.Utilities.SchemaValidationVisitor/<>c__DisplayClass7_1&)>   (component GraphQL.Types.IInterfaceGraphType) [confirmed]
+  <GraphQL.Utilities.TransitiveInterfaceVisitor: System.Void FindTransitiveInterfaces(GraphQL.Types.IImplementInterfaces,GraphQL.Types.IImplementInterfaces,System.Collections.Generic.HashSet`1<GraphQL.Types.IInterfaceGraphType>,System.Collections.Generic.HashSet`1<GraphQL.Types.IInterfaceGraphType>)>   (component GraphQL.Types.IInterfaceGraphType) [confirmed]
+  <GraphQL.Types.SchemaTypes: System.Void .ctor(GraphQL.Types.ISchema,System.IServiceProvider,System.Collections.Generic.IEnumerable`1<GraphQL.Types.IGraphTypeMappingProvider>,System.Action`1<GraphQL.Types.IGraphType>)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes: System.Void Initialize(GraphQL.Types.ISchema,System.IServiceProvider,System.Collections.Generic.IEnumerable`1<GraphQL.Types.IGraphTypeMappingProvider>)>   (component GraphQL.Types.SchemaTypes) [unconfirmed]
+  <GraphQL.Types.SchemaTypes: GraphQL.Types.IGraphType BuildGraphQLType(System.Type,System.Func`2<System.Type,GraphQL.Types.IGraphType>)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes: System.Void AddType(GraphQL.Types.IGraphType,GraphQL.Types.TypeCollectionContext)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes: System.Void HandleField(GraphQL.Types.IComplexGraphType,GraphQL.Types.FieldType,GraphQL.Types.TypeCollectionContext,System.Boolean)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes: System.Void AddTypeWithLoopCheck(GraphQL.Types.IGraphType,GraphQL.Types.TypeCollectionContext,System.Type)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes: GraphQL.Types.IGraphType AddTypeIfNotRegistered(System.Type,GraphQL.Types.TypeCollectionContext)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes: System.Void AddTypeIfNotRegistered(GraphQL.Types.IGraphType,GraphQL.Types.TypeCollectionContext)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes: System.Object RebuildType(System.Type,System.Boolean,System.Collections.Generic.IEnumerable`1<GraphQL.Types.IGraphTypeMappingProvider>)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes: GraphQL.Types.IGraphType ConvertTypeReference(GraphQL.Types.INamedType,GraphQL.Types.IGraphType)>   (component GraphQL.Types.SchemaTypes) [confirmed]
+  <GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18: System.Void System.IDisposable.Dispose()>   (component GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18) [confirmed]
+  <GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18: System.Boolean MoveNext()>   (component GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18) [unconfirmed]
+  <GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18: System.Void <>m__Finally1()>   (component GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18) [unconfirmed]
+  <GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18: System.Void <>m__Finally2()>   (component GraphQL.Types.SchemaTypes/<GetSchemaTypeInstances>d__18) [unconfirmed]
+  <GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16: System.Void System.IDisposable.Dispose()>   (component GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16) [confirmed]
+  <GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16: System.Boolean MoveNext()>   (component GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16) [unconfirmed]
+  <GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16: System.Void <>m__Finally1()>   (component GraphQL.Types.AutoRegisteringHelper/<ProvideFields>d__16) [unconfirmed]
+  <GraphQL.Types.Schema: GraphQL.Types.IGraphType <CoerceInputTypeDefaultValues>g__GetNamedTypeNoError|97_0(GraphQL.Types.IGraphType)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Types.Schema: System.Void <CoerceInputTypeDefaultValues>g__ExamineType|97_1(GraphQL.Types.IInputObjectGraphType,System.Collections.Generic.HashSet`1<GraphQL.Types.IInputObjectGraphType>,System.Collections.Generic.Stack`1<GraphQL.Types.FieldType>,System.Collections.Generic.HashSet`1<GraphQL.Types.IInputObjectGraphType>&)>   (component GraphQL.Types.FieldType) [confirmed]
+  <GraphQL.Types.Schema: System.Collections.Generic.IReadOnlyList`1<GraphQL.Types.IInputObjectGraphType> <CoerceInputTypeDefaultValues>g__InputObjectDefaultValueHasCycle|97_2(GraphQL.Types.IInputObjectGraphType,GraphQLParser.AST.GraphQLValue,System.Collections.Generic.Stack`1<System.ValueTuple`2<GraphQL.Types.FieldType,GraphQL.Types.IInputObjectGraphType>>)>   (component GraphQLParser.AST.GraphQLValue) [confirmed]
+  <GraphQL.Types.Schema: System.Collections.Generic.IReadOnlyList`1<GraphQL.Types.IInputObjectGraphType> <CoerceInputTypeDefaultValues>g__InputFieldDefaultValueHasCycle|97_3(GraphQL.Types.FieldType,GraphQL.Types.IInputObjectGraphType,GraphQLParser.AST.GraphQLObjectValue,System.Collections.Generic.Stack`1<System.ValueTuple`2<GraphQL.Types.FieldType,GraphQL.Types.IInputObjectGraphType>>)>   (component GraphQL.Types.FieldType) [confirmed]
+  <GraphQL.Types.Schema/<get_BuiltInTypeMappings>d__89: System.Void System.IDisposable.Dispose()>   (component GraphQL.Types.Schema/<get_BuiltInTypeMappings>d__89) [confirmed]
+  <GraphQL.Types.Schema/<get_BuiltInTypeMappings>d__89: System.Boolean MoveNext()>   (component GraphQL.Types.Schema/<get_BuiltInTypeMappings>d__89) [unconfirmed]
+  <GraphQL.Types.Schema/<get_BuiltInTypeMappings>d__89: System.Void <>m__Finally1()>   (component GraphQL.Types.Schema/<get_BuiltInTypeMappings>d__89) [unconfirmed]
+  <GraphQL.Types.TypeExtensions: GraphQL.Types.IGraphType NamedGraphTypeFromType(GraphQLParser.AST.GraphQLType,GraphQL.Types.ISchema)>   (component GraphQLParser.AST.GraphQLType) [confirmed]
+  <GraphQL.Types.TypeExtensions: GraphQL.Types.IGraphType GraphTypeFromType(GraphQLParser.AST.GraphQLType,GraphQL.Types.ISchema)>   (component GraphQLParser.AST.GraphQLType) [confirmed]
+  <GraphQL.Types.TypeExtensions: System.String Name(GraphQLParser.AST.GraphQLType)>   (component GraphQLParser.AST.GraphQLType) [confirmed]
+  <GraphQL.Types.TypeExtensions: System.String FullName(GraphQLParser.AST.GraphQLType)>   (component GraphQLParser.AST.GraphQLType) [confirmed]
+  <GraphQL.Resolvers.NameFieldResolver: System.Threading.Tasks.ValueTask`1<System.Object> ResolveAsync(GraphQL.IResolveFieldContext)>   (component GraphQL.IResolveFieldContext) [confirmed]
+  <GraphQL.Resolvers.NameFieldResolver: System.Threading.Tasks.ValueTask`1<System.Object> Resolve(GraphQL.IResolveFieldContext,System.String)>   (component GraphQL.IResolveFieldContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQLParser.AST.GraphQLField get_FieldAst()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.Types.FieldType get_FieldDefinition()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.Types.IObjectGraphType get_ParentType()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.IResolveFieldContext get_Parent()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Collections.Generic.IDictionary`2<System.String,GraphQL.Execution.ArgumentValue> get_Arguments()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Collections.Generic.IDictionary`2<System.String,GraphQL.Execution.DirectiveInfo> get_Directives()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Object get_RootValue()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Object get_Source()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.Types.ISchema get_Schema()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQLParser.AST.GraphQLDocument get_Document()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQLParser.AST.GraphQLOperationDefinition get_Operation()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.Validation.Variables get_Variables()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.Instrumentation.Metrics get_Metrics()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.ExecutionErrors get_Errors()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Collections.Generic.IEnumerable`1<System.Object> get_Path()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Collections.Generic.IEnumerable`1<System.Object> get_ResponsePath()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Collections.Generic.Dictionary`2<System.String,System.ValueTuple`2<GraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType>> get_SubFields()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Collections.Generic.IReadOnlyDictionary`2<System.String,System.Object> get_InputExtensions()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_OutputExtensions()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.IServiceProvider get_RequestServices()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.Execution.IExecutionArrayPool get_ArrayPool()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Security.Claims.ClaimsPrincipal get_User()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_UserContext()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext: GraphQL.Execution.IExecutionContext get_ExecutionContext()>   (component GraphQL.Resolvers.ObservableFromAsyncEnumerable`1/OverrideCancellationContext) [unconfirmed]
+  <GraphQL.Introspection.TypeMetaFieldType/<>c: System.Object <.ctor>b__0_0(GraphQL.IResolveFieldContext)>   (component GraphQL.IResolveFieldContext) [confirmed]
+  <GraphQL.Introspection.TypeNameMetaFieldType/<>c: System.Object <.ctor>b__0_0(GraphQL.IResolveFieldContext)>   (component GraphQL.IResolveFieldContext) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver: System.Object <Deserialize>g__ParseValue|0_0(GraphQL.Types.IGraphType,GraphQL.VariableName,System.Object)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver: System.Object <Deserialize>g__ParseValueList|0_1(GraphQL.Types.ListGraphType,GraphQL.VariableName,System.Collections.IList)>   (component GraphQL.Types.ListGraphType) [confirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQLParser.AST.GraphQLField get_FieldAst()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Types.IObjectGraphType get_ParentType()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.IResolveFieldContext get_Parent()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IDictionary`2<System.String,GraphQL.Execution.DirectiveInfo> get_Directives()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Object get_RootValue()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Types.ISchema get_Schema()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQLParser.AST.GraphQLDocument get_Document()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQLParser.AST.GraphQLOperationDefinition get_Operation()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Validation.Variables get_Variables()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Threading.CancellationToken get_CancellationToken()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Instrumentation.Metrics get_Metrics()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.ExecutionErrors get_Errors()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IEnumerable`1<System.Object> get_Path()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IEnumerable`1<System.Object> get_ResponsePath()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.Dictionary`2<System.String,System.ValueTuple`2<GraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType>> get_SubFields()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IReadOnlyDictionary`2<System.String,System.Object> get_InputExtensions()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_OutputExtensions()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.IServiceProvider get_RequestServices()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Execution.IExecutionArrayPool get_ArrayPool()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Security.Claims.ClaimsPrincipal get_User()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_UserContext()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Execution.IExecutionContext get_ExecutionContext()>   (component GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQLParser.AST.GraphQLField get_FieldAst()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Types.FieldType get_FieldDefinition()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Types.IObjectGraphType get_ParentType()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.IResolveFieldContext get_Parent()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IDictionary`2<System.String,GraphQL.Execution.DirectiveInfo> get_Directives()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Object get_RootValue()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Types.ISchema get_Schema()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQLParser.AST.GraphQLDocument get_Document()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQLParser.AST.GraphQLOperationDefinition get_Operation()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Validation.Variables get_Variables()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Threading.CancellationToken get_CancellationToken()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Instrumentation.Metrics get_Metrics()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.ExecutionErrors get_Errors()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IEnumerable`1<System.Object> get_Path()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IEnumerable`1<System.Object> get_ResponsePath()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.Dictionary`2<System.String,System.ValueTuple`2<GraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType>> get_SubFields()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IReadOnlyDictionary`2<System.String,System.Object> get_InputExtensions()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_OutputExtensions()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.IServiceProvider get_RequestServices()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Execution.IExecutionArrayPool get_ArrayPool()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Security.Claims.ClaimsPrincipal get_User()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_UserContext()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Execution.IExecutionContext get_ExecutionContext()>   (component GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context) [unconfirmed]
+  <GraphQL.Federation.Resolvers.FederationResolverBase: System.Object Deserialize(System.String,GraphQL.Types.IGraphType,System.Type,System.Object)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Execution.ExecutionContext: System.Void ClearContext()>   (component GraphQL.Execution.ExecutionContext) [unconfirmed]
+  <GraphQL.Execution.ExecutionHelper: GraphQL.Execution.ArgumentValue CoerceValue(GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLValue,GraphQL.Execution.ExecutionHelper/CoerceValueContext,System.Object)>   (component GraphQL.Types.IGraphType) [confirmed]
+  <GraphQL.Execution.ExecutionStrategy: System.Void <CollectFieldsFrom>g__CollectFields|10_0(GraphQL.Execution.ExecutionContext,GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLSelectionSet,System.Collections.Generic.Dictionary`2<System.String,System.ValueTuple`2<GraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType>>,GraphQLParser.ROM[],System.Int32)>   (component GraphQL.Execution.ExecutionContext) [confirmed]
+  <GraphQL.Execution.ExecutionStrategy: System.Int32 <CollectFieldsFrom>g__GetFragmentSpreads|10_3(GraphQL.Execution.ExecutionContext,GraphQLParser.AST.GraphQLSelectionSet)>   (component GraphQL.Execution.ExecutionContext) [confirmed]
+  <GraphQL.Execution.ArrayExecutionNode: System.Object ToValue()>   (component GraphQL.Execution.ArrayExecutionNode) [unconfirmed]
+  <GraphQL.Execution.ArrayExecutionNode: System.Boolean PropagateNull()>   (component GraphQL.Execution.ArrayExecutionNode) [unconfirmed]
+  <GraphQL.Execution.ExecutionNode: GraphQL.Types.IObjectGraphType GetParentType(GraphQL.Types.ISchema)>   (component GraphQL.Execution.ExecutionNode) [confirmed]
+  <GraphQL.Execution.ObjectExecutionNode: System.Object ToValue()>   (component GraphQL.Execution.ObjectExecutionNode) [unconfirmed]
+  <GraphQL.Execution.ObjectExecutionNode: System.Boolean PropagateNull()>   (component GraphQL.Execution.ObjectExecutionNode) [unconfirmed]
+  <GraphQL.Execution.SubscriptionExecutionStrategy: System.Threading.Tasks.Task ExecuteNodeTreeAsync(GraphQL.Execution.ExecutionContext,GraphQL.Execution.ExecutionNode)>   (component GraphQL.Execution.SubscriptionExecutionStrategy) [unconfirmed]
+  <GraphQLParser.Visitors.SDLSorterOptions: System.Int32 System.Collections.Generic.IComparer<GraphQLParser.AST.ASTNode>.Compare(GraphQLParser.AST.ASTNode,GraphQLParser.AST.ASTNode)>   (component GraphQLParser.AST.ASTNode) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [1]
+  <GraphQL.DocumentExecuter`1: System.Threading.Tasks.Task`1<GraphQL.ExecutionResult> ExecuteAsync(GraphQL.ExecutionOptions)>   <- entry <GraphQL.DocumentExecuterExtensions: System.Threading.Tasks.Task`1<GraphQL.ExecutionResult> ExecuteAsync(GraphQL.IDocumentExecuter,System.Action`1<GraphQL.ExecutionOptions>)>
+      path: DocumentExecuterExtensions.ExecuteAsync -> DocumentExecuter`1.ExecuteAsync
+
+GraphQL@8.8.5            time=  1.1s  topology=50    methods(composite)=1586  traversals=170  triggered=1  
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/GraphQL/nuget/GraphQL/results/findings.json

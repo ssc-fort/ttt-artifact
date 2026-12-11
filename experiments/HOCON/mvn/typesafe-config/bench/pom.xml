@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Hocon experiment bench. Depends on the target library + the ttt-analysis artifact (harness).
-  Prerequisite: mvn -q -DskipTests install   (from the repo root)
+  Prerequisite: mvn -q -f ttt/mvn/pom.xml -DskipTests install   (from the repo root)
   Run:          mvn -f experiments/HOCON/mvn/typesafe-config/bench/pom.xml -q compile exec:java \
                     -Dexec.args="20 8000 3 experiments/HOCON/mvn/typesafe-config"
 -->
@@ -10,7 +10,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>anon.experiments</groupId>
+    <groupId>io.github.ssc_fort.experiments</groupId>
     <artifactId>hocon-experiment</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
@@ -27,7 +27,7 @@
             <version>1.4.9</version>
         </dependency>
         <dependency>
-            <groupId>anon</groupId>
+            <groupId>io.github.ssc_fort</groupId>
             <artifactId>ttt-analysis</artifactId>
             <version>1.0.0</version>
         </dependency>
@@ -40,7 +40,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.2.0</version>
                 <configuration>
-                    <mainClass>anon.experiments.hocon.Bench</mainClass>
+                    <mainClass>io.github.ssc_fort.experiments.hocon.Bench</mainClass>
                 </configuration>
             </plugin>
         </plugins>

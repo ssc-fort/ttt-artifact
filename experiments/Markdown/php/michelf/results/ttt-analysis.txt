@@ -1,0 +1,24 @@
+TTT static analysis: michelf-php-markdown-2.0.0
+========================================
+3 classes, 100 callables, 513 call edges, 4 entry points
+1 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #0  [B (recursive descent)]  mutual recursion  (27 members)
+    \Michelf\MarkdownExtra::_doFootnotes   (MarkdownExtra.php:1662)
+    \Michelf\MarkdownExtra::appendFootnotes   (MarkdownExtra.php:1639)
+    \Michelf\MarkdownExtra::formParagraphs   (MarkdownExtra.php:1550)
+    \Michelf\MarkdownExtra::_processDefListItems_callback_dd   (MarkdownExtra.php:1416)
+    \Michelf\MarkdownExtra::_processDefListItems_callback_dt   (MarkdownExtra.php:1401)
+    \Michelf\MarkdownExtra::_doTable_callback   (MarkdownExtra.php:1222)
+    \Michelf\MarkdownExtra::_doTable_leadingPipe_callback   (MarkdownExtra.php:1193)
+    \Michelf\MarkdownExtra::_doHeaders_callback_atx   (MarkdownExtra.php:1119)
+    ... +19 more
+  reachable from: \Michelf\Markdown::transform, \Michelf\Markdown::defaultTransform
+  guard-like conditions:
+    L679: $depth > 0
+    L686: $parts === false || count($parts) < 3
+    L712: $tag[strlen($tag) - 2] !== '/'
+    L483: $depth >= 0
+    L502: count($parts) < 3
+    L588: $tag[strlen($tag) - 2] !== '/'
+

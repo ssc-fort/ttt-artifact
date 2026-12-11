@@ -1,7 +1,7 @@
 # 02 — big-length-array  (NPM PoV)
 
 > **kind = ttt** — traceable to the Jelly-backed TTT analysis (`experiments/MessagePack/npm/msgpack/results/findings.json`): Decoder.decode / pushArrayState / pushMapState (recursive MessagePack decode), reachable from decode.
-> Node PoV on `@msgpack/msgpack` via the shared harness (`npm/pov-runner.js`). Run `node pov/main.js`
+> Node PoV on `@msgpack/msgpack` via the shared harness (`ttt/npm/pov-runner.js`). Run `node pov/main.js`
 > or `./run-all-povs-npm.sh msgpack`.
 
 ## 1. What it does

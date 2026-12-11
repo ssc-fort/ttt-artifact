@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/pdfcpu/pdfcpu v0.15.0
-	go-ttt v0.0.0
+	github.com/ssc-fort/go-ttt v0.0.0
 )
 
 require (
@@ -17,4 +17,4 @@ require (
 	golang.org/x/text v0.40.0 // indirect
 )
 
-replace go-ttt => ../../../../../../../go-ttt
+replace github.com/ssc-fort/go-ttt => ../../../../../../../ttt/go

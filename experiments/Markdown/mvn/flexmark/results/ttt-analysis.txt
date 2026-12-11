@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Markdown/mvn/flexmark/lib/flexmark-0.64.8.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Markdown/mvn/flexmark/lib/flexmark-0.64.8.jar
 time: 11.2 s
 ==================================================================
 
@@ -546,5 +546,5 @@ TRIGGER   — traversals reachable from the entry point  [142]
   TriggeredTraversal[<com.vladsch.flexmark.util.misc.CharPredicate$lambda_negate_30__77: boolean test(int)>  reachable from builder  (depth 17)]
       path: builder -> <init> -> <init> -> <init> -> <init> -> <init> -> getAll -> next -> get -> getLineInfo -> getLineRange -> append -> append -> test -> test -> lambda$or$31 -> test
 
-$ARTIFACT_ROOT/experiments/Markdown/mvn/flexmark/lib/flexmark-0.64.8.jar time= 11.2s  topology=54    methods(composite)=1912  traversals=143  triggered=142
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Markdown/mvn/flexmark/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Markdown/mvn/flexmark/lib/flexmark-0.64.8.jar time= 11.2s  topology=54    methods(composite)=1912  traversals=143  triggered=142
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Markdown/mvn/flexmark/results/findings.json

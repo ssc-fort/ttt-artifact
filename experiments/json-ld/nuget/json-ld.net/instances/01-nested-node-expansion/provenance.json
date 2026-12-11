@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "JSON-LD node composite over Newtonsoft JObject; triggered expansion traversal reachable from JsonLdProcessor.Expand that descends once per nested node.",
+  "param": "experiments/json-ld/nuget/json-ld.net/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on json-ld.net 1.0.7: a JSON-LD node nested n deep through a property IRI ({\"http://ex.org/p\": {...\"v\"...}}), expanded by JsonLdProcessor.Expand. RESULT: DoS confirmed in the expander. json-ld.net expands Newtonsoft.Json tokens, and Newtonsoft's default JToken parse-depth cap (64) rejects the input first — so a caller on defaults is shielded. Once that parse cap is lifted (JsonTextReader.MaxDepth = null, as this PoV does), the expander itself is unguarded and overflows the stack ('Stack overflow.', exit 134) at about level 280. Same nested-node-expansion payload family as the mvn titanium-json-ld / pypi pyld instances."
+}

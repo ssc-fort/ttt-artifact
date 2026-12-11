@@ -1,0 +1,26 @@
+[package]
+name = "pov-cel-interpreter"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cel-interpreter = "=0.10.0"
+
+[[bin]]
+name = "pov-01-list"
+path = "instances/01-list/pov/main.rs"
+
+[[bin]]
+name = "pov-02-parens"
+path = "instances/02-parens/pov/main.rs"
+
+[[bin]]
+name = "pov-03-struct"
+path = "instances/03-struct/pov/main.rs"
+
+[[bin]]
+name = "pov-04-unary"
+path = "instances/04-unary/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

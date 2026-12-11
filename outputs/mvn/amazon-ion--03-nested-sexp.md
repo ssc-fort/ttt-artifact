@@ -3,7 +3,7 @@
 - **pov**: `Ion/mvn/ion-java/instances/03-nested-sexp/pov`
 - **timestamp**: 2026-08-12T22:49:53+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.ion.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.ion.Main`)
 
 ## trace
 

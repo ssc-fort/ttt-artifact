@@ -3,7 +3,7 @@
 - **pov**: `json-ld/instances/01-nested-node-expansion/pov`
 - **timestamp**: 2026-07-28T14:19:57+1200
 - **result**: other (rc=1)
-- **main**: `anon.pov.jsonld.Main`
+- **main**: `io.github.ssc_fort.pov.jsonld.Main`
 
 ## trace
 

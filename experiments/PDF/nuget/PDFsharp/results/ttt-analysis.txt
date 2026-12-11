@@ -1,0 +1,312 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): PDFsharp@6.5.0
+assemblies: PdfSharp.Cryptography 6.5.0.0, PdfSharp.Shared 6.5.0.0, PdfSharp.System 6.5.0.0, PdfSharp 6.5.0.0
+call graph: 5241 methods, 15911 edges (CHA)
+time: 0.5 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [73]
+  PdfSharp.UniversalAccessibility.StructureBuilder -> PdfSharp.UniversalAccessibility.StructureBuilder [INDIRECT] (UaManager via UAManager)
+  PdfSharp.UniversalAccessibility.UAManager -> PdfSharp.UniversalAccessibility.UAManager [INDIRECT] (_sb via StructureBuilder)
+  PdfSharp.UniversalAccessibility.UAManager -> PdfSharp.UniversalAccessibility.UAManager [INDIRECT] (_document via PdfDocument)
+  PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  PdfSharp.Pdf.PdfArray -> PdfSharp.Pdf.PdfItem [INDIRECT] (_elements via ArrayElements)
+  PdfSharp.Pdf.PdfArray/ArrayElements -> PdfSharp.Pdf.PdfArray/ArrayElements [INDIRECT] (_ownerArray via PdfArray)
+  PdfSharp.Pdf.PdfDictionary -> PdfSharp.Pdf.PdfItem [INDIRECT] (_elements via DictionaryElements)
+  PdfSharp.Pdf.PdfDictionary -> PdfSharp.Pdf.PdfDictionary [INDIRECT] (_stream via PdfStream)
+  PdfSharp.Pdf.PdfDictionary/DictionaryElements -> PdfSharp.Pdf.PdfDictionary/DictionaryElements [INDIRECT] (_ownerDictionary via PdfDictionary)
+  PdfSharp.Pdf.PdfDictionary/PdfStream -> PdfSharp.Pdf.PdfDictionary/PdfStream [INDIRECT] (_ownerDictionary via PdfDictionary)
+  PdfSharp.Pdf.PdfDocument -> PdfSharp.Pdf.PdfDocument [INDIRECT] (_securitySettings via PdfSecuritySettings)
+  PdfSharp.Pdf.PdfDocument -> PdfSharp.Pdf.PdfDocument [INDIRECT] (_pdfFontDescriptorCache via PdfFontDescriptorCache)
+  PdfSharp.Pdf.PdfDocument -> PdfSharp.Pdf.PdfDocument [INDIRECT] (_internals via PdfInternals)
+  PdfSharp.Pdf.PdfDocument -> PdfSharp.Pdf.PdfDocument [INDIRECT] (IrefTable via PdfCrossReferenceTable)
+  PdfSharp.Pdf.PdfDocument -> PdfSharp.Pdf.PdfDocument [INDIRECT] (_uaManager via UAManager)
+  PdfSharp.Pdf.PdfDocument -> PdfSharp.Pdf.PdfDocument [INDIRECT] (_digitalSignatureHandler via DigitalSignatureHandler)
+  PdfSharp.Pdf.PdfNameTreeNode -> PdfSharp.Pdf.PdfNameTreeNode [COLLECTION] (Parent)
+  PdfSharp.Pdf.PdfNameTreeNode -> PdfSharp.Pdf.PdfNameTreeNode [COLLECTION] (_kids)
+  PdfSharp.Pdf.PdfObject -> PdfSharp.Pdf.PdfObject [INDIRECT] (_internals via PdfObjectInternals)
+  PdfSharp.Pdf.PdfObject -> PdfSharp.Pdf.PdfObject [INDIRECT] (_iref via PdfReference)
+  PdfSharp.Pdf.PdfOutline -> PdfSharp.Pdf.PdfOutline [COLLECTION] (_parent)
+  PdfSharp.Pdf.PdfOutline -> PdfSharp.Pdf.PdfOutline [INDIRECT] (_outlines via PdfOutlineCollection)
+  PdfSharp.Pdf.PdfOutlineCollection -> PdfSharp.Pdf.PdfOutlineCollection [INDIRECT] (_parent via PdfOutline)
+  PdfSharp.Pdf.PdfOutlineCollection -> PdfSharp.Pdf.PdfOutlineCollection [INDIRECT] (_outlines via PdfOutline)
+  PdfSharp.Pdf.PdfPage -> PdfSharp.Pdf.PdfPage [INDIRECT] (_annotations via PdfAnnotations)
+  PdfSharp.Pdf.PdfPage -> PdfSharp.Pdf.PdfObject [INDIRECT] (_resources via PdfResources)
+  PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  PdfSharp.Pdf.Signatures.PdfPlaceholderObject -> PdfSharp.Pdf.PdfObject [FIELD] (Object)
+  PdfSharp.Pdf.Signatures.DigitalSignatureHandler -> PdfSharp.Pdf.Signatures.DigitalSignatureHandler [INDIRECT] (Document via PdfDocument)
+  PdfSharp.Pdf.Security.PdfCryptFilter -> PdfSharp.Pdf.Security.PdfCryptFilter [INDIRECT] (_parentStandardSecurityHandler via PdfStandardSecurityHandler)
+  PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  PdfSharp.Pdf.Security.PdfSecuritySettings -> PdfSharp.Pdf.Security.PdfSecuritySettings [INDIRECT] (_document via PdfDocument)
+  PdfSharp.Pdf.Security.PdfStandardSecurityHandler -> PdfSharp.Pdf.Security.PdfStandardSecurityHandler [INDIRECT] (_encryption via PdfEncryptionBase)
+  PdfSharp.Pdf.Security.PdfStandardSecurityHandler -> PdfSharp.Pdf.Security.PdfStandardSecurityHandler [INDIRECT] (_loadedCryptFilters via PdfCryptFilter)
+  PdfSharp.Pdf.Security.Encryption.PdfEncryptionBase -> PdfSharp.Pdf.Security.Encryption.PdfEncryptionBase [INDIRECT] (SecurityHandler via PdfStandardSecurityHandler)
+  PdfSharp.Pdf.IO.Parser -> PdfSharp.Pdf.IO.Parser [COLLECTION] (_objectStreamObjectSources)
+  PdfSharp.Pdf.IO.Parser -> PdfSharp.Pdf.IO.Parser [FIELD] (_documentParser)
+  PdfSharp.Pdf.Content.Objects.CSequence -> PdfSharp.Pdf.Content.Objects.CObject [COLLECTION] (_items)
+  PdfSharp.Pdf.Content.Objects.COperator -> PdfSharp.Pdf.Content.Objects.CObject [INDIRECT] (_sequence via CSequence)
+  PdfSharp.Pdf.Annotations.PdfAnnotations -> PdfSharp.Pdf.Annotations.PdfAnnotations [INDIRECT] (_page via PdfPage)
+  PdfSharp.Pdf.Advanced.PdfCrossReferenceTable -> PdfSharp.Pdf.Advanced.PdfCrossReferenceTable [INDIRECT] (document via PdfDocument)
+  PdfSharp.Pdf.Advanced.PdfDictionaryWithContentStream -> PdfSharp.Pdf.PdfObject [INDIRECT] (_resources via PdfResources)
+  PdfSharp.Pdf.Advanced.PdfFontDescriptorCache -> PdfSharp.Pdf.Advanced.PdfFontDescriptorCache [INDIRECT] (Owner via PdfDocument)
+  PdfSharp.Pdf.Advanced.PdfFormXObject -> PdfSharp.Pdf.PdfObject [INDIRECT] (_resources via PdfResources)
+  PdfSharp.Pdf.Advanced.PdfInternals -> PdfSharp.Pdf.Advanced.PdfInternals [INDIRECT] (_document via PdfDocument)
+  PdfSharp.Pdf.Advanced.PdfObjectInternals -> PdfSharp.Pdf.Advanced.PdfObjectInternals [INDIRECT] (_obj via PdfObject)
+  PdfSharp.Pdf.Advanced.PdfReference -> PdfSharp.Pdf.Advanced.PdfReference [INDIRECT] (_value via PdfObject)
+  PdfSharp.Pdf.Advanced.PdfResources -> PdfSharp.Pdf.PdfObject [COLLECTION] (_resources)
+  PdfSharp.Pdf.Advanced.PdfTrailer -> PdfSharp.Pdf.Advanced.PdfTrailer [COLLECTION] (PreviousTrailer)
+  PdfSharp.Fonts.OpenType.IRefFontTable -> PdfSharp.Fonts.OpenType.OpenTypeFontTable [INDIRECT] (_irefDirectoryEntry via TableDirectoryEntry)
+  PdfSharp.Fonts.OpenType.OpenTypeFontFace -> PdfSharp.Fonts.OpenType.OpenTypeFontFace [INDIRECT] (_fontSource via XFontSource)
+  PdfSharp.Fonts.OpenType.OpenTypeFontTable -> PdfSharp.Fonts.OpenType.OpenTypeFontTable [INDIRECT] (DirectoryEntry via TableDirectoryEntry)
+  PdfSharp.Fonts.OpenType.TableDirectoryEntry -> PdfSharp.Fonts.OpenType.TableDirectoryEntry [INDIRECT] (FontTable via OpenTypeFontTable)
+  PdfSharp.Drawing.ImportedImage -> PdfSharp.Drawing.ImportedImage [INDIRECT] (Data via ImagePrivateData)
+  PdfSharp.Drawing.ImagePrivateData -> PdfSharp.Drawing.ImagePrivateData [INDIRECT] (_image via ImportedImage)
+  PdfSharp.Drawing.InternalGraphicsState -> PdfSharp.Drawing.InternalGraphicsState [INDIRECT] (State via XGraphicsState)
+  PdfSharp.Drawing.XFontSource -> PdfSharp.Drawing.XFontSource [INDIRECT] (_fontFace via OpenTypeFontFace)
+  PdfSharp.Drawing.XForm -> PdfSharp.Drawing.XImage [INDIRECT] (Gfx via XGraphics)
+  PdfSharp.Drawing.XForm -> PdfSharp.Drawing.XForm [INDIRECT] (PdfRenderer via XGraphicsPdfRenderer)
+  PdfSharp.Drawing.XGraphics -> PdfSharp.Drawing.XGraphics [INDIRECT] (_internals via XGraphicsInternals)
+  PdfSharp.Drawing.XGraphics -> PdfSharp.Drawing.XGraphics [INDIRECT] (_transformer via SpaceTransformer)
+  PdfSharp.Drawing.XGraphics -> PdfSharp.Drawing.XGraphics [INDIRECT] (_associatedImage via XImage)
+  PdfSharp.Drawing.XGraphics -> PdfSharp.Drawing.XGraphics [INDIRECT] (_form via XForm)
+  PdfSharp.Drawing.XGraphics/XGraphicsInternals -> PdfSharp.Drawing.XGraphics/XGraphicsInternals [INDIRECT] (_gfx via XGraphics)
+  PdfSharp.Drawing.XGraphics/SpaceTransformer -> PdfSharp.Drawing.XGraphics/SpaceTransformer [INDIRECT] (_gfx via XGraphics)
+  PdfSharp.Drawing.XGraphicsState -> PdfSharp.Drawing.XGraphicsState [INDIRECT] (InternalState via InternalGraphicsState)
+  PdfSharp.Drawing.XImage -> PdfSharp.Drawing.XImage [INDIRECT] (_associatedGraphics via XGraphics)
+  PdfSharp.Drawing.XPdfForm -> PdfSharp.Drawing.XImage [FIELD] (_placeHolder)
+  PdfSharp.Drawing.Pdf.PdfGraphicsState -> PdfSharp.Drawing.Pdf.PdfGraphicsState [INDIRECT] (renderer via XGraphicsPdfRenderer)
+  PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer -> PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer [INDIRECT] (_form via XForm)
+  PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer -> PdfSharp.Drawing.IXGraphicsRenderer [INDIRECT] (_gfx via XGraphics)
+  PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer -> PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer [INDIRECT] (_gfxState via PdfGraphicsState)
+  PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer -> PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer [INDIRECT] (_gfxStateStack via PdfGraphicsState)
+
+METHODS with a composite-typed parameter  [1607]
+  <PdfSharp.Drawing.GraphicsStateStack: System.Int32 Restore(PdfSharp.Drawing.InternalGraphicsState)>
+  <PdfSharp.Drawing.GraphicsStateStack: System.Void .ctor(PdfSharp.Drawing.XGraphics)>
+  <PdfSharp.Drawing.GraphicsStateStack: System.Void Push(PdfSharp.Drawing.InternalGraphicsState)>
+  <PdfSharp.Drawing.IImageImporter: PdfSharp.Drawing.ImageData PrepareImage(PdfSharp.Drawing.ImagePrivateData)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void AddTransform(PdfSharp.Drawing.XMatrix,PdfSharp.Drawing.XMatrixOrder)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void BeginContainer(PdfSharp.Drawing.XGraphicsContainer,PdfSharp.Drawing.XRect,PdfSharp.Drawing.XRect,PdfSharp.Drawing.XGraphicsUnit)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void Close()>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawArc(PdfSharp.Drawing.XPen,System.Double,System.Double,System.Double,System.Double,System.Double,System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawBezier(PdfSharp.Drawing.XPen,System.Double,System.Double,System.Double,System.Double,System.Double,System.Double,System.Double,System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawBeziers(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XPoint[])>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawClosedCurve(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XBrush,PdfSharp.Drawing.XPoint[],System.Double,PdfSharp.Drawing.XFillMode)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawCurve(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XPoint[],System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawEllipse(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XBrush,System.Double,System.Double,System.Double,System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawImage(PdfSharp.Drawing.XImage,PdfSharp.Drawing.XRect,PdfSharp.Drawing.XRect,PdfSharp.Drawing.XGraphicsUnit)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawImage(PdfSharp.Drawing.XImage,System.Double,System.Double,System.Double,System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawLine(PdfSharp.Drawing.XPen,System.Double,System.Double,System.Double,System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawLines(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XPoint[])>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawPath(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XBrush,PdfSharp.Drawing.XGraphicsPath)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawPie(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XBrush,System.Double,System.Double,System.Double,System.Double,System.Double,System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawPolygon(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XBrush,PdfSharp.Drawing.XPoint[],PdfSharp.Drawing.XFillMode)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawRectangle(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XBrush,System.Double,System.Double,System.Double,System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawRectangles(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XBrush,PdfSharp.Drawing.XRect[])>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawRoundedRectangle(PdfSharp.Drawing.XPen,PdfSharp.Drawing.XBrush,System.Double,System.Double,System.Double,System.Double,System.Double,System.Double)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawString(System.String,PdfSharp.Drawing.XFont,PdfSharp.Drawing.XBrush,PdfSharp.Drawing.XRect,PdfSharp.Drawing.XStringFormat)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void DrawString(System.String,PdfSharp.Drawing.XGlyphTypeface,PdfSharp.Drawing.XBrush,PdfSharp.Drawing.XRect,PdfSharp.Drawing.XStringFormat)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void EndContainer(PdfSharp.Drawing.XGraphicsContainer)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void ResetClip()>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void Restore(PdfSharp.Drawing.XGraphicsState)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void Save(PdfSharp.Drawing.XGraphicsState)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void SetClip(PdfSharp.Drawing.XGraphicsPath,PdfSharp.Drawing.XCombineMode)>
+  <PdfSharp.Drawing.IXGraphicsRenderer: System.Void WriteComment(System.String)>
+  <PdfSharp.Drawing.ImagePrivateData: PdfSharp.Drawing.ImportedImage get_Image()>
+  <PdfSharp.Drawing.ImagePrivateData: System.Void .ctor()>
+  <PdfSharp.Drawing.ImagePrivateData: System.Void set_Image(PdfSharp.Drawing.ImportedImage)>
+  <PdfSharp.Drawing.ImportedImage: PdfSharp.Drawing.ImageData ImageData(PdfSharp.Pdf.PdfDocumentOptions)>
+  <PdfSharp.Drawing.ImportedImage: PdfSharp.Drawing.ImageData PrepareImageData(PdfSharp.Pdf.PdfDocumentOptions)>
+  <PdfSharp.Drawing.ImportedImage: PdfSharp.Drawing.ImageInformation get_Information()>
+  <PdfSharp.Drawing.ImportedImage: System.Void .ctor()>
+  <PdfSharp.Drawing.ImportedImage: System.Void .ctor(PdfSharp.Drawing.ImagePrivateData)>
+  <PdfSharp.Drawing.ImportedImage: System.Void set_Information(PdfSharp.Drawing.ImageInformation)>
+  <PdfSharp.Drawing.Internal.ImageImporterBmp: PdfSharp.Drawing.ImageData PrepareImage(PdfSharp.Drawing.ImagePrivateData)>
+  <PdfSharp.Drawing.Internal.ImageImporterBmp: System.Boolean TestBitmapInfoHeader(PdfSharp.Drawing.StreamReaderHelper,PdfSharp.Drawing.ImportedImage,System.Int32)>
+  <PdfSharp.Drawing.Internal.ImageImporterJpeg: PdfSharp.Drawing.ImageData PrepareImage(PdfSharp.Drawing.ImagePrivateData)>
+  <PdfSharp.Drawing.Internal.ImageImporterJpeg: System.Boolean TestColorFormatHeader(PdfSharp.Drawing.StreamReaderHelper,PdfSharp.Drawing.ImportedImage)>
+  <PdfSharp.Drawing.Internal.ImageImporterJpeg: System.Boolean TestInfoHeader(PdfSharp.Drawing.StreamReaderHelper,PdfSharp.Drawing.ImportedImage)>
+  <PdfSharp.Drawing.Internal.ImageImporterJpeg: System.Boolean TestJfifHeader(PdfSharp.Drawing.StreamReaderHelper,PdfSharp.Drawing.ImportedImage)>
+  <PdfSharp.Drawing.Internal.ImageImporterJpeg: System.Boolean TestJfifHeaderWorker(PdfSharp.Drawing.StreamReaderHelper,PdfSharp.Drawing.ImportedImage)>
+  <PdfSharp.Drawing.Internal.ImageImporterPng: PdfSharp.Drawing.ImageData PrepareImage(PdfSharp.Drawing.ImagePrivateData)>
+  <PdfSharp.Drawing.Internal.ImageImporterPng: System.Boolean TestPngInfoHeader(PdfSharp.Drawing.StreamReaderHelper,PdfSharp.Drawing.ImportedImage)>
+  <PdfSharp.Drawing.InternalGraphicsState: PdfSharp.Drawing.XMatrix get_Transform()>
+  ... (1557 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [73]
+  <PdfSharp.UniversalAccessibility.StructureBuilder: System.Void End()>   (component PdfSharp.UniversalAccessibility.StructureBuilder) [confirmed]
+  <PdfSharp.UniversalAccessibility.StructureBuilder: System.Void EndMarkedContentsWithId()>   (component PdfSharp.UniversalAccessibility.StructureBuilder) [confirmed]
+  <PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2: System.Void System.IDisposable.Dispose()>   (component PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2) [confirmed]
+  <PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2: System.Boolean MoveNext()>   (component PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2) [unconfirmed]
+  <PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2: System.Void <>m__Finally1()>   (component PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2) [unconfirmed]
+  <PdfSharp.Pdf.PdfArray: System.Void .ctor(PdfSharp.Pdf.PdfDocument)>   (component PdfSharp.Pdf.PdfArray) [confirmed]
+  <PdfSharp.Pdf.PdfArray: System.Object Copy()>   (component PdfSharp.Pdf.PdfArray) [confirmed]
+  <PdfSharp.Pdf.PdfArray: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)>   (component PdfSharp.Pdf.PdfArray) [unconfirmed]
+  <PdfSharp.Pdf.PdfDictionary: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)>   (component PdfSharp.Pdf.PdfDictionary) [confirmed]
+  <PdfSharp.Pdf.PdfDictionary: System.Object Copy()>   (component PdfSharp.Pdf.PdfDictionary) [confirmed]
+  <PdfSharp.Pdf.PdfDictionary: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)>   (component PdfSharp.Pdf.PdfDictionary) [confirmed]
+  <PdfSharp.Pdf.PdfDictionary: System.Void WriteDictionaryElement(PdfSharp.Pdf.IO.PdfWriter,PdfSharp.Pdf.PdfName)>   (component PdfSharp.Pdf.PdfDictionary) [unconfirmed]
+  <PdfSharp.Pdf.PdfDictionary/DictionaryElements: PdfSharp.Pdf.PdfItem GetValue(System.String,PdfSharp.Pdf.VCF)>   (component PdfSharp.Pdf.PdfDictionary/DictionaryElements) [confirmed]
+  <PdfSharp.Pdf.PdfDictionary/DictionaryElements: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>   (component PdfSharp.Pdf.PdfDictionary/DictionaryElements) [unconfirmed]
+  <PdfSharp.Pdf.PdfDocument: System.Void PrepareForSave()>   (component PdfSharp.Pdf.PdfDocument) [unconfirmed]
+  <PdfSharp.Pdf.PdfDocument: System.Int32 get_PageCount()>   (component PdfSharp.Pdf.PdfDocument) [confirmed]
+  <PdfSharp.Pdf.PdfDocument: PdfSharp.Pdf.PdfPages get_Pages()>   (component PdfSharp.Pdf.PdfDocument) [confirmed]
+  <PdfSharp.Pdf.PdfDocument: PdfSharp.Pdf.Advanced.PdfCatalog get_Catalog()>   (component PdfSharp.Pdf.PdfDocument) [confirmed]
+  <PdfSharp.Pdf.PdfItem: System.Object System.ICloneable.Clone()>   (component PdfSharp.Pdf.PdfItem) [unconfirmed]
+  <PdfSharp.Pdf.PdfNameTreeNode: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)>   (component PdfSharp.Pdf.PdfNameTreeNode) [confirmed]
+  <PdfSharp.Pdf.PdfNameTreeNode: System.Void Initialize()>   (component PdfSharp.Pdf.PdfNameTreeNode) [unconfirmed]
+  <PdfSharp.Pdf.PdfNameTreeNode: System.Collections.Generic.IReadOnlyList`1<System.String> GetNames(System.Boolean)>   (component PdfSharp.Pdf.PdfNameTreeNode) [confirmed]
+  <PdfSharp.Pdf.PdfNameTreeNode: System.Boolean ContainsName(System.String,System.Boolean)>   (component PdfSharp.Pdf.PdfNameTreeNode) [confirmed]
+  <PdfSharp.Pdf.PdfNameTreeNode: PdfSharp.Pdf.PdfItem GetValue(System.String,System.Boolean)>   (component PdfSharp.Pdf.PdfNameTreeNode) [confirmed]
+  <PdfSharp.Pdf.PdfNameTreeNode: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)>   (component PdfSharp.Pdf.PdfNameTreeNode) [confirmed]
+  <PdfSharp.Pdf.PdfObject: System.Void .ctor(PdfSharp.Pdf.PdfDocument)>   (component PdfSharp.Pdf.PdfObject) [unconfirmed]
+  <PdfSharp.Pdf.PdfObject: System.Void .ctor(PdfSharp.Pdf.PdfObject)>   (component PdfSharp.Pdf.PdfObject) [confirmed]
+  <PdfSharp.Pdf.PdfObject: System.Void FixUpObject(PdfSharp.Pdf.Advanced.PdfImportedObjectTable,PdfSharp.Pdf.PdfDocument,PdfSharp.Pdf.PdfObject)>   (component PdfSharp.Pdf.PdfDocument) [confirmed]
+  <PdfSharp.Pdf.PdfOutline: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)>   (component PdfSharp.Pdf.PdfOutline) [confirmed]
+  <PdfSharp.Pdf.PdfOutline: System.Void Initialize()>   (component PdfSharp.Pdf.PdfOutline) [confirmed]
+  <PdfSharp.Pdf.PdfOutline: System.Void InitializeChildren()>   (component PdfSharp.Pdf.PdfOutline) [unconfirmed]
+  <PdfSharp.Pdf.PdfOutline: System.Void PrepareForSave()>   (component PdfSharp.Pdf.PdfOutline) [unconfirmed]
+  <PdfSharp.Pdf.PdfOutline: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)>   (component PdfSharp.Pdf.PdfOutline) [confirmed]
+  <PdfSharp.Pdf.PdfPage: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)>   (component PdfSharp.Pdf.PdfPage) [confirmed]
+  <PdfSharp.Pdf.PdfPage: System.Void set_Document(PdfSharp.Pdf.PdfDocument)>   (component PdfSharp.Pdf.PdfPage) [confirmed]
+  <PdfSharp.Pdf.PdfPage: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)>   (component PdfSharp.Pdf.PdfPage) [confirmed]
+  <PdfSharp.Pdf.PdfPage: System.Void InheritValues(PdfSharp.Pdf.PdfDictionary,PdfSharp.Pdf.PdfPage/InheritedValues)>   (component PdfSharp.Pdf.PdfDictionary) [unconfirmed]
+  <PdfSharp.Pdf.PdfPages: PdfSharp.Pdf.PdfDictionary[] GetKids(PdfSharp.Pdf.Advanced.PdfReference,PdfSharp.Pdf.PdfPage/InheritedValues,PdfSharp.Pdf.PdfDictionary)>   (component PdfSharp.Pdf.Advanced.PdfReference) [confirmed]
+  <PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3: System.Void System.IDisposable.Dispose()>   (component PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3) [confirmed]
+  <PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3: System.Boolean MoveNext()>   (component PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3) [unconfirmed]
+  <PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3: System.Void <>m__Finally1()>   (component PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3) [unconfirmed]
+  <PdfSharp.Pdf.Security.PdfCryptFilter: System.Boolean EncryptForEnteredObject(System.Byte[]&)>   (component PdfSharp.Pdf.Security.PdfCryptFilter) [confirmed]
+  <PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5: System.Void System.IDisposable.Dispose()>   (component PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5) [confirmed]
+  <PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5: System.Boolean MoveNext()>   (component PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5) [unconfirmed]
+  <PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5: System.Void <>m__Finally1()>   (component PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5) [unconfirmed]
+  <PdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void DecryptDictionary(PdfSharp.Pdf.PdfDictionary)>   (component PdfSharp.Pdf.Security.PdfStandardSecurityHandler) [confirmed]
+  <PdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void DecryptArray(PdfSharp.Pdf.PdfArray)>   (component PdfSharp.Pdf.Security.PdfStandardSecurityHandler) [confirmed]
+  <PdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void EncryptString(System.Byte[]&)>   (component PdfSharp.Pdf.Security.PdfStandardSecurityHandler) [unconfirmed]
+  <PdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)>   (component PdfSharp.Pdf.Security.PdfStandardSecurityHandler) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadObjectInternal(PdfSharp.Pdf.PdfObject,PdfSharp.Pdf.PdfObjectID,System.Boolean,System.Boolean,PdfSharp.Internal.SuppressExceptions)>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: System.Void ReadDictionaryStream(PdfSharp.Pdf.PdfDictionary,PdfSharp.Internal.SuppressExceptions)>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: System.Int32 GetStreamLength(PdfSharp.Pdf.PdfDictionary,PdfSharp.Internal.SuppressExceptions)>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfArray ReadArray(PdfSharp.Pdf.PdfArray,System.Boolean)>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfDictionary ReadDictionary(PdfSharp.Pdf.PdfDictionary,System.Boolean)>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: System.Collections.Generic.List`1<PdfSharp.Pdf.PdfItem> ParseObject(PdfSharp.Pdf.IO.Symbol)>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: System.Void ReadObjectID(PdfSharp.Pdf.PdfObject)>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: System.Int32 ReadInteger()>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadIndirectObject(PdfSharp.Pdf.Advanced.PdfReference,PdfSharp.Internal.SuppressExceptions,System.Boolean)>   (component PdfSharp.Pdf.IO.Parser) [confirmed]
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadIndirectObjectFromObjectStreamInternal(PdfSharp.Pdf.PdfObjectID,PdfSharp.Internal.SuppressExceptions)>   (component PdfSharp.Pdf.IO.Parser) [unconfirmed]
+  <PdfSharp.Pdf.IO.PdfReader: System.Void RereadUnicodeStrings(PdfSharp.Pdf.PdfItem)>   (component PdfSharp.Pdf.PdfItem) [confirmed]
+  <PdfSharp.Pdf.Internal.PdfEncoders: System.String ToStringLiteral(System.String,PdfSharp.Pdf.PdfStringEncoding,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)>   (component PdfSharp.Pdf.Security.PdfStandardSecurityHandler) [confirmed]
+  <PdfSharp.Pdf.Internal.PdfEncoders: System.String ToHexStringLiteral(System.String,PdfSharp.Pdf.PdfStringEncoding,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)>   (component PdfSharp.Pdf.Security.PdfStandardSecurityHandler) [confirmed]
+  <PdfSharp.Pdf.Internal.PdfEncoders: System.Byte[] FormatStringLiteral(System.Byte[],System.Boolean,System.Boolean,System.Boolean,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)>   (component PdfSharp.Pdf.Security.PdfStandardSecurityHandler) [confirmed]
+  <PdfSharp.Pdf.Filters.Filtering: System.Byte[] Decode(System.Byte[],PdfSharp.Pdf.PdfItem,PdfSharp.Pdf.PdfItem)>   (component PdfSharp.Pdf.PdfItem) [confirmed]
+  <PdfSharp.Pdf.Content.CParser: System.Void ParseObject(PdfSharp.Pdf.Content.Objects.CSequence,PdfSharp.Pdf.Content.CSymbol)>   (component PdfSharp.Pdf.Content.Objects.CSequence) [unconfirmed]
+  <PdfSharp.Pdf.Content.Objects.CSequence: PdfSharp.Pdf.Content.Objects.CObject Copy()>   (component PdfSharp.Pdf.Content.Objects.CSequence) [confirmed]
+  <PdfSharp.Pdf.Content.Objects.CSequence: System.Void WriteObject(PdfSharp.Pdf.Content.ContentWriter)>   (component PdfSharp.Pdf.Content.Objects.CSequence) [unconfirmed]
+  <PdfSharp.Pdf.Content.Objects.COperator: System.Void WriteObject(PdfSharp.Pdf.Content.ContentWriter)>   (component PdfSharp.Pdf.Content.Objects.COperator) [unconfirmed]
+  <PdfSharp.Pdf.Advanced.PdfCrossReferenceTable: System.Void Add(PdfSharp.Pdf.PdfObject)>   (component PdfSharp.Pdf.Advanced.PdfCrossReferenceTable) [unconfirmed]
+  <PdfSharp.Pdf.Advanced.PdfTrailer: PdfSharp.Pdf.Advanced.PdfCatalog get_Root()>   (component PdfSharp.Pdf.Advanced.PdfTrailer) [confirmed]
+  <PdfSharp.Pdf.Advanced.PdfTrailer: System.Void WriteObject(PdfSharp.Pdf.IO.PdfWriter)>   (component PdfSharp.Pdf.Advanced.PdfTrailer) [confirmed]
+  <PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer: System.String GetContent()>   (component PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer) [unconfirmed]
+  <PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer: System.Void Close()>   (component PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [49]
+  <PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2: System.Void System.IDisposable.Dispose()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> <GetAll>d__2.System.IDisposable.Dispose
+  <PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2: System.Boolean MoveNext()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadAllObjectStreamsAndTheirReferences -> <GetAll>d__2.MoveNext
+  <PdfSharp.Pdf.ArrayOrSingleItemHelper/<GetAll>d__2: System.Void <>m__Finally1()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> <GetAll>d__2.System.IDisposable.Dispose -> <GetAll>d__2.<>m__Finally1
+  <PdfSharp.Pdf.PdfArray: System.Void .ctor(PdfSharp.Pdf.PdfDocument)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfTrailer.CreateNewDocumentIDs -> PdfArray..ctor
+  <PdfSharp.Pdf.PdfArray: System.Object Copy()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages -> PdfCatalog.get_Pages -> PdfPages.FlattenPageTree -> PdfPages.GetKids -> PdfPage.InheritValues -> PdfObject.Clone -> PdfArray.Copy
+  <PdfSharp.Pdf.PdfDictionary: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadAllObjectStreamsAndTheirReferences -> Parser.ReadObjectStream -> PdfObjectStream..ctor -> PdfDictionary..ctor
+  <PdfSharp.Pdf.PdfDictionary: System.Object Copy()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages -> PdfCatalog.get_Pages -> PdfPages.FlattenPageTree -> PdfPages.GetKids -> PdfPage.InheritValues -> PdfObject.Clone -> PdfDictionary.Copy
+  <PdfSharp.Pdf.PdfDictionary/DictionaryElements: PdfSharp.Pdf.PdfItem GetValue(System.String,PdfSharp.Pdf.VCF)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_SecurityHandler -> PdfTrailer.get_SecurityHandler -> DictionaryElements.GetValue
+  <PdfSharp.Pdf.PdfDictionary/DictionaryElements: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfCrossReferenceTable.Compact -> PdfCrossReferenceTable.TransitiveClosure -> PdfCrossReferenceTable.TransitiveClosureImplementation -> PdfCrossReferenceTable.<TransitiveClosureImplementation>g__FindReferencedItems|33_0 -> DictionaryElements.System.Collections.IEnumerable.GetEnumerator
+  <PdfSharp.Pdf.PdfDocument: System.Int32 get_PageCount()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadAllObjectStreamsAndTheirReferences -> PdfPagesEnumerator.MoveNext -> PdfPages.get_Count -> PdfDocument.get_PageCount
+  <PdfSharp.Pdf.PdfDocument: PdfSharp.Pdf.PdfPages get_Pages()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages
+  <PdfSharp.Pdf.PdfDocument: PdfSharp.Pdf.Advanced.PdfCatalog get_Catalog()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages -> PdfDocument.get_Catalog
+  <PdfSharp.Pdf.PdfItem: System.Object System.ICloneable.Clone()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages -> PdfCatalog.get_Pages -> PdfPages.FlattenPageTree -> PdfPages.GetKids -> PdfPage.InheritValues -> PdfObject.Clone -> PdfArray.Copy -> ArrayElements.Clone -> PdfItem.System.ICloneable.Clone
+  <PdfSharp.Pdf.PdfObject: System.Void .ctor(PdfSharp.Pdf.PdfDocument)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfTrailer.CreateNewDocumentIDs -> PdfArray..ctor -> PdfObject..ctor
+  <PdfSharp.Pdf.PdfObject: System.Void .ctor(PdfSharp.Pdf.PdfObject)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadAllObjectStreamsAndTheirReferences -> Parser.ReadObjectStream -> PdfObjectStream..ctor -> PdfDictionary..ctor -> PdfObject..ctor
+  <PdfSharp.Pdf.PdfPage: System.Void .ctor(PdfSharp.Pdf.PdfDictionary)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadAllObjectStreamsAndTheirReferences -> PdfPagesEnumerator.MoveNext -> PdfPages.get_Item -> PdfPage..ctor
+  <PdfSharp.Pdf.PdfPage: System.Void set_Document(PdfSharp.Pdf.PdfDocument)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfTrailer.CreateNewDocumentIDs -> PdfArray..ctor -> PdfObject..ctor -> PdfPage.set_Document
+  <PdfSharp.Pdf.PdfPage: System.Void InheritValues(PdfSharp.Pdf.PdfDictionary,PdfSharp.Pdf.PdfPage/InheritedValues)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages -> PdfCatalog.get_Pages -> PdfPages.FlattenPageTree -> PdfPages.GetKids -> PdfPage.InheritValues
+  <PdfSharp.Pdf.PdfPages: PdfSharp.Pdf.PdfDictionary[] GetKids(PdfSharp.Pdf.Advanced.PdfReference,PdfSharp.Pdf.PdfPage/InheritedValues,PdfSharp.Pdf.PdfDictionary)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages -> PdfCatalog.get_Pages -> PdfPages.FlattenPageTree -> PdfPages.GetKids
+  <PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3: System.Void System.IDisposable.Dispose()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> <GetKids>d__3.System.IDisposable.Dispose
+  <PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3: System.Boolean MoveNext()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadAllObjectStreamsAndTheirReferences -> <GetKids>d__3.MoveNext
+  <PdfSharp.Pdf.Structure.PdfStructureElement/<GetKids>d__3: System.Void <>m__Finally1()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> <GetKids>d__3.System.IDisposable.Dispose -> <GetKids>d__3.<>m__Finally1
+  <PdfSharp.Pdf.Security.PdfCryptFilter: System.Boolean EncryptForEnteredObject(System.Byte[]&)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadSymbol -> Lexer.get_Token -> PdfString.ToString -> PdfEncoders.ToHexStringLiteral -> PdfEncoders.FormatStringLiteral -> PdfStandardSecurityHandler.EncryptString -> PdfCryptFilter.EncryptForEnteredObject
+  <PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5: System.Void System.IDisposable.Dispose()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> <GetCryptFilters>d__5.System.IDisposable.Dispose
+  <PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5: System.Boolean MoveNext()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadAllObjectStreamsAndTheirReferences -> <GetCryptFilters>d__5.MoveNext
+  <PdfSharp.Pdf.Security.PdfCryptFilters/<GetCryptFilters>d__5: System.Void <>m__Finally1()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> <GetCryptFilters>d__5.System.IDisposable.Dispose -> <GetCryptFilters>d__5.<>m__Finally1
+  <PdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void DecryptDictionary(PdfSharp.Pdf.PdfDictionary)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadIndirectObject -> PdfStandardSecurityHandler.DecryptObject -> PdfStandardSecurityHandler.DecryptDictionary
+  <PdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void DecryptArray(PdfSharp.Pdf.PdfArray)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadIndirectObject -> PdfStandardSecurityHandler.DecryptObject -> PdfStandardSecurityHandler.DecryptArray
+  <PdfSharp.Pdf.Security.PdfStandardSecurityHandler: System.Void EncryptString(System.Byte[]&)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadSymbol -> Lexer.get_Token -> PdfString.ToString -> PdfEncoders.ToHexStringLiteral -> PdfEncoders.FormatStringLiteral -> PdfStandardSecurityHandler.EncryptString
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadObjectInternal(PdfSharp.Pdf.PdfObject,PdfSharp.Pdf.PdfObjectID,System.Boolean,System.Boolean,PdfSharp.Internal.SuppressExceptions)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadIndirectObject -> Parser.ReadObjectInternal
+  <PdfSharp.Pdf.IO.Parser: System.Void ReadDictionaryStream(PdfSharp.Pdf.PdfDictionary,PdfSharp.Internal.SuppressExceptions)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadIndirectObject -> Parser.ReadObjectInternal -> Parser.ReadDictionaryStream
+  <PdfSharp.Pdf.IO.Parser: System.Int32 GetStreamLength(PdfSharp.Pdf.PdfDictionary,PdfSharp.Internal.SuppressExceptions)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadIndirectObject -> Parser.ReadObjectInternal -> Parser.ReadDictionaryStream -> Parser.GetStreamLength
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfArray ReadArray(PdfSharp.Pdf.PdfArray,System.Boolean)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadIndirectObject -> Parser.ReadObjectInternal -> Parser.ReadArray
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfDictionary ReadDictionary(PdfSharp.Pdf.PdfDictionary,System.Boolean)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadXRefTableAndTrailer -> Parser.ReadDictionary
+  <PdfSharp.Pdf.IO.Parser: System.Collections.Generic.List`1<PdfSharp.Pdf.PdfItem> ParseObject(PdfSharp.Pdf.IO.Symbol)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadXRefTableAndTrailer -> Parser.ReadDictionary -> Parser.ParseObject
+  <PdfSharp.Pdf.IO.Parser: System.Void ReadObjectID(PdfSharp.Pdf.PdfObject)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadXRefTableAndTrailer -> Parser.ReadInteger -> Parser.ReadObjectID
+  <PdfSharp.Pdf.IO.Parser: System.Int32 ReadInteger()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadXRefTableAndTrailer -> Parser.ReadInteger
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadIndirectObject(PdfSharp.Pdf.Advanced.PdfReference,PdfSharp.Internal.SuppressExceptions,System.Boolean)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadIndirectObject
+  <PdfSharp.Pdf.IO.Parser: PdfSharp.Pdf.PdfObject ReadIndirectObjectFromObjectStreamInternal(PdfSharp.Pdf.PdfObjectID,PdfSharp.Internal.SuppressExceptions)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadIndirectObject -> Parser.ReadIndirectObjectFromObjectStreamInternal
+  <PdfSharp.Pdf.IO.PdfReader: System.Void RereadUnicodeStrings(PdfSharp.Pdf.PdfItem)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfReader.RereadUnicodeStrings -> PdfReader.RereadUnicodeStrings
+  <PdfSharp.Pdf.Internal.PdfEncoders: System.String ToStringLiteral(System.String,PdfSharp.Pdf.PdfStringEncoding,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadSymbol -> Lexer.get_Token -> PdfString.ToString -> PdfEncoders.ToStringLiteral
+  <PdfSharp.Pdf.Internal.PdfEncoders: System.String ToHexStringLiteral(System.String,PdfSharp.Pdf.PdfStringEncoding,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadSymbol -> Lexer.get_Token -> PdfString.ToString -> PdfEncoders.ToHexStringLiteral
+  <PdfSharp.Pdf.Internal.PdfEncoders: System.Byte[] FormatStringLiteral(System.Byte[],System.Boolean,System.Boolean,System.Boolean,PdfSharp.Pdf.Security.PdfStandardSecurityHandler)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadTrailer -> Parser.ReadSymbol -> Lexer.get_Token -> PdfString.ToString -> PdfEncoders.ToHexStringLiteral -> PdfEncoders.FormatStringLiteral
+  <PdfSharp.Pdf.Filters.Filtering: System.Byte[] Decode(System.Byte[],PdfSharp.Pdf.PdfItem,PdfSharp.Pdf.PdfItem)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> Parser.ReadAllObjectStreamsAndTheirReferences -> PdfStream.get_UnfilteredValue -> Filtering.Decode
+  <PdfSharp.Pdf.Content.Objects.CSequence: PdfSharp.Pdf.Content.Objects.CObject Copy()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages -> PdfCatalog.get_Pages -> PdfPages.FlattenPageTree -> PdfPages.GetKids -> PdfPage.InheritValues -> PdfObject.Clone -> PdfArray.Copy -> ArrayElements.Clone -> CObject.System.ICloneable.Clone -> CSequence.Copy
+  <PdfSharp.Pdf.Advanced.PdfCrossReferenceTable: System.Void Add(PdfSharp.Pdf.PdfObject)>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_SecurityHandler -> PdfTrailer.get_SecurityHandler -> DictionaryElements.GetValue -> PdfCrossReferenceTable.Add
+  <PdfSharp.Pdf.Advanced.PdfTrailer: PdfSharp.Pdf.Advanced.PdfCatalog get_Root()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> PdfReader.OpenFromStream -> PdfDocument.get_Pages -> PdfDocument.get_Catalog -> PdfTrailer.get_Root
+  <PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer: System.String GetContent()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> XGraphics.Dispose -> XGraphics.Dispose -> XGraphicsPdfRenderer.Close -> XGraphicsPdfRenderer.GetContent
+  <PdfSharp.Drawing.Pdf.XGraphicsPdfRenderer: System.Void Close()>   <- entry <PdfSharp.Pdf.IO.PdfReader: PdfSharp.Pdf.PdfDocument Open(System.String,PdfSharp.Pdf.IO.PdfDocumentOpenMode,PdfSharp.Pdf.IO.PdfReaderOptions)>
+      path: PdfReader.Open -> PdfReader.Open -> PdfReader.OpenFromFile -> XGraphics.Dispose -> XGraphics.Dispose -> XGraphicsPdfRenderer.Close
+
+PDFsharp@6.5.0           time=  0.5s  topology=73    methods(composite)=1607  traversals=73   triggered=49 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/PDF/nuget/PDFsharp/results/findings.json

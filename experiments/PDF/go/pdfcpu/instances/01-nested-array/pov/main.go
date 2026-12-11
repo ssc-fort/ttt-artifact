@@ -21,7 +21,7 @@ import (
 	"github.com/pdfcpu/pdfcpu/pkg/api"
 	"github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

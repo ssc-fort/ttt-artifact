@@ -3,7 +3,7 @@
 - **pov**: `EL/mvn/commons-jexl3/instances/03-nested-arithmetic/pov`
 - **timestamp**: 2026-08-12T22:29:16+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.jexl.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jexl.Main`)
 
 ## trace
 

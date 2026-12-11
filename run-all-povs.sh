@@ -24,7 +24,6 @@
 set -uo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-
 rc=0
 for sub in run-all-povs-mvn.sh run-all-povs-pypi.sh run-all-povs-npm.sh run-all-povs-go.sh; do
     echo

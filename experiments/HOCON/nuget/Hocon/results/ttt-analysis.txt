@@ -1,0 +1,215 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): Hocon@2.0.4
+assemblies: Hocon 2.0.4.0
+call graph: 677 methods, 2007 edges (CHA)
+time: 0.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [10]
+  Hocon.HoconArray -> Hocon.IHoconElement [FIELD] (Parent)
+  Hocon.HoconField -> Hocon.IHoconElement [INDIRECT] (_internalValues via HoconValue)
+  Hocon.HoconField -> Hocon.IHoconElement [FIELD] (Parent)
+  Hocon.HoconLiteral -> Hocon.IHoconElement [FIELD] (Parent)
+  Hocon.HoconMergedObject -> Hocon.HoconObject [COLLECTION] (Objects)
+  Hocon.HoconObject -> Hocon.IHoconElement [FIELD] (Parent)
+  Hocon.HoconSubstitution -> Hocon.IHoconElement [INDIRECT] (_resolvedValue via HoconValue)
+  Hocon.HoconSubstitution -> Hocon.IHoconElement [FIELD] (Parent)
+  Hocon.HoconSubstitution -> Hocon.IHoconElement [INDIRECT] (_parentsToResolveFor via HoconValue)
+  Hocon.HoconValue -> Hocon.IHoconElement [FIELD] (Parent)
+
+METHODS with a composite-typed parameter  [279]
+  <Hocon.Extensions.HoconElementExtensions: System.Boolean IsMergeable(Hocon.IHoconElement,Hocon.IHoconElement)>
+  <Hocon.HoconArray/<>c: System.Int32 <GetHashCode>b__20_0(System.Int32,Hocon.HoconValue)>
+  <Hocon.HoconArray: Hocon.HoconObject GetObject()>
+  <Hocon.HoconArray: Hocon.HoconType get_Type()>
+  <Hocon.HoconArray: Hocon.IHoconElement Clone(Hocon.IHoconElement)>
+  <Hocon.HoconArray: Hocon.IHoconElement get_Parent()>
+  <Hocon.HoconArray: System.Boolean Equals(Hocon.HoconArray)>
+  <Hocon.HoconArray: System.Boolean Equals(Hocon.IHoconElement)>
+  <Hocon.HoconArray: System.Boolean Equals(System.Object)>
+  <Hocon.HoconArray: System.Boolean op_Equality(Hocon.HoconArray,Hocon.HoconArray)>
+  <Hocon.HoconArray: System.Boolean op_Inequality(Hocon.HoconArray,Hocon.HoconArray)>
+  <Hocon.HoconArray: System.Collections.Generic.IList`1<Hocon.HoconValue> GetArray()>
+  <Hocon.HoconArray: System.Int32 GetHashCode()>
+  <Hocon.HoconArray: System.String GetString()>
+  <Hocon.HoconArray: System.String ToString()>
+  <Hocon.HoconArray: System.String ToString(System.Int32,System.Int32)>
+  <Hocon.HoconArray: System.String get_Raw()>
+  <Hocon.HoconArray: System.Void .ctor(Hocon.IHoconElement)>
+  <Hocon.HoconArray: System.Void Add(Hocon.HoconValue)>
+  <Hocon.HoconArray: System.Void ResolveValue(Hocon.HoconSubstitution)>
+  <Hocon.HoconBool: Hocon.IHoconElement Clone(Hocon.IHoconElement)>
+  <Hocon.HoconBool: System.Void .ctor(Hocon.IHoconElement,System.String)>
+  <Hocon.HoconDouble: Hocon.IHoconElement Clone(Hocon.IHoconElement)>
+  <Hocon.HoconDouble: System.Void .ctor(Hocon.IHoconElement,System.String)>
+  <Hocon.HoconEmptyValue: Hocon.IHoconElement Clone(Hocon.IHoconElement)>
+  <Hocon.HoconEmptyValue: System.Boolean Equals(Hocon.IHoconElement)>
+  <Hocon.HoconEmptyValue: System.Void .ctor(Hocon.IHoconElement)>
+  <Hocon.HoconEmptyValue: System.Void Add(Hocon.IHoconElement)>
+  <Hocon.HoconEmptyValue: System.Void AddRange(System.Collections.Generic.IEnumerable`1<Hocon.IHoconElement>)>
+  <Hocon.HoconField/<>c__DisplayClass25_0: System.Boolean <SetValue>b__0(Hocon.HoconValue)>
+  <Hocon.HoconField/<>c__DisplayClass28_0: System.Boolean <OlderValueThan>b__0(Hocon.IHoconElement)>
+  <Hocon.HoconField: Hocon.HoconObject GetObject()>
+  <Hocon.HoconField: Hocon.HoconPath get_Path()>
+  <Hocon.HoconField: Hocon.HoconType get_Type()>
+  <Hocon.HoconField: Hocon.HoconValue OlderValueThan(Hocon.IHoconElement)>
+  <Hocon.HoconField: Hocon.HoconValue get_Value()>
+  <Hocon.HoconField: Hocon.IHoconElement Clone(Hocon.IHoconElement)>
+  <Hocon.HoconField: Hocon.IHoconElement get_Parent()>
+  <Hocon.HoconField: System.Boolean Equals(Hocon.IHoconElement)>
+  <Hocon.HoconField: System.Boolean Equals(System.Object)>
+  <Hocon.HoconField: System.Boolean get_HasOldValues()>
+  <Hocon.HoconField: System.Boolean op_Equality(Hocon.HoconField,Hocon.HoconField)>
+  <Hocon.HoconField: System.Boolean op_Inequality(Hocon.HoconField,Hocon.HoconField)>
+  <Hocon.HoconField: System.Collections.Generic.IList`1<Hocon.HoconValue> GetArray()>
+  <Hocon.HoconField: System.Int32 GetHashCode()>
+  <Hocon.HoconField: System.String GetString()>
+  <Hocon.HoconField: System.String ToString()>
+  <Hocon.HoconField: System.String ToString(System.Int32,System.Int32)>
+  <Hocon.HoconField: System.String get_Key()>
+  <Hocon.HoconField: System.String get_Raw()>
+  ... (229 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [49]
+  <Hocon.HoconParser: System.Void ParseObject(Hocon.HoconValue&)>   (component Hocon.HoconValue) [unconfirmed]
+  <Hocon.HoconParser: System.Void ParseField(Hocon.HoconObject)>   (component Hocon.HoconObject) [confirmed]
+  <Hocon.HoconParser: Hocon.HoconValue ParseValue(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.HoconParser: Hocon.HoconArray ParsePlusEqualAssignArray(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.HoconParser: Hocon.HoconArray ParseArray(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.HoconRoot: System.Void Flatten(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.HoconArray/<>c: System.Int32 <GetHashCode>b__20_0(System.Int32,Hocon.HoconValue)>   (component Hocon.HoconValue) [unconfirmed]
+  <Hocon.HoconField: Hocon.HoconValue get_Value()>   (component Hocon.HoconField) [unconfirmed]
+  <Hocon.HoconField: Hocon.HoconType get_Type()>   (component Hocon.HoconField) [confirmed]
+  <Hocon.HoconField: System.String get_Raw()>   (component Hocon.HoconField) [confirmed]
+  <Hocon.HoconField: Hocon.HoconObject GetObject()>   (component Hocon.HoconField) [confirmed]
+  <Hocon.HoconField: System.String GetString()>   (component Hocon.HoconField) [confirmed]
+  <Hocon.HoconField: System.Collections.Generic.IList`1<Hocon.HoconValue> GetArray()>   (component Hocon.HoconField) [confirmed]
+  <Hocon.HoconMergedObject: System.Void .ctor(Hocon.IHoconElement,System.Collections.Generic.List`1<Hocon.HoconObject>)>   (component Hocon.HoconMergedObject) [confirmed]
+  <Hocon.HoconMergedObject: Hocon.HoconField TraversePath(Hocon.HoconPath)>   (component Hocon.HoconMergedObject) [unconfirmed]
+  <Hocon.HoconMergedObject: Hocon.HoconField GetOrCreateKey(System.String)>   (component Hocon.HoconMergedObject) [unconfirmed]
+  <Hocon.HoconMergedObject: System.Void SetField(System.String,Hocon.HoconField)>   (component Hocon.HoconMergedObject) [unconfirmed]
+  <Hocon.HoconMergedObject: System.Void Merge(Hocon.HoconObject)>   (component Hocon.HoconMergedObject) [confirmed]
+  <Hocon.HoconObject: Hocon.HoconField get_Item(System.String)>   (component Hocon.HoconObject) [confirmed]
+  <Hocon.HoconObject: System.Collections.Generic.IDictionary`2<System.String,System.Object> get_Unwrapped()>   (component Hocon.HoconObject) [unconfirmed]
+  <Hocon.HoconObject: Hocon.HoconField GetField(System.String)>   (component Hocon.HoconObject) [confirmed]
+  <Hocon.HoconObject: Hocon.HoconField GetField(Hocon.HoconPath)>   (component Hocon.HoconObject) [unconfirmed]
+  <Hocon.HoconObject: System.Void Merge(Hocon.HoconObject)>   (component Hocon.HoconObject) [confirmed]
+  <Hocon.HoconObject: System.Void FallbackMerge(Hocon.HoconObject)>   (component Hocon.HoconObject) [confirmed]
+  <Hocon.HoconObject/<>c: System.Object <get_Unwrapped>b__15_1(System.Collections.Generic.KeyValuePair`2<System.String,Hocon.HoconField>)>   (component Hocon.HoconField) [confirmed]
+  <Hocon.HoconSubstitution: System.String GetString()>   (component Hocon.HoconSubstitution) [unconfirmed]
+  <Hocon.HoconSubstitution: System.String get_Raw()>   (component Hocon.HoconSubstitution) [unconfirmed]
+  <Hocon.HoconSubstitution: System.Collections.Generic.IList`1<Hocon.HoconValue> GetArray()>   (component Hocon.HoconSubstitution) [unconfirmed]
+  <Hocon.HoconSubstitution: Hocon.HoconObject GetObject()>   (component Hocon.HoconSubstitution) [unconfirmed]
+  <Hocon.HoconValue: System.Void .ctor(Hocon.IHoconElement,System.Collections.Generic.IList`1<Hocon.HoconValue>)>   (component Hocon.HoconValue) [confirmed]
+  <Hocon.HoconValue: Hocon.HoconObject GetObject()>   (component Hocon.HoconValue) [unconfirmed]
+  <Hocon.HoconValue: System.String GetString()>   (component Hocon.HoconValue) [confirmed]
+  <Hocon.HoconValue: System.String get_Raw()>   (component Hocon.HoconValue) [confirmed]
+  <Hocon.HoconValue: System.Collections.Generic.IList`1<Hocon.HoconValue> GetArray()>   (component Hocon.HoconValue) [confirmed]
+  <Hocon.HoconValue: System.Void Add(Hocon.IHoconElement)>   (component Hocon.HoconValue) [confirmed]
+  <Hocon.HoconValue: System.Void AddRange(System.Collections.Generic.IEnumerable`1<Hocon.IHoconElement>)>   (component Hocon.HoconValue) [confirmed]
+  <Hocon.HoconValue: System.String ConcatString()>   (component Hocon.HoconValue) [unconfirmed]
+  <Hocon.HoconValue: System.String ConcatRawString()>   (component Hocon.HoconValue) [unconfirmed]
+  <Hocon.HoconValue/<>c: Hocon.HoconObject <GetObject>b__12_1(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [unconfirmed]
+  <Hocon.HoconValue/<>c: System.String <ConcatString>b__26_0(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [unconfirmed]
+  <Hocon.HoconValue/<>c: System.String <ConcatRawString>b__27_0(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [unconfirmed]
+  <Hocon.HoconValue/<>c: System.Int32 <GetHashCode>b__34_0(System.Int32,Hocon.IHoconElement)>   (component Hocon.IHoconElement) [unconfirmed]
+  <Hocon.HoconValue/<>c__DisplayClass20_0: System.String <ToString>b__0(Hocon.HoconValue)>   (component Hocon.HoconValue) [confirmed]
+  <Hocon.Utils: System.Boolean IsSubstitution(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.Utils/<>c: System.Boolean <IsSubstitution>b__7_0(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.Utils/<>c: System.Boolean <IsSubstitution>b__7_1(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.Utils/<>c: System.Boolean <IsSubstitution>b__7_2(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.Utils/<>c: System.Boolean <IsSubstitution>b__7_3(Hocon.IHoconElement)>   (component Hocon.IHoconElement) [confirmed]
+  <Hocon.Extensions.HoconElementExtensions: System.Boolean IsMergeable(Hocon.IHoconElement,Hocon.IHoconElement)>   (component Hocon.IHoconElement) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [44]
+  <Hocon.HoconParser: System.Void ParseObject(Hocon.HoconValue&)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconParser.ParseObject
+  <Hocon.HoconParser: System.Void ParseField(Hocon.HoconObject)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconParser.ParseObject -> HoconParser.ParseField
+  <Hocon.HoconParser: Hocon.HoconValue ParseValue(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconParser.ParseArray -> HoconParser.ParseValue
+  <Hocon.HoconParser: Hocon.HoconArray ParsePlusEqualAssignArray(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconParser.ParseArray -> HoconParser.ParseValue -> HoconParser.ParsePlusEqualAssignArray
+  <Hocon.HoconParser: Hocon.HoconArray ParseArray(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconParser.ParseArray
+  <Hocon.HoconRoot: System.Void Flatten(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten
+  <Hocon.HoconField: Hocon.HoconValue get_Value()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconField.get_Value
+  <Hocon.HoconField: Hocon.HoconType get_Type()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconValue.Add -> HoconField.get_Type
+  <Hocon.HoconField: System.String get_Raw()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParserException.Create -> HoconParserException.FormatMessage -> HoconSubstitution.ToString -> HoconValue.ToString -> HoconValue.ConcatRawString -> <>c.<ConcatRawString>b__27_0 -> HoconField.get_Raw
+  <Hocon.HoconField: Hocon.HoconObject GetObject()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconObject.Merge -> HoconField.GetObject
+  <Hocon.HoconField: System.String GetString()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetString -> HoconValue.ConcatString -> <>c.<ConcatString>b__26_0 -> HoconField.GetString
+  <Hocon.HoconField: System.Collections.Generic.IList`1<Hocon.HoconValue> GetArray()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetArray -> HoconField.GetArray
+  <Hocon.HoconMergedObject: System.Void .ctor(Hocon.IHoconElement,System.Collections.Generic.List`1<Hocon.HoconObject>)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetObject -> HoconMergedObject..ctor
+  <Hocon.HoconMergedObject: Hocon.HoconField TraversePath(Hocon.HoconPath)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconParser.ParseObject -> HoconParser.ParseField -> HoconMergedObject.TraversePath
+  <Hocon.HoconMergedObject: Hocon.HoconField GetOrCreateKey(System.String)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconParser.ParseObject -> HoconParser.ParseField -> HoconObject.TraversePath -> HoconMergedObject.GetOrCreateKey
+  <Hocon.HoconMergedObject: System.Void SetField(System.String,Hocon.HoconField)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconParser.ParseObject -> HoconValue.ReParent -> HoconObject.Clone -> HoconMergedObject.SetField
+  <Hocon.HoconMergedObject: System.Void Merge(Hocon.HoconObject)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconMergedObject.Merge
+  <Hocon.HoconObject: Hocon.HoconField get_Item(System.String)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconObject.Merge -> HoconObject.get_Item
+  <Hocon.HoconObject: Hocon.HoconField GetField(System.String)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconObject.Merge -> HoconObject.get_Item -> HoconObject.GetField
+  <Hocon.HoconObject: Hocon.HoconField GetField(Hocon.HoconPath)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconObject.Merge -> HoconObject.get_Item -> HoconObject.GetField -> HoconObject.GetField
+  <Hocon.HoconObject: System.Void Merge(Hocon.HoconObject)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconObject.Merge
+  <Hocon.HoconSubstitution: System.String GetString()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetString -> HoconValue.ConcatString -> <>c.<ConcatString>b__26_0 -> HoconSubstitution.GetString
+  <Hocon.HoconSubstitution: System.String get_Raw()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParserException.Create -> HoconParserException.FormatMessage -> HoconSubstitution.ToString -> HoconValue.ToString -> HoconValue.ConcatRawString -> <>c.<ConcatRawString>b__27_0 -> HoconSubstitution.get_Raw
+  <Hocon.HoconSubstitution: System.Collections.Generic.IList`1<Hocon.HoconValue> GetArray()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetArray -> HoconSubstitution.GetArray
+  <Hocon.HoconSubstitution: Hocon.HoconObject GetObject()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetObject -> <>c.<GetObject>b__12_1 -> HoconSubstitution.GetObject
+  <Hocon.HoconValue: System.Void .ctor(Hocon.IHoconElement,System.Collections.Generic.IList`1<Hocon.HoconValue>)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconField.get_Value -> HoconValue..ctor
+  <Hocon.HoconValue: Hocon.HoconObject GetObject()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetObject
+  <Hocon.HoconValue: System.String GetString()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetString
+  <Hocon.HoconValue: System.String get_Raw()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParserException.Create -> HoconParserException.FormatMessage -> HoconSubstitution.ToString -> HoconValue.ToString -> HoconValue.ConcatRawString -> <>c.<ConcatRawString>b__27_0 -> HoconValue.get_Raw
+  <Hocon.HoconValue: System.Collections.Generic.IList`1<Hocon.HoconValue> GetArray()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetArray
+  <Hocon.HoconValue: System.Void Add(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconValue.Add
+  <Hocon.HoconValue: System.Void AddRange(System.Collections.Generic.IEnumerable`1<Hocon.IHoconElement>)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ResolveSubstitutions -> HoconParser.ResolveSubstitution -> HoconField.OlderValueThan -> HoconValue.AddRange
+  <Hocon.HoconValue: System.String ConcatString()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetString -> HoconValue.ConcatString
+  <Hocon.HoconValue: System.String ConcatRawString()>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParserException.Create -> HoconParserException.FormatMessage -> HoconSubstitution.ToString -> HoconValue.ToString -> HoconValue.ConcatRawString
+  <Hocon.HoconValue/<>c: Hocon.HoconObject <GetObject>b__12_1(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetObject -> <>c.<GetObject>b__12_1
+  <Hocon.HoconValue/<>c: System.String <ConcatString>b__26_0(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconRoot.Normalize -> HoconRoot.Flatten -> HoconValue.GetString -> HoconValue.ConcatString -> <>c.<ConcatString>b__26_0
+  <Hocon.HoconValue/<>c: System.String <ConcatRawString>b__27_0(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParserException.Create -> HoconParserException.FormatMessage -> HoconSubstitution.ToString -> HoconValue.ToString -> HoconValue.ConcatRawString -> <>c.<ConcatRawString>b__27_0
+  <Hocon.HoconValue/<>c__DisplayClass20_0: System.String <ToString>b__0(Hocon.HoconValue)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParserException.Create -> HoconParserException.FormatMessage -> HoconSubstitution.ToString -> HoconValue.ToString -> <>c__DisplayClass20_0.<ToString>b__0
+  <Hocon.Utils: System.Boolean IsSubstitution(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconValue.Add -> Utils.IsSubstitution
+  <Hocon.Utils/<>c: System.Boolean <IsSubstitution>b__7_0(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconValue.Add -> Utils.IsSubstitution -> <>c.<IsSubstitution>b__7_0
+  <Hocon.Utils/<>c: System.Boolean <IsSubstitution>b__7_1(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconValue.Add -> Utils.IsSubstitution -> <>c.<IsSubstitution>b__7_1
+  <Hocon.Utils/<>c: System.Boolean <IsSubstitution>b__7_2(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconValue.Add -> Utils.IsSubstitution -> <>c.<IsSubstitution>b__7_2
+  <Hocon.Utils/<>c: System.Boolean <IsSubstitution>b__7_3(Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconValue.Add -> Utils.IsSubstitution -> <>c.<IsSubstitution>b__7_3
+  <Hocon.Extensions.HoconElementExtensions: System.Boolean IsMergeable(Hocon.IHoconElement,Hocon.IHoconElement)>   <- entry <Hocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)>
+      path: HoconParser.Parse -> HoconParser.ParseText -> HoconParser.ParseTokens -> HoconValue.Add -> HoconElementExtensions.IsMergeable
+
+Hocon@2.0.4              time=  0.1s  topology=10    methods(composite)=279   traversals=49   triggered=44 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/HOCON/nuget/Hocon/results/findings.json

@@ -3,7 +3,7 @@
 - **pov**: `HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov`
 - **timestamp**: 2026-08-13T10:31:34+1200
 - **result**: other error (ConfigSubstitutionException)
-- **runner**: python (`$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/.venv/bin/python`)
 
 ## trace
 
@@ -43,18 +43,18 @@ reached level 1015
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov/main.py", line 90, in main
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov/main.py", line 90, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov/main.py", line 33, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov/main.py", line 33, in consume
     ConfigFactory.parse_string(data.decode("utf-8"))
     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 155, in parse_string
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 155, in parse_string
     return ConfigParser().parse(content, basedir, resolve, unresolved_value)
            ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 425, in parse
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 425, in parse
     has_unresolved = cls.resolve_substitutions(config, allow_unresolved)
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 664, in resolve_substitutions
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 664, in resolve_substitutions
     raise ConfigSubstitutionException("Cannot resolve {variables}. Check for cycles.".format(
     ...<3 lines>...
             col=col(substitution.loc, substitution.instring)) for substitution in substitutions)))
@@ -64,18 +64,18 @@ other error: ConfigSubstitutionException (first seen at level 1, consumption)
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov/main.py", line 90, in main
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov/main.py", line 90, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov/main.py", line 33, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/instances/04-substitution-cycle/pov/main.py", line 33, in consume
     ConfigFactory.parse_string(data.decode("utf-8"))
     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 155, in parse_string
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 155, in parse_string
     return ConfigParser().parse(content, basedir, resolve, unresolved_value)
            ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 425, in parse
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 425, in parse
     has_unresolved = cls.resolve_substitutions(config, allow_unresolved)
-  File "$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 664, in resolve_substitutions
+  File "/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/.venv/lib/python3.14/site-packages/pyhocon/config_parser.py", line 664, in resolve_substitutions
     raise ConfigSubstitutionException("Cannot resolve {variables}. Check for cycles.".format(
     ...<3 lines>...
             col=col(substitution.loc, substitution.instring)) for substitution in substitutions)))

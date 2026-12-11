@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/ASN1/mvn/bouncycastle/lib/bcprov-jdk18on-1.84.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/ASN1/mvn/bouncycastle/lib/bcprov-jdk18on-1.84.jar
 time: 6.1 s
 ==================================================================
 
@@ -1615,5 +1615,5 @@ TRIGGER   — traversals reachable from the entry point  [433]
   TriggeredTraversal[<org.bouncycastle.x509.AttributeCertificateHolder: void <init>(org.bouncycastle.asn1.ASN1Sequence)>  reachable from encodeTo  (depth 5)]
       path: encodeTo -> writePrimitive -> toDERObject -> clone -> <init>
 
-$ARTIFACT_ROOT/experiments/ASN1/mvn/bouncycastle/lib/bcprov-jdk18on-1.84.jar time=  6.1s  topology=251   methods(composite)=4672  traversals=433  triggered=433
-wrote findings JSON to $ARTIFACT_ROOT/experiments/ASN1/mvn/bouncycastle/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/ASN1/mvn/bouncycastle/lib/bcprov-jdk18on-1.84.jar time=  6.1s  topology=251   methods(composite)=4672  traversals=433  triggered=433
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/ASN1/mvn/bouncycastle/results/findings.json

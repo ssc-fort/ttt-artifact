@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/ASN1/nuget/BouncyCastle.Cryptography/results/ttt-analysis.txt",
+  "match": "Composite[cont=Asn1Sequence, comp=Asn1Encodable, field=elements, kind=ARRAY], self-referential via Asn1Encodable; triggered traversal Asn1InputStream.ReadObject -> ReadVector -> BuildObject recursing over the nested elements, reachable from entry Asn1Object.FromByteArray.",
+  "note": "Built from the .NET TTT finding above on BouncyCastle.Cryptography 2.7.0 (bcgit/bc-csharp): a DER SEQUENCE (0x30) nested n deep around a NULL, parsed by Asn1Object.FromByteArray. RESULT: guarded — the parser caps nested-construction depth and throws a caught Asn1Exception ('maximum nested construction level reached') at depth 65 rather than overflowing the stack."
+}

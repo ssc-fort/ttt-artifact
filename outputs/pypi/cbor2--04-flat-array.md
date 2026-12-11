@@ -3,7 +3,7 @@
 - **pov**: `CBOR/pypi/cbor2/instances/04-flat-array/pov`
 - **timestamp**: 2026-08-13T10:26:20+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/CBOR/pypi/cbor2/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/CBOR/pypi/cbor2/.venv/bin/python`)
 
 ## trace
 

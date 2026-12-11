@@ -3,7 +3,7 @@
 - **pov**: `Kryo/mvn/kryo/instances/03-object-chain/pov`
 - **timestamp**: 2026-08-12T23:00:42+1200
 - **result**: other (rc=1)
-- **runner**: java (`anon.pov.kryo.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.kryo.Main`)
 
 ## trace
 
@@ -37,6 +37,6 @@ java.lang.NoClassDefFoundError: Could not initialize class java.lang.StringBuffe
 	at com.esotericsoftware.kryo.serializers.ReflectField.read(ReflectField.java:147)
 	at com.esotericsoftware.kryo.serializers.FieldSerializer.read(FieldSerializer.java:130)
 	at com.esotericsoftware.kryo.Kryo.readClassAndObject(Kryo.java:877)
-	at anon.pov.kryo.Main.consume(Main.java:144)
-	at anon.pov.kryo.Main.main(Main.java:107)
+	at io.github.ssc_fort.pov.kryo.Main.consume(Main.java:144)
+	at io.github.ssc_fort.pov.kryo.Main.main(Main.java:107)
 ```

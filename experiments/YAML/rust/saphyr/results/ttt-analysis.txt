@@ -1,0 +1,116 @@
+crate saphyr
+
+TOPOLOGY: types that can contain themselves
+  annotated::marked_yaml::MarkedYaml
+      via data: annotated::yaml_data::YamlData<'input, annotated::marked_yaml::MarkedYaml<'input>> -> annotated::marked_yaml::MarkedYaml
+      drop: compiler-generated, recursive
+      returned by public: <annotated::marked_yaml::MarkedYaml<'input> as core::clone::Clone>::clone, annotated::marked_yaml::MarkedYaml::<'input>::value_from_str, annotated::marked_yaml::MarkedYaml::<'input>::scalar_from_string, annotated::marked_yaml::MarkedYaml::<'input>::value_from_cow, annotated::marked_yaml::MarkedYaml::<'input>::value_from_cow_and_metadata (+11 more in the json)
+  annotated::marked_yaml_owned::MarkedYamlOwned
+      via data: annotated::yaml_data_owned::YamlDataOwned<annotated::marked_yaml_owned::MarkedYamlOwned> -> annotated::marked_yaml_owned::MarkedYamlOwned
+      drop: compiler-generated, recursive
+      returned by public: <annotated::marked_yaml_owned::MarkedYamlOwned as core::clone::Clone>::clone, annotated::marked_yaml_owned::MarkedYamlOwned::value_from_str, annotated::marked_yaml_owned::MarkedYamlOwned::scalar_from_string, annotated::marked_yaml_owned::MarkedYamlOwned::value_from_cow, annotated::marked_yaml_owned::MarkedYamlOwned::value_from_cow_and_metadata (+11 more in the json)
+  yaml::Yaml
+      via Sequence.0: alloc::vec::Vec<yaml::Yaml<'input>> -> yaml::Yaml
+      via Mapping.0: hashlink::LinkedHashMap<yaml::Yaml<'input>, yaml::Yaml<'input>> -> yaml::Yaml
+      via Tagged.1: alloc::boxed::Box<yaml::Yaml<'input>> -> yaml::Yaml
+      drop: compiler-generated, recursive
+      returned by public: <yaml::Yaml<'input> as core::clone::Clone>::clone, yaml::Yaml::<'input>::as_mapping, yaml::Yaml::<'input>::as_sequence, yaml::Yaml::<'input>::as_vec, yaml::Yaml::<'input>::as_mapping_mut (+32 more in the json)
+  yaml_owned::YamlOwned
+      via Sequence.0: alloc::vec::Vec<yaml_owned::YamlOwned> -> yaml_owned::YamlOwned
+      via Mapping.0: hashlink::LinkedHashMap<yaml_owned::YamlOwned, yaml_owned::YamlOwned> -> yaml_owned::YamlOwned
+      via Tagged.1: alloc::boxed::Box<yaml_owned::YamlOwned> -> yaml_owned::YamlOwned
+      drop: compiler-generated, recursive
+      returned by public: <yaml_owned::YamlOwned as core::clone::Clone>::clone, yaml_owned::YamlOwned::as_mapping, yaml_owned::YamlOwned::as_sequence, yaml_owned::YamlOwned::as_vec, yaml_owned::YamlOwned::as_mapping_mut (+26 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: <annotated::marked_yaml::MarkedYaml<'_> as annotated::AnnotatedNode>::parse_representation_recursive passes a part of its argument to annotated::yaml_data::YamlData::<'input, Node>::parse_representation_recursive
+      trigger (input-taking entry): annotated::yaml_data::YamlData::<'input, Node>::parse_representation_recursive -> annotated::yaml_data::YamlData::<'input, Node>::parse_representation_recursive::{closure#2}
+      annotated::yaml_data::YamlData::<'input, Node>::parse_representation_recursive::{closure#2}  (src/macros.rs:426-434)
+          recurses at  src/annotated/yaml_data.rs:119  define_yaml_object_impl!( YamlData<'input, Node>, < 'input, Node>, where { Node: core::hash::Hash + Eq + From<Self> +...
+      annotated::yaml_data::YamlData::<'input, Node>::parse_representation_recursive  (src/macros.rs:403-443)
+      <annotated::marked_yaml::MarkedYaml<'_> as annotated::AnnotatedNode>::parse_representation_recursive  (src/annotated/marked_yaml.rs:96-98)
+          recurses at  src/annotated/marked_yaml.rs:97  self.data.parse_representation_recursive()
+  #2 [A: child-passing traversal]
+      evidence: <annotated::marked_yaml::MarkedYaml<'input> as loader::LoadableYamlNode<'input>>::from_bare_yaml passes a part of its argument to <annotated::marked_yaml::MarkedYaml<'input> as loader::LoadableYamlNode<'input>>::from_bare_yaml
+      trigger (input-taking entry): <loader::YamlLoader<'input, Node> as saphyr_parser::SpannedEventReceiver<'input>>::on_event -> loader::YamlLoader::<'input, Node>::on_event_impl -> <annotated::marked_yaml::MarkedYaml<'input> as loader::LoadableYamlNode<'input>>::from_bare_yaml
+      <annotated::marked_yaml::MarkedYaml<'input> as loader::LoadableYamlNode<'input>>::from_bare_yaml  (src/annotated/marked_yaml.rs:146-162)
+          recurses at  src/annotated/marked_yaml.rs:157  Self::from_bare_yaml(*node)
+  #3 [A: child-passing traversal]
+      evidence: <annotated::marked_yaml_owned::MarkedYamlOwned as annotated::AnnotatedNodeOwned>::parse_representation_recursive passes a part of its argument to annotated::yaml_data_owned::YamlDataOwned::<Node>::parse_representation_recursive
+      trigger (input-taking entry): annotated::yaml_data_owned::YamlDataOwned::<Node>::parse_representation_recursive -> annotated::yaml_data_owned::YamlDataOwned::<Node>::parse_representation_recursive::{closure#2}
+      annotated::yaml_data_owned::YamlDataOwned::<Node>::parse_representation_recursive::{closure#2}  (src/macros.rs:426-434)
+          recurses at  src/annotated/yaml_data_owned.rs:71  define_yaml_object_impl!( YamlDataOwned<Node>, < Node>, where { Node: core::hash::Hash + Eq + From<Self> + AnnotatedN...
+      annotated::yaml_data_owned::YamlDataOwned::<Node>::parse_representation_recursive  (src/macros.rs:403-443)
+      <annotated::marked_yaml_owned::MarkedYamlOwned as annotated::AnnotatedNodeOwned>::parse_representation_recursive  (src/annotated/marked_yaml_owned.rs:108-110)
+          recurses at  src/annotated/marked_yaml_owned.rs:109  self.data.parse_representation_recursive()
+  #4 [A: child-passing traversal]
+      evidence: <annotated::marked_yaml_owned::MarkedYamlOwned as loader::LoadableYamlNode<'_>>::from_bare_yaml passes a part of its argument to <annotated::marked_yaml_owned::MarkedYamlOwned as loader::LoadableYamlNode<'_>>::from_bare_yaml
+      trigger (input-taking entry): <loader::YamlLoader<'input, Node> as saphyr_parser::SpannedEventReceiver<'input>>::on_event -> loader::YamlLoader::<'input, Node>::on_event_impl -> <annotated::marked_yaml_owned::MarkedYamlOwned as loader::LoadableYamlNode<'_>>::from_bare_yaml
+      <annotated::marked_yaml_owned::MarkedYamlOwned as loader::LoadableYamlNode<'_>>::from_bare_yaml  (src/annotated/marked_yaml_owned.rs:158-176)
+          recurses at  src/annotated/marked_yaml_owned.rs:171  Self::from_bare_yaml(*node)
+  #5 [A: child-passing traversal]
+      evidence: <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::sequence_mut passes a part of its argument to <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::sequence_mut
+      trigger (input-taking entry): <loader::YamlLoader<'input, Node> as saphyr_parser::SpannedEventReceiver<'input>>::on_event -> loader::YamlLoader::<'input, Node>::on_event_impl -> loader::YamlLoader::<'input, Node>::insert_new_node -> <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::sequence_mut
+      <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::sequence_mut  (src/yaml_owned.rs:192-198)
+          recurses at  src/yaml_owned.rs:195  node.sequence_mut()
+  #6 [A: child-passing traversal]
+      evidence: <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::mapping_mut passes a part of its argument to <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::mapping_mut
+      trigger (input-taking entry): <loader::YamlLoader<'input, Node> as saphyr_parser::SpannedEventReceiver<'input>>::on_event -> loader::YamlLoader::<'input, Node>::on_event_impl -> loader::YamlLoader::<'input, Node>::insert_new_node -> <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::mapping_mut
+      <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::mapping_mut  (src/yaml_owned.rs:200-206)
+          recurses at  src/yaml_owned.rs:203  node.mapping_mut()
+  #7 [A: child-passing traversal]
+      evidence: <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::from_bare_yaml passes a part of its argument to <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::from_bare_yaml
+      trigger (input-taking entry): <loader::YamlLoader<'input, Node> as saphyr_parser::SpannedEventReceiver<'input>>::on_event -> loader::YamlLoader::<'input, Node>::on_event_impl -> <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::from_bare_yaml
+      <yaml_owned::YamlOwned as loader::LoadableYamlNode<'_>>::from_bare_yaml  (src/yaml_owned.rs:157-174)
+          recurses at  src/yaml_owned.rs:169  Self::from_bare_yaml(node.take())
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): annotated::yaml_data::YamlData::<'input, Node>::value_from_cow_and_metadata
+      annotated::yaml_data::YamlData::<'input, Node>::value_from_cow_and_metadata  (src/macros.rs:246-257)
+          recurses at  src/annotated/yaml_data.rs:119  define_yaml_object_impl!( YamlData<'input, Node>, < 'input, Node>, where { Node: core::hash::Hash + Eq + From<Self> +...
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <loader::YamlLoader<'input, Node> as saphyr_parser::SpannedEventReceiver<'input>>::on_event -> loader::YamlLoader::<'input, Node>::on_event_impl -> loader::YamlLoader::<'input, Node>::resolve_alias -> loader::count_nodes_within_budget
+      loader::count_nodes_within_budget  (src/loader.rs:501-527)
+          recurses at  src/loader.rs:511  count_nodes_within_budget(child, budget)
+          recurses at  src/loader.rs:521  count_nodes_within_budget(value, budget)
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): yaml::Yaml::<'input>::value_from_cow_and_metadata
+      yaml::Yaml::<'input>::value_from_cow_and_metadata  (src/macros.rs:246-257)
+          recurses at  src/yaml.rs:114  define_yaml_object_impl!( Yaml<'input>, <'input>, mappingtype = Mapping<'input>, sequencetype = Sequence<'input>, nod...
+  #11 [A: child-passing traversal]
+      evidence: emitter::YamlEmitter::<'a>::emit_mapping passes a part of its argument to emitter::YamlEmitter::<'a>::emit_val
+      trigger (public entry): emitter::YamlEmitter::<'a>::dump -> emitter::YamlEmitter::<'a>::emit_node -> emitter::YamlEmitter::<'a>::emit_node_with_options -> emitter::YamlEmitter::<'a>::emit_mapping
+      emitter::YamlEmitter::<'a>::emit_mapping  (src/emitter.rs:407-436)
+          recurses at  src/emitter.rs:420  self.emit_val(true, k, false)
+          recurses at  src/emitter.rs:424  self.emit_val(true, v, quoted_value)
+          recurses at  src/emitter.rs:428  self.emit_node_with_options(k, false, false)
+          recurses at  src/emitter.rs:430  self.emit_val(false, v, quoted_value)
+          condition    src/emitter.rs:414  cnt > 0
+      emitter::YamlEmitter::<'a>::emit_val  (src/emitter.rs:442-471)
+          recurses at  src/emitter.rs:453  self.emit_sequence(v, quoted_value)
+          recurses at  src/emitter.rs:464  self.emit_mapping(h, quoted_value)
+          recurses at  src/emitter.rs:468  self.emit_node_with_options(val, self.multiline, quoted_value)
+      emitter::YamlEmitter::<'a>::emit_sequence  (src/emitter.rs:389-405)
+          recurses at  src/emitter.rs:400  self.emit_val(true, x, quoted_value)
+          condition    src/emitter.rs:395  cnt > 0
+      emitter::YamlEmitter::<'a>::emit_node_with_options  (src/emitter.rs:253-343)
+          recurses at  src/emitter.rs:261  self.emit_mapping(h, quoted_value)
+          recurses at  src/emitter.rs:260  self.emit_sequence(v, quoted_value)
+          recurses at  src/emitter.rs:338  self.emit_node_with_options(node.as_ref(), allow_multiline, quoted_value)
+          in callee    emitter::YamlEmitter::<'a>::write_indent  src/emitter.rs:238  self.level <= 0
+          in callee    emitter::escape_str  src/emitter.rs:68  start < bytes.len()
+          in callee    emitter::escape_str  src/emitter.rs:79  start < i
+          in callee    emitter::YamlEmitter::<'a>::emit_literal_block  src/emitter.rs:349  trailing_line_breaks > 1
+          in callee    emitter::YamlEmitter::<'a>::emit_literal_block  src/emitter.rs:379  trailing_line_breaks > 0
+  #12 [A: child-passing traversal]
+      evidence: yaml::Yaml::<'input>::parse_representation_recursive::{closure#2} passes a part of its argument to yaml::Yaml::<'input>::parse_representation_recursive
+      trigger (public entry): yaml::Yaml::<'input>::parse_representation_recursive -> yaml::Yaml::<'input>::parse_representation_recursive::{closure#2}
+      yaml::Yaml::<'input>::parse_representation_recursive::{closure#2}  (src/macros.rs:426-434)
+          recurses at  src/yaml.rs:114  define_yaml_object_impl!( Yaml<'input>, <'input>, mappingtype = Mapping<'input>, sequencetype = Sequence<'input>, nod...
+      yaml::Yaml::<'input>::parse_representation_recursive  (src/macros.rs:403-443)
+  #13 [A: child-passing traversal]
+      evidence: yaml_owned::YamlOwned::parse_representation_recursive::{closure#2} passes a part of its argument to yaml_owned::YamlOwned::parse_representation_recursive
+      trigger (public entry): yaml_owned::YamlOwned::parse_representation_recursive -> yaml_owned::YamlOwned::parse_representation_recursive::{closure#2}
+      yaml_owned::YamlOwned::parse_representation_recursive::{closure#2}  (src/macros.rs:426-434)
+          recurses at  src/yaml_owned.rs:108  define_yaml_object_impl!( YamlOwned, mappingtype = MappingOwned, sequencetype = SequenceOwned, nodetype = Self, scala...
+      yaml_owned::YamlOwned::parse_representation_recursive  (src/macros.rs:403-443)

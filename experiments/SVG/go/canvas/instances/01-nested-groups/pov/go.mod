@@ -3,7 +3,7 @@ module canvas-01-nested-groups
 go 1.26.4
 
 require (
-	go-ttt v0.0.0
+	github.com/ssc-fort/go-ttt v0.0.0
 	github.com/tdewolff/canvas v0.0.0-20260829174008-0338c272fe72
 )
 
@@ -35,4 +35,4 @@ require (
 	star-tex.org/x/tex v0.7.1 // indirect
 )
 
-replace go-ttt => ../../../../../../../go-ttt
+replace github.com/ssc-fort/go-ttt => ../../../../../../../ttt/go

@@ -3,7 +3,7 @@
 - **pov**: `Regex/mvn/re2j/instances/01-nested-groups-compile/pov`
 - **timestamp**: 2026-08-12T23:22:42+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.regex.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.regex.Main`)
 
 ## trace
 

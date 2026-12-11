@@ -1,7 +1,7 @@
 # 03 — deep-nested  (NPM PoV)
 
 > **kind = ported** — ported from the Java instance `experiments/JSONSchema/mvn/networknt/instances/03-deep-nested`.
-> Node PoV on `ajv` via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `ajv` via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or `./run-all-povs-npm.sh ajv`.
 
 ## 1. What it does

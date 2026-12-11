@@ -2,7 +2,7 @@
 # Run TTT on RE2/J (com.google.re2j:re2j:1.8). Entry: com.google.re2j.Pattern / Parser (the compiler).
 # NOTE: PoVs for this library are generated AFTER this analysis (TTT-informed). Run this first, then hand back.
 set -euo pipefail
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT/ttt/mvn"
 [ -f target/ttt-analysis.jar ] || mvn -q -DskipTests package
 mvn -q -DskipTests install
 mvn -q -f "$HERE/bench/pom.xml" dependency:copy-dependencies -DoutputDirectory="$HERE/lib"

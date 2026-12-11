@@ -19,7 +19,7 @@ import (
 
 	"github.com/dlclark/regexp2/v2"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

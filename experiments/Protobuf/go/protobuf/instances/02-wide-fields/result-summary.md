@@ -1,7 +1,7 @@
 # 02 — wide-fields  (Go PoV)
 
 > **kind = ported** — ported from a sibling ecosystem's instance; see the provenance note.
-> Go PoV on `protobuf` (Protocol Buffers) via the shared harness (`go-ttt/escalate`): generate g(n), consume,
+> Go PoV on `protobuf` (Protocol Buffers) via the shared harness (`ttt/go/escalate`): generate g(n), consume,
 > one line per level until the consumer dies or the 4 GB watchdog fires.
 > Run `cd pov && go run .`, or `./run-all-povs-go.sh protobuf`.
 

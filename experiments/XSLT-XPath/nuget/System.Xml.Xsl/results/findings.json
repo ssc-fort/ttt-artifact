@@ -1,0 +1,1470 @@
+{
+  "target": "System.Private.Xml@runtime-10.0.13",
+  "backend": "cecil",
+  "analysisMillis": 2813,
+  "assemblies": [
+    "System.Private.Xml 10.0.0.0"
+  ],
+  "callGraph": {
+    "methods": 17600,
+    "edges": 126892
+  },
+  "composites": [
+    {
+      "container": "MS.Internal.Xml.XPath.Axis",
+      "component": "MS.Internal.Xml.XPath.AstNode",
+      "intermediate": null,
+      "field": "_input",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.BaseAxisQuery",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "qyInput",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.BooleanExpr",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_opnd1",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.BooleanExpr",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_opnd2",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.BooleanFunctions",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_arg",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.CacheOutputQuery",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "input",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.ExtensionQuery",
+      "component": "MS.Internal.Xml.XPath.ResettableIterator",
+      "intermediate": null,
+      "field": "_queryIterator",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.FunctionQuery",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_args",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.Filter",
+      "component": "MS.Internal.Xml.XPath.AstNode",
+      "intermediate": null,
+      "field": "_input",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.Filter",
+      "component": "MS.Internal.Xml.XPath.AstNode",
+      "intermediate": null,
+      "field": "_condition",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.FilterQuery",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_cond",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.Function",
+      "component": "MS.Internal.Xml.XPath.AstNode",
+      "intermediate": null,
+      "field": "_argumentList",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.Group",
+      "component": "MS.Internal.Xml.XPath.AstNode",
+      "intermediate": null,
+      "field": "_groupNode",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.LogicalExpr",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_opnd1",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.LogicalExpr",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_opnd2",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.MergeFilterQuery",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_child",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.NodeFunctions",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_arg",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.NumberFunctions",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_arg",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.NumericExpr",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_opnd1",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.NumericExpr",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_opnd2",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.Operator",
+      "component": "MS.Internal.Xml.XPath.AstNode",
+      "intermediate": null,
+      "field": "_opnd1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.Operator",
+      "component": "MS.Internal.Xml.XPath.AstNode",
+      "intermediate": null,
+      "field": "_opnd2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.UnionExpr",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "qy1",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.UnionExpr",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "qy2",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.SortQuery",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": "MS.Internal.Xml.XPath.XPathSortComparer",
+      "field": "_comparer",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.SortQuery",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_qyInput",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.StringFunctions",
+      "component": "MS.Internal.Xml.XPath.Query",
+      "intermediate": null,
+      "field": "_argList",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MS.Internal.Xml.XPath.XPathMultyIterator",
+      "component": "MS.Internal.Xml.XPath.ResettableIterator",
+      "intermediate": null,
+      "field": "arr",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "MS.Internal.Xml.Cache.XPathNode",
+      "component": "MS.Internal.Xml.Cache.XPathNode",
+      "intermediate": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "field": "_info",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "component": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "intermediate": "MS.Internal.Xml.Cache.XPathNode",
+      "field": "_pageParent",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "component": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "intermediate": "MS.Internal.Xml.Cache.XPathNode",
+      "field": "_pageSibling",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "component": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "intermediate": "MS.Internal.Xml.Cache.XPathNode",
+      "field": "_pageSimilar",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "component": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "intermediate": null,
+      "field": "_next",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 382,
+  "traversals": [
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Void .ctor(MS.Internal.Xml.XPath.BaseAxisQuery)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BaseAxisQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Void Reset()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BaseAxisQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BaseAxisQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Boolean matches(System.Xml.XPath.XPathNavigator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BaseAxisQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BaseAxisQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanExpr: System.Void .ctor(MS.Internal.Xml.XPath.BooleanExpr)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanExpr",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Void .ctor(MS.Internal.Xml.XPath.BooleanFunctions)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanFunctions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanFunctions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Boolean toBoolean(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Boolean Not(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Boolean Lang(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.BooleanFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.CacheOutputQuery: System.Void .ctor(MS.Internal.Xml.XPath.CacheOutputQuery)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.CacheOutputQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.CacheOutputQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.CacheOutputQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.CacheOutputQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.CacheOutputQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Void .ctor(MS.Internal.Xml.XPath.ExtensionQuery)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.ExtensionQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Void Reset()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.ExtensionQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Xml.XPath.XPathNavigator get_Current()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.ExtensionQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Xml.XPath.XPathNavigator Advance()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.ExtensionQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Int32 get_CurrentPosition()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.ExtensionQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Object ProcessResult(System.Object)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.ExtensionQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Int32 get_Count()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.ExtensionQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FunctionQuery: System.Void .ctor(MS.Internal.Xml.XPath.FunctionQuery)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FunctionQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FunctionQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FunctionQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FunctionQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FunctionQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FunctionQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FunctionQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Void .ctor(MS.Internal.Xml.XPath.FilterQuery)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FilterQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Void Reset()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FilterQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FilterQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Xml.XPath.XPathNavigator Advance()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FilterQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Boolean EvaluatePredicate()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FilterQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FilterQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: MS.Internal.Xml.XPath.QueryProps get_Properties()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.FilterQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.Query: System.Boolean MoveNext()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.Query",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.Query: System.Int32 get_Count()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.Query",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.LogicalExpr: System.Void .ctor(MS.Internal.Xml.XPath.LogicalExpr)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.LogicalExpr",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.LogicalExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.LogicalExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.LogicalExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.LogicalExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.MergeFilterQuery: System.Void .ctor(MS.Internal.Xml.XPath.MergeFilterQuery)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.MergeFilterQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.MergeFilterQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.MergeFilterQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.MergeFilterQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.MergeFilterQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.MergeFilterQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.MergeFilterQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NodeFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NodeFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NodeFunctions: System.Xml.XPath.XPathNavigator EvaluateArg(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NodeFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NodeFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NodeFunctions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Void .ctor(MS.Internal.Xml.XPath.NumberFunctions)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumberFunctions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumberFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumberFunctions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Number(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumberFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Sum(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumberFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Floor(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumberFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Ceiling(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumberFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Round(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumberFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumericExpr: System.Void .ctor(MS.Internal.Xml.XPath.NumericExpr)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumericExpr",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumericExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumericExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumericExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.NumericExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessAxis(MS.Internal.Xml.XPath.Axis,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.Axis",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessFilter(MS.Internal.Xml.XPath.Filter,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.Filter",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessOperator(MS.Internal.Xml.XPath.Operator,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.Operator",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessFunction(MS.Internal.Xml.XPath.Function,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.Function",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: System.Collections.Generic.List\u00601\u003CMS.Internal.Xml.XPath.Query\u003E ProcessArguments(System.Collections.Generic.List\u00601\u003CMS.Internal.Xml.XPath.AstNode\u003E,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessNode(MS.Internal.Xml.XPath.AstNode,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Void .ctor(MS.Internal.Xml.XPath.UnionExpr)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.UnionExpr",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Void Reset()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.UnionExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.UnionExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.UnionExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Xml.XPath.XPathNavigator Advance()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.UnionExpr",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.UnionExpr",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.SortQuery: System.Void .ctor(MS.Internal.Xml.XPath.SortQuery)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.SortQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.SortQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.SortQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.SortQuery: System.Void BuildResultsList()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.SortQuery",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.SortQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.SortQuery",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathSortComparer: System.Void AddSort(MS.Internal.Xml.XPath.Query,System.Collections.IComparer)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.XPathSortComparer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Void .ctor(MS.Internal.Xml.XPath.StringFunctions)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String toString(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String Concat(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Boolean StartsWith(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Boolean Contains(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String SubstringBefore(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String SubstringAfter(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String Substring(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Double StringLength(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String Normalize(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String Translate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.StringFunctions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Void .ctor(System.Collections.ArrayList)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.XPathMultyIterator",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Void Init()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.XPathMultyIterator",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean Advance(System.Int32)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.XPathMultyIterator",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean SiftItem(System.Int32)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.XPathMultyIterator",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Void Reset()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.XPathMultyIterator",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Xml.XPath.XPathNavigator get_Current()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.XPathMultyIterator",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean MoveNext()\u003E",
+      "componentType": "MS.Internal.Xml.XPath.XPathMultyIterator",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseExpression(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseOrExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseAndExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseEqualityExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelationalExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseAdditiveExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseMultiplicativeExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseUnaryExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseUnionExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePathExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseFilterExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePredicate(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseLocationPath(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelativeLocationPath(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseStep(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.Axis ParseNodeTest(MS.Internal.Xml.XPath.AstNode,MS.Internal.Xml.XPath.Axis/AxisType,System.Xml.XPath.XPathNodeType)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePrimaryExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.Function ParseMethod(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelativePathPattern(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "componentType": "MS.Internal.Xml.XPath.AstNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathDocumentBuilder: MS.Internal.Xml.Cache.XPathNodeRef LinkSimilarElements(MS.Internal.Xml.Cache.XPathNode[],System.Int32,MS.Internal.Xml.Cache.XPathNode[],System.Int32)\u003E",
+      "componentType": "MS.Internal.Xml.Cache.XPathNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNamespaceNode(MS.Internal.Xml.Cache.XPathNode[]\u0026,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],System.Int32)\u003E",
+      "componentType": "MS.Internal.Xml.Cache.XPathNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNode(MS.Internal.Xml.Cache.XPathNode[]\u0026,System.Xml.XPath.XPathNodeType,System.String,System.String,System.String,System.String)\u003E",
+      "componentType": "MS.Internal.Xml.Cache.XPathNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNode: System.Void SetSibling(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)\u003E",
+      "componentType": "MS.Internal.Xml.Cache.XPathNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNode: System.Void SetSimilarElement(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)\u003E",
+      "componentType": "MS.Internal.Xml.Cache.XPathNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNodeInfoTable: MS.Internal.Xml.Cache.XPathNodeInfoAtom Create(System.String,System.String,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],MS.Internal.Xml.Cache.XPathNode[],MS.Internal.Xml.Cache.XPathNode[],System.Xml.XPath.XPathDocument,System.Int32,System.Int32)\u003E",
+      "componentType": "MS.Internal.Xml.Cache.XPathNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNodeInfoTable: MS.Internal.Xml.Cache.XPathNodeInfoAtom Atomize(MS.Internal.Xml.Cache.XPathNodeInfoAtom)\u003E",
+      "componentType": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNodeInfoTable: System.Void AddInfo(MS.Internal.Xml.Cache.XPathNodeInfoAtom)\u003E",
+      "componentType": "MS.Internal.Xml.Cache.XPathNodeInfoAtom",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Void .ctor(MS.Internal.Xml.XPath.BaseAxisQuery)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Void Reset()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Boolean matches(System.Xml.XPath.XPathNavigator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BaseAxisQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanExpr: System.Void .ctor(MS.Internal.Xml.XPath.BooleanExpr)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Void .ctor(MS.Internal.Xml.XPath.BooleanFunctions)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Boolean toBoolean(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Boolean Not(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.BooleanFunctions: System.Boolean Lang(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.CacheOutputQuery: System.Void .ctor(MS.Internal.Xml.XPath.CacheOutputQuery)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.CacheOutputQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.CacheOutputQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Void .ctor(MS.Internal.Xml.XPath.ExtensionQuery)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Void Reset()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Xml.XPath.XPathNavigator get_Current()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Xml.XPath.XPathNavigator Advance()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Int32 get_CurrentPosition()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Object ProcessResult(System.Object)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.ExtensionQuery: System.Int32 get_Count()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FunctionQuery: System.Void .ctor(MS.Internal.Xml.XPath.FunctionQuery)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FunctionQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FunctionQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FunctionQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Void .ctor(MS.Internal.Xml.XPath.FilterQuery)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Void Reset()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Xml.XPath.XPathNavigator Advance()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Boolean EvaluatePredicate()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.FilterQuery: MS.Internal.Xml.XPath.QueryProps get_Properties()\u003E",
+      "entryPoint": "\u003CSystem.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.Query: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.Query: System.Int32 get_Count()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.LogicalExpr: System.Void .ctor(MS.Internal.Xml.XPath.LogicalExpr)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.LogicalExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.LogicalExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.MergeFilterQuery: System.Void .ctor(MS.Internal.Xml.XPath.MergeFilterQuery)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.MergeFilterQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.MergeFilterQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.MergeFilterQuery: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NodeFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NodeFunctions: System.Xml.XPath.XPathNavigator EvaluateArg(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NodeFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Void .ctor(MS.Internal.Xml.XPath.NumberFunctions)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Number(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Sum(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Floor(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Ceiling(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumberFunctions: System.Double Round(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumericExpr: System.Void .ctor(MS.Internal.Xml.XPath.NumericExpr)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumericExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.NumericExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessAxis(MS.Internal.Xml.XPath.Axis,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "entryPoint": "\u003CSystem.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessFilter(MS.Internal.Xml.XPath.Filter,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "entryPoint": "\u003CSystem.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessOperator(MS.Internal.Xml.XPath.Operator,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "entryPoint": "\u003CSystem.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessFunction(MS.Internal.Xml.XPath.Function,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "entryPoint": "\u003CSystem.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: System.Collections.Generic.List\u00601\u003CMS.Internal.Xml.XPath.Query\u003E ProcessArguments(System.Collections.Generic.List\u00601\u003CMS.Internal.Xml.XPath.AstNode\u003E,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "entryPoint": "\u003CSystem.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.QueryBuilder: MS.Internal.Xml.XPath.Query ProcessNode(MS.Internal.Xml.XPath.AstNode,MS.Internal.Xml.XPath.QueryBuilder/Flags,MS.Internal.Xml.XPath.QueryBuilder/Props\u0026)\u003E",
+      "entryPoint": "\u003CSystem.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Void .ctor(MS.Internal.Xml.XPath.UnionExpr)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Void Reset()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Xml.XPath.XPathNavigator Advance()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.UnionExpr: System.Xml.XPath.XPathNavigator MatchNode(System.Xml.XPath.XPathNavigator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.SortQuery: System.Void .ctor(MS.Internal.Xml.XPath.SortQuery)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.SortQuery: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.SortQuery: System.Void BuildResultsList()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.SortQuery: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathSortComparer: System.Void AddSort(MS.Internal.Xml.XPath.Query,System.Collections.IComparer)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Void .ctor(MS.Internal.Xml.XPath.StringFunctions)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Void SetXsltContext(System.Xml.Xsl.XsltContext)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Object Evaluate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String toString(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String Concat(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Boolean StartsWith(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Boolean Contains(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String SubstringBefore(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String SubstringAfter(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String Substring(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.Double StringLength(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String Normalize(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.StringFunctions: System.String Translate(System.Xml.XPath.XPathNodeIterator)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Void .ctor(System.Collections.ArrayList)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Void Init()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean Advance(System.Int32)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean SiftItem(System.Int32)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Void Reset()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Xml.XPath.XPathNavigator get_Current()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathMultyIterator: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseExpression(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseOrExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 16
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseAndExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 17
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseEqualityExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 18
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelationalExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 19
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseAdditiveExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 20
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseMultiplicativeExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 21
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseUnaryExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 22
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseUnionExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 23
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePathExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 24
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseFilterExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 25
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePredicate(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 26
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseLocationPath(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 25
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelativeLocationPath(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 25
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseStep(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 26
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.Axis ParseNodeTest(MS.Internal.Xml.XPath.AstNode,MS.Internal.Xml.XPath.Axis/AxisType,System.Xml.XPath.XPathNodeType)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 27
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParsePrimaryExpr(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 26
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.Function ParseMethod(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 27
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.XPath.XPathParser: MS.Internal.Xml.XPath.AstNode ParseRelativePathPattern(MS.Internal.Xml.XPath.AstNode)\u003E",
+      "entryPoint": "\u003CSystem.Xml.Xsl.XslTransform: System.Void Load(System.Xml.XmlReader)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathDocumentBuilder: MS.Internal.Xml.Cache.XPathNodeRef LinkSimilarElements(MS.Internal.Xml.Cache.XPathNode[],System.Int32,MS.Internal.Xml.Cache.XPathNode[],System.Int32)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNamespaceNode(MS.Internal.Xml.Cache.XPathNode[]\u0026,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],System.Int32)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathDocumentBuilder: System.Int32 NewNode(MS.Internal.Xml.Cache.XPathNode[]\u0026,System.Xml.XPath.XPathNodeType,System.String,System.String,System.String,System.String)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNode: System.Void SetSibling(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNode: System.Void SetSimilarElement(MS.Internal.Xml.Cache.XPathNodeInfoTable,MS.Internal.Xml.Cache.XPathNode[],System.Int32)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNodeInfoTable: MS.Internal.Xml.Cache.XPathNodeInfoAtom Create(System.String,System.String,System.String,System.String,MS.Internal.Xml.Cache.XPathNode[],MS.Internal.Xml.Cache.XPathNode[],MS.Internal.Xml.Cache.XPathNode[],System.Xml.XPath.XPathDocument,System.Int32,System.Int32)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNodeInfoTable: MS.Internal.Xml.Cache.XPathNodeInfoAtom Atomize(MS.Internal.Xml.Cache.XPathNodeInfoAtom)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CMS.Internal.Xml.Cache.XPathNodeInfoTable: System.Void AddInfo(MS.Internal.Xml.Cache.XPathNodeInfoAtom)\u003E",
+      "entryPoint": "\u003CSystem.Xml.XmlDocument: System.Void Load(System.String)\u003E",
+      "callPathLength": 11
+    }
+  ]
+}

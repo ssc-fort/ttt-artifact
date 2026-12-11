@@ -18,7 +18,7 @@ import (
 
 	"github.com/vmihailenco/msgpack/v5"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

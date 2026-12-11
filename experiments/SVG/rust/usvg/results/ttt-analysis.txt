@@ -1,0 +1,303 @@
+crate usvg
+
+TOPOLOGY: types that can contain themselves
+  text::layout::Span
+      via fill: std::option::Option<tree::Fill> -> tree::Fill
+      via stroke: std::option::Option<tree::Stroke> -> tree::Stroke
+      via underline: std::option::Option<std::boxed::Box<tree::Path>> -> tree::Path
+      via overline: std::option::Option<std::boxed::Box<tree::Path>> -> tree::Path
+      via line_through: std::option::Option<std::boxed::Box<tree::Path>> -> tree::Path
+      drop: compiler-generated, recursive
+      returned by public: <text::layout::Span as std::clone::Clone>::clone, tree::text::Text::layouted
+  tree::text::TextDecorationStyle
+      via fill: std::option::Option<tree::Fill> -> tree::Fill
+      via stroke: std::option::Option<tree::Stroke> -> tree::Stroke
+      drop: compiler-generated, recursive
+      returned by public: <tree::text::TextDecorationStyle as std::clone::Clone>::clone, tree::text::TextDecoration::underline, tree::text::TextDecoration::overline, tree::text::TextDecoration::line_through
+  tree::text::TextDecoration
+      via underline: std::option::Option<tree::text::TextDecorationStyle> -> tree::text::TextDecorationStyle
+      via overline: std::option::Option<tree::text::TextDecorationStyle> -> tree::text::TextDecorationStyle
+      via line_through: std::option::Option<tree::text::TextDecorationStyle> -> tree::text::TextDecorationStyle
+      drop: compiler-generated, recursive
+      returned by public: <tree::text::TextDecoration as std::clone::Clone>::clone, tree::text::TextSpan::decoration
+  tree::text::TextSpan
+      via fill: std::option::Option<tree::Fill> -> tree::Fill
+      via stroke: std::option::Option<tree::Stroke> -> tree::Stroke
+      via decoration: tree::text::TextDecoration -> tree::text::TextDecoration
+      drop: compiler-generated, recursive
+      returned by public: <tree::text::TextSpan as std::clone::Clone>::clone, tree::text::TextChunk::spans
+  tree::text::TextChunk
+      via spans: std::vec::Vec<tree::text::TextSpan> -> tree::text::TextSpan
+      drop: compiler-generated, recursive
+      returned by public: <tree::text::TextChunk as std::clone::Clone>::clone, tree::text::Text::chunks
+  tree::text::Text
+      via chunks: std::vec::Vec<tree::text::TextChunk> -> tree::text::TextChunk
+      via flattened: std::boxed::Box<tree::Group> -> tree::Group
+      via layouted: std::vec::Vec<text::layout::Span> -> text::layout::Span
+      drop: compiler-generated, recursive
+      returned by public: <tree::text::Text as std::clone::Clone>::clone
+  tree::Tree
+      via root: tree::Group -> tree::Group
+      via patterns: std::vec::Vec<std::sync::Arc<tree::Pattern>> -> tree::Pattern
+      via clip_paths: std::vec::Vec<std::sync::Arc<tree::ClipPath>> -> tree::ClipPath
+      via masks: std::vec::Vec<std::sync::Arc<tree::Mask>> -> tree::Mask
+      via filters: std::vec::Vec<std::sync::Arc<tree::filter::Filter>> -> tree::filter::Filter
+      drop: compiler-generated, recursive
+      returned by public: parser::<impl tree::Tree>::from_data, parser::<impl tree::Tree>::from_data_nested, parser::<impl tree::Tree>::from_str, parser::<impl tree::Tree>::from_xmltree, <tree::Tree as std::clone::Clone>::clone
+  tree::ImageKind
+      via SVG.0: tree::Tree -> tree::Tree
+      drop: compiler-generated, recursive
+      returned by public: parser::image::ImageHrefResolver::<'_>::default_data_resolver, parser::image::ImageHrefResolver::<'_>::default_string_resolver, <tree::ImageKind as std::clone::Clone>::clone, tree::Image::kind
+  tree::Image
+      via kind: tree::ImageKind -> tree::ImageKind
+      drop: compiler-generated, recursive
+      returned by public: <tree::Image as std::clone::Clone>::clone
+  tree::Stroke
+      via paint: tree::Paint -> tree::Paint
+      drop: compiler-generated, recursive
+      returned by public: tree::text::TextDecorationStyle::stroke, tree::text::TextSpan::stroke, <tree::Stroke as std::clone::Clone>::clone, tree::Path::stroke
+  tree::Path
+      via fill: std::option::Option<tree::Fill> -> tree::Fill
+      via stroke: std::option::Option<tree::Stroke> -> tree::Stroke
+      drop: compiler-generated, recursive
+      returned by public: <tree::Path as std::clone::Clone>::clone
+  tree::Node
+      via Group.0: std::boxed::Box<tree::Group> -> tree::Group
+      via Path.0: std::boxed::Box<tree::Path> -> tree::Path
+      via Image.0: std::boxed::Box<tree::Image> -> tree::Image
+      via Text.0: std::boxed::Box<tree::text::Text> -> tree::text::Text
+      drop: compiler-generated, recursive
+      returned by public: <tree::Node as std::clone::Clone>::clone, tree::Group::children, tree::Tree::node_by_id
+  tree::filter::Image
+      via root: tree::Group -> tree::Group
+      drop: compiler-generated, recursive
+      returned by public: <tree::filter::Image as std::clone::Clone>::clone
+  tree::filter::Kind
+      via Image.0: tree::filter::Image -> tree::filter::Image
+      drop: compiler-generated, recursive
+      returned by public: tree::filter::Primitive::kind, <tree::filter::Kind as std::clone::Clone>::clone
+  tree::filter::Primitive
+      via kind: tree::filter::Kind -> tree::filter::Kind
+      drop: compiler-generated, recursive
+      returned by public: tree::filter::Filter::primitives, <tree::filter::Primitive as std::clone::Clone>::clone
+  tree::filter::Filter
+      via primitives: std::vec::Vec<tree::filter::Primitive> -> tree::filter::Primitive
+      drop: compiler-generated, recursive
+      returned by public: tree::Group::filters, tree::Tree::filters
+  tree::Mask
+      via mask: std::option::Option<std::sync::Arc<tree::Mask>> -> tree::Mask
+      via root: tree::Group -> tree::Group
+      drop: compiler-generated, recursive
+      returned by public: tree::Mask::mask, tree::Group::mask, tree::Tree::masks
+  tree::ClipPath
+      via clip_path: std::option::Option<std::sync::Arc<tree::ClipPath>> -> tree::ClipPath
+      via root: tree::Group -> tree::Group
+      drop: compiler-generated, recursive
+      returned by public: tree::ClipPath::clip_path, tree::Group::clip_path, tree::Tree::clip_paths
+  tree::Group
+      via clip_path: std::option::Option<std::sync::Arc<tree::ClipPath>> -> tree::ClipPath
+      via mask: std::option::Option<std::sync::Arc<tree::Mask>> -> tree::Mask
+      via filters: std::vec::Vec<std::sync::Arc<tree::filter::Filter>> -> tree::filter::Filter
+      via children: std::vec::Vec<tree::Node> -> tree::Node
+      drop: compiler-generated, recursive
+      returned by public: tree::filter::Image::root, tree::text::Text::flattened, tree::Pattern::root, tree::ClipPath::root, tree::Mask::root (+2 more in the json)
+  tree::Pattern
+      via root: tree::Group -> tree::Group
+      drop: compiler-generated, recursive
+      returned by public: tree::Tree::patterns
+  tree::Paint
+      via Pattern.0: std::sync::Arc<tree::Pattern> -> tree::Pattern
+      drop: compiler-generated, recursive
+      returned by public: tree::Stroke::paint, tree::Fill::paint, <tree::Paint as std::clone::Clone>::clone
+  tree::Fill
+      via paint: tree::Paint -> tree::Paint
+      drop: compiler-generated, recursive
+      returned by public: tree::text::TextDecorationStyle::fill, tree::text::TextSpan::fill, <tree::Fill as std::clone::Clone>::clone, <tree::Fill as std::default::Default>::default, tree::Path::fill
+  parser::image::ImageHrefResolver
+      via resolve_data: std::boxed::Box<(dyn for<'a, 'b, 'c> std::ops::Fn(&'a str, std::sync::Arc<std::vec::Vec<u8>>, &'b parser::options::Options<'c>) -> std::option::Option<tree::ImageKind> + std::marker::Send + std::marker::Sync + 'a)> -> parser::options::Options
+      via resolve_string: std::boxed::Box<(dyn for<'a, 'b, 'c> std::ops::Fn(&'a str, &'b parser::options::Options<'c>) -> std::option::Option<tree::ImageKind> + std::marker::Send + std::marker::Sync + 'a)> -> parser::options::Options
+      drop: compiler-generated, recursive
+      returned by public: <parser::image::ImageHrefResolver<'_> as std::default::Default>::default
+  parser::options::Options
+      via image_href_resolver: parser::image::ImageHrefResolver<'a> -> parser::image::ImageHrefResolver
+      drop: compiler-generated, recursive
+      returned by public: parser::image::ImageHrefResolver::<'_>::default_data_resolver, parser::image::ImageHrefResolver::<'_>::default_string_resolver, <parser::options::Options<'_> as std::default::Default>::default
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: parser::paint_server::uses_context_bbox::{closure#4} passes a part of its argument to parser::paint_server::uses_context_bbox
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::converter::convert_doc -> parser::paint_server::update_paint_servers -> parser::paint_server::uses_context_bbox -> parser::paint_server::uses_context_bbox::{closure#4}
+      parser::paint_server::uses_context_bbox::{closure#4}  (src/parser/paint_server.rs:581-599)
+          recurses at  src/parser/paint_server.rs:586  uses_context_bbox(&tree.root)
+          recurses at  src/parser/paint_server.rs:583  uses_context_bbox(g)
+      parser::paint_server::uses_context_bbox  (src/parser/paint_server.rs:570-600)
+  #2 [A: child-passing traversal]
+      evidence: parser::paint_server::node_to_user_coordinates passes a part of its argument to parser::paint_server::update_paint_servers
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::converter::convert_doc -> parser::paint_server::update_paint_servers -> parser::paint_server::node_to_user_coordinates
+      parser::paint_server::node_to_user_coordinates  (src/parser/paint_server.rs:609-761)
+          recurses at  src/parser/paint_server.rs:660  update_paint_servers(&mut tree.root, context_transform, context_bbox, None, cache)
+          recurses at  src/parser/paint_server.rs:618  update_paint_servers(g, context_transform, context_bbox, text_bbox, cache)
+          recurses at  src/parser/paint_server.rs:752  update_paint_servers( &mut text.flattened, context_transform, context_bbox, bbox, cache, )
+      parser::paint_server::update_paint_servers  (src/parser/paint_server.rs:545-568)
+          recurses at  src/parser/paint_server.rs:566  node_to_user_coordinates(child, context_transform, context_bbox, text_bbox, cache)
+  #3 [A: child-passing traversal]
+      evidence: tree::loop_over_paint_servers::{closure#2} passes a part of its argument to tree::loop_over_paint_servers
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::converter::convert_doc -> tree::Tree::collect_paint_servers -> tree::loop_over_paint_servers -> tree::loop_over_paint_servers::{closure#2}
+      tree::loop_over_paint_servers::{closure#2}  (src/tree/mod.rs:1832-1832)
+          recurses at  src/tree/mod.rs:1832  loop_over_paint_servers(subroot, f)
+      tree::loop_over_paint_servers  (src/tree/mod.rs:1813-1834)
+          recurses at  src/tree/mod.rs:1822  loop_over_paint_servers(group, f)
+  #4 [A: child-passing traversal]
+      evidence: tree::Group::collect_clip_paths::{closure#2} passes a part of its argument to tree::Group::collect_clip_paths
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::converter::convert_doc -> tree::Group::collect_clip_paths -> tree::Group::collect_clip_paths::{closure#2}
+      tree::Group::collect_clip_paths::{closure#2}  (src/tree/mod.rs:1853-1853)
+          recurses at  src/tree/mod.rs:1853  subroot.collect_clip_paths(clip_paths)
+      tree::Group::collect_clip_paths  (src/tree/mod.rs:1837-1859)
+          recurses at  src/tree/mod.rs:1856  g.collect_clip_paths(clip_paths)
+  #5 [A: child-passing traversal]
+      evidence: tree::Group::collect_masks::{closure#2} passes a part of its argument to tree::Group::collect_masks
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::converter::convert_doc -> tree::Group::collect_masks -> tree::Group::collect_masks::{closure#2}
+      tree::Group::collect_masks::{closure#2}  (src/tree/mod.rs:1877-1877)
+          recurses at  src/tree/mod.rs:1877  subroot.collect_masks(masks)
+      tree::Group::collect_masks  (src/tree/mod.rs:1861-1883)
+          recurses at  src/tree/mod.rs:1880  g.collect_masks(masks)
+  #6 [A: child-passing traversal]
+      evidence: tree::Group::collect_filters::{closure#1} passes a part of its argument to tree::Group::collect_filters
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::converter::convert_doc -> tree::Group::collect_filters -> tree::Group::collect_filters::{closure#1}
+      tree::Group::collect_filters::{closure#1}  (src/tree/mod.rs:1895-1895)
+          recurses at  src/tree/mod.rs:1895  subroot.collect_filters(filters)
+      tree::Group::collect_filters  (src/tree/mod.rs:1885-1901)
+          recurses at  src/tree/mod.rs:1898  g.collect_filters(filters)
+  #7 [A: child-passing traversal]
+      evidence: tree::node_by_id passes a part of its argument to tree::node_by_id
+      trigger (input-taking entry): tree::Tree::node_by_id -> tree::node_by_id
+      tree::node_by_id  (src/tree/mod.rs:1771-1785)
+          recurses at  src/tree/mod.rs:1778  node_by_id(g, id)
+  #8 [A: child-passing traversal]
+      evidence: parser::use_node::convert_svg passes a part of its argument to parser::use_node::convert_children
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::converter::convert_doc -> parser::converter::convert_children -> parser::converter::convert_element -> parser::use_node::convert_svg
+      parser::use_node::convert_svg  (src/parser/use_node.rs:162-209)
+          recurses at  src/parser/use_node.rs:203  convert_children(node, new_ts, &new_state, cache, false, &mut g)
+          recurses at  src/parser/use_node.rs:207  convert_children(node, orig_ts, &new_state, cache, false, parent)
+      parser::use_node::convert::{closure#3}  (src/parser/use_node.rs:118-120)
+          recurses at  src/parser/use_node.rs:119  convert_children(child, orig_ts, &use_state, cache, false, g)
+      parser::use_node::convert_children::{closure#0}  (src/parser/use_node.rs:274-285)
+          recurses at  src/parser/use_node.rs:281  converter::convert_clip_path_elements(node, state, cache, g)
+          recurses at  src/parser/use_node.rs:283  converter::convert_children(node, state, cache, g)
+      parser::use_node::convert_children  (src/parser/use_node.rs:261-290)
+          recurses at  src/parser/use_node.rs:274  converter::convert_group(node, state, required, cache, parent, &|cache, g| { // Make sure they are correct before con...
+      parser::use_node::convert::{closure#2}  (src/parser/use_node.rs:92-94)
+          recurses at  src/parser/use_node.rs:93  convert_children(child, new_ts, &use_state, cache, false, g2)
+      parser::use_node::convert  (src/parser/use_node.rs:13-160)
+          recurses at  src/parser/use_node.rs:33  style::resolve_fill(node, true, state, cache)
+          recurses at  src/parser/use_node.rs:37  style::resolve_stroke(node, true, state, cache)
+          recurses at  src/parser/use_node.rs:92  converter::convert_group(node, &use_state, true, cache, &mut g, &|cache, g2| { convert_children(child, new_ts, &use_s...
+          recurses at  src/parser/use_node.rs:118  converter::convert_group(node, &use_state, false, cache, parent, &|cache, g| { convert_children(child, orig_ts, &use_...
+          recurses at  src/parser/use_node.rs:155  convert_children(node, orig_ts, &use_state, cache, true, parent)
+          recurses at  src/parser/use_node.rs:157  convert_children(node, orig_ts, &use_state, cache, true, parent)
+      parser::switch::convert::{closure#1}  (src/parser/switch.rs:52-54)
+          recurses at  src/parser/switch.rs:53  converter::convert_element(child, state, cache, g)
+      parser::switch::convert  (src/parser/switch.rs:43-59)
+          recurses at  src/parser/switch.rs:52  converter::convert_group(node, state, false, cache, parent, &|cache, g| { converter::convert_element(child, state, ca...
+      (+42 more functions in the json)
+          in callee    parser::filter::convert_convolve_matrix  src/parser/filter.rs:629  x > 0
+          in callee    parser::filter::convert_convolve_matrix  src/parser/filter.rs:629  y > 0
+          in callee    tree::geom::ViewBox::to_transform  src/tree/geom.rs:68  sx < sy
+          in callee    tree::geom::ViewBox::to_transform  src/tree/geom.rs:70  sx > sy
+          in callee    tree::StrokeMiterlimit::new  src/tree/mod.rs:512  n >= 1.0
+          in callee    tree::StrokeMiterlimit::new  src/tree/mod.rs:514  (n >= 1.0)
+          in callee    parser::paint_server::convert_linear  src/parser/paint_server.rs:51  stops.len() < 2
+          in callee    parser::paint_server::convert_radial  src/parser/paint_server.rs:89  stops.len() < 2
+          (+2 more callee conditions in the json)
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <svgtypes::Color as parser::svgtree::FromValue<'a, 'input>>::parse -> parser::svgtree::SvgNode::<'a, 'input>::find_attribute
+      parser::svgtree::SvgNode::<'a, 'input>::find_attribute  (src/parser/svgtree/mod.rs:378-386)
+          recurses at  src/parser/svgtree/mod.rs:385  self.find_attribute_impl(aid)?.attribute_impl(aid)
+      <svgtypes::Color as parser::svgtree::FromValue<'a, 'input>>::parse  (src/parser/svgtree/mod.rs:997-1013)
+          recurses at  src/parser/svgtree/mod.rs:1009  node.find_attribute(AId::Color)
+      parser::svgtree::SvgNode::<'a, 'input>::attribute_impl  (src/parser/svgtree/mod.rs:290-321)
+          recurses at  src/parser/svgtree/mod.rs:313  T::parse(*self, aid, value)
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::svgtree::parse::<impl parser::svgtree::Document<'input>>::parse_tree -> parser::svgtree::parse::parse -> parser::svgtree::parse::parse_xml_node_children -> parser::svgtree::parse::parse_xml_node -> parser::svgtree::text::parse_svg_text_element -> parser::svgtree::text::parse_svg_text_element_impl
+      parser::svgtree::text::parse_svg_text_element_impl  (src/parser/svgtree/text.rs:40-101)
+          recurses at  src/parser/svgtree/text.rs:96  parse_svg_text_element_impl(node, node_id, style_sheet, space, doc)
+          in callee    parser::svgtree::parse::parse_svg_element  src/parser/svgtree/parse.rs:379  doc.nodes.len() > 1_000_000
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::svgtree::parse::<impl parser::svgtree::Document<'input>>::parse_tree -> parser::svgtree::parse::parse -> parser::svgtree::parse::parse_xml_node_children -> parser::svgtree::parse::parse_xml_node -> parser::svgtree::text::parse_svg_text_element -> parser::svgtree::text::trim_text_nodes -> parser::svgtree::text::collect_text_nodes
+      parser::svgtree::text::collect_text_nodes  (src/parser/svgtree/text.rs:330-338)
+          recurses at  src/parser/svgtree/text.rs:335  collect_text_nodes(child, depth + 1, nodes)
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::svgtree::parse::<impl parser::svgtree::Document<'input>>::parse_tree -> parser::svgtree::parse::parse -> parser::svgtree::parse::parse_xml_node_children -> parser::svgtree::parse::parse_xml_node -> parser::svgtree::parse::parse_svg_use_element
+      parser::svgtree::parse::parse_svg_use_element  (src/parser/svgtree/parse.rs:616-694)
+          recurses at  src/parser/svgtree/parse.rs:683  parse_xml_node( link, node, parent_id, style_sheet, true, depth + 1, max_depth, doc, id_map, )
+      parser::svgtree::parse::parse_xml_node  (src/parser/svgtree/parse.rs:172-231)
+          recurses at  src/parser/svgtree/parse.rs:206  parse_svg_use_element( node, origin, node_id, style_sheet, depth + 1, max_depth, doc, id_map, )
+          recurses at  src/parser/svgtree/parse.rs:217  parse_xml_node_children( node, origin, node_id, style_sheet, ignore_ids, depth + 1, max_depth, doc, id_map, )
+          condition    src/parser/svgtree/parse.rs:183  depth > max_depth
+      parser::svgtree::parse::parse_xml_node_children  (src/parser/svgtree/parse.rs:144-170)
+          recurses at  src/parser/svgtree/parse.rs:156  parse_xml_node( node, origin, parent_id, style_sheet, ignore_ids, depth, max_depth, doc, id_map, )
+          in callee    parser::svgtree::parse::parse_svg_element  src/parser/svgtree/parse.rs:379  doc.nodes.len() > 1_000_000
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::<impl tree::Tree>::from_str -> parser::svgtree::parse::<impl parser::svgtree::Document<'input>>::parse_tree -> parser::svgtree::parse::parse -> parser::svgtree::parse::find_circular_references -> parser::svgtree::parse::CycleSearch::visit -> parser::svgtree::parse::references -> parser::svgtree::parse::for_each_content_descendant
+      parser::svgtree::parse::for_each_content_descendant  (src/parser/svgtree/parse.rs:908-922)
+          recurses at  src/parser/svgtree/parse.rs:919  for_each_content_descendant(child, f)
+  #14 [A: child-passing traversal]
+      evidence: tree::has_text_nodes passes a part of its argument to tree::has_text_nodes
+      trigger (public entry): tree::Tree::has_text_nodes -> tree::has_text_nodes -> tree::has_text_nodes::{closure#0}
+      tree::has_text_nodes::{closure#0}  (src/tree/mod.rs:1803-1803)
+          recurses at  src/tree/mod.rs:1803  has_text_nodes(subroot)
+      tree::has_text_nodes  (src/tree/mod.rs:1787-1811)
+          recurses at  src/tree/mod.rs:1797  has_text_nodes(&tree.root)
+  #15 [A: child-passing traversal]
+      evidence: writer::write_text_path_paths passes a part of its argument to writer::write_text_path_paths
+      trigger (public entry): writer::<impl tree::Tree>::to_string -> writer::convert -> writer::write_defs -> writer::write_text_path_paths -> writer::write_text_path_paths::{closure#0}
+      writer::write_text_path_paths::{closure#0}  (src/writer.rs:627-627)
+          recurses at  src/writer.rs:627  write_text_path_paths(subroot, opt, xml)
+      writer::write_text_path_paths  (src/writer.rs:605-629)
+          recurses at  src/writer.rs:608  write_text_path_paths(group, opt, xml)
+  #16 [A: child-passing traversal]
+      evidence: writer::has_text_paths passes a part of its argument to writer::has_text_paths
+      trigger (public entry): writer::<impl tree::Tree>::to_string -> writer::convert -> writer::has_text_paths -> writer::has_text_paths::{closure#0}
+      writer::has_text_paths::{closure#0}  (src/writer.rs:592-596)
+          recurses at  src/writer.rs:593  has_text_paths(subroot)
+      writer::has_text_paths  (src/writer.rs:578-602)
+          recurses at  src/writer.rs:581  has_text_paths(group)
+  #17 [A: child-passing traversal]
+      evidence: writer::has_xlink passes a part of its argument to writer::has_xlink
+      trigger (public entry): writer::<impl tree::Tree>::to_string -> writer::convert -> writer::has_xlink -> writer::has_xlink::{closure#2}
+      writer::has_xlink::{closure#2}  (src/writer.rs:1142-1142)
+          recurses at  src/writer.rs:1142  has_xlink(root)
+      writer::has_xlink  (src/writer.rs:1096-1149)
+          recurses at  src/writer.rs:1111  has_xlink(mask.root())
+          recurses at  src/writer.rs:1116  has_xlink(&sub_mask.root)
+          recurses at  src/writer.rs:1122  has_xlink(g)
+  #18 [A: child-passing traversal]
+      evidence: <xmlwriter::XmlWriter as writer::XmlWriterExt>::write_image_data passes a part of its argument to writer::<impl tree::Tree>::to_string
+      trigger (public entry): <xmlwriter::XmlWriter as writer::XmlWriterExt>::write_image_data
+      <xmlwriter::XmlWriter as writer::XmlWriterExt>::write_image_data  (src/writer.rs:1070-1093)
+          recurses at  src/writer.rs:1078  tree.to_string(&WriteOptions::default())
+      writer::write_elements  (src/writer.rs:631-635)
+          recurses at  src/writer.rs:633  write_element(n, is_clip_path, opt, xml)
+      writer::write_group_element  (src/writer.rs:796-884)
+          recurses at  src/writer.rs:881  write_elements(g, false, opt, xml)
+          recurses at  src/writer.rs:823  write_group_element(child_group, is_clip_path, opt, xml)
+      writer::write_element  (src/writer.rs:637-794)
+          recurses at  src/writer.rs:790  write_group_element(text.flattened(), is_clip_path, opt, xml)
+          recurses at  src/writer.rs:677  write_group_element(g, is_clip_path, opt, xml)
+          recurses at  src/writer.rs:672  xml.write_image_data(&img.kind)
+      writer::write_filters  (src/writer.rs:166-490)
+          recurses at  src/writer.rs:173  write_element(child, false, opt, xml)
+      writer::write_defs  (src/writer.rs:492-576)
+          recurses at  src/writer.rs:529  write_elements(&pattern.root, false, opt, xml)
+          recurses at  src/writer.rs:538  write_filters(tree, opt, xml)
+          recurses at  src/writer.rs:549  write_elements(&clip.root, true, opt, xml)
+          recurses at  src/writer.rs:571  write_elements(&mask.root, false, opt, xml)
+      writer::convert  (src/writer.rs:141-164)
+          recurses at  src/writer.rs:158  write_defs(tree, opt, &mut xml, has_text_paths)
+          recurses at  src/writer.rs:161  write_elements(&tree.root, false, opt, &mut xml)
+      writer::<impl tree::Tree>::to_string  (src/writer.rs:15-17)
+          recurses at  src/writer.rs:16  convert(self, opt)
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <parser::svgtree::Document<'_> as std::fmt::Debug>::fmt -> <parser::svgtree::Document<'_> as std::fmt::Debug>::fmt::print_children
+      <parser::svgtree::Document<'_> as std::fmt::Debug>::fmt::print_children  (src/parser/svgtree/mod.rs:96-127)
+          recurses at  src/parser/svgtree/mod.rs:116  print_children(child, depth + 2, f)

@@ -1,0 +1,283 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): Tomlyn@2.11.1
+assemblies: Tomlyn 2.0.0.0
+call graph: 2049 methods, 6957 edges (CHA)
+time: 0.4 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [53]
+  Tomlyn.Syntax.ArraySyntax -> Tomlyn.Syntax.ValueSyntax [INDIRECT] (Items via ArrayItemSyntax)
+  Tomlyn.Syntax.SyntaxList -> Tomlyn.Syntax.SyntaxNode [COLLECTION] (Children)
+  Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap7)
+  Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  Tomlyn.Serialization.TomlPolymorphicTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_baseTypeInfo)
+  Tomlyn.Serialization.TomlPolymorphicTypeInfo`1 -> Tomlyn.TomlTypeInfo [COLLECTION] (_derivedTypeInfoByDiscriminator)
+  Tomlyn.Serialization.TomlPolymorphicTypeInfo`1 -> Tomlyn.TomlTypeInfo [COLLECTION] (_derivedTypeInfoByRuntimeType)
+  Tomlyn.Serialization.TomlPolymorphicTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_defaultDerivedTypeInfo)
+  Tomlyn.Serialization.TomlSerializerContext -> Tomlyn.ITomlTypeInfoResolver [INDIRECT] (Options via TomlSerializerOptions)
+  Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlListTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlListTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo`2 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo`2 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo`2 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo`2 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlImmutableArrayTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlImmutableArrayTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlImmutableListTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlImmutableListTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlImmutableHashSetTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlImmutableHashSetTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2 -> Tomlyn.TomlTypeInfo [FIELD] (_valueTypeInfo)
+  Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedValueTypeInfo)
+  Tomlyn.Serialization.Internal.TomlNullableTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_inner)
+  Tomlyn.Serialization.Internal.TomlNullableTypeInfoWithUntypedInner`1 -> Tomlyn.TomlTypeInfo [FIELD] (_inner)
+  Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo -> Tomlyn.TomlTypeInfo [FIELD] (_inner)
+  Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo -> Tomlyn.TomlTypeInfo [FIELD] (_baseTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedArrayTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedArrayTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo`2 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo`2 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo`2 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo`2 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2 -> Tomlyn.TomlTypeInfo [FIELD] (_valueTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedValueTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableArrayTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableArrayTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableListTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableListTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableHashSetTypeInfo`1 -> Tomlyn.TomlTypeInfo [FIELD] (_elementTypeInfo)
+  Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableHashSetTypeInfo`1 -> Tomlyn.TomlTypeInfo`1 [FIELD] (_typedElementTypeInfo)
+
+METHODS with a composite-typed parameter  [464]
+  <System.Collections.Generic.IEnumerator`1: T get_Current()>
+  <Tomlyn.ITomlTypeInfoResolver: Tomlyn.TomlTypeInfo GetTypeInfo(System.Type,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Parsing.Parser: System.Boolean TryParseTableEntry(Tomlyn.Syntax.SyntaxNode&)>
+  <Tomlyn.Parsing.Parser: System.Void .ctor(Tomlyn.Parsing.Lexer,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Parsing.Parser: System.Void LogError(Tomlyn.Syntax.SyntaxNode,System.String)>
+  <Tomlyn.Parsing.Parser: System.Void LogError(Tomlyn.Syntax.SyntaxNode,Tomlyn.Syntax.SourceSpan,System.String)>
+  <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(System.IO.TextReader,Tomlyn.TomlSerializerOptions,System.String,System.Boolean)>
+  <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(System.String,Tomlyn.TomlSerializerOptions,System.String,System.Boolean)>
+  <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,Tomlyn.TomlSerializerOptions,System.Boolean)>
+  <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax ParseStrict(System.String,Tomlyn.TomlSerializerOptions,System.String,System.Boolean)>
+  <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax ParseStrict(Tomlyn.Parsing.TomlLexer,Tomlyn.TomlSerializerOptions,System.Boolean)>
+  <Tomlyn.Parsing.TomlParser: System.Void .ctor(Tomlyn.Parsing.TomlParser/IParserCore,Tomlyn.TomlSerializerOptions,Tomlyn.Parsing.TomlParserOptions,Tomlyn.Syntax.DiagnosticsBag)>
+  <Tomlyn.Parsing.TomlParser: Tomlyn.Parsing.TomlParser Create(System.IO.TextReader,Tomlyn.Parsing.TomlParserOptions,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Parsing.TomlParser: Tomlyn.Parsing.TomlParser Create(System.IO.TextReader,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Parsing.TomlParser: Tomlyn.Parsing.TomlParser Create(System.ReadOnlyMemory`1<System.Char>,Tomlyn.Parsing.TomlParserOptions,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Parsing.TomlParser: Tomlyn.Parsing.TomlParser Create(System.String,Tomlyn.Parsing.TomlParserOptions,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Parsing.TomlParser: Tomlyn.Parsing.TomlParser Create(System.String,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1: System.Boolean ShouldWriteTableArray(Tomlyn.Serialization.TomlWriter,System.Int32)>
+  <Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1: System.Void .ctor(Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1: System.Void EnsureElementTypeInfo()>
+  <Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1: System.Void Write(Tomlyn.Serialization.TomlWriter,TElement[])>
+  <Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1: System.Void WriteElement(Tomlyn.Serialization.TomlWriter,TElement)>
+  <Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>
+  <Tomlyn.Serialization.Internal.TomlArrayTypeInfo`1: TElement[] Read(Tomlyn.Serialization.TomlReader)>
+  <Tomlyn.Serialization.Internal.TomlBuiltInTypeInfoResolver/BuiltInTomlTypeInfo`1: System.Void .ctor(Tomlyn.TomlSerializerOptions,Tomlyn.Serialization.TomlConverter`1<T>,System.Boolean)>
+  <Tomlyn.Serialization.Internal.TomlBuiltInTypeInfoResolver/BuiltInUntypedTomlTypeInfo: System.Void .ctor(System.Type,Tomlyn.TomlSerializerOptions,Tomlyn.Serialization.TomlConverter)>
+  <Tomlyn.Serialization.Internal.TomlBuiltInTypeInfoResolver: Tomlyn.TomlTypeInfo CreateMutableDictionaryTypeInfo(Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Serialization.Internal.TomlBuiltInTypeInfoResolver: Tomlyn.TomlTypeInfo GetTypeInfo(System.Type,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Serialization.Internal.TomlBuiltInTypeInfoResolver: Tomlyn.TomlTypeInfo TryCreateCollectionTypeInfo(System.Type,Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Serialization.Internal.TomlConverterTypeInfo`1: System.Void .ctor(Tomlyn.TomlSerializerOptions,Tomlyn.Serialization.TomlConverter`1<T>,System.Boolean)>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue&)>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Boolean get_WritesTable()>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Void .ctor(Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Void .ctor(Tomlyn.TomlSerializerOptions,System.Func`1<System.Collections.Generic.IDictionary`2<System.String,TValue>>)>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Void EnsureValueTypeInfo()>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Void Write(Tomlyn.Serialization.TomlWriter,TDictionary)>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Void WriteValue(Tomlyn.Serialization.TomlWriter,TValue)>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: TDictionary Read(Tomlyn.Serialization.TomlReader)>
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: TValue ReadValue(Tomlyn.Serialization.TomlReader)>
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: System.Boolean ShouldWriteTableArray(Tomlyn.Serialization.TomlWriter,System.Int32)>
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: System.Void .ctor(Tomlyn.TomlSerializerOptions)>
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: System.Void EnsureElementTypeInfo()>
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: System.Void Write(Tomlyn.Serialization.TomlWriter,TEnumerable)>
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: System.Void WriteElement(Tomlyn.Serialization.TomlWriter,TElement)>
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: TEnumerable Read(Tomlyn.Serialization.TomlReader)>
+  <Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1: System.Boolean ShouldWriteTableArray(Tomlyn.Serialization.TomlWriter,System.Int32)>
+  <Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1: System.Collections.Generic.HashSet`1<TElement> Read(Tomlyn.Serialization.TomlReader)>
+  ... (414 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [56]
+  <Tomlyn.TomlSerializerOptions: System.Boolean PrintMembers(System.Text.StringBuilder)>   (component Tomlyn.TomlSerializerOptions) [unconfirmed]
+  <Tomlyn.TomlTypeInfo: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.TomlTypeInfo) [unconfirmed]
+  <Tomlyn.TomlTypeInfo`1: System.Void Write(Tomlyn.Serialization.TomlWriter,System.Object)>   (component Tomlyn.TomlTypeInfo`1) [unconfirmed]
+  <Tomlyn.Syntax.ArrayItemSyntax: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)>   (component Tomlyn.Syntax.ArrayItemSyntax) [confirmed]
+  <Tomlyn.Syntax.ArraySyntax: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)>   (component Tomlyn.Syntax.ArraySyntax) [confirmed]
+  <Tomlyn.Syntax.SyntaxList: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)>   (component Tomlyn.Syntax.SyntaxList) [confirmed]
+  <Tomlyn.Syntax.SyntaxNode: System.Void WriteToInternal(System.IO.TextWriter)>   (component Tomlyn.Syntax.SyntaxNode) [confirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void System.IDisposable.Dispose()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1) [confirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Boolean MoveNext()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1) [unconfirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void <>m__Finally1()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1) [unconfirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void <>m__Finally2()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1) [unconfirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void <>m__Finally3()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1) [unconfirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void <>m__Finally4()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1) [unconfirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0: System.Void System.IDisposable.Dispose()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0) [confirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0: System.Boolean MoveNext()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0) [unconfirmed]
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0: System.Void <>m__Finally1()>   (component Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0) [unconfirmed]
+  <Tomlyn.Syntax.SyntaxValidator: System.Void Visit(Tomlyn.Syntax.ArraySyntax)>   (component Tomlyn.Syntax.ArraySyntax) [confirmed]
+  <Tomlyn.Syntax.SyntaxValidator: System.Void Visit(Tomlyn.Syntax.ArrayItemSyntax)>   (component Tomlyn.Syntax.ArrayItemSyntax) [confirmed]
+  <Tomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.SyntaxList)>   (component Tomlyn.Syntax.SyntaxList) [confirmed]
+  <Tomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.ArraySyntax)>   (component Tomlyn.Syntax.ArraySyntax) [confirmed]
+  <Tomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.ArrayItemSyntax)>   (component Tomlyn.Syntax.ArrayItemSyntax) [confirmed]
+  <Tomlyn.Syntax.SyntaxVisitor: System.Void DefaultVisit(Tomlyn.Syntax.SyntaxNode)>   (component Tomlyn.Syntax.SyntaxNode) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlListTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlListTypeInfo`1) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlListTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlListTypeInfo`1) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo`2) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo`2) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: TValue ReadValue(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue&)>   (component Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlNullableTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlNullableTypeInfo`1) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlNullableTypeInfoWithUntypedInner`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlNullableTypeInfoWithUntypedInner`1) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Void Write(Tomlyn.Serialization.TomlWriter,System.Object)>   (component Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Object ReadAsObject(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo: System.Void Write(Tomlyn.Serialization.TomlWriter,System.Object)>   (component Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo: System.Object ReadAsObject(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo`1) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo`1) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo`2) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo`2) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2: TValue ReadValue(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue&)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo`1) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo`1) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2) [confirmed]
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   (component Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2) [unconfirmed]
+  <Tomlyn.Serialization.Internal.TomlTableHeaderExtensionHelper: System.Boolean TryReadIntoExisting(Tomlyn.Serialization.TomlReader,System.Object,Tomlyn.TomlTypeInfo,System.Object&)>   (component Tomlyn.TomlTypeInfo) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [53]
+  <Tomlyn.TomlSerializerOptions: System.Boolean PrintMembers(System.Text.StringBuilder)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> TomlReader.get_PropertyName -> TomlParser.GetPropertyName -> TomlSerializerOptions.ToString -> TomlSerializerOptions.PrintMembers
+  <Tomlyn.TomlTypeInfo: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlTypeInfo.ReadInto
+  <Tomlyn.Syntax.ArrayItemSyntax: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit -> ArrayItemSyntax.Accept
+  <Tomlyn.Syntax.ArraySyntax: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit -> ArraySyntax.Accept
+  <Tomlyn.Syntax.SyntaxList: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit -> SyntaxList.Accept
+  <Tomlyn.Syntax.SyntaxNode: System.Void WriteToInternal(System.IO.TextWriter)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> TomlReader.get_PropertyName -> TomlParser.GetPropertyName -> SyntaxNode.ToString -> SyntaxNode.WriteTo -> SyntaxNode.WriteToInternal
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void System.IDisposable.Dispose()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> <Descendants>d__1.System.IDisposable.Dispose
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Boolean MoveNext()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> TomlSerializationOperationState.AddDiagnostics -> DiagnosticsBag.AddRange -> <Descendants>d__1.MoveNext
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void <>m__Finally1()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> <Descendants>d__1.System.IDisposable.Dispose -> <Descendants>d__1.<>m__Finally1
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void <>m__Finally2()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> <Descendants>d__1.System.IDisposable.Dispose -> <Descendants>d__1.<>m__Finally2
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void <>m__Finally3()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> <Descendants>d__1.System.IDisposable.Dispose -> <Descendants>d__1.<>m__Finally3
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Descendants>d__1: System.Void <>m__Finally4()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> <Descendants>d__1.System.IDisposable.Dispose -> <Descendants>d__1.<>m__Finally4
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0: System.Void System.IDisposable.Dispose()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> <Tokens>d__0.System.IDisposable.Dispose
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0: System.Boolean MoveNext()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> TomlSerializationOperationState.AddDiagnostics -> DiagnosticsBag.AddRange -> <Tokens>d__0.MoveNext
+  <Tomlyn.Syntax.SyntaxNodeExtensions/<Tokens>d__0: System.Void <>m__Finally1()>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> <Tokens>d__0.System.IDisposable.Dispose -> <Tokens>d__0.<>m__Finally1
+  <Tomlyn.Syntax.SyntaxValidator: System.Void Visit(Tomlyn.Syntax.ArraySyntax)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit -> ArraySyntax.Accept -> SyntaxValidator.Visit
+  <Tomlyn.Syntax.SyntaxValidator: System.Void Visit(Tomlyn.Syntax.ArrayItemSyntax)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit -> ArrayItemSyntax.Accept -> SyntaxValidator.Visit
+  <Tomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.SyntaxList)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit -> SyntaxList.Accept -> SyntaxVisitor.Visit
+  <Tomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.ArraySyntax)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit -> ArraySyntax.Accept -> SyntaxVisitor.Visit
+  <Tomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.ArrayItemSyntax)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit -> ArrayItemSyntax.Accept -> SyntaxVisitor.Visit
+  <Tomlyn.Syntax.SyntaxVisitor: System.Void DefaultVisit(Tomlyn.Syntax.SyntaxNode)>   <- entry <Tomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)>
+      path: SyntaxParser.Parse -> SyntaxParser.Parse -> SyntaxVisitor.Visit -> SyntaxVisitor.DefaultVisit
+  <Tomlyn.Serialization.Internal.TomlListTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlListTypeInfo`1.ReadInto
+  <Tomlyn.Serialization.Internal.TomlListTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlListTypeInfo`1.ReadInto -> TomlListTypeInfo`1.ReadElement
+  <Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlListBackedEnumerableTypeInfo`2.ReadInto
+  <Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlListBackedEnumerableTypeInfo`2.ReadInto -> TomlListBackedEnumerableTypeInfo`2.ReadElement
+  <Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlMutableCollectionTypeInfo`2.ReadInto
+  <Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlMutableCollectionTypeInfo`2.ReadInto -> TomlMutableCollectionTypeInfo`2.ReadElement
+  <Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlHashSetTypeInfo`1.ReadInto
+  <Tomlyn.Serialization.Internal.TomlHashSetTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlHashSetTypeInfo`1.ReadInto -> TomlHashSetTypeInfo`1.ReadElement
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlHashSetBackedEnumerableTypeInfo`2.ReadInto
+  <Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlHashSetBackedEnumerableTypeInfo`2.ReadInto -> TomlHashSetBackedEnumerableTypeInfo`2.ReadElement
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlDictionaryTypeInfo`2.ReadInto
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: TValue ReadValue(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlDictionaryTypeInfo`2.ReadInto -> TomlDictionaryTypeInfo`2.ReadValue
+  <Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo`2: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue&)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlDictionaryTypeInfo`2.ReadInto -> TomlDictionaryTypeInfo`2.TryReadTableHeaderExtension
+  <Tomlyn.Serialization.Internal.TomlNullableTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlNullableTypeInfo`1.ReadInto
+  <Tomlyn.Serialization.Internal.TomlNullableTypeInfoWithUntypedInner`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlNullableTypeInfoWithUntypedInner`1.ReadInto
+  <Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Object ReadAsObject(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> TomlUntypedNullableTypeInfo.ReadAsObject
+  <Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlUntypedNullableTypeInfo.ReadInto
+  <Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo: System.Object ReadAsObject(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> TomlPolymorphicTypeInfo.ReadAsObject
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedListTypeInfo`1.ReadInto
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedListTypeInfo`1.ReadInto -> TomlSourceGeneratedListTypeInfo`1.ReadElement
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedListBackedEnumerableTypeInfo`2.ReadInto
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedListBackedEnumerableTypeInfo`2.ReadInto -> TomlSourceGeneratedListBackedEnumerableTypeInfo`2.ReadElement
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedMutableCollectionTypeInfo`2.ReadInto
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedMutableCollectionTypeInfo`2.ReadInto -> TomlSourceGeneratedMutableCollectionTypeInfo`2.ReadElement
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedDictionaryTypeInfo`2.ReadInto
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2: TValue ReadValue(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedDictionaryTypeInfo`2.ReadInto -> TomlSourceGeneratedDictionaryTypeInfo`2.ReadValue
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo`2: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue&)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedDictionaryTypeInfo`2.ReadInto -> TomlSourceGeneratedDictionaryTypeInfo`2.TryReadTableHeaderExtension
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo`1: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedHashSetTypeInfo`1.ReadInto
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo`1: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedHashSetTypeInfo`1.ReadInto -> TomlSourceGeneratedHashSetTypeInfo`1.ReadElement
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2.ReadInto
+  <Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2: TElement ReadElement(Tomlyn.Serialization.TomlReader)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting -> TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2.ReadInto -> TomlSourceGeneratedHashSetBackedEnumerableTypeInfo`2.ReadElement
+  <Tomlyn.Serialization.Internal.TomlTableHeaderExtensionHelper: System.Boolean TryReadIntoExisting(Tomlyn.Serialization.TomlReader,System.Object,Tomlyn.TomlTypeInfo,System.Object&)>   <- entry <Tomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)>
+      path: TomlSerializer.Deserialize -> TomlSerializer.Deserialize -> TomlSerializer.DeserializeCore -> ReflectionObjectTomlTypeInfo.ReadAsObject -> ReflectionObjectTomlTypeInfo.ReadWithConstructor -> ReflectionObjectTomlTypeInfo.TryReadTableHeaderExtension -> TomlTableHeaderExtensionHelper.TryReadIntoExisting
+
+Tomlyn@2.11.1            time=  0.4s  topology=53    methods(composite)=464   traversals=56   triggered=53 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/TOML/nuget/Tomlyn/results/findings.json

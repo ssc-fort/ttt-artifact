@@ -1,0 +1,312 @@
+{
+  "target": "MessagePack@3.1.12",
+  "backend": "cecil",
+  "analysisMillis": 283,
+  "assemblies": [
+    "MessagePack 3.1.12.0"
+  ],
+  "callGraph": {
+    "methods": 2399,
+    "edges": 5963
+  },
+  "composites": [
+    {
+      "container": "MessagePack.MessagePackSecurity/NonReflectiveObjectEqualityComparer",
+      "component": "System.Collections.Generic.IEqualityComparer\u00601",
+      "intermediate": "MessagePack.MessagePackSecurity",
+      "field": "security",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "MessagePack.MessagePackSecurity/NonReflectiveObjectEqualityComparer",
+      "component": "System.Collections.IEqualityComparer",
+      "intermediate": null,
+      "field": "equalityComparerCache",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MessagePack.MessagePackSecurity/ObjectFallbackEqualityComparer",
+      "component": "System.Collections.Generic.IEqualityComparer\u00601",
+      "intermediate": "MessagePack.MessagePackSecurity",
+      "field": "security",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "MessagePack.MessagePackSecurity/ObjectFallbackEqualityComparer",
+      "component": "System.Collections.IEqualityComparer",
+      "intermediate": null,
+      "field": "equalityComparerCache",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MessagePack.Resolvers.CompositeResolver/CachingResolver",
+      "component": "MessagePack.IFormatterResolver",
+      "intermediate": null,
+      "field": "subResolvers",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "MessagePack.Resolvers.StaticCompositeResolver",
+      "component": "MessagePack.IFormatterResolver",
+      "intermediate": null,
+      "field": "resolvers",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MessagePack.Resolvers.TypelessContractlessStandardResolver",
+      "component": "MessagePack.IFormatterResolver",
+      "intermediate": "MessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache",
+      "field": "resolverCache",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "MessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache",
+      "component": "MessagePack.IFormatterResolver",
+      "intermediate": null,
+      "field": "resolvers",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MessagePack.Internal.AsymmetricKeyHashTable\u00603/Entry",
+      "component": "MessagePack.Internal.AsymmetricKeyHashTable\u00603/Entry",
+      "intermediate": null,
+      "field": "Next",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MessagePack.Internal.AutomataDictionary/AutomataNode",
+      "component": "MessagePack.Internal.AutomataDictionary/AutomataNode",
+      "intermediate": null,
+      "field": "nexts",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "MessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "nexts",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__nexts",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap3",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MessagePack.Internal.ThreadsafeTypeKeyHashTable\u00601/Entry",
+      "component": "MessagePack.Internal.ThreadsafeTypeKeyHashTable\u00601/Entry",
+      "intermediate": null,
+      "field": "Next",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "MessagePack.Formatters.Grouping\u00602",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "elements",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "MessagePack.Formatters.StaticNullableFormatter\u00601",
+      "component": "MessagePack.Formatters.IMessagePackFormatter\u00601",
+      "intermediate": null,
+      "field": "underlyingFormatter",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 124,
+  "traversals": [
+    {
+      "method": "\u003CMessagePack.MessagePackSecurity/NonReflectiveObjectEqualityComparer: System.Boolean System.Collections.IEqualityComparer.Equals(System.Object,System.Object)\u003E",
+      "componentType": "MessagePack.MessagePackSecurity/NonReflectiveObjectEqualityComparer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.MessagePackSecurity/ObjectFallbackEqualityComparer: System.Boolean System.Collections.IEqualityComparer.Equals(System.Object,System.Object)\u003E",
+      "componentType": "MessagePack.MessagePackSecurity/ObjectFallbackEqualityComparer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Resolvers.CompositeResolver/CachingResolver: MessagePack.Formatters.IMessagePackFormatter\u00601\u003CT\u003E GetFormatter()\u003E",
+      "componentType": "MessagePack.Resolvers.CompositeResolver/CachingResolver",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Resolvers.TypelessContractlessStandardResolver: MessagePack.Formatters.IMessagePackFormatter\u00601\u003CT\u003E GetFormatter()\u003E",
+      "componentType": "MessagePack.Resolvers.TypelessContractlessStandardResolver",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache: MessagePack.Formatters.IMessagePackFormatter\u00601\u003CT\u003E GetFormatterCore()\u003E",
+      "componentType": "MessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary: System.Void ToStringCore(System.Collections.Generic.IEnumerable\u00601\u003CMessagePack.Internal.AutomataDictionary/AutomataNode\u003E,System.Text.StringBuilder,System.Int32)\u003E",
+      "componentType": "MessagePack.Internal.AutomataDictionary/AutomataNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/AutomataNode: System.Void EmitSearchNext(System.Reflection.Emit.ILGenerator,System.Reflection.Emit.LocalBuilder,System.Reflection.Emit.LocalBuilder,System.Action\u00601\u003CSystem.Collections.Generic.KeyValuePair\u00602\u003CSystem.String,System.Int32\u003E\u003E,System.Action)\u003E",
+      "componentType": "MessagePack.Internal.AutomataDictionary/AutomataNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/AutomataNode: System.Void EmitSearchNextCore(System.Reflection.Emit.ILGenerator,System.Reflection.Emit.LocalBuilder,System.Reflection.Emit.LocalBuilder,System.Action\u00601\u003CSystem.Collections.Generic.KeyValuePair\u00602\u003CSystem.String,System.Int32\u003E\u003E,System.Action,MessagePack.Internal.AutomataDictionary/AutomataNode[],System.Int32)\u003E",
+      "componentType": "MessagePack.Internal.AutomataDictionary/AutomataNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "MessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9: System.Boolean MoveNext()\u003E",
+      "componentType": "MessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "MessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "MessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "MessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29: System.Boolean MoveNext()\u003E",
+      "componentType": "MessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "MessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "MessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30: System.Boolean MoveNext()\u003E",
+      "componentType": "MessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "MessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CMessagePack.Resolvers.CompositeResolver/CachingResolver: MessagePack.Formatters.IMessagePackFormatter\u00601\u003CT\u003E GetFormatter()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CMessagePack.Resolvers.TypelessContractlessStandardResolver: MessagePack.Formatters.IMessagePackFormatter\u00601\u003CT\u003E GetFormatter()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CMessagePack.Resolvers.TypelessContractlessStandardResolver/ResolverCache: MessagePack.Formatters.IMessagePackFormatter\u00601\u003CT\u003E GetFormatterCore()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary: System.Void ToStringCore(System.Collections.Generic.IEnumerable\u00601\u003CMessagePack.Internal.AutomataDictionary/AutomataNode\u003E,System.Text.StringBuilder,System.Int32)\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CMessagePack.Internal.AutomataDictionary/\u003CYieldCore\u003Ed__9: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllFields\u003Ed__29: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMessagePack.Internal.ObjectSerializationInfo/\u003CGetAllProperties\u003Ed__30: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CMessagePack.MessagePackSerializer: T Deserialize(System.Buffers.ReadOnlySequence\u00601\u003CSystem.Byte\u003E\u0026,MessagePack.MessagePackSerializerOptions,System.Threading.CancellationToken)\u003E",
+      "callPathLength": 4
+    }
+  ]
+}

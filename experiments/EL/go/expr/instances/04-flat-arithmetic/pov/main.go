@@ -19,7 +19,7 @@ import (
 
 	"github.com/expr-lang/expr"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

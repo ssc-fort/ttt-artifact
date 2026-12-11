@@ -1,0 +1,22 @@
+[package]
+name = "pov-upon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+upon = "=0.11.0"
+
+[[bin]]
+name = "pov-01-blocks"
+path = "instances/01-blocks/pov/main.rs"
+
+[[bin]]
+name = "pov-02-filter"
+path = "instances/02-filter/pov/main.rs"
+
+[[bin]]
+name = "pov-03-parens"
+path = "instances/03-parens/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

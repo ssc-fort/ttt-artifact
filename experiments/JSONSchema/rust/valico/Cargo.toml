@@ -1,0 +1,15 @@
+[package]
+name = "pov-valico"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+valico = "=4.0.0"
+serde_json = "1"
+
+[[bin]]
+name = "pov-01-selfref"
+path = "instances/01-selfref/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

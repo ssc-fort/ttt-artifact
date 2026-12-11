@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential GraphQL selection-set composite; triggered traversal Utf8GraphQLOperationParser.Parse recursing once per nested selection set, reachable from Utf8GraphQLParser.Parse.",
+  "param": "experiments/GraphQL/nuget/HotChocolate.Language/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on HotChocolate.Language 16.7.8: a GraphQL query with selection sets nested n deep ({f{f{...{__typename}...}}}), parsed by Utf8GraphQLParser.Parse. RESULT: guarded — the parser caps nesting depth and throws a caught SyntaxException at depth 200 rather than overflowing the stack. Same nested-selection payload family as the mvn graphql-java / pypi graphql-core / npm graphql instances."
+}

@@ -28,10 +28,10 @@ Holding the expansion fixed and sweeping the leaf confirms the product exactly.
   traversals** — recursion driven by the input bytes, re-reading the `glyf` table at each index.
 - **Trigger:** `(*sfnt.Font).LoadGlyph` — what this PoV calls.
 - **Provenance:** `ttt` — see [`provenance.json`](provenance.json) and
-  [`results/ttt-analysis.txt`](../../results/ttt-analysis.txt), produced from `go-ttt/` with:
+  [`results/ttt-analysis.txt`](../../results/ttt-analysis.txt), produced from `ttt/go/` with:
 
   ```bash
-  # from go-ttt/
+  # from ttt/go/
   OUT=../experiments/TTF/go/sfnt/results
   go run . -dir targets -pkgs golang.org/x/image/font/sfnt \
       -emit-json "$OUT/findings.json" | tee "$OUT/ttt-analysis.txt"

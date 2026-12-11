@@ -3,7 +3,7 @@
 - **pov**: `ASN1/pypi/asn1crypto/instances/04-flat-sequence/pov`
 - **timestamp**: 2026-08-13T10:22:20+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/.venv/bin/python`)
 
 ## trace
 

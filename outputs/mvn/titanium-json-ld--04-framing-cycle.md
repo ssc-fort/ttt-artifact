@@ -3,7 +3,7 @@
 - **pov**: `json-ld/mvn/titanium-json-ld/instances/04-framing-cycle/pov`
 - **timestamp**: 2026-08-12T23:42:50+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.jsonld.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonld.Main`)
 
 ## trace
 

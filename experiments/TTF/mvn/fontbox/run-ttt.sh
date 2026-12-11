@@ -2,7 +2,7 @@
 # Run TTT on fontbox (org.apache.pdfbox:fontbox:3.0.8). Entry class(es): org.apache.fontbox.ttf.TTFParser,
 # org.apache.fontbox.ttf.OTFParser, org.apache.fontbox.ttf.TrueTypeFont. Needs a JDK + Maven with Maven Central.
 set -euo pipefail
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT/ttt/mvn"
 [ -f target/ttt-analysis.jar ] || mvn -q -DskipTests package
 mvn -q -DskipTests install
 mvn -q -f "$HERE/bench/pom.xml" dependency:copy-dependencies -DoutputDirectory="$HERE/lib"

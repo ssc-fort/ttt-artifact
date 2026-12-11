@@ -1,0 +1,5 @@
+{
+  "kind": "manual",
+  "param": null,
+  "note": "Hand-crafted amplifier for the Regex format (System.Text.RegularExpressions, .NET runtime built-in): a pattern of n nested groups '(((a)))', compiled by new Regex(pattern). The engine is a language built-in; its analysis reports 0 composites reachable from the match entry points, since the group-parsing lives inside the internal RegexParser. Same nested-group compile payload family as the pypi re / mvn re2j / go regexp instances. RESULT: no DoS — unlike CPython's re (recursive compiler -> RecursionError), .NET 10's RegexParser compiles nested groups iteratively: the escalation reached depth ~15,577 with no StackOverflowException and no exception; per-level cost stays low (≈3ms) and the run ends in the watchdog timeout only because the loop never stops."
+}

@@ -91,8 +91,14 @@ run_python_pov() {
     endline="$(printf '%s\n' "$run_out" | grep -m1 -E '^(other error:|note:)')"
     case "$result" in
         timeout)        crash="$(printf '%s\n' "$run_out" | grep -m1 'timeout reached'; printf '%s\n' "$run_out" | grep -m1 '^reached level')" ;;
-        stackoverflow)  crash="$(printf '%s\n' "$run_out" | grep -A3 -m1 'RecursionError' | head -n 4)" ;;
-        out-of-memory)  crash="$(printf '%s\n' "$run_out" | grep -A3 -m1 'MemoryError' | head -n 4)" ;;
+        # Python prints the stack oldest-call-first, so the BOTTOM of the traceback holds the innermost
+        # frames and the error line -- the same view run-all-povs-mvn.sh gets from the top of a Java
+        # trace. Tail-anchored: last 26 lines (41 for OOM, as in mvn), escalation lines dropped so the
+        # budget is spent on frames. Needs no anchor, so it also survives a traceback beyond CAP_LINES.
+        stackoverflow)  crash="$(printf '%s\n' "$run_out" | grep -v '^input at level' | tail -n 26)"
+                        [ -n "$crash" ] && crash="$(printf '\t... (earlier stack frames truncated)\n%s\n' "$crash")" ;;
+        out-of-memory)  crash="$(printf '%s\n' "$run_out" | grep -v '^input at level' | tail -n 41)"
+                        [ -n "$crash" ] && crash="$(printf '\t... (truncated)\n%s\n' "$crash")" ;;
         *)              crash="$(printf '%s\n' "$run_out" | tail -n 40)" ;;
     esac
     { echo "# $lib — $instance"; echo; echo "- **pov**: \`$rel\`"; echo "- **timestamp**: $ts"; echo "- **result**: $result"; echo "- **runner**: python (\`$PY\`)"; echo; echo "## trace"; echo; echo '```'

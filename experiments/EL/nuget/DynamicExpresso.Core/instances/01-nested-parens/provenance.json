@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/EL/mvn/commons-jexl3/instances/01-nested-parens",
+  "note": "Ported from the mvn commons-jexl3 nested-parens instance (the expression-grammar nested-parentheses family shared by the mvel2 / ognl / spring-expression instances), retargeted at DynamicExpresso's new Interpreter().Parse. The .NET analysis found 0 composites / 0 triggered traversals here, because the recursion is in the recursive-descent expression grammar rather than over a composite data structure the TTT topology model captures — so it is ported, not ttt. RESULT: DoS confirmed — the parser is unguarded and overflows the stack ('Stack overflow.', exit 134) at about level 641 (n nested parentheses around 1)."
+}

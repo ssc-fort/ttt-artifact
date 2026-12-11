@@ -3,7 +3,7 @@
 - **pov**: `Pickle/pypi/pickle/instances/01-nested-list/pov`
 - **timestamp**: 2026-08-13T10:51:22+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/Pickle/pypi/pickle/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/Pickle/pypi/pickle/.venv/bin/python`)
 
 ## trace
 

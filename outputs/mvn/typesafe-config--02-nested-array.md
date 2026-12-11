@@ -3,7 +3,7 @@
 - **pov**: `HOCON/mvn/typesafe-config/instances/02-nested-array/pov`
 - **timestamp**: 2026-08-12T22:45:30+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.hocon.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.hocon.Main`)
 
 ## trace
 

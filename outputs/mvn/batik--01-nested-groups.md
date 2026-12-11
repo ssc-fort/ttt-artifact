@@ -3,7 +3,7 @@
 - **pov**: `SVG/mvn/batik/instances/01-nested-groups/pov`
 - **timestamp**: 2026-08-12T23:23:44+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.svg.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.svg.Main`)
 
 ## trace
 

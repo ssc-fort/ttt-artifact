@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/networknt/instances/01-recursive-ref/pov`
 - **timestamp**: 2026-07-28T14:16:10+1200
 - **result**: timeout
-- **main**: `anon.pov.jsonschema.Main`
+- **main**: `io.github.ssc_fort.pov.jsonschema.Main`
 
 ## trace
 

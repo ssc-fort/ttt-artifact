@@ -3,7 +3,7 @@
 - **pov**: `SVG/pypi/svgelements/instances/03-wide-rects/pov`
 - **timestamp**: 2026-08-13T10:55:24+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/SVG/pypi/svgelements/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/SVG/pypi/svgelements/.venv/bin/python`)
 
 ## trace
 

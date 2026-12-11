@@ -2,7 +2,7 @@
 # Run TTT on msgpack-core (org.msgpack:msgpack-core:0.9.12). Entry class(es): org.msgpack.core.MessageUnpacker, org.msgpack.core.MessagePack. Needs a JDK + Maven with Maven Central.
 # NOTE: PoVs for this library are generated AFTER this analysis (TTT-informed). Run this first.
 set -euo pipefail
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT/ttt/mvn"
 [ -f target/ttt-analysis.jar ] || mvn -q -DskipTests package
 mvn -q -DskipTests install
 mvn -q -f "$HERE/bench/pom.xml" dependency:copy-dependencies -DoutputDirectory="$HERE/lib"

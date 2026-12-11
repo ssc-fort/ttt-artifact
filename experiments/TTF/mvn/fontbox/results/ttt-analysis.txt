@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/TTF/mvn/fontbox/lib/commons-logging-1.4.0.jar,$ARTIFACT_ROOT/experiments/TTF/mvn/fontbox/lib/fontbox-3.0.8.jar,$ARTIFACT_ROOT/experiments/TTF/mvn/fontbox/lib/pdfbox-io-3.0.8.jar
+TTT analysis report: /Users/rasheesh/projects/ttt2.0/experiments/TTF/mvn/fontbox/lib/commons-logging-1.4.0.jar,/Users/rasheesh/projects/ttt2.0/experiments/TTF/mvn/fontbox/lib/fontbox-3.0.8.jar,/Users/rasheesh/projects/ttt2.0/experiments/TTF/mvn/fontbox/lib/pdfbox-io-3.0.8.jar
 time: 2.4 s
 ==================================================================
 
@@ -527,5 +527,5 @@ TRIGGER   — traversals reachable from the entry point  [146]
   TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(org.slf4j.Marker,java.lang.String,java.lang.Throwable)>  reachable from parse  (depth 6)]
       path: parse -> close -> accept -> lambda$newBufferCleaner$2 -> error -> error
 
-$ARTIFACT_ROOT/experiments/TTF/mvn/fontbox/lib/commons-logging-1.4.0.jar,$ARTIFACT_ROOT/experiments/TTF/mvn/fontbox/lib/fontbox-3.0.8.jar,$ARTIFACT_ROOT/experiments/TTF/mvn/fontbox/lib/pdfbox-io-3.0.8.jar time=  2.4s  topology=24    methods(composite)=659   traversals=146  triggered=146
-wrote findings JSON to $ARTIFACT_ROOT/experiments/TTF/mvn/fontbox/results/findings.json
+/Users/rasheesh/projects/ttt2.0/experiments/TTF/mvn/fontbox/lib/commons-logging-1.4.0.jar,/Users/rasheesh/projects/ttt2.0/experiments/TTF/mvn/fontbox/lib/fontbox-3.0.8.jar,/Users/rasheesh/projects/ttt2.0/experiments/TTF/mvn/fontbox/lib/pdfbox-io-3.0.8.jar time=  2.4s  topology=24    methods(composite)=659   traversals=146  triggered=146
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/TTF/mvn/fontbox/results/findings.json

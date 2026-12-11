@@ -3,7 +3,7 @@
 - **pov**: `GraphQL/mvn/graphql-java/instances/02-nested-fragments/pov`
 - **timestamp**: 2026-08-12T22:42:04+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.graphql.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.graphql.Main`)
 
 ## trace
 

@@ -1,0 +1,18 @@
+crate json5
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::Deserializer<'de> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <&mut de::Deserializer<'de> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:714-720)
+          recurses at  src/de.rs:719  visitor.visit_newtype_struct(self)
+      <&mut de::Deserializer<'de> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:687-697)
+          recurses at  src/de.rs:694  visitor.visit_some(&mut *self)
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <de::MapKey<'_, 'de> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <de::MapKey<'_, 'de> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:954-960)
+          recurses at  src/de.rs:959  visitor.visit_newtype_struct(self)
+      <de::MapKey<'_, 'de> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:948-952)
+          recurses at  src/de.rs:951  visitor.visit_some(self)

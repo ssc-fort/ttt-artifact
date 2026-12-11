@@ -3,7 +3,7 @@
 - **pov**: `MessagePack/pypi/msgpack/instances/02-big-length-array/pov`
 - **timestamp**: 2026-08-13T10:46:21+1200
 - **result**: other error (ValueError)
-- **runner**: python (`$ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/MessagePack/pypi/msgpack/.venv/bin/python`)
 
 ## trace
 
@@ -51,10 +51,10 @@ reached level 40804888
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/instances/02-big-length-array/pov/main.py", line 76, in main
+  File "/Users/jens/Development/TTT2.0/experiments/MessagePack/pypi/msgpack/instances/02-big-length-array/pov/main.py", line 76, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/instances/02-big-length-array/pov/main.py", line 19, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/MessagePack/pypi/msgpack/instances/02-big-length-array/pov/main.py", line 19, in consume
     msgpack.unpackb(data)
     ~~~~~~~~~~~~~~~^^^^^^
   File "msgpack/_unpacker.pyx", line 192, in msgpack._cmsgpack.unpackb
@@ -64,10 +64,10 @@ other error: ValueError (first seen at level 1, consumption)
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/instances/02-big-length-array/pov/main.py", line 76, in main
+  File "/Users/jens/Development/TTT2.0/experiments/MessagePack/pypi/msgpack/instances/02-big-length-array/pov/main.py", line 76, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/instances/02-big-length-array/pov/main.py", line 19, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/MessagePack/pypi/msgpack/instances/02-big-length-array/pov/main.py", line 19, in consume
     msgpack.unpackb(data)
     ~~~~~~~~~~~~~~~^^^^^^
   File "msgpack/_unpacker.pyx", line 192, in msgpack._cmsgpack.unpackb

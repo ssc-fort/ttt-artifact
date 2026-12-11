@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Step 1 — run TTT on everit-json-schema and emit findings. Needs Maven Central.
 set -euo pipefail
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT/ttt/mvn"
 [ -f target/ttt-analysis.jar ] || mvn -q -DskipTests package
 mvn -q -DskipTests install
 mvn -q -f "$HERE/bench/pom.xml" dependency:copy-dependencies -DoutputDirectory="$HERE/lib"

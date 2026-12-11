@@ -1,0 +1,90 @@
+crate hocon
+
+TOPOLOGY: types that can contain themselves
+  internals::value::HoconValue
+      via Concat.0: std::vec::Vec<internals::value::HoconValue> -> internals::value::HoconValue
+      via PathSubstitution.target: std::boxed::Box<internals::value::HoconValue> -> internals::value::HoconValue
+      via PathSubstitution.original: std::option::Option<std::boxed::Box<internals::value::HoconValue>> -> internals::value::HoconValue
+      via PathSubstitutionInParent.0: std::boxed::Box<internals::value::HoconValue> -> internals::value::HoconValue
+      via ToConcatToArray.value: std::boxed::Box<internals::value::HoconValue> -> internals::value::HoconValue
+      via ToConcatToArray.original_path: std::vec::Vec<internals::value::HoconValue> -> internals::value::HoconValue
+      via Included.value: std::boxed::Box<internals::value::HoconValue> -> internals::value::HoconValue
+      via Included.include_root: std::option::Option<std::vec::Vec<internals::value::HoconValue>> -> internals::value::HoconValue
+      via Included.original_path: std::vec::Vec<internals::value::HoconValue> -> internals::value::HoconValue
+      drop: compiler-generated, recursive
+      returned by public: <internals::value::HoconValue as std::clone::Clone>::clone
+  internals::intermediate::Child
+      via value: std::cell::RefCell<internals::intermediate::Node> -> internals::intermediate::Node
+      drop: compiler-generated, recursive
+  internals::intermediate::Node
+      via Node.children: std::vec::Vec<std::rc::Rc<internals::intermediate::Child>> -> internals::intermediate::Child
+      drop: compiler-generated, recursive
+      returned by public: <internals::intermediate::Node as std::clone::Clone>::clone
+  value::Hocon
+      via Array.0: std::vec::Vec<value::Hocon> -> value::Hocon
+      via Hash.0: linked_hash_map::LinkedHashMap<std::string::String, value::Hocon> -> value::Hocon
+      drop: compiler-generated, recursive
+      returned by public: <value::Hocon as std::clone::Clone>::clone, <value::Hocon as std::ops::Index<&'a str>>::index, <value::Hocon as std::ops::Index<usize>>::index, <serde::de::HoconRead as serde::de::Read>::get_attribute_value, HoconLoader::hocon
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: internals::intermediate::Child::find_key passes a part of its argument to internals::intermediate::Node::find_key
+      trigger (input-taking entry): serde::de::from_str -> HoconLoader::hocon -> internals::internal::HoconInternal::merge -> internals::value::HoconValue::substitute -> internals::intermediate::Child::find_key
+      internals::intermediate::Child::find_key  (src/internals/intermediate.rs:209-215)
+          recurses at  src/internals/intermediate.rs:214  self.value.clone().into_inner().find_key(config, path)
+      internals::intermediate::Node::find_key::{closure#1}  (src/internals/intermediate.rs:180-180)
+          recurses at  src/internals/intermediate.rs:180  child.find_key(config, remaining)
+      internals::intermediate::Node::find_key  (src/internals/intermediate.rs:155-199)
+  #2 [A: child-passing traversal]
+      evidence: internals::value::HoconValue::finalize::{closure#4} passes a part of its argument to internals::intermediate::Node::finalize
+      trigger (input-taking entry): serde::de::from_str -> HoconLoader::hocon -> internals::intermediate::HoconIntermediate::finalize -> internals::intermediate::Node::finalize -> internals::value::HoconValue::finalize -> internals::value::HoconValue::finalize::{closure#4}
+      internals::value::HoconValue::finalize::{closure#4}  (src/internals/value.rs:155-157)
+          recurses at  src/internals/value.rs:156  v.finalize(root, config, included_path, Some(fixed_up_path))
+      internals::value::HoconValue::finalize::{closure#1}  (src/internals/value.rs:117-125)
+          recurses at  src/internals/value.rs:118  v.finalize( root, config, true, included_path.clone(), substituting_path.clone(), )
+      internals::value::HoconValue::finalize  (src/internals/value.rs:80-194)
+          recurses at  src/internals/value.rs:185  value.finalize(root, config, in_concat, include_root, None)
+      internals::intermediate::Node::finalize::{closure#0}::{closure#3}  (src/internals/intermediate.rs:127-137)
+          recurses at  src/internals/intermediate.rs:130  c.value.clone().into_inner().finalize( root, config, included_path.clone(), substituting_path.clone(), )
+      internals::intermediate::Node::finalize::{closure#0}::{closure#2}  (src/internals/intermediate.rs:111-118)
+          recurses at  src/internals/intermediate.rs:112  c.value.clone().into_inner().finalize( root, config, included_path.clone(), substituting_path.clone(), )
+      internals::intermediate::Node::finalize::{closure#0}::{closure#0}  (src/internals/intermediate.rs:87-94)
+          recurses at  src/internals/intermediate.rs:88  c.value.clone().into_inner().finalize( root, config, included_path.clone(), substituting_path.clone(), )
+      internals::intermediate::Node::finalize::{closure#0}  (src/internals/intermediate.rs:82-146)
+      internals::intermediate::Node::finalize  (src/internals/intermediate.rs:67-153)
+          recurses at  src/internals/intermediate.rs:75  v.finalize(root, config, false, included_path, substituting_path)
+  #3 [A: child-passing traversal]
+      evidence: internals::value::HoconValue::substitute::{closure#0} passes a part of its argument to internals::value::HoconValue::substitute
+      trigger (input-taking entry): serde::de::from_str -> HoconLoader::hocon -> internals::internal::HoconInternal::merge -> internals::value::HoconValue::substitute -> internals::value::HoconValue::substitute::{closure#0}
+      internals::value::HoconValue::substitute::{closure#0}  (src/internals/value.rs:250-250)
+          recurses at  src/internals/value.rs:250  v.substitute(config, current_tree, at_path)
+      internals::value::HoconValue::substitute  (src/internals/value.rs:222-365)
+          recurses at  src/internals/value.rs:336  HoconValue::Concat( values .into_iter() .map(|value| HoconValue::Included { value: Box::new(value), original_path: or...
+          recurses at  src/internals/value.rs:351  value.substitute(config, current_tree, at_path)
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): HoconLoader::load_str -> HoconLoader::load_from_str_of_conf_file -> loader_config::HoconLoaderConfig::parse_str_to_internal -> parser::root -> parser::array -> parser::wrapper -> parser::wrapper::{closure#2} -> internals::internal::HoconInternal::from_include -> loader_config::HoconLoaderConfig::load_url
+      loader_config::HoconLoaderConfig::load_url  (src/loader_config.rs:226-263)
+          recurses at  src/loader_config.rs:232  include_config.parse_str_to_internal(s)
+          recurses at  src/loader_config.rs:249  self.parse_str_to_internal(FileRead { hocon: Some(body), ..Default::default() })
+      internals::internal::HoconInternal::add_include  (src/internals/internal.rs:217-227)
+          recurses at  src/internals/internal.rs:222  Self::from_include(included, config)
+      parser::root_include::{closure#0}::{closure#0}  (src/parser.rs:449-449)
+          recurses at  src/parser.rs:449  doc?.add_include(included, config)
+      parser::root_include::{closure#0}  (/home/elliott/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nom-4.2.3/src/macros.rs:657-659)
+      parser::root_include  (/home/elliott/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nom-4.2.3/src/macros.rs:243-248)
+          recurses at  src/parser.rs:445  named_args!( root_include<'a>(config: &HoconLoaderConfig)<Result<HoconInternal, crate::Error>>, map!( do_parse!(file_...
+      parser::root_hash  (/home/elliott/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nom-4.2.3/src/macros.rs:243-248)
+          recurses at  src/parser.rs:380  named_args!( root_hash<'a>(config: &HoconLoaderConfig)<Result<Hash, crate::Error>>, sp!(map!( do_parse!(not!(char!('{...
+      parser::wrapper::{closure#2}  (src/parser.rs:461-461)
+          recurses at  src/parser.rs:461  HoconInternal::from_include(f, config)
+      parser::key_value::{closure#11}  (/home/elliott/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/nom-4.2.3/src/sequence.rs:52-55)
+          recurses at  src/parser.rs:261  named_args!( key_value<'a>(config: &HoconLoaderConfig)<Result<Hash, crate::Error>>, do_parse!( ws!(possible_comment) ...
+      (+14 more functions in the json)
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&'a mut serde::de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <&'a mut serde::de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/serde/de.rs:358-363)
+          recurses at  src/serde/de.rs:362  visitor.visit_newtype_struct(self)
+      <&'a mut serde::de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_option  (src/serde/de.rs:318-334)
+          recurses at  src/serde/de.rs:332  visitor.visit_some(self)
+      <&'a mut serde::de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_any  (src/serde/de.rs:188-215)
+          recurses at  src/serde/de.rs:209  self.deserialize_option(visitor)

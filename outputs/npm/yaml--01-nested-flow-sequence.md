@@ -32,16 +32,16 @@ YAMLParseError: Maximum call stack size exceeded at line 1, column 1550:
 …[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[…
                                         ^
 
-    at Composer.onError ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/composer.js:70:34)
-    at composeNode ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-node.js:41:17)
-    at Object.resolveFlowCollection ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/resolve-flow-collection.js:94:19)
-    at resolveCollection ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-collection.js:16:37)
-    at Object.composeCollection ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-collection.js:59:16)
-    at composeNode ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-node.js:34:42)
-    at Object.resolveFlowCollection ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/resolve-flow-collection.js:94:19)
-    at resolveCollection ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-collection.js:16:37)
-    at Object.composeCollection ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-collection.js:59:16)
-    at composeNode ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-node.js:34:42)
+    at Composer.onError (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/composer.js:70:34)
+    at composeNode (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-node.js:41:17)
+    at Object.resolveFlowCollection (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/resolve-flow-collection.js:94:19)
+    at resolveCollection (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-collection.js:16:37)
+    at Object.composeCollection (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-collection.js:59:16)
+    at composeNode (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-node.js:34:42)
+    at Object.resolveFlowCollection (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/resolve-flow-collection.js:94:19)
+    at resolveCollection (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-collection.js:16:37)
+    at Object.composeCollection (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-collection.js:59:16)
+    at composeNode (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/compose/compose-node.js:34:42)
 --- other exception stacktrace ends here --- 
 note: YAMLParseError first seen at level 1633 (consumption); earlier level(s) consumed cleanly
 ```

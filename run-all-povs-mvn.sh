@@ -57,7 +57,6 @@ lib_label() {
         *YAML/mvn/snakeyaml*)            echo "snakeyaml" ;;
         *SVG/mvn/batik*)                 echo "batik" ;;
         *PDF/mvn/pdfbox*)                echo "pdfbox" ;;
-        *TTF/mvn/fontbox*)               echo "fontbox" ;;
         *MessagePack/mvn/msgpack-core*)  echo "msgpack-core" ;;
         *TOML/mvn/tomlj*)                echo "tomlj" ;;
         *Protobuf/mvn/protobuf-java*)    echo "protobuf-java" ;;

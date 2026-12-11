@@ -3,7 +3,7 @@
 - **pov**: `YAML/mvn/snakeyaml/instances/02-nested-mapping/pov`
 - **timestamp**: 2026-08-12T23:37:32+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.yaml.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.yaml.Main`)
 
 ## trace
 

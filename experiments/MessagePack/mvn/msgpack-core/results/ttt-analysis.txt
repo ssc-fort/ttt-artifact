@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/MessagePack/mvn/msgpack-core/lib/msgpack-core-0.9.12.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/MessagePack/mvn/msgpack-core/lib/msgpack-core-0.9.12.jar
 time: 7.8 s
 ==================================================================
 
@@ -112,5 +112,5 @@ TRIGGER   — traversals reachable from the entry point  [7]
   TriggeredTraversal[<org.msgpack.value.impl.ImmutableMapValueImpl: void appendString(java.lang.StringBuilder,org.msgpack.value.Value)>  reachable from reset  (depth 5)]
       path: reset -> checkNotNull -> valueOf -> toString -> appendString
 
-$ARTIFACT_ROOT/experiments/MessagePack/mvn/msgpack-core/lib/msgpack-core-0.9.12.jar time=  7.8s  topology=26    methods(composite)=327   traversals=7    triggered=7  
-wrote findings JSON to $ARTIFACT_ROOT/experiments/MessagePack/mvn/msgpack-core/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/MessagePack/mvn/msgpack-core/lib/msgpack-core-0.9.12.jar time=  7.8s  topology=26    methods(composite)=327   traversals=7    triggered=7  
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/MessagePack/mvn/msgpack-core/results/findings.json

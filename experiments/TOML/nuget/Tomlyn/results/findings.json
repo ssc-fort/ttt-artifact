@@ -1,0 +1,935 @@
+{
+  "target": "Tomlyn@2.11.1",
+  "backend": "cecil",
+  "analysisMillis": 362,
+  "assemblies": [
+    "Tomlyn 2.0.0.0"
+  ],
+  "callGraph": {
+    "methods": 2049,
+    "edges": 6957
+  },
+  "composites": [
+    {
+      "container": "Tomlyn.Syntax.ArraySyntax",
+      "component": "Tomlyn.Syntax.ValueSyntax",
+      "intermediate": "Tomlyn.Syntax.ArrayItemSyntax",
+      "field": "Items",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Tomlyn.Syntax.SyntaxList",
+      "component": "Tomlyn.Syntax.SyntaxNode",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap7",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.TomlPolymorphicTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_baseTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.TomlPolymorphicTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_derivedTypeInfoByDiscriminator",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Tomlyn.Serialization.TomlPolymorphicTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_derivedTypeInfoByRuntimeType",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Tomlyn.Serialization.TomlPolymorphicTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_defaultDerivedTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.TomlSerializerContext",
+      "component": "Tomlyn.ITomlTypeInfoResolver",
+      "intermediate": "Tomlyn.TomlSerializerOptions",
+      "field": "Options",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlArrayTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlArrayTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlListTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlListTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlHashSetTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlHashSetTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlImmutableArrayTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlImmutableArrayTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlImmutableListTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlImmutableListTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlImmutableHashSetTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlImmutableHashSetTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_valueTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedValueTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlNullableTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_inner",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlNullableTypeInfoWithUntypedInner\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_inner",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_inner",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_baseTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedArrayTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedArrayTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_valueTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedValueTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo\u00602",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableArrayTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableArrayTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableListTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableListTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableHashSetTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo",
+      "intermediate": null,
+      "field": "_elementTypeInfo",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Tomlyn.Serialization.Internal.TomlSourceGeneratedImmutableHashSetTypeInfo\u00601",
+      "component": "Tomlyn.TomlTypeInfo\u00601",
+      "intermediate": null,
+      "field": "_typedElementTypeInfo",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 464,
+  "traversals": [
+    {
+      "method": "\u003CTomlyn.TomlSerializerOptions: System.Boolean PrintMembers(System.Text.StringBuilder)\u003E",
+      "componentType": "Tomlyn.TomlSerializerOptions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.TomlTypeInfo: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.TomlTypeInfo",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.TomlTypeInfo\u00601: System.Void Write(Tomlyn.Serialization.TomlWriter,System.Object)\u003E",
+      "componentType": "Tomlyn.TomlTypeInfo\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.ArrayItemSyntax: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)\u003E",
+      "componentType": "Tomlyn.Syntax.ArrayItemSyntax",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.ArraySyntax: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)\u003E",
+      "componentType": "Tomlyn.Syntax.ArraySyntax",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxList: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNode: System.Void WriteToInternal(System.IO.TextWriter)\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Boolean MoveNext()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void \u003C\u003Em__Finally3()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void \u003C\u003Em__Finally4()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0: System.Boolean MoveNext()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxValidator: System.Void Visit(Tomlyn.Syntax.ArraySyntax)\u003E",
+      "componentType": "Tomlyn.Syntax.ArraySyntax",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxValidator: System.Void Visit(Tomlyn.Syntax.ArrayItemSyntax)\u003E",
+      "componentType": "Tomlyn.Syntax.ArrayItemSyntax",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.SyntaxList)\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxList",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.ArraySyntax)\u003E",
+      "componentType": "Tomlyn.Syntax.ArraySyntax",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.ArrayItemSyntax)\u003E",
+      "componentType": "Tomlyn.Syntax.ArrayItemSyntax",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxVisitor: System.Void DefaultVisit(Tomlyn.Syntax.SyntaxNode)\u003E",
+      "componentType": "Tomlyn.Syntax.SyntaxNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlListTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlListTypeInfo\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlListTypeInfo\u00601: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlListTypeInfo\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlHashSetTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlHashSetTypeInfo\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlHashSetTypeInfo\u00601: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlHashSetTypeInfo\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602: TValue ReadValue(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue\u0026)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlNullableTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlNullableTypeInfo\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlNullableTypeInfoWithUntypedInner\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlNullableTypeInfoWithUntypedInner\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Void Write(Tomlyn.Serialization.TomlWriter,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Object ReadAsObject(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlPolymorphicTypeInfo: System.Void Write(Tomlyn.Serialization.TomlWriter,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlPolymorphicTypeInfo: System.Object ReadAsObject(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlPolymorphicTypeInfo",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo\u00601: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602: TValue ReadValue(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue\u0026)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo\u00601: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "componentType": "Tomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlTableHeaderExtensionHelper: System.Boolean TryReadIntoExisting(Tomlyn.Serialization.TomlReader,System.Object,Tomlyn.TomlTypeInfo,System.Object\u0026)\u003E",
+      "componentType": "Tomlyn.TomlTypeInfo",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CTomlyn.TomlSerializerOptions: System.Boolean PrintMembers(System.Text.StringBuilder)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CTomlyn.TomlTypeInfo: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.ArrayItemSyntax: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.ArraySyntax: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxList: System.Void Accept(Tomlyn.Syntax.SyntaxVisitor)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNode: System.Void WriteToInternal(System.IO.TextWriter)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void \u003C\u003Em__Finally3()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CDescendants\u003Ed__1: System.Void \u003C\u003Em__Finally4()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxNodeExtensions/\u003CTokens\u003Ed__0: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxValidator: System.Void Visit(Tomlyn.Syntax.ArraySyntax)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxValidator: System.Void Visit(Tomlyn.Syntax.ArrayItemSyntax)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.SyntaxList)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.ArraySyntax)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxVisitor: System.Void Visit(Tomlyn.Syntax.ArrayItemSyntax)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlyn.Syntax.SyntaxVisitor: System.Void DefaultVisit(Tomlyn.Syntax.SyntaxNode)\u003E",
+      "entryPoint": "\u003CTomlyn.Parsing.SyntaxParser: Tomlyn.Syntax.DocumentSyntax Parse(Tomlyn.Parsing.TomlLexer,System.Boolean)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlListTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlListTypeInfo\u00601: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlListBackedEnumerableTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlMutableCollectionTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlHashSetTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlHashSetTypeInfo\u00601: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlHashSetBackedEnumerableTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602: TValue ReadValue(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlDictionaryTypeInfo\u00602: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue\u0026)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlNullableTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlNullableTypeInfoWithUntypedInner\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Object ReadAsObject(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlUntypedNullableTypeInfo: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlPolymorphicTypeInfo: System.Object ReadAsObject(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedListTypeInfo\u00601: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedListBackedEnumerableTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedMutableCollectionTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602: TValue ReadValue(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedDictionaryTypeInfo\u00602: System.Boolean TryReadTableHeaderExtension(Tomlyn.Serialization.TomlReader,TValue,TValue\u0026)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo\u00601: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedHashSetTypeInfo\u00601: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo\u00602: System.Object ReadInto(Tomlyn.Serialization.TomlReader,System.Object)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlSourceGeneratedHashSetBackedEnumerableTypeInfo\u00602: TElement ReadElement(Tomlyn.Serialization.TomlReader)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CTomlyn.Serialization.Internal.TomlTableHeaderExtensionHelper: System.Boolean TryReadIntoExisting(Tomlyn.Serialization.TomlReader,System.Object,Tomlyn.TomlTypeInfo,System.Object\u0026)\u003E",
+      "entryPoint": "\u003CTomlyn.TomlSerializer: T Deserialize(System.String,Tomlyn.TomlSerializerOptions)\u003E",
+      "callPathLength": 7
+    }
+  ]
+}

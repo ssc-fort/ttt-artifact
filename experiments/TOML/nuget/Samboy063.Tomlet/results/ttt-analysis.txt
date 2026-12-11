@@ -1,0 +1,111 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): Samboy063.Tomlet@6.2.0
+assemblies: Tomlet 6.2.0.0
+call graph: 504 methods, 1025 edges (CHA)
+time: 0.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [2]
+  Tomlet.Models.TomlArray -> Tomlet.Models.TomlValue [COLLECTION] (ArrayValues)
+  Tomlet.Models.TomlTable -> Tomlet.Models.TomlValue [COLLECTION] (Entries)
+
+METHODS with a composite-typed parameter  [92]
+  <Tomlet.Models.TomlArray/<>c: System.Boolean <get_CanBeSerializedInline>b__8_0(Tomlet.Models.TomlValue)>
+  <Tomlet.Models.TomlArray/<>c: System.Boolean <get_IsSimpleArray>b__10_0(Tomlet.Models.TomlValue)>
+  <Tomlet.Models.TomlArray/<>c: System.Boolean <get_IsTableArray>b__6_0(Tomlet.Models.TomlValue)>
+  <Tomlet.Models.TomlArray: System.Boolean get_CanBeSerializedInline()>
+  <Tomlet.Models.TomlArray: System.Boolean get_IsSimpleArray()>
+  <Tomlet.Models.TomlArray: System.Boolean get_IsTableArray()>
+  <Tomlet.Models.TomlArray: System.Collections.Generic.IEnumerator`1<Tomlet.Models.TomlValue> GetEnumerator()>
+  <Tomlet.Models.TomlArray: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>
+  <Tomlet.Models.TomlArray: System.Int32 get_Count()>
+  <Tomlet.Models.TomlArray: System.String SerializeInline(System.Boolean)>
+  <Tomlet.Models.TomlArray: System.String SerializeTableArray(System.String)>
+  <Tomlet.Models.TomlArray: System.String get_SerializedValue()>
+  <Tomlet.Models.TomlArray: System.String get_StringValue()>
+  <Tomlet.Models.TomlArray: System.Void .ctor()>
+  <Tomlet.Models.TomlArray: System.Void Add(T)>
+  <Tomlet.Models.TomlArray: Tomlet.Models.TomlValue get_Item(System.Int32)>
+  <Tomlet.Models.TomlDocument: System.Void .ctor(Tomlet.Models.TomlTable)>
+  <Tomlet.Models.TomlTable/<>c: System.Boolean <get_ShouldBeSerializedInline>b__16_0(System.Collections.Generic.KeyValuePair`2<System.String,Tomlet.Models.TomlValue>)>
+  <Tomlet.Models.TomlTable/<>c: System.String <get_SerializedValue>b__18_0(System.Collections.Generic.KeyValuePair`2<System.String,Tomlet.Models.TomlValue>)>
+  <Tomlet.Models.TomlTable: System.Boolean ContainsKey(System.String)>
+  <Tomlet.Models.TomlTable: System.Boolean GetBoolean(System.String)>
+  <Tomlet.Models.TomlTable: System.Boolean TryGetValue(System.String,Tomlet.Models.TomlValue&)>
+  <Tomlet.Models.TomlTable: System.Boolean get_ForceNoInline()>
+  <Tomlet.Models.TomlTable: System.Boolean get_ShouldBeSerializedInline()>
+  <Tomlet.Models.TomlTable: System.Collections.Generic.HashSet`1<System.String> get_Keys()>
+  <Tomlet.Models.TomlTable: System.Collections.Generic.IEnumerator`1<System.Collections.Generic.KeyValuePair`2<System.String,Tomlet.Models.TomlValue>> GetEnumerator()>
+  <Tomlet.Models.TomlTable: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>
+  <Tomlet.Models.TomlTable: System.Int32 GetInteger(System.String)>
+  <Tomlet.Models.TomlTable: System.Int32 get_MaxInlineEntriesCount()>
+  <Tomlet.Models.TomlTable: System.Int64 GetLong(System.String)>
+  <Tomlet.Models.TomlTable: System.Single GetFloat(System.String)>
+  <Tomlet.Models.TomlTable: System.String DeQuoteKey(System.String)>
+  <Tomlet.Models.TomlTable: System.String GetString(System.String)>
+  <Tomlet.Models.TomlTable: System.String SerializeNonInlineTable(System.String,System.Boolean)>
+  <Tomlet.Models.TomlTable: System.String get_SerializedValue()>
+  <Tomlet.Models.TomlTable: System.String get_StringValue()>
+  <Tomlet.Models.TomlTable: System.Void .ctor()>
+  <Tomlet.Models.TomlTable: System.Void InternalPutValue(System.String,Tomlet.Models.TomlValue,System.Nullable`1<System.Int32>,System.Boolean)>
+  <Tomlet.Models.TomlTable: System.Void ParserPutValue(System.String,Tomlet.Models.TomlValue,System.Int32)>
+  <Tomlet.Models.TomlTable: System.Void Put(System.String,T,System.Boolean)>
+  <Tomlet.Models.TomlTable: System.Void PutValue(System.String,Tomlet.Models.TomlValue,System.Boolean)>
+  <Tomlet.Models.TomlTable: System.Void WriteValueToStringBuilder(System.String,System.String,System.Text.StringBuilder)>
+  <Tomlet.Models.TomlTable: System.Void set_ForceNoInline(System.Boolean)>
+  <Tomlet.Models.TomlTable: System.Void set_MaxInlineEntriesCount(System.Int32)>
+  <Tomlet.Models.TomlTable: Tomlet.Models.TomlArray GetArray(System.String)>
+  <Tomlet.Models.TomlTable: Tomlet.Models.TomlTable GetSubTable(System.String)>
+  <Tomlet.Models.TomlTable: Tomlet.Models.TomlValue GetValue(System.String)>
+  <Tomlet.Models.TomlValue: System.String ToString()>
+  <Tomlet.Models.TomlValue: System.String get_SerializedValue()>
+  <Tomlet.Models.TomlValue: System.String get_StringValue()>
+  ... (42 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [19]
+  <Tomlet.TomlCompositeDeserializer: System.Object CreateInstance(System.Type,Tomlet.Models.TomlValue,Tomlet.TomlSerializerOptions,System.Collections.Generic.HashSet`1<System.String>&)>   (component Tomlet.Models.TomlValue) [unconfirmed]
+  <Tomlet.TomlCompositeDeserializer/<>c__DisplayClass0_0: System.Object <For>b__9(Tomlet.Models.TomlValue)>   (component Tomlet.Models.TomlValue) [confirmed]
+  <Tomlet.TomlCompositeDeserializer/<>c__DisplayClass0_2: System.Object <For>b__10(Tomlet.Models.TomlValue)>   (component Tomlet.Models.TomlValue) [confirmed]
+  <Tomlet.TomlParser: System.Void ReadKeyValuePair(Tomlet.TomletStringReader,System.String&,Tomlet.Models.TomlValue&)>   (component Tomlet.Models.TomlValue) [unconfirmed]
+  <Tomlet.TomlSerializationMethods/<>c__DisplayClass19_0: System.Object <ArrayDeserializerFor>b__0(Tomlet.Models.TomlValue)>   (component Tomlet.Models.TomlValue) [unconfirmed]
+  <Tomlet.TomlSerializationMethods/<>c__DisplayClass20_0: System.Object <ListDeserializerFor>b__0(Tomlet.Models.TomlValue)>   (component Tomlet.Models.TomlValue) [unconfirmed]
+  <Tomlet.Models.TomlArray: System.Void Add(T)>   (component Tomlet.Models.TomlArray) [unconfirmed]
+  <Tomlet.Models.TomlArray: System.String get_SerializedValue()>   (component Tomlet.Models.TomlArray) [confirmed]
+  <Tomlet.Models.TomlArray: System.String SerializeInline(System.Boolean)>   (component Tomlet.Models.TomlArray) [unconfirmed]
+  <Tomlet.Models.TomlArray: System.String SerializeTableArray(System.String)>   (component Tomlet.Models.TomlArray) [confirmed]
+  <Tomlet.Models.TomlTable: System.String get_SerializedValue()>   (component Tomlet.Models.TomlTable) [unconfirmed]
+  <Tomlet.Models.TomlTable: System.String SerializeNonInlineTable(System.String,System.Boolean)>   (component Tomlet.Models.TomlTable) [confirmed]
+  <Tomlet.Models.TomlTable: System.Void WriteValueToStringBuilder(System.String,System.String,System.Text.StringBuilder)>   (component Tomlet.Models.TomlTable) [confirmed]
+  <Tomlet.Models.TomlTable: System.Void ParserPutValue(System.String,Tomlet.Models.TomlValue,System.Int32)>   (component Tomlet.Models.TomlTable) [confirmed]
+  <Tomlet.Models.TomlTable: System.Void PutValue(System.String,Tomlet.Models.TomlValue,System.Boolean)>   (component Tomlet.Models.TomlTable) [confirmed]
+  <Tomlet.Models.TomlTable: System.Void InternalPutValue(System.String,Tomlet.Models.TomlValue,System.Nullable`1<System.Int32>,System.Boolean)>   (component Tomlet.Models.TomlTable) [confirmed]
+  <Tomlet.Models.TomlTable: System.Boolean ContainsKey(System.String)>   (component Tomlet.Models.TomlTable) [unconfirmed]
+  <Tomlet.Models.TomlTable: Tomlet.Models.TomlValue GetValue(System.String)>   (component Tomlet.Models.TomlTable) [unconfirmed]
+  <Tomlet.Models.TomlTable/<>c: System.String <get_SerializedValue>b__18_0(System.Collections.Generic.KeyValuePair`2<System.String,Tomlet.Models.TomlValue>)>   (component Tomlet.Models.TomlValue) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [11]
+  <Tomlet.TomlCompositeDeserializer: System.Object CreateInstance(System.Type,Tomlet.Models.TomlValue,Tomlet.TomlSerializerOptions,System.Collections.Generic.HashSet`1<System.String>&)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomletMain.To -> TomlSerializationMethods.GetDeserializer -> TomlCompositeDeserializer.For -> <>c__DisplayClass0_0.<For>b__9 -> TomlCompositeDeserializer.CreateInstance
+  <Tomlet.TomlCompositeDeserializer/<>c__DisplayClass0_0: System.Object <For>b__9(Tomlet.Models.TomlValue)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomletMain.To -> TomlSerializationMethods.GetDeserializer -> TomlCompositeDeserializer.For -> <>c__DisplayClass0_0.<For>b__9
+  <Tomlet.TomlCompositeDeserializer/<>c__DisplayClass0_2: System.Object <For>b__10(Tomlet.Models.TomlValue)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomletMain.To -> TomlSerializationMethods.GetDeserializer -> TomlCompositeDeserializer.For -> <>c__DisplayClass0_2.<For>b__10
+  <Tomlet.TomlParser: System.Void ReadKeyValuePair(Tomlet.TomletStringReader,System.String&,Tomlet.Models.TomlValue&)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomlParser.Parse -> TomlParser.ReadKeyValuePair
+  <Tomlet.TomlSerializationMethods/<>c__DisplayClass19_0: System.Object <ArrayDeserializerFor>b__0(Tomlet.Models.TomlValue)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomletMain.To -> TomlSerializationMethods.GetDeserializer -> TomlSerializationMethods.ArrayDeserializerFor -> <>c__DisplayClass19_0.<ArrayDeserializerFor>b__0
+  <Tomlet.TomlSerializationMethods/<>c__DisplayClass20_0: System.Object <ListDeserializerFor>b__0(Tomlet.Models.TomlValue)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomletMain.To -> TomlSerializationMethods.GetDeserializer -> TomlSerializationMethods.ListDeserializerFor -> <>c__DisplayClass20_0.<ListDeserializerFor>b__0
+  <Tomlet.Models.TomlTable: System.Void ParserPutValue(System.String,Tomlet.Models.TomlValue,System.Int32)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomlParser.Parse -> TomlTable.ParserPutValue
+  <Tomlet.Models.TomlTable: System.Void PutValue(System.String,Tomlet.Models.TomlValue,System.Boolean)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomlParser.Parse -> TomlTable.ParserPutValue -> TomlTable.InternalPutValue -> TomlTable.PutValue
+  <Tomlet.Models.TomlTable: System.Void InternalPutValue(System.String,Tomlet.Models.TomlValue,System.Nullable`1<System.Int32>,System.Boolean)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomlParser.Parse -> TomlTable.ParserPutValue -> TomlTable.InternalPutValue
+  <Tomlet.Models.TomlTable: System.Boolean ContainsKey(System.String)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomlParser.Parse -> TomlParser.ReadTableStatement -> TomlTable.ContainsKey
+  <Tomlet.Models.TomlTable: Tomlet.Models.TomlValue GetValue(System.String)>   <- entry <Tomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)>
+      path: TomletMain.To -> TomletMain.To -> TomlParser.Parse -> TomlParser.ReadTableStatement -> TomlTable.GetValue
+
+Samboy063.Tomlet@6.2.0   time=  0.1s  topology=2     methods(composite)=92    traversals=19   triggered=11 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/TOML/nuget/Samboy063.Tomlet/results/findings.json

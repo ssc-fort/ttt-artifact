@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/mvn/networknt/instances/01-recursive-ref/pov`
 - **timestamp**: 2026-08-12T22:55:52+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.jsonschema.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonschema.Main`)
 
 ## trace
 
@@ -41,8 +41,8 @@ tools.jackson.core.exc.StreamConstraintsException: Document nesting depth (501) 
 	at com.networknt.schema.SchemaRegistry.readTree(SchemaRegistry.java:588)
 	at com.networknt.schema.Schema.deserialize(Schema.java:1191)
 	at com.networknt.schema.Schema.validate(Schema.java:816)
-	at anon.pov.jsonschema.Main.consume(Main.java:147)
-	at anon.pov.jsonschema.Main.main(Main.java:109)
+	at io.github.ssc_fort.pov.jsonschema.Main.consume(Main.java:147)
+	at io.github.ssc_fort.pov.jsonschema.Main.main(Main.java:109)
 --- other exception stacktrace ends here --- 
 note: tools.jackson.core.exc.StreamConstraintsException first seen at level 500 (consumption); earlier level(s) consumed cleanly
 ```

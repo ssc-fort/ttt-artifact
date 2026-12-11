@@ -1,0 +1,211 @@
+crate lopdf
+
+TOPOLOGY: types that can contain themselves
+  object::Stream
+      via dict: object::Dictionary -> object::Dictionary
+      drop: compiler-generated, recursive
+      returned by public: xobject::form, xref::XrefStreamBuilder::<'a>::to_stream_object, <object::Stream as std::clone::Clone>::clone, object::Object::as_stream, object::Object::as_stream_mut (+4 more in the json)
+  object::Dictionary
+      via 0: indexmap::IndexMap<std::vec::Vec<u8>, object::Object> -> object::Object
+      drop: compiler-generated, recursive
+      returned by public: encryption::EncryptionState::encode, <object::Dictionary as std::clone::Clone>::clone, <object::Dictionary as std::default::Default>::default, object::Object::as_dict, object::Object::as_dict_mut (+17 more in the json)
+  object::Object
+      via Array.0: std::vec::Vec<object::Object> -> object::Object
+      via Dictionary.0: object::Dictionary -> object::Dictionary
+      via Stream.0: object::Stream -> object::Stream
+      drop: compiler-generated, recursive
+      returned by public: xref::XrefStreamBuilder::<'a>::build_index_array, <object::Object as std::clone::Clone>::clone, <object::Object as std::convert::From<bool>>::from, <object::Object as std::convert::From<i64>>::from, <object::Object as std::convert::From<std::string::String>>::from (+37 more in the json)
+  encryption::Permissions
+      via 0: <encryption::Permissions as bitflags::__private::PublicFlags>::Internal -> encryption::Permissions
+      drop: compiler-generated, recursive
+      returned by public: <encryption::Permissions as std::clone::Clone>::clone, encryption::_::<impl bitflags::Flags for encryption::Permissions>::from_bits_retain, encryption::_::<impl bitflags::Flags for encryption::Permissions>::all_named, encryption::_::InternalBitFlags::iter, encryption::_::InternalBitFlags::iter_names (+22 more in the json)
+  encodings::Encoding
+      via Differences.0: encodings::differences::Differences<'a> -> encodings::differences::Differences
+      drop: compiler-generated, recursive
+      returned by public: object::Dictionary::get_font_encoding, object::Dictionary::get_font_encoding_with_limit
+  encodings::differences::Differences
+      via base: std::boxed::Box<encodings::Encoding<'a>> -> encodings::Encoding
+      drop: compiler-generated, recursive
+  outlines::Outline
+      via SubOutlines.0: std::vec::Vec<outlines::Outline> -> outlines::Outline
+      drop: compiler-generated, recursive
+      returned by public: <outlines::Outline as std::clone::Clone>::clone, outlines::<impl document::Document>::get_outline, outlines::<impl document::Document>::get_outlines
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: writer::Writer::write_stream passes a part of its argument to writer::Writer::write_dictionary
+      trigger (input-taking entry): writer::Writer::write_object -> writer::Writer::write_styled_object -> writer::Writer::write_stream
+      writer::Writer::write_stream  (src/writer.rs:806-819)
+          recurses at  src/writer.rs:814  Writer::write_dictionary(file, &stream.dict, style)
+      writer::Writer::write_dictionary  (src/writer.rs:780-804)
+          recurses at  src/writer.rs:788  Writer::write_styled_object(file, value, inner)
+          recurses at  src/writer.rs:800  Writer::write_styled_object(file, value, style)
+      writer::Writer::write_array  (src/writer.rs:740-778)
+          recurses at  src/writer.rs:752  Writer::write_styled_object(file, object, style)
+          recurses at  src/writer.rs:760  Writer::write_styled_object(file, object, inner)
+          recurses at  src/writer.rs:774  Writer::write_styled_object(file, object, style)
+          condition    src/writer.rs:749  index > 0
+      writer::Writer::write_styled_object  (src/writer.rs:636-668)
+          recurses at  src/writer.rs:665  Writer::write_stream(file, stream, style)
+          recurses at  src/writer.rs:664  Writer::write_dictionary(file, dict, style)
+          recurses at  src/writer.rs:663  Writer::write_array(file, array, style)
+  #2 [A: child-passing traversal]
+      evidence: encryption::transform_dictionary passes a part of its argument to encryption::transform_all
+      trigger (input-taking entry): document::Document::decrypt_raw -> encryption::decrypt_object -> encryption::transform_object -> encryption::transform_dictionary
+      encryption::transform_dictionary  (src/encryption.rs:955-968)
+          recurses at  src/encryption.rs:967  transform_all(state, obj_id, entries, direction)
+      encryption::transform_all  (src/encryption.rs:939-951)
+          recurses at  src/encryption.rs:945  transform_object(state, obj_id, object, direction)
+      encryption::transform_object  (src/encryption.rs:881-936)
+          recurses at  src/encryption.rs:920  transform_dictionary(state, obj_id, &mut stream.dict, direction)
+          recurses at  src/encryption.rs:917  transform_dictionary(state, obj_id, dict, direction)
+          recurses at  src/encryption.rs:916  transform_all(state, obj_id, objects.iter_mut(), direction)
+          in callee    <document::PageTreeIter<'_> as std::iter::Iterator>::next  src/document.rs:1076  self.stack.len() < Self::PAGE_TREE_DEPTH_LIMIT
+  #3 [A: child-passing traversal]
+      evidence: document::Document::traverse_objects_inner::traverse_array passes a part of its argument to document::Document::traverse_objects_inner::traverse_object
+      trigger (input-taking entry): document::Document::traverse_objects -> document::Document::traverse_objects_inner -> document::Document::traverse_objects_inner::traverse_object -> document::Document::traverse_objects_inner::traverse_array
+      document::Document::traverse_objects_inner::traverse_array  (src/document.rs:287-291)
+          recurses at  src/document.rs:289  traverse_object(item, action, refs)
+      document::Document::traverse_objects_inner::traverse_object  (src/document.rs:297-306)
+          recurses at  src/document.rs:302  traverse_dictionary(&mut stream.dict, action, refs)
+          recurses at  src/document.rs:301  traverse_dictionary(dict, action, refs)
+          recurses at  src/document.rs:300  traverse_array(array, action, refs)
+      document::Document::traverse_objects_inner::traverse_dictionary  (src/document.rs:292-296)
+          recurses at  src/document.rs:294  traverse_object(v, action, refs)
+  #4 [A: child-passing traversal]
+      evidence: document::Document::get_page_resources::collect_resources passes a part of its argument to document::Document::get_page_resources::collect_resources
+      trigger (input-taking entry): parser_aux::<impl document::Document>::replace_text -> document::Document::get_page_fonts -> document::Document::get_page_resources -> document::Document::get_page_resources::collect_resources
+      document::Document::get_page_resources::collect_resources  (src/document.rs:708-733)
+          recurses at  src/document.rs:730  collect_resources(parent_dict, resource_dict, resource_ids, doc, already_seen)
+          condition    src/document.rs:725  already_seen.len() >= crate::reader::MAX_NESTING_DEPTH
+  #5 [A: child-passing traversal]
+      evidence: encodings::differences::Differences::<'_>::bytes_to_string passes a part of its argument to encodings::Encoding::<'_>::write_to_string
+      trigger (input-taking entry): encodings::Encoding::<'_>::write_to_string -> encodings::differences::Differences::<'_>::bytes_to_string
+      encodings::differences::Differences::<'_>::bytes_to_string  (src/encodings/differences.rs:11-24)
+          recurses at  src/encodings/differences.rs:14  self.base.write_to_string(&[*byte], out)
+      encodings::Encoding::<'_>::write_to_string  (src/encodings/mod.rs:74-127)
+          recurses at  src/encodings/mod.rs:125  differences.bytes_to_string(bytes, out)
+          condition    src/encodings/mod.rs:107  bytes_in_considered_code > 0
+  #6 [A: child-passing traversal]
+      evidence: encodings::differences::Differences::<'_>::string_to_bytes passes a part of its argument to encodings::Encoding::<'_>::write_to_bytes
+      trigger (input-taking entry): encodings::Encoding::<'_>::write_to_bytes -> encodings::differences::Differences::<'_>::string_to_bytes
+      encodings::differences::Differences::<'_>::string_to_bytes  (src/encodings/differences.rs:26-47)
+          recurses at  src/encodings/differences.rs:45  self.base.write_to_bytes(s, out)
+      encodings::Encoding::<'_>::write_to_bytes  (src/encodings/mod.rs:135-187)
+          recurses at  src/encodings/mod.rs:184  differences.string_to_bytes(text, out)
+          condition    src/encodings/mod.rs:144  i < text.chars().count()
+          condition    src/encodings/mod.rs:156  (val >> 16)
+          condition    src/encodings/mod.rs:157  (val >> 8)
+  #7 [A: child-passing traversal]
+      evidence: parser_aux::collect_text passes a part of its argument to parser_aux::collect_text
+      trigger (input-taking entry): parser_aux::<impl document::Document>::replace_text -> parser_aux::try_to_replace_encoded_text -> parser_aux::collect_text
+      parser_aux::collect_text  (src/parser_aux.rs:375-392)
+          recurses at  src/parser_aux.rs:382  collect_text(text, encoding, arr)
+          condition    src/parser_aux.rs:385  *i < -100
+          in callee    encodings::Encoding::<'_>::write_to_string  src/encodings/mod.rs:107  bytes_in_considered_code > 0
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): reader::<impl document::Document>::load_mem_with_options -> reader::Reader::<'a>::read -> reader::Reader::<'a>::load_xref_and_trailer -> reader::Reader::<'a>::reconstruct_xref_and_trailer -> reader::Reader::<'a>::find_latest_trailer -> parser::dictionary -> parser::_dictionary::{closure#0} -> parser::inner_dictionary -> parser::inner_dictionary::{closure#0}
+      parser::inner_dictionary::{closure#0}  (src/parser/mod.rs:346-356)
+          recurses at  src/parser/mod.rs:348  _direct_object(depth)
+      parser::inner_dictionary  (src/parser/mod.rs:345-357)
+      parser::_dictionary::{closure#0}  (src/parser/mod.rs:342-342)
+          recurses at  src/parser/mod.rs:342  inner_dictionary(depth)
+      parser::_dictionary  (src/parser/mod.rs:341-343)
+      parser::array::{closure#0}  (src/parser/mod.rs:327-334)
+          recurses at  src/parser/mod.rs:330  _direct_object(depth)
+      parser::array  (src/parser/mod.rs:326-335)
+      parser::_direct_objects::{closure#0}  (src/parser/mod.rs:491-501)
+          recurses at  src/parser/mod.rs:499  array(depth)
+          recurses at  src/parser/mod.rs:498  _dictionary(depth)
+      parser::_direct_objects  (src/parser/mod.rs:488-502)
+      (+2 more functions in the json)
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): reader::<impl document::Document>::load_mem_with_options -> reader::Reader::<'a>::read -> reader::Reader::<'a>::load_encrypted_document -> reader::Reader::<'a>::parse_raw_object -> parser::indirect_object -> parser::_indirect_object -> parser::_indirect_object::{closure#1} -> parser::object
+      parser::object  (src/parser/mod.rs:517-542)
+          recurses at  src/parser/mod.rs:526  stream( input, data, dict, reader, already_seen, recover_stream_length, recovery_bound, )
+      parser::_indirect_object::{closure#1}  (src/parser/mod.rs:581-581)
+          recurses at  src/parser/mod.rs:581  object(i, reader, already_seen, recover_stream_length, recovery_bound)
+      parser::_indirect_object  (src/parser/mod.rs:566-590)
+      parser::indirect_object  (src/parser/mod.rs:544-564)
+          recurses at  src/parser/mod.rs:551  _indirect_object( input.take_from(offset), offset, expected_id, reader, already_seen, true, recovery_bound, )
+      reader::Reader::<'a>::read_object_to  (src/reader.rs:1416-1426)
+          recurses at  src/reader.rs:1425  parser::indirect_object(self.buffer, offset, expected_id, self, already_seen, Some(end))
+          condition    src/reader.rs:1419  offset > end
+          condition    src/reader.rs:1419  end > self.buffer.len()
+      reader::Reader::<'a>::read_object  (src/reader.rs:1398-1404)
+          recurses at  src/reader.rs:1403  self.read_object_to(offset, end, expected_id, already_seen)
+      reader::Reader::<'a>::object_stream  (src/reader.rs:1250-1267)
+          recurses at  src/reader.rs:1256  self .get_object((container, 0), already_seen)
+      reader::Reader::<'a>::get_compressed_object  (src/reader.rs:1228-1238)
+          recurses at  src/reader.rs:1236  self.object_stream(container_id, already_seen)
+      (+3 more functions in the json)
+          in callee    parser::space  src/parser/mod.rs:87  blanks > 0
+          in callee    reader::Reader::<'a>::read_object::{closure#0}  src/reader.rs:1401  next <= offset
+          in callee    reader::Reader::<'a>::object_end  src/reader.rs:1407  (self.document.xref_start > offset)
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): reader::<impl document::Document>::load_mem_with_options -> reader::Reader::<'a>::read
+      reader::Reader::<'a>::read  (src/reader.rs:755-818)
+          recurses at  src/reader.rs:808  Reader::with_options(self.buffer, options).read(None)
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): reader::<impl document::Document>::load_metadata_mem -> reader::Reader::<'a>::read_metadata -> reader::Reader::<'a>::read_metadata_once -> reader::Reader::<'a>::extract_page_count -> reader::Reader::<'a>::get_pages_tree_count
+      reader::Reader::<'a>::get_pages_tree_count  (src/reader.rs:703-752)
+          recurses at  src/reader.rs:743  self.get_pages_tree_count(kid_ref, seen, depth + 1)
+          condition    src/reader.rs:706  depth >= MAX_NESTING_DEPTH
+          condition    src/reader.rs:730  count >= 0
+  #12 [A: child-passing traversal]
+      evidence: object::Dictionary::extend passes a part of its argument to object::Dictionary::extend
+      trigger (public entry): object::Dictionary::extend
+      object::Dictionary::extend  (src/object.rs:563-617)
+          recurses at  src/object.rs:591  replaced_dict.extend(dict)
+  #13 [A: child-passing traversal]
+      evidence: destinations::<impl document::Document>::get_named_destinations_impl passes a part of its argument to destinations::<impl document::Document>::get_named_destinations_impl
+      trigger (public entry): destinations::<impl document::Document>::get_named_destinations -> destinations::<impl document::Document>::get_named_destinations_impl
+      destinations::<impl document::Document>::get_named_destinations_impl  (src/destinations.rs:39-80)
+          recurses at  src/destinations.rs:48  self.get_named_destinations_impl(kid, named_destinations, depth + 1)
+          condition    src/destinations.rs:42  depth >= crate::reader::MAX_NESTING_DEPTH
+  #14 [A: child-passing traversal]
+      evidence: outlines::<impl document::Document>::build_outline_result passes a part of its argument to outlines::<impl document::Document>::build_outline_result
+      trigger (public entry): outlines::<impl document::Document>::get_outline -> outlines::<impl document::Document>::build_outline_result
+      outlines::<impl document::Document>::build_outline_result  (src/outlines.rs:127-149)
+          recurses at  src/outlines.rs:144  self.build_outline_result(self.get_object(*object_id)?, title, named_destinations)
+  #15 [A: child-passing traversal]
+      evidence: toc::setup_outline_page_ids passes a part of its argument to toc::setup_outline_page_ids
+      trigger (public entry): toc::<impl document::Document>::get_toc -> toc::setup_outline_page_ids
+      toc::setup_outline_page_ids  (src/toc.rs:63-81)
+          recurses at  src/toc.rs:76  setup_outline_page_ids(sub_outlines, result, level + 1)
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <encryption::DecryptionError as std::error::Error>::source
+      <encryption::DecryptionError as std::error::Error>::source  (src/encryption.rs:16-16)
+          recurses at  src/encryption.rs:16  Error
+  #17 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): document::Document::adjust_zero_pages -> document::Document::recursive_fix_pages
+      document::Document::recursive_fix_pages  (src/document.rs:157-184)
+          recurses at  src/document.rs:166  self.recursive_fix_pages(&children[..], false)
+          recurses at  src/document.rs:178  self.recursive_fix_pages(&children[..], first)
+  #18 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): bookmarks::<impl document::Document>::build_outline -> bookmarks::<impl document::Document>::outline_child
+      bookmarks::<impl document::Document>::outline_child  (src/bookmarks.rs:49-120)
+          recurses at  src/bookmarks.rs:102  self.outline_child(maxid, (id, &bookmark.children[..]), processed)
+          in callee    bookmarks::next_object_number  src/bookmarks.rs:162  maxid .checked_add(1)
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): outlines::<impl document::Document>::get_outlines -> outlines::<impl document::Document>::get_outlines_impl
+      outlines::<impl document::Document>::get_outlines_impl  (src/outlines.rs:47-108)
+          recurses at  src/outlines.rs:94  self.get_outlines_impl(Some(first.clone()), Some(sub_outlines), named_destinations, depth + 1)
+          condition    src/outlines.rs:51  depth >= crate::reader::MAX_NESTING_DEPTH
+  #20 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): outlines::<impl document::Document>::delete_outlines -> outlines::<impl document::Document>::walk_outlines_del
+      outlines::<impl document::Document>::walk_outlines_del  (src/outlines.rs:151-170)
+          recurses at  src/outlines.rs:163  self.walk_outlines_del(first, depth + 1)
+          condition    src/outlines.rs:152  depth >= crate::reader::MAX_NESTING_DEPTH
+  #21 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): processor::<impl document::Document>::renumber_bookmarks -> processor::<impl document::Document>::renumber_bookmarks_with -> processor::<impl document::Document>::update_bookmark_pages
+      processor::<impl document::Document>::update_bookmark_pages  (src/processor.rs:139-163)
+          recurses at  src/processor.rs:160  self.update_bookmark_pages(&children[..], replace, visited)
+  #22 [B: other recursion (e.g. recursive descent)]
+      trigger: none (not reachable from the public API)
+      parser::nested_literal_string::{closure#0}  (src/parser/mod.rs:255-269)
+          recurses at  src/parser/mod.rs:260  inner_literal_string(depth - 1)
+      parser::nested_literal_string  (src/parser/mod.rs:254-270)
+      parser::inner_literal_string::{closure#0}  (src/parser/mod.rs:236-251)
+          recurses at  src/parser/mod.rs:242  nested_literal_string(depth)
+      parser::inner_literal_string  (src/parser/mod.rs:235-252)

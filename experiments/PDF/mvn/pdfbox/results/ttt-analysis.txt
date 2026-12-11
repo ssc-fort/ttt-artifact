@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/commons-logging-1.3.5.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/fontbox-3.0.7.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/pdfbox-3.0.7.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/pdfbox-io-3.0.7.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/lib/commons-logging-1.3.5.jar,/Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/lib/fontbox-3.0.7.jar,/Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/lib/pdfbox-3.0.7.jar,/Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/lib/pdfbox-io-3.0.7.jar
 time: 17.0 s
 ==================================================================
 
@@ -1323,5 +1323,5 @@ TRIGGER   — traversals reachable from the entry point  [393]
   TriggeredTraversal[<org.slf4j.helpers.SubstituteLogger: void error(org.slf4j.Marker,java.lang.String)>  reachable from <init>  (depth 13)]
       path: <init> -> <init> -> <init> -> <clinit> -> <clinit> -> initDiagnostics -> getSystemProperty -> run -> defineClass -> getBytes -> read -> error -> error
 
-$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/commons-logging-1.3.5.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/fontbox-3.0.7.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/pdfbox-3.0.7.jar,$ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/lib/pdfbox-io-3.0.7.jar time= 17.0s  topology=78    methods(composite)=3034  traversals=394  triggered=393
-wrote findings JSON to $ARTIFACT_ROOT/experiments/PDF/mvn/pdfbox/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/lib/commons-logging-1.3.5.jar,/Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/lib/fontbox-3.0.7.jar,/Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/lib/pdfbox-3.0.7.jar,/Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/lib/pdfbox-io-3.0.7.jar time= 17.0s  topology=78    methods(composite)=3034  traversals=394  triggered=393
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/PDF/mvn/pdfbox/results/findings.json

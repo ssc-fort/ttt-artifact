@@ -3,7 +3,7 @@
 - **pov**: `ASN1/mvn/bouncycastle/instances/04-flat-sequence/pov`
 - **timestamp**: 2026-08-12T22:19:50+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.asn1.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.asn1.Main`)
 
 ## trace
 

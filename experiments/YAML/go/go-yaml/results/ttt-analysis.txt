@@ -9,19 +9,19 @@ TOPOLOGY — composites with a shareable child edge
   parser.TokenGroup           Tokens  parser.TokenGroup via parser.Token  INDIRECT  SLICE  ALIASABLE
 
   evidence for aliasable edges:
-    ast.DirectiveNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1241:13
-    ast.DirectiveNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1257:13
-    ast.DirectiveNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1257:13
-    ast.MappingNode.Values  ALIASED: (*github.com/goccy/go-yaml/ast.MappingNode).Merge (load) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1212:6
-    ast.MappingNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseFlowMap (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:366:9
-    ast.MappingNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseFlowMap (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:384:10
-    ast.SequenceMergeValueNode.values  ALIASED: github.com/goccy/go-yaml/ast.SequenceMergeValue (parameter) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1766:9
-    ast.SequenceNode.Values  ALIASED: (*github.com/goccy/go-yaml.Encoder).encodeArray (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:635:12
-    ast.SequenceNode.Values  ALIASED: (*github.com/goccy/go-yaml.Encoder).encodeSlice (call returns non-fresh) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:618:12
-    ast.SequenceNode.Values  ALIASED: (*github.com/goccy/go-yaml.recursiveNode).filterNode (load) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:769:13
-    parser.TokenGroup.Tokens  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDocument (phi/phi/load) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:155:9
-    parser.TokenGroup.Tokens  ALIASED: github.com/goccy/go-yaml/parser.createDocumentTokens (parameter) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:625:31
-    parser.TokenGroup.Tokens  ALIASED: github.com/goccy/go-yaml/parser.createDocumentTokens (load) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:661:18
+    ast.DirectiveNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1241:13
+    ast.DirectiveNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1257:13
+    ast.DirectiveNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDirective (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1257:13
+    ast.MappingNode.Values  ALIASED: (*github.com/goccy/go-yaml/ast.MappingNode).Merge (load) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1212:6
+    ast.MappingNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseFlowMap (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:366:9
+    ast.MappingNode.Values  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseFlowMap (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:384:10
+    ast.SequenceMergeValueNode.values  ALIASED: github.com/goccy/go-yaml/ast.SequenceMergeValue (parameter) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1766:9
+    ast.SequenceNode.Values  ALIASED: (*github.com/goccy/go-yaml.Encoder).encodeArray (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:635:12
+    ast.SequenceNode.Values  ALIASED: (*github.com/goccy/go-yaml.Encoder).encodeSlice (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:618:12
+    ast.SequenceNode.Values  ALIASED: (*github.com/goccy/go-yaml.recursiveNode).filterNode (load) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:769:13
+    parser.TokenGroup.Tokens  ALIASED: (*github.com/goccy/go-yaml/parser.parser).parseDocument (phi/phi/load) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:155:9
+    parser.TokenGroup.Tokens  ALIASED: github.com/goccy/go-yaml/parser.createDocumentTokens (parameter) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:625:31
+    parser.TokenGroup.Tokens  ALIASED: github.com/goccy/go-yaml/parser.createDocumentTokens (load) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:661:18
 
 TRAVERSAL / TRIGGER — recursive functions over those types
   FUNCTION                                                                   ON                          HEAP-FLOW  TRIGGERED
@@ -131,139 +131,139 @@ TRAVERSAL / TRIGGER — recursive functions over those types
 
 BUFFER TRAVERSAL — recursion driven by the input, not the heap
   FUNCTION                                                                   VIA                  TRIGGERED  SITE
-  (*github.com/goccy/go-yaml.Decoder).DecodeContext                          input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1999:21
-  (*github.com/goccy/go-yaml.Decoder).castToTime                             input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1232:25
-  (*github.com/goccy/go-yaml.Decoder).createDecodedNewValue                  input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1118:26
-  (*github.com/goccy/go-yaml.Decoder).decode                                 input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1975:25
-  (*github.com/goccy/go-yaml.Decoder).decodeArray                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1559:44
-  (*github.com/goccy/go-yaml.Decoder).decodeMap                              input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1738:25
-  (*github.com/goccy/go-yaml.Decoder).decodeMapItem                          input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1638:28
-  (*github.com/goccy/go-yaml.Decoder).decodeMapSlice                         input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1688:30
-  (*github.com/goccy/go-yaml.Decoder).decodeSlice                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1604:43
-  (*github.com/goccy/go-yaml.Decoder).decodeStruct                           input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1387:49
-  (*github.com/goccy/go-yaml.Decoder).decodeValue                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:906:26
-  (*github.com/goccy/go-yaml.Decoder).deleteStructKeys                       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:691:26
-  (*github.com/goccy/go-yaml.Decoder).getMapNode                             input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:560:22
-  (*github.com/goccy/go-yaml.Decoder).keyToNodeMap                           input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1145:35
-  (*github.com/goccy/go-yaml.Decoder).mapKeyNodeToString                     input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:120:27
-  (*github.com/goccy/go-yaml.Decoder).nodeToValue                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:370:27
-  (*github.com/goccy/go-yaml.Decoder).setToMapValue                          input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:150:30
-  (*github.com/goccy/go-yaml.Decoder).setToOrderedMapValue                   input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:195:37
-  (*github.com/goccy/go-yaml.Encoder).encodeArray                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:631:29
-  (*github.com/goccy/go-yaml.Encoder).encodeByMarshaler                      input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:390:23
-  (*github.com/goccy/go-yaml.Encoder).encodeMap                              input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:694:32
-  (*github.com/goccy/go-yaml.Encoder).encodeMapItem                          input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:643:29
-  (*github.com/goccy/go-yaml.Encoder).encodeMapSlice                         input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:663:34
-  (*github.com/goccy/go-yaml.Encoder).encodeSlice                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:614:29
-  (*github.com/goccy/go-yaml.Encoder).encodeStruct                           input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:907:33
-  (*github.com/goccy/go-yaml.Encoder).encodeValue                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:448:35
-  (*github.com/goccy/go-yaml.Encoder).isOmittedByOmitEmptyTag                input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:830:33
-  (*github.com/goccy/go-yaml.Encoder).isOmittedByOmitZero                    input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:765:29
-  (*github.com/goccy/go-yaml.Encoder).toPointer                              input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:1007:21
-  (*github.com/goccy/go-yaml.indexAllNode).filter                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:710:34
-  (*github.com/goccy/go-yaml.indexAllNode).replace                           input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:733:28
-  (*github.com/goccy/go-yaml.indexNode).filter                               input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:646:33
-  (*github.com/goccy/go-yaml.indexNode).replace                              input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:667:27
-  (*github.com/goccy/go-yaml.recursiveNode).filterNode                       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:765:28
-  (*github.com/goccy/go-yaml.recursiveNode).replaceNode                      input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:806:27
-  (*github.com/goccy/go-yaml.selectorNode).filter                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:550:36
-  (*github.com/goccy/go-yaml.selectorNode).replace                           input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:597:31
-  (*github.com/goccy/go-yaml.selectorNode).replaceMapValue                   input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:586:28
-  (*github.com/goccy/go-yaml/ast.MappingNode).AddColumn                      input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1243:18
-  (*github.com/goccy/go-yaml/ast.MappingNode).SetIsFlowStyle                 input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1221:23
-  (*github.com/goccy/go-yaml/ast.MappingNode).blockStyleString               input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1262:39
-  (*github.com/goccy/go-yaml/ast.MappingNode).flowStyleString                input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1250:56
-  (*github.com/goccy/go-yaml/ast.MappingValueNode).AddColumn                 input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1399:18
-  (*github.com/goccy/go-yaml/ast.MappingValueNode).SetIsFlowStyle            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1411:23
-  (*github.com/goccy/go-yaml/ast.MappingValueNode).String                    input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1426:14
-  (*github.com/goccy/go-yaml/ast.SequenceNode).AddColumn                     input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1617:18
-  (*github.com/goccy/go-yaml/ast.SequenceNode).SetIsFlowStyle                input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1590:24
-  (*github.com/goccy/go-yaml/ast.parentFinder).walk                          input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2276:16
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatAnchor         input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:402:41
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatDirective      input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:343:41
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatDocument       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:297:41
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatMapping        input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:361:30
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatMappingKey     input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:375:41
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatMappingValue   input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:338:93
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatNode           input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:426:26
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatSequence       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:387:22
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatSequenceEntry  input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:398:117
-  (*github.com/goccy/go-yaml/internal/format.Formatter).formatTag            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:371:41
-  (*github.com/goccy/go-yaml/parser.Token).Column                            input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:115:23
-  (*github.com/goccy/go-yaml/parser.Token).Line                              input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:105:21
-  (*github.com/goccy/go-yaml/parser.Token).RawToken                          input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:75:25
-  (*github.com/goccy/go-yaml/parser.Token).Type                              input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:85:26
-  (*github.com/goccy/go-yaml/parser.Token).dump                              input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:140:14
-  (*github.com/goccy/go-yaml/parser.TokenGroup).Column                       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:194:27
-  (*github.com/goccy/go-yaml/parser.TokenGroup).Line                         input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:187:25
-  (*github.com/goccy/go-yaml/parser.TokenGroup).RawToken                     input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:180:29
-  (*github.com/goccy/go-yaml/parser.TokenGroup).TokenType                    input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:201:25
-  (*github.com/goccy/go-yaml/parser.TokenGroup).dump                         input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:171:10
-  (*github.com/goccy/go-yaml/parser.parser).mapKeyText                       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:710:22
-  (*github.com/goccy/go-yaml/parser.parser).parseAlias                       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:899:38
-  (*github.com/goccy/go-yaml/parser.parser).parseAnchor                      input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:848:34
-  (*github.com/goccy/go-yaml/parser.parser).parseAnchorName                  input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:878:39
-  (*github.com/goccy/go-yaml/parser.parser).parseComment                     input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1298:27
-  (*github.com/goccy/go-yaml/parser.parser).parseDirective                   input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1216:40
-  (*github.com/goccy/go-yaml/parser.parser).parseDirectiveName               input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1282:42
-  (*github.com/goccy/go-yaml/parser.parser).parseFlowMap                     input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:362:36
-  (*github.com/goccy/go-yaml/parser.parser).parseFlowSequence                input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1057:29
-  (*github.com/goccy/go-yaml/parser.parser).parseLiteral                     input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:926:28
-  (*github.com/goccy/go-yaml/parser.parser).parseMap                         input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:449:34
-  (*github.com/goccy/go-yaml/parser.parser).parseMapKey                      input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:605:36
-  (*github.com/goccy/go-yaml/parser.parser).parseMapKeyValue                 input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:574:27
-  (*github.com/goccy/go-yaml/parser.parser).parseMapValue                    input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:760:31
-  (*github.com/goccy/go-yaml/parser.parser).parseScalarTag                   input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:939:24
-  (*github.com/goccy/go-yaml/parser.parser).parseScalarValue                 input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:275:24
-  (*github.com/goccy/go-yaml/parser.parser).parseSequence                    input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1097:37
-  (*github.com/goccy/go-yaml/parser.parser).parseSequenceValue               input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1159:31
-  (*github.com/goccy/go-yaml/parser.parser).parseTag                         input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:972:32
-  (*github.com/goccy/go-yaml/parser.parser).parseTagValue                    input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:995:25
-  (*github.com/goccy/go-yaml/parser.parser).parseToken                       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:179:20
-  github.com/goccy/go-yaml.JSONToYAML                                        input buffer         yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:256:32
-  github.com/goccy/go-yaml.Unmarshal                                         input buffer         yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:195:29
-  github.com/goccy/go-yaml.UnmarshalContext                                  input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:207:29
-  github.com/goccy/go-yaml.UnmarshalWithOptions                              input buffer         yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:201:25
-  github.com/goccy/go-yaml.YAMLToJSON                                        input buffer         yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/yaml.go:243:32
-  github.com/goccy/go-yaml/ast.Walk                                          input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2169:14
-  github.com/goccy/go-yaml/ast.walkComment                                   input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2233:6
-  github.com/goccy/go-yaml/internal/format.getFirstToken                     input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:143:23
-  github.com/goccy/go-yaml/internal/format.hasComment                        input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:54:20
-  github.com/goccy/go-yaml/parser.createDocumentTokens                       input-derived index  yes        $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:655:36
-    resolves via (*github.com/goccy/go-yaml.Decoder).decode (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1968:27
-    resolves via (*github.com/goccy/go-yaml.Decoder).decode (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1973:42
-    resolves via (*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36
-    resolves via (*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35
-    resolves via (*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37
-    resolves via (*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26
-    resolves via (*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1093:28
-    resolves via (*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1100:36
-    resolves via (*github.com/goccy/go-yaml.Decoder).getArrayNode (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:605:26
-    resolves via (*github.com/goccy/go-yaml/ast.ArrayNodeIter).Value (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1538:17
-    resolves via (*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17
-    resolves via (*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17
-    resolves via (*github.com/goccy/go-yaml.Decoder).validateDuplicateKey (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1661:25
-    resolves via (*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1418:28
-    resolves via (*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1363:39
-    resolves via (*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1365:94
-    resolves via (*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/decode.go:1477:43
-    resolves via github.com/goccy/go-yaml.structFieldMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/struct.go:121:32
-    resolves via (*github.com/goccy/go-yaml/ast.MapNodeIter).KeyValue (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1178:17
-    resolves via github.com/goccy/go-yaml/token.New (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26
-    resolves via (*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:305:46
-    resolves via (*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:311:50
-    resolves via (*github.com/goccy/go-yaml.Encoder).getSmartAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:1072:39
-    resolves via (*github.com/goccy/go-yaml.Encoder).existsTypeInCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:292:38
-    resolves via (*github.com/goccy/go-yaml.Encoder).existsTypeInCustomMarshalerMap (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/encode.go:298:42
-    resolves via (*github.com/goccy/go-yaml.selectorNode).filter (array index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/path.go:541:28
-    resolves via (*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27
-    resolves via (*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26
-    resolves via (*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26
-    resolves via (*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18
-    resolves via (*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32
-    resolves via (*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47
-    resolves via (*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26
-    resolves via (*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17
-    resolves via (*github.com/goccy/go-yaml/parser.parser).validateMapKey (map lookup) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:643:28
-    resolves via (*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26
-    resolves via (*github.com/goccy/go-yaml/parser.context).addToken (slice index) at $GOMODCACHE/github.com/goccy/go-yaml@v1.19.2/parser/context.go:178:22
+  (*github.com/goccy/go-yaml.Decoder).DecodeContext                          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1999:21
+  (*github.com/goccy/go-yaml.Decoder).castToTime                             input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1232:25
+  (*github.com/goccy/go-yaml.Decoder).createDecodedNewValue                  input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1118:26
+  (*github.com/goccy/go-yaml.Decoder).decode                                 input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1975:25
+  (*github.com/goccy/go-yaml.Decoder).decodeArray                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1559:44
+  (*github.com/goccy/go-yaml.Decoder).decodeMap                              input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1738:25
+  (*github.com/goccy/go-yaml.Decoder).decodeMapItem                          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1638:28
+  (*github.com/goccy/go-yaml.Decoder).decodeMapSlice                         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1688:30
+  (*github.com/goccy/go-yaml.Decoder).decodeSlice                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1604:43
+  (*github.com/goccy/go-yaml.Decoder).decodeStruct                           input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1387:49
+  (*github.com/goccy/go-yaml.Decoder).decodeValue                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:906:26
+  (*github.com/goccy/go-yaml.Decoder).deleteStructKeys                       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:691:26
+  (*github.com/goccy/go-yaml.Decoder).getMapNode                             input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:560:22
+  (*github.com/goccy/go-yaml.Decoder).keyToNodeMap                           input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1145:35
+  (*github.com/goccy/go-yaml.Decoder).mapKeyNodeToString                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:120:27
+  (*github.com/goccy/go-yaml.Decoder).nodeToValue                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:370:27
+  (*github.com/goccy/go-yaml.Decoder).setToMapValue                          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:150:30
+  (*github.com/goccy/go-yaml.Decoder).setToOrderedMapValue                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:195:37
+  (*github.com/goccy/go-yaml.Encoder).encodeArray                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:631:29
+  (*github.com/goccy/go-yaml.Encoder).encodeByMarshaler                      input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:390:23
+  (*github.com/goccy/go-yaml.Encoder).encodeMap                              input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:694:32
+  (*github.com/goccy/go-yaml.Encoder).encodeMapItem                          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:643:29
+  (*github.com/goccy/go-yaml.Encoder).encodeMapSlice                         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:663:34
+  (*github.com/goccy/go-yaml.Encoder).encodeSlice                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:614:29
+  (*github.com/goccy/go-yaml.Encoder).encodeStruct                           input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:907:33
+  (*github.com/goccy/go-yaml.Encoder).encodeValue                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:448:35
+  (*github.com/goccy/go-yaml.Encoder).isOmittedByOmitEmptyTag                input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:830:33
+  (*github.com/goccy/go-yaml.Encoder).isOmittedByOmitZero                    input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:765:29
+  (*github.com/goccy/go-yaml.Encoder).toPointer                              input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:1007:21
+  (*github.com/goccy/go-yaml.indexAllNode).filter                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:710:34
+  (*github.com/goccy/go-yaml.indexAllNode).replace                           input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:733:28
+  (*github.com/goccy/go-yaml.indexNode).filter                               input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:646:33
+  (*github.com/goccy/go-yaml.indexNode).replace                              input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:667:27
+  (*github.com/goccy/go-yaml.recursiveNode).filterNode                       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:765:28
+  (*github.com/goccy/go-yaml.recursiveNode).replaceNode                      input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:806:27
+  (*github.com/goccy/go-yaml.selectorNode).filter                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:550:36
+  (*github.com/goccy/go-yaml.selectorNode).replace                           input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:597:31
+  (*github.com/goccy/go-yaml.selectorNode).replaceMapValue                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:586:28
+  (*github.com/goccy/go-yaml/ast.MappingNode).AddColumn                      input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1243:18
+  (*github.com/goccy/go-yaml/ast.MappingNode).SetIsFlowStyle                 input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1221:23
+  (*github.com/goccy/go-yaml/ast.MappingNode).blockStyleString               input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1262:39
+  (*github.com/goccy/go-yaml/ast.MappingNode).flowStyleString                input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1250:56
+  (*github.com/goccy/go-yaml/ast.MappingValueNode).AddColumn                 input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1399:18
+  (*github.com/goccy/go-yaml/ast.MappingValueNode).SetIsFlowStyle            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1411:23
+  (*github.com/goccy/go-yaml/ast.MappingValueNode).String                    input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1426:14
+  (*github.com/goccy/go-yaml/ast.SequenceNode).AddColumn                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1617:18
+  (*github.com/goccy/go-yaml/ast.SequenceNode).SetIsFlowStyle                input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1590:24
+  (*github.com/goccy/go-yaml/ast.parentFinder).walk                          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2276:16
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatAnchor         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:402:41
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatDirective      input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:343:41
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatDocument       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:297:41
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatMapping        input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:361:30
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatMappingKey     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:375:41
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatMappingValue   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:338:93
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatNode           input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:426:26
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatSequence       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:387:22
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatSequenceEntry  input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:398:117
+  (*github.com/goccy/go-yaml/internal/format.Formatter).formatTag            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:371:41
+  (*github.com/goccy/go-yaml/parser.Token).Column                            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:115:23
+  (*github.com/goccy/go-yaml/parser.Token).Line                              input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:105:21
+  (*github.com/goccy/go-yaml/parser.Token).RawToken                          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:75:25
+  (*github.com/goccy/go-yaml/parser.Token).Type                              input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:85:26
+  (*github.com/goccy/go-yaml/parser.Token).dump                              input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:140:14
+  (*github.com/goccy/go-yaml/parser.TokenGroup).Column                       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:194:27
+  (*github.com/goccy/go-yaml/parser.TokenGroup).Line                         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:187:25
+  (*github.com/goccy/go-yaml/parser.TokenGroup).RawToken                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:180:29
+  (*github.com/goccy/go-yaml/parser.TokenGroup).TokenType                    input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:201:25
+  (*github.com/goccy/go-yaml/parser.TokenGroup).dump                         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:171:10
+  (*github.com/goccy/go-yaml/parser.parser).mapKeyText                       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:710:22
+  (*github.com/goccy/go-yaml/parser.parser).parseAlias                       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:899:38
+  (*github.com/goccy/go-yaml/parser.parser).parseAnchor                      input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:848:34
+  (*github.com/goccy/go-yaml/parser.parser).parseAnchorName                  input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:878:39
+  (*github.com/goccy/go-yaml/parser.parser).parseComment                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1298:27
+  (*github.com/goccy/go-yaml/parser.parser).parseDirective                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1216:40
+  (*github.com/goccy/go-yaml/parser.parser).parseDirectiveName               input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1282:42
+  (*github.com/goccy/go-yaml/parser.parser).parseFlowMap                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:362:36
+  (*github.com/goccy/go-yaml/parser.parser).parseFlowSequence                input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1057:29
+  (*github.com/goccy/go-yaml/parser.parser).parseLiteral                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:926:28
+  (*github.com/goccy/go-yaml/parser.parser).parseMap                         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:449:34
+  (*github.com/goccy/go-yaml/parser.parser).parseMapKey                      input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:605:36
+  (*github.com/goccy/go-yaml/parser.parser).parseMapKeyValue                 input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:574:27
+  (*github.com/goccy/go-yaml/parser.parser).parseMapValue                    input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:760:31
+  (*github.com/goccy/go-yaml/parser.parser).parseScalarTag                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:939:24
+  (*github.com/goccy/go-yaml/parser.parser).parseScalarValue                 input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:275:24
+  (*github.com/goccy/go-yaml/parser.parser).parseSequence                    input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1097:37
+  (*github.com/goccy/go-yaml/parser.parser).parseSequenceValue               input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1159:31
+  (*github.com/goccy/go-yaml/parser.parser).parseTag                         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:972:32
+  (*github.com/goccy/go-yaml/parser.parser).parseTagValue                    input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:995:25
+  (*github.com/goccy/go-yaml/parser.parser).parseToken                       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:179:20
+  github.com/goccy/go-yaml.JSONToYAML                                        input buffer         yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:256:32
+  github.com/goccy/go-yaml.Unmarshal                                         input buffer         yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:195:29
+  github.com/goccy/go-yaml.UnmarshalContext                                  input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:207:29
+  github.com/goccy/go-yaml.UnmarshalWithOptions                              input buffer         yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:201:25
+  github.com/goccy/go-yaml.YAMLToJSON                                        input buffer         yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/yaml.go:243:32
+  github.com/goccy/go-yaml/ast.Walk                                          input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2169:14
+  github.com/goccy/go-yaml/ast.walkComment                                   input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:2233:6
+  github.com/goccy/go-yaml/internal/format.getFirstToken                     input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:143:23
+  github.com/goccy/go-yaml/internal/format.hasComment                        input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:54:20
+  github.com/goccy/go-yaml/parser.createDocumentTokens                       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:655:36
+    resolves via (*github.com/goccy/go-yaml.Decoder).decode (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1968:27
+    resolves via (*github.com/goccy/go-yaml.Decoder).decode (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1973:42
+    resolves via (*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:458:36
+    resolves via (*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:462:35
+    resolves via (*github.com/goccy/go-yaml.Decoder).nodeToValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:468:37
+    resolves via (*github.com/goccy/go-yaml.Decoder).getMapNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:563:26
+    resolves via (*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1093:28
+    resolves via (*github.com/goccy/go-yaml.Decoder).createDecodedNewValue (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1100:36
+    resolves via (*github.com/goccy/go-yaml.Decoder).getArrayNode (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:605:26
+    resolves via (*github.com/goccy/go-yaml/ast.ArrayNodeIter).Value (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1538:17
+    resolves via (*github.com/goccy/go-yaml/ast.MapNodeIter).Key (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1168:17
+    resolves via (*github.com/goccy/go-yaml/ast.MapNodeIter).Value (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1173:17
+    resolves via (*github.com/goccy/go-yaml.Decoder).validateDuplicateKey (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1661:25
+    resolves via (*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1418:28
+    resolves via (*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1363:39
+    resolves via (*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1365:94
+    resolves via (*github.com/goccy/go-yaml.Decoder).decodeStruct (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/decode.go:1477:43
+    resolves via github.com/goccy/go-yaml.structFieldMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/struct.go:121:32
+    resolves via (*github.com/goccy/go-yaml/ast.MapNodeIter).KeyValue (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/ast/ast.go:1178:17
+    resolves via github.com/goccy/go-yaml/token.New (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/token/token.go:735:26
+    resolves via (*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:305:46
+    resolves via (*github.com/goccy/go-yaml.Encoder).marshalerFromCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:311:50
+    resolves via (*github.com/goccy/go-yaml.Encoder).getSmartAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:1072:39
+    resolves via (*github.com/goccy/go-yaml.Encoder).existsTypeInCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:292:38
+    resolves via (*github.com/goccy/go-yaml.Encoder).existsTypeInCustomMarshalerMap (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/encode.go:298:42
+    resolves via (*github.com/goccy/go-yaml.selectorNode).filter (array index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/path.go:541:28
+    resolves via (*github.com/goccy/go-yaml/internal/format.Formatter).origin (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:293:27
+    resolves via (*github.com/goccy/go-yaml/internal/format.Formatter).formatAlias (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/internal/format/format.go:408:26
+    resolves via (*github.com/goccy/go-yaml/parser.context).currentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:47:26
+    resolves via (*github.com/goccy/go-yaml/parser.parser).parseMap (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:520:18
+    resolves via (*github.com/goccy/go-yaml/parser.parser).parseDirective (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1229:32
+    resolves via (*github.com/goccy/go-yaml/parser.parser).parseSequence (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:1122:47
+    resolves via (*github.com/goccy/go-yaml/parser.context).nextToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:58:26
+    resolves via (*github.com/goccy/go-yaml/parser.TokenGroup).Last (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/token.go:163:17
+    resolves via (*github.com/goccy/go-yaml/parser.parser).validateMapKey (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/parser.go:643:28
+    resolves via (*github.com/goccy/go-yaml/parser.context).nextNotCommentToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:63:26
+    resolves via (*github.com/goccy/go-yaml/parser.context).addToken (slice index) at /Users/rasheesh/go/pkg/mod/github.com/goccy/go-yaml@v1.19.2/parser/context.go:178:22

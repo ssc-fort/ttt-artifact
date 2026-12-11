@@ -1,7 +1,7 @@
 # 02 — nested-inline-table  (NPM PoV)
 
 > **kind = ttt** — traceable to the Jelly-backed TTT analysis (`experiments/TOML/npm/smol-toml/results/findings.json`): extractValue / parseInlineTable / parseArray (recursive TOML value parse), reachable from parse.
-> Node PoV on `smol-toml` via the shared harness (`npm/pov-runner.js`). Run `node pov/main.js`
+> Node PoV on `smol-toml` via the shared harness (`ttt/npm/pov-runner.js`). Run `node pov/main.js`
 > or `./run-all-povs-npm.sh smol-toml`.
 
 ## 1. What it does

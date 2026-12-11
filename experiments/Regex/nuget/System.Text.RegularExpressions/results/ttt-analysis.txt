@@ -1,0 +1,17 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): System.Text.RegularExpressions@runtime-10.0.13
+assemblies: System.Text.RegularExpressions 10.0.0.0
+call graph: 1549 methods, 3896 edges (CHA)
+time: 0.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [0]
+
+METHODS with a composite-typed parameter  [0]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [0]
+
+TRIGGER   — traversals reachable from the entry point  [0]
+
+System.Text.RegularExpressions@runtime-10.0.13 time=  0.1s  topology=0     methods(composite)=0     traversals=0    triggered=0  
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/Regex/nuget/System.Text.RegularExpressions/results/findings.json

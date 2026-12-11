@@ -12,11 +12,11 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).addChild (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:267:4",
-        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1326:18",
-        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet (call returns non-fresh) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1343:5"
+        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).addChild (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:267:4",
+        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1326:18",
+        "ALIASED: (*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1343:5"
       ],
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:60:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:60:2"
     }
   ],
   "traversals": [
@@ -25,217 +25,217 @@
       "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:1264:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:1264:19"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).prepareASCIIBitmap",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:356:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:356:19"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ComputeMinLength",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1981:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1981:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).ReplaceChild",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:285:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:285:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).addChild",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:263:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:263:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).canBeMadeAtomic",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:968:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:968:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).computeMaxLength",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:2051:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:2051:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).eliminateEndingBacktracking",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:845:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:845:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixOneNotoneSet",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1277:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1277:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).extractCommonPrefixText",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1162:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1162:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).findAndMakeLoopsAtomic",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:374:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:374:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).isIntrinsicallyAtomic",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:783:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:783:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).processNode",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:397:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:397:24"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduce",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:475:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:475:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceAlternation",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1131:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:1131:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceAtomic",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:575:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:575:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceBackreferenceConditional",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:532:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:532:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceExpressionConditional",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:545:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:545:21"
     },
     {
       "method": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).reduceLookaround",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:505:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:505:21"
     },
     {
       "method": "github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/writer.go:230:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/writer.go:230:6"
     },
     {
       "method": "github.com/dlclark/regexp2/v2/syntax.findLeadingOrTrailingAnchor",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefix.go:883:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefix.go:883:6"
     },
     {
       "method": "github.com/dlclark/regexp2/v2/syntax.findLeadingPositiveLookahead",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:1418:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:1418:6"
     },
     {
       "method": "github.com/dlclark/regexp2/v2/syntax.findPrefixesCore",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:451:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:451:6"
     },
     {
       "method": "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:49:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:49:6"
     },
     {
       "method": "github.com/dlclark/regexp2/v2/syntax.tryFindPrefix",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:247:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:247:6"
     },
     {
       "method": "github.com/dlclark/regexp2/v2/syntax.tryFindRawFixedSets",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.RegexNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:759:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:759:6"
     },
     {
       "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:297:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:297:18"
     },
     {
       "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).Copy",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:170:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:170:18"
     },
     {
       "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).String",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:188:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:188:18"
     },
     {
       "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:304:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:304:18"
     },
     {
       "method": "(github.com/dlclark/regexp2/v2/syntax.CharSet).mapHashFill",
       "componentType": "github.com/dlclark/regexp2/v2/syntax.CharSet",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:230:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:230:18"
     }
   ],
   "triggeredTraversals": [
@@ -467,55 +467,55 @@
       "func": "(*github.com/dlclark/regexp2/v2/syntax.CharSet).prepareASCIIBitmap",
       "via": "input-derived index",
       "resolutionSites": [
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31",
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23"
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:361:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:361:27"
     },
     {
       "func": "(*github.com/dlclark/regexp2/v2/syntax.RegexNode).isIntrinsicallyAtomic",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:796:69"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/tree.go:796:69"
     },
     {
       "func": "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn",
       "via": "input-derived index",
       "resolutionSites": [
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23",
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31"
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:301:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:301:21"
     },
     {
       "func": "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow",
       "via": "input-derived index",
       "resolutionSites": [
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31",
-        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23"
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:325:16",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).charInSlow (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:331:31",
+        "(github.com/dlclark/regexp2/v2/syntax.CharSet).CharIn (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:299:23"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:349:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/charclass.go:349:22"
     },
     {
       "func": "github.com/dlclark/regexp2/v2/syntax.AnalyzeLeftContext",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/writer.go:248:34"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/writer.go:248:34"
     },
     {
       "func": "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass (slice index) at $GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:118:24"
+        "github.com/dlclark/regexp2/v2/syntax.tryFindFirstCharClass (slice index) at /Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:118:24"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:139:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/dlclark/regexp2/v2@v2.7.1/syntax/prefixanalyzer.go:139:31"
     }
   ],
   "entryPoints": 220

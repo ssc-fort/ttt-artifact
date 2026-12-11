@@ -22,7 +22,7 @@ input at level 27 is 8102 bytes, generated in 25ms and consumed in 7618ms
 input at level 28 started
 ...
 RangeError: Maximum call stack size exceeded
-    at addCodeArg ($ARTIFACT_ROOT/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/codegen/code.js:81:14)
-    at _ ($ARTIFACT_ROOT/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/codegen/code.js:60:9)
-    at schemaRefOrVal ($ARTIFACT_ROOT/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/util.js:61:29)
+    at addCodeArg (/Users/jens/Development/TTT2.0/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/codegen/code.js:81:14)
+    at _ (/Users/jens/Development/TTT2.0/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/codegen/code.js:60:9)
+    at schemaRefOrVal (/Users/jens/Development/TTT2.0/experiments/JSONSchema/npm/ajv/node_modules/ajv/dist/compile/util.js:61:29)
 ```

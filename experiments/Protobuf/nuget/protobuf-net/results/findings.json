@@ -1,0 +1,1692 @@
+{
+  "target": "protobuf-net@3.4.51",
+  "backend": "cecil",
+  "analysisMillis": 851,
+  "assemblies": [
+    "protobuf-net.Core 3.0.0.0",
+    "protobuf-net 3.0.0.0"
+  ],
+  "callGraph": {
+    "methods": 3542,
+    "edges": 16479
+  },
+  "composites": [
+    {
+      "container": "ProtoBuf.BufferExtension",
+      "component": "ProtoBuf.BufferExtension",
+      "intermediate": null,
+      "field": "Tail",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed",
+      "component": "System.Collections.IEnumerator",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Internal.KeyValuePairSerializer\u00602",
+      "component": "ProtoBuf.Serializers.ISerializer\u00601",
+      "intermediate": null,
+      "field": "_keySerializer",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Internal.KeyValuePairSerializer\u00602",
+      "component": "ProtoBuf.Serializers.ISerializer\u00601",
+      "intermediate": null,
+      "field": "_valueSerializer",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Meta.CallbackSet",
+      "component": "ProtoBuf.Meta.CallbackSet",
+      "intermediate": "ProtoBuf.Meta.MetaType",
+      "field": "metaType",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "ProtoBuf.Meta.MetaType",
+      "component": "ProtoBuf.Meta.MetaType",
+      "intermediate": null,
+      "field": "baseType",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Meta.MetaType",
+      "component": "ProtoBuf.Meta.MetaType",
+      "intermediate": "ProtoBuf.Meta.SubType",
+      "field": "_subTypes",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "ProtoBuf.Meta.MetaType",
+      "component": "ProtoBuf.Meta.MetaType",
+      "intermediate": "ProtoBuf.Meta.CallbackSet",
+      "field": "callbacks",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "ProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap4",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Meta.RuntimeTypeModel",
+      "component": "ProtoBuf.Meta.RuntimeTypeModel",
+      "intermediate": "ProtoBuf.Compiler.CompilerContextScope",
+      "field": "Scope",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "ProtoBuf.Meta.SubType",
+      "component": "ProtoBuf.Meta.SubType",
+      "intermediate": "ProtoBuf.Meta.MetaType",
+      "field": "derivedType",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "component": "ProtoBuf.Internal.Serializers.IProtoTypeSerializer",
+      "intermediate": null,
+      "field": "head",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Internal.Serializers.EnumMemberSerializer",
+      "component": "ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode",
+      "intermediate": null,
+      "field": "_tail",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Internal.Serializers.ProtoDecoratorBase",
+      "component": "ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode",
+      "intermediate": null,
+      "field": "Tail",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "component": "ProtoBuf.Internal.Serializers.IProtoTypeSerializer",
+      "intermediate": "ProtoBuf.Meta.MetaType",
+      "field": "MetaType",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "component": "ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode",
+      "intermediate": null,
+      "field": "rootTail",
+      "kind": "FIELD"
+    },
+    {
+      "container": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "component": "ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode",
+      "intermediate": null,
+      "field": "tails",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "component": "ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode",
+      "intermediate": null,
+      "field": "serializers",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "ProtoBuf.Compiler.CompilerContext",
+      "component": "ProtoBuf.Compiler.CompilerContext",
+      "intermediate": "ProtoBuf.Compiler.Local",
+      "field": "InputValue",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "ProtoBuf.Compiler.CompilerContextScope",
+      "component": "ProtoBuf.Compiler.CompilerContextScope",
+      "intermediate": "ProtoBuf.Meta.RuntimeTypeModel",
+      "field": "_model",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "ProtoBuf.Compiler.Local",
+      "component": "ProtoBuf.Compiler.Local",
+      "intermediate": "ProtoBuf.Compiler.CompilerContext",
+      "field": "ctx",
+      "kind": "INDIRECT"
+    }
+  ],
+  "compositeParamMethods": 752,
+  "traversals": [
+    {
+      "method": "\u003CProtoBuf.BufferExtension: System.Void ProtoBuf.IExtension.EndQuery(System.IO.Stream)\u003E",
+      "componentType": "ProtoBuf.BufferExtension",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "ProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed: System.Boolean MoveNext()\u003E",
+      "componentType": "ProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "ProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoReader/State: T ReadAny(ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoReader/State: T ReadWrapped(ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter: System.Void WriteWrappedCollection(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.RepeatedSerializer\u00602\u003CTCollection,TItem\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTItem\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter: System.Void WriteWrappedMap(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.MapSerializer\u00603\u003CTCollection,TKey,TValue\u003E,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.ISerializer\u00601\u003CTKey\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTValue\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter: System.Void WriteWrappedItem(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter: System.Int64 MeasureRepeated(ProtoBuf.ProtoWriter/NullProtoWriter,System.Int32,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.RepeatedSerializer\u00602\u003CTCollection,TItem\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTItem\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter: System.Int64 MeasureMap(ProtoBuf.ProtoWriter/NullProtoWriter,System.Int32,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.MapSerializer\u00603\u003CTCollection,TKey,TValue\u003E,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.ISerializer\u00601\u003CTKey\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTValue\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter: System.Int64 MeasureAny(ProtoBuf.ProtoWriter/NullProtoWriter,System.Int32,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/State: System.Void WriteWrapped(System.Int32,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/State: System.Void WriteAny(System.Int32,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/BufferWriterProtoWriter: System.Void WriteWrappedItem(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/BufferWriterProtoWriter: System.Void WriteWrappedCollection(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.RepeatedSerializer\u00602\u003CTCollection,TItem\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTItem\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/BufferWriterProtoWriter: System.Void WriteWrappedMap(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.MapSerializer\u00603\u003CTCollection,TKey,TValue\u003E,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.ISerializer\u00601\u003CTKey\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTValue\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/NullProtoWriter: System.Void WriteWrappedItem(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/NullProtoWriter: System.Void WriteWrappedCollection(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.RepeatedSerializer\u00602\u003CTCollection,TItem\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTItem\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/NullProtoWriter: System.Void WriteWrappedMap(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.MapSerializer\u00603\u003CTCollection,TKey,TValue\u003E,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.ISerializer\u00601\u003CTKey\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTValue\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.MapSerializer\u00603: System.Void WriteMap(ProtoBuf.ProtoWriter/State\u0026,System.Int32,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.ISerializer\u00601\u003CTKey\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTValue\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.MapSerializer\u00603: System.Void WriteNullWrapped(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,System.Int32,TCollection,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.ISerializer\u00601\u003CTKey\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTValue\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.MapSerializer\u00603: TCollection ReadMap(ProtoBuf.ProtoReader/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.ISerializer\u00601\u003CTKey\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTValue\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.MapSerializer\u00603: TCollection ReadNullWrapped(ProtoBuf.ProtoReader/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.SerializerFeatures,ProtoBuf.Serializers.ISerializer\u00601\u003CTKey\u003E,ProtoBuf.Serializers.ISerializer\u00601\u003CTValue\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.RepeatedSerializer\u00602: System.Void WriteNullWrapped(ProtoBuf.ProtoWriter/State\u0026,System.Int32,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.ISerializer\u00601\u003CTItem\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.RepeatedSerializer\u00602: System.Void WriteRepeated(ProtoBuf.ProtoWriter/State\u0026,System.Int32,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.ISerializer\u00601\u003CTItem\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.RepeatedSerializer\u00602: TCollection ReadNullWrapped(ProtoBuf.ProtoReader/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.ISerializer\u00601\u003CTItem\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.RepeatedSerializer\u00602: TCollection ReadRepeated(ProtoBuf.ProtoReader/State\u0026,ProtoBuf.Serializers.SerializerFeatures,TCollection,ProtoBuf.Serializers.ISerializer\u00601\u003CTItem\u003E)\u003E",
+      "componentType": "ProtoBuf.Serializers.ISerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.RepeatedSerializerStub: System.Boolean IsValidProtobufMap(ProtoBuf.Meta.RuntimeTypeModel,ProtoBuf.CompatibilityLevel,ProtoBuf.DataFormat)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Meta.MetaType AddSubType(System.Int32,System.Type,ProtoBuf.DataFormat)\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.String GetSchemaTypeName(System.Collections.Generic.HashSet\u00601\u003CSystem.Type\u003E)\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.Void .ctor(ProtoBuf.Meta.RuntimeTypeModel,System.Type,System.Reflection.MethodInfo)\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Internal.Serializers.IProtoTypeSerializer get_Serializer()\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Serializers.SerializerFeatures GetFeatures()\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Internal.Serializers.IProtoTypeSerializer BuildSerializer()\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.Void ApplyDefaultBehaviour(ProtoBuf.CompatibilityLevel)\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.Void ApplyDefaultBehaviourImpl(ProtoBuf.CompatibilityLevel)\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Meta.ValueMember ApplyDefaultBehaviour(System.Boolean,ProtoBuf.ProtoMemberAttribute)\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.Void CompileInPlace()\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.String \u003CGetSchemaTypeName\u003Eg__GetArrayName|41_1(System.Type,ProtoBuf.Meta.MetaType/\u003C\u003Ec__DisplayClass41_0\u0026)\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139: System.Boolean MoveNext()\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "ProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Void CascadeRepeated(System.Collections.Generic.List\u00601\u003CProtoBuf.Meta.MetaType\u003E,ProtoBuf.Serializers.RepeatedSerializerStub,ProtoBuf.CompatibilityLevel,ProtoBuf.DataFormat,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E,System.String)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Void CascadeDependents(System.Collections.Generic.List\u00601\u003CProtoBuf.Meta.MetaType\u003E,ProtoBuf.Meta.MetaType,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E,System.String)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Void TryGetCoreSerializer(System.Collections.Generic.List\u00601\u003CProtoBuf.Meta.MetaType\u003E,System.Type,ProtoBuf.CompatibilityLevel,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E,System.String)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Meta.MetaType get_Item(System.Type)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Meta.MetaType FindWithAmbientCompatibility(System.Type,ProtoBuf.CompatibilityLevel)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode TryGetBasicTypeSerializer(System.Type)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Int32 FindOrAddAuto(System.Type,System.Boolean,System.Boolean,System.Boolean,ProtoBuf.CompatibilityLevel)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Meta.MetaType Create(System.Type)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Object GetServicesSlow(System.Type,ProtoBuf.CompatibilityLevel)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Meta.TypeModel Compile(ProtoBuf.Meta.RuntimeTypeModel/CompilerOptions)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Serializers.RepeatedSerializerStub TryGetRepeatedProvider(System.Type,ProtoBuf.CompatibilityLevel)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Void WriteSerializers(ProtoBuf.Compiler.CompilerContextScope,System.Reflection.Emit.TypeBuilder)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.String GetSchemaTypeName(System.Collections.Generic.HashSet\u00601\u003CSystem.Type\u003E,System.Type,ProtoBuf.DataFormat,ProtoBuf.CompatibilityLevel,System.Boolean,System.Boolean,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.String GetSchemaTypeName(System.Collections.Generic.HashSet\u00601\u003CSystem.Type\u003E,System.Type,ProtoBuf.DataFormat,ProtoBuf.CompatibilityLevel,System.Boolean,System.Boolean,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E,System.String\u0026,System.Boolean)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Object \u003CGetServicesSlow\u003Eg__GetServicesImpl|88_0(ProtoBuf.Meta.RuntimeTypeModel,System.Type,ProtoBuf.CompatibilityLevel)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.ValueMember: ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode CreateMap(ProtoBuf.Serializers.RepeatedSerializerStub,ProtoBuf.Meta.RuntimeTypeModel,ProtoBuf.DataFormat,ProtoBuf.CompatibilityLevel,ProtoBuf.DataFormat,ProtoBuf.DataFormat,System.Boolean,System.Boolean,System.Boolean,System.Boolean,System.Int32,ProtoBuf.Meta.ValueMember)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.ValueMember: ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode TryGetCoreSerializer(ProtoBuf.Meta.RuntimeTypeModel,ProtoBuf.DataFormat,ProtoBuf.CompatibilityLevel,System.Type,ProtoBuf.WireType\u0026,System.Boolean,System.Boolean,System.Boolean,System.Boolean)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.ValueMember: System.Type \u003CCreateMap\u003Eg__FlattenRepeated|77_0(ProtoBuf.Meta.RuntimeTypeModel,System.Type)\u003E",
+      "componentType": "ProtoBuf.Meta.RuntimeTypeModel",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.AnyTypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.AnyTypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IDirectWriteNode.EmitDirectWrite(System.Int32,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.get_IsScalar()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: ProtoBuf.Serializers.SerializerFeatures get_Features()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.HasCallbacks(ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_IsSubType()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.CanCreateInstance()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Object ProtoBuf.Internal.Serializers.IProtoTypeSerializer.CreateInstance(ProtoBuf.ISerializationContext)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void Callback(System.Object,ProtoBuf.Meta.TypeModel/CallbackType,ProtoBuf.ISerializationContext)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Type ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_BaseType()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.get_RequiresOldValue()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.get_ReturnsValue()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Type get_ExpectedType()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_HasInheritance()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitCallback(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitCreateInstance(ProtoBuf.Compiler.CompilerContext,System.Boolean)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_ShouldEmitCreateInstance()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.CompiledSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.DefaultValueDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.DefaultValueDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Object Read(ProtoBuf.ProtoReader/State\u0026,System.Object)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.EnumMemberSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Void Write(ProtoBuf.ProtoWriter/State\u0026,System.Object)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.EnumMemberSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.EnumMemberSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.EnumMemberSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Boolean ProtoBuf.Internal.Serializers.IDirectWriteNode.CanEmitDirectWrite(ProtoBuf.WireType)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.EnumMemberSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Void ProtoBuf.Internal.Serializers.IDirectWriteNode.EmitDirectWrite(System.Int32,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.EnumMemberSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.FieldDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.FieldDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.MapDecorator\u00603: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.MapDecorator\u00603: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.MemberSpecifiedDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.MemberSpecifiedDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.PropertyDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.PropertyDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.ProtoDecoratorBase: System.Boolean get_IsScalar()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.ProtoDecoratorBase",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.ProtoDecoratorBase: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.ProtoDecoratorBase",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.ProtoDecoratorBase: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.ProtoDecoratorBase",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.RepeatedDecorator\u00602: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.RepeatedDecorator\u00602: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubTypeSerializer\u00602: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubTypeSerializer\u00602: System.Void ProtoBuf.Internal.Serializers.IDirectWriteNode.EmitDirectWrite(System.Int32,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubTypeSerializer\u00602: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubValueSerializer\u00601: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubValueSerializer\u00601: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubValueSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IDirectWriteNode.EmitDirectWrite(System.Int32,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.HasCallbacks(ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.CanCreateInstance()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_ShouldEmitCreateInstance()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitCallback(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitCreateInstance(ProtoBuf.Compiler.CompilerContext,System.Boolean)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.Callback(System.Object,ProtoBuf.Meta.TypeModel/CallbackType,ProtoBuf.ISerializationContext)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Object ProtoBuf.Internal.Serializers.IProtoTypeSerializer.CreateInstance(ProtoBuf.ISerializationContext)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SubItemSerializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void EmitWriteMessage(System.Nullable\u00601\u003CSystem.Int32\u003E,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,System.Reflection.FieldInfo,System.Boolean,System.Type)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void LoadSerializer(ProtoBuf.Compiler.CompilerContext,System.Reflection.FieldInfo,System.Type)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void EmitReadMessage(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,System.Reflection.FieldInfo,System.Type)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: T ProtoBuf.Serializers.ISerializer\u003CT\u003E.Read(ProtoBuf.ProtoReader/State\u0026,T)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Serializers.ISerializer\u003CT\u003E.Write(ProtoBuf.ProtoWriter/State\u0026,T)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Boolean get_ReturnsValue()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Boolean get_RequiresOldValue()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void Write(ProtoBuf.ProtoWriter/State\u0026,System.Object)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Object Read(ProtoBuf.ProtoReader/State\u0026,System.Object)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.SurrogateSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitCallback(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitCreateInstance(ProtoBuf.Compiler.CompilerContext,System.Boolean)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitDirectWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: T ProtoBuf.Serializers.ISerializer\u003CT\u003E.Read(ProtoBuf.ProtoReader/State\u0026,T)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void ProtoBuf.Serializers.ISerializer\u003CT\u003E.Write(ProtoBuf.ProtoWriter/State\u0026,T)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Object Read(ProtoBuf.ProtoReader/State\u0026,System.Object)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void Write(ProtoBuf.ProtoWriter/State\u0026,System.Object)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TupleSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.InheritanceTypeSerializer\u00602: System.Void EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.InheritanceTypeSerializer\u00602: System.Void EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void Write(ProtoBuf.ProtoWriter/State\u0026,T)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: T Read(ProtoBuf.ProtoReader/State\u0026,T)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.Write(ProtoBuf.ProtoWriter/State\u0026,System.Object)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Object ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.Read(ProtoBuf.ProtoReader/State\u0026,System.Object)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Boolean HasCallbacks(ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Type ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_BaseType()\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void SerializeImpl(ProtoBuf.ProtoWriter/State\u0026,T)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void DeserializeBody(ProtoBuf.ProtoReader/State\u0026,TState\u0026,ProtoBuf.Internal.Serializers.TypeSerializer\u00601/StateGetter\u00601\u003CT,TState\u003E,ProtoBuf.Internal.Serializers.TypeSerializer\u00601/StateSetter\u00601\u003CT,TState\u003E)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void WriteFieldHandler(ProtoBuf.Compiler.CompilerContext,System.Type,ProtoBuf.Compiler.Local,ProtoBuf.Compiler.CodeLabel,ProtoBuf.Compiler.CodeLabel,ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode)\u003E",
+      "componentType": "ProtoBuf.Internal.Serializers.TypeSerializer\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.UriDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.UriDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Compiler.CompilerContext: System.Void LoadSelfAsService(ProtoBuf.CompatibilityLevel,ProtoBuf.DataFormat)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Compiler.CompilerContext: System.Void WriteNullCheckedTail(System.Type,ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CProtoBuf.Compiler.CompilerContext: System.Void ReadNullCheckedTail(System.Type,ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode,ProtoBuf.Compiler.Local)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CProtoBuf.Compiler.CompilerContextScope: System.Boolean ImplementsServiceFor(ProtoBuf.CompatibilityLevel)\u003E",
+      "componentType": "ProtoBuf.Compiler.CompilerContextScope",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CProtoBuf.BufferExtension: System.Void ProtoBuf.IExtension.EndQuery(System.IO.Stream)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CProtoBuf.ExtensibleUtil/\u003C\u003Ec__DisplayClass0_0\u00601/\u003C\u003CGetExtendedValues\u003Eg__Untyped|0\u003Ed: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoReader/State: T ReadAny(ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoReader/State: T ReadWrapped(ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter: System.Void WriteWrappedItem(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter: System.Int64 MeasureAny(ProtoBuf.ProtoWriter/NullProtoWriter,System.Int32,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/State: System.Void WriteWrapped(System.Int32,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/State: System.Void WriteAny(System.Int32,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/BufferWriterProtoWriter: System.Void WriteWrappedItem(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.ProtoWriter/NullProtoWriter: System.Void WriteWrappedItem(ProtoBuf.ProtoWriter/State\u0026,ProtoBuf.Serializers.SerializerFeatures,T,ProtoBuf.Serializers.ISerializer\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.Serializers.RepeatedSerializerStub: System.Boolean IsValidProtobufMap(ProtoBuf.Meta.RuntimeTypeModel,ProtoBuf.CompatibilityLevel,ProtoBuf.DataFormat)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Meta.MetaType AddSubType(System.Int32,System.Type,ProtoBuf.DataFormat)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.Void .ctor(ProtoBuf.Meta.RuntimeTypeModel,System.Type,System.Reflection.MethodInfo)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Internal.Serializers.IProtoTypeSerializer get_Serializer()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Serializers.SerializerFeatures GetFeatures()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Internal.Serializers.IProtoTypeSerializer BuildSerializer()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.Void ApplyDefaultBehaviour(ProtoBuf.CompatibilityLevel)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.Void ApplyDefaultBehaviourImpl(ProtoBuf.CompatibilityLevel)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: ProtoBuf.Meta.ValueMember ApplyDefaultBehaviour(System.Boolean,ProtoBuf.ProtoMemberAttribute)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType: System.Void CompileInPlace()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.MetaType/\u003CGetAllGenericArguments\u003Ed__139: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Meta.MetaType get_Item(System.Type)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Meta.MetaType FindWithAmbientCompatibility(System.Type,ProtoBuf.CompatibilityLevel)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode TryGetBasicTypeSerializer(System.Type)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Int32 FindOrAddAuto(System.Type,System.Boolean,System.Boolean,System.Boolean,ProtoBuf.CompatibilityLevel)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Meta.MetaType Create(System.Type)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Object GetServicesSlow(System.Type,ProtoBuf.CompatibilityLevel)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Meta.TypeModel Compile(ProtoBuf.Meta.RuntimeTypeModel/CompilerOptions)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: ProtoBuf.Serializers.RepeatedSerializerStub TryGetRepeatedProvider(System.Type,ProtoBuf.CompatibilityLevel)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Void WriteSerializers(ProtoBuf.Compiler.CompilerContextScope,System.Reflection.Emit.TypeBuilder)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.RuntimeTypeModel: System.Object \u003CGetServicesSlow\u003Eg__GetServicesImpl|88_0(ProtoBuf.Meta.RuntimeTypeModel,System.Type,ProtoBuf.CompatibilityLevel)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.ValueMember: ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode CreateMap(ProtoBuf.Serializers.RepeatedSerializerStub,ProtoBuf.Meta.RuntimeTypeModel,ProtoBuf.DataFormat,ProtoBuf.CompatibilityLevel,ProtoBuf.DataFormat,ProtoBuf.DataFormat,System.Boolean,System.Boolean,System.Boolean,System.Boolean,System.Int32,ProtoBuf.Meta.ValueMember)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.ValueMember: ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode TryGetCoreSerializer(ProtoBuf.Meta.RuntimeTypeModel,ProtoBuf.DataFormat,ProtoBuf.CompatibilityLevel,System.Type,ProtoBuf.WireType\u0026,System.Boolean,System.Boolean,System.Boolean,System.Boolean)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Meta.ValueMember: System.Type \u003CCreateMap\u003Eg__FlattenRepeated|77_0(ProtoBuf.Meta.RuntimeTypeModel,System.Type)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.AnyTypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.AnyTypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IDirectWriteNode.EmitDirectWrite(System.Int32,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.get_IsScalar()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: ProtoBuf.Serializers.SerializerFeatures get_Features()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.HasCallbacks(ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_IsSubType()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Type ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_BaseType()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.get_RequiresOldValue()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.get_ReturnsValue()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Type get_ExpectedType()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_HasInheritance()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitCallback(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitCreateInstance(ProtoBuf.Compiler.CompilerContext,System.Boolean)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.CompiledSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_ShouldEmitCreateInstance()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.DefaultValueDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.DefaultValueDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Object Read(ProtoBuf.ProtoReader/State\u0026,System.Object)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Void Write(ProtoBuf.ProtoWriter/State\u0026,System.Object)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Boolean ProtoBuf.Internal.Serializers.IDirectWriteNode.CanEmitDirectWrite(ProtoBuf.WireType)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.EnumMemberSerializer: System.Void ProtoBuf.Internal.Serializers.IDirectWriteNode.EmitDirectWrite(System.Int32,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.FieldDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.FieldDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.MapDecorator\u00603: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.MapDecorator\u00603: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.MemberSpecifiedDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.MemberSpecifiedDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.PropertyDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.PropertyDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.ProtoDecoratorBase: System.Boolean get_IsScalar()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.ProtoDecoratorBase: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.ProtoDecoratorBase: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.RepeatedDecorator\u00602: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.RepeatedDecorator\u00602: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubTypeSerializer\u00602: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubTypeSerializer\u00602: System.Void ProtoBuf.Internal.Serializers.IDirectWriteNode.EmitDirectWrite(System.Int32,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubTypeSerializer\u00602: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubValueSerializer\u00601: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubValueSerializer\u00601: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubValueSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IDirectWriteNode.EmitDirectWrite(System.Int32,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.HasCallbacks(ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Boolean ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_ShouldEmitCreateInstance()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitCallback(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitCreateInstance(ProtoBuf.Compiler.CompilerContext,System.Boolean)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void EmitWriteMessage(System.Nullable\u00601\u003CSystem.Int32\u003E,ProtoBuf.WireType,ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,System.Reflection.FieldInfo,System.Boolean,System.Type)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void LoadSerializer(ProtoBuf.Compiler.CompilerContext,System.Reflection.FieldInfo,System.Type)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SubItemSerializer: System.Void EmitReadMessage(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,System.Reflection.FieldInfo,System.Type)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: T ProtoBuf.Serializers.ISerializer\u003CT\u003E.Read(ProtoBuf.ProtoReader/State\u0026,T)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Serializers.ISerializer\u003CT\u003E.Write(ProtoBuf.ProtoWriter/State\u0026,T)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Boolean get_ReturnsValue()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Boolean get_RequiresOldValue()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void Write(ProtoBuf.ProtoWriter/State\u0026,System.Object)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Object Read(ProtoBuf.ProtoReader/State\u0026,System.Object)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.SurrogateSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitCallback(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local,ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitCreateInstance(ProtoBuf.Compiler.CompilerContext,System.Boolean)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitDirectWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TagDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: T ProtoBuf.Serializers.ISerializer\u003CT\u003E.Read(ProtoBuf.ProtoReader/State\u0026,T)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void ProtoBuf.Serializers.ISerializer\u003CT\u003E.Write(ProtoBuf.ProtoWriter/State\u0026,T)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Object Read(ProtoBuf.ProtoReader/State\u0026,System.Object)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void Write(ProtoBuf.ProtoWriter/State\u0026,System.Object)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IProtoTypeSerializer.EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TupleSerializer\u00601: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.InheritanceTypeSerializer\u00602: System.Void EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.InheritanceTypeSerializer\u00602: System.Void EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void EmitReadRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void EmitWriteRoot(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void Write(ProtoBuf.ProtoWriter/State\u0026,T)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: T Read(ProtoBuf.ProtoReader/State\u0026,T)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.Write(ProtoBuf.ProtoWriter/State\u0026,System.Object)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Object ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.Read(ProtoBuf.ProtoReader/State\u0026,System.Object)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Boolean HasCallbacks(ProtoBuf.Meta.TypeModel/CallbackType)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Type ProtoBuf.Internal.Serializers.IProtoTypeSerializer.get_BaseType()\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void SerializeImpl(ProtoBuf.ProtoWriter/State\u0026,T)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void DeserializeBody(ProtoBuf.ProtoReader/State\u0026,TState\u0026,ProtoBuf.Internal.Serializers.TypeSerializer\u00601/StateGetter\u00601\u003CT,TState\u003E,ProtoBuf.Internal.Serializers.TypeSerializer\u00601/StateSetter\u00601\u003CT,TState\u003E)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode.EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.TypeSerializer\u00601: System.Void WriteFieldHandler(ProtoBuf.Compiler.CompilerContext,System.Type,ProtoBuf.Compiler.Local,ProtoBuf.Compiler.CodeLabel,ProtoBuf.Compiler.CodeLabel,ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.UriDecorator: System.Void EmitWrite(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Internal.Serializers.UriDecorator: System.Void EmitRead(ProtoBuf.Compiler.CompilerContext,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CProtoBuf.Compiler.CompilerContext: System.Void LoadSelfAsService(ProtoBuf.CompatibilityLevel,ProtoBuf.DataFormat)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Compiler.CompilerContext: System.Void WriteNullCheckedTail(System.Type,ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Compiler.CompilerContext: System.Void ReadNullCheckedTail(System.Type,ProtoBuf.Internal.Serializers.IRuntimeProtoSerializerNode,ProtoBuf.Compiler.Local)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CProtoBuf.Compiler.CompilerContextScope: System.Boolean ImplementsServiceFor(ProtoBuf.CompatibilityLevel)\u003E",
+      "entryPoint": "\u003CProtoBuf.ProtoReader: System.Object Merge(ProtoBuf.ProtoReader,System.Object,System.Object)\u003E",
+      "callPathLength": 14
+    }
+  ]
+}

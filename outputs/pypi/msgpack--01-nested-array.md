@@ -3,7 +3,7 @@
 - **pov**: `MessagePack/pypi/msgpack/instances/01-nested-array/pov`
 - **timestamp**: 2026-08-13T10:45:21+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/MessagePack/pypi/msgpack/.venv/bin/python`)
 
 ## trace
 
@@ -26,10 +26,10 @@ reached level 31024
 --- other exception stacktrace started here --- 
 at input level 1024 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/instances/01-nested-array/pov/main.py", line 79, in main
+  File "/Users/jens/Development/TTT2.0/experiments/MessagePack/pypi/msgpack/instances/01-nested-array/pov/main.py", line 79, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/MessagePack/pypi/msgpack/instances/01-nested-array/pov/main.py", line 22, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/MessagePack/pypi/msgpack/instances/01-nested-array/pov/main.py", line 22, in consume
     msgpack.unpackb(data)
     ~~~~~~~~~~~~~~~^^^^^^
   File "msgpack/_unpacker.pyx", line 208, in msgpack._cmsgpack.unpackb

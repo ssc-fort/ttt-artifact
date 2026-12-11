@@ -1,0 +1,1392 @@
+{
+  "target": "Handlebars.Net@2.5.0",
+  "backend": "cecil",
+  "analysisMillis": 324,
+  "assemblies": [
+    "Handlebars 2.5.0.0"
+  ],
+  "callGraph": {
+    "methods": 2673,
+    "edges": 14386
+  },
+  "composites": [
+    {
+      "container": "HandlebarsDotNet.BindingContext",
+      "component": "HandlebarsDotNet.BindingContext",
+      "intermediate": null,
+      "field": "Descriptor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.BindingContext",
+      "component": "HandlebarsDotNet.BindingContext",
+      "intermediate": null,
+      "field": "InlinePartialTemplates",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.BindingContext",
+      "component": "HandlebarsDotNet.BindingContext",
+      "intermediate": "HandlebarsDotNet.HelperOptions",
+      "field": "Helpers",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "HandlebarsDotNet.BindingContext",
+      "component": "HandlebarsDotNet.BindingContext",
+      "intermediate": "HandlebarsDotNet.BlockHelperOptions",
+      "field": "BlockHelpers",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "HandlebarsDotNet.BindingContext",
+      "component": "HandlebarsDotNet.BindingContext",
+      "intermediate": null,
+      "field": "ParentContext",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.BindingContext",
+      "component": "HandlebarsDotNet.BindingContext",
+      "intermediate": null,
+      "field": "Root",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.BlockHelperOptions",
+      "component": "HandlebarsDotNet.BlockHelperOptions",
+      "intermediate": "HandlebarsDotNet.BindingContext",
+      "field": "Frame",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "HandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "source",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__source",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.HelperOptions",
+      "component": "HandlebarsDotNet.HelperOptions",
+      "intermediate": "HandlebarsDotNet.BindingContext",
+      "field": "Frame",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "HandlebarsDotNet.TextEncoderWrapper",
+      "component": "HandlebarsDotNet.ITextEncoder",
+      "intermediate": null,
+      "field": "_underlyingEncoder",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.ObjectDescriptors.ObjectDescriptor",
+      "component": "HandlebarsDotNet.ObjectDescriptors.ObjectDescriptor",
+      "intermediate": null,
+      "field": "GetProperties",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory",
+      "component": "HandlebarsDotNet.ObjectDescriptors.IObjectDescriptorProvider",
+      "intermediate": null,
+      "field": "_providers",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory",
+      "component": "HandlebarsDotNet.ObjectDescriptors.IObjectDescriptorProvider",
+      "intermediate": null,
+      "field": "_observer",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.MemberAccessors.MergedMemberAccessor",
+      "component": "HandlebarsDotNet.MemberAccessors.IMemberAccessor",
+      "intermediate": null,
+      "field": "_accessors",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "HandlebarsDotNet.Iterators.DynamicObjectIterator",
+      "component": "HandlebarsDotNet.Iterators.IIterator",
+      "intermediate": "HandlebarsDotNet.ObjectDescriptors.ObjectDescriptor",
+      "field": "_descriptor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "HandlebarsDotNet.Iterators.ObjectIterator",
+      "component": "HandlebarsDotNet.Iterators.IIterator",
+      "intermediate": "HandlebarsDotNet.ObjectDescriptors.ObjectDescriptor",
+      "field": "_descriptor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "HandlebarsDotNet.IO.FormatterProvider",
+      "component": "HandlebarsDotNet.IO.IFormatterProvider",
+      "intermediate": null,
+      "field": "_formatterProviders",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.BlockAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.BlockAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.BlockAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.ExpressionScopeConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.ExpressionScopeConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.ExpressionScopeConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HashParameterConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HashParameterConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HashParameterConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HashParametersAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HashParametersAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HashParametersAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HelperArgumentAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HelperArgumentAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HelperArgumentAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HelperConverter/\u003CConvertTokens\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HelperConverter/\u003CConvertTokens\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.HelperConverter/\u003CConvertTokens\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.InverseSeparatorConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.InverseSeparatorConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.PartialConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.PartialConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.PartialConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectParameters\u003Ed__5",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectParameters\u003Ed__5",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap3",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": "HandlebarsDotNet.Compiler.HelperExpression",
+      "field": "helperExpression",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.SubExpressionConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.SubExpressionConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__sequence",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Compiler.SubExpressionConverter/\u003CConvertTokens\u003Ed__3",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "enumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Collections.CascadeIndex\u00603",
+      "component": "HandlebarsDotNet.Collections.IReadOnlyIndexed\u00602",
+      "intermediate": null,
+      "field": "Outer",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "outerEnumerator",
+      "kind": "FIELD"
+    },
+    {
+      "container": "HandlebarsDotNet.Collections.ImmutableStack\u00601/Node",
+      "component": "HandlebarsDotNet.Collections.ImmutableStack\u00601/Node",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 604,
+  "traversals": [
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions: System.Boolean IsOneOf(System.Collections.Generic.IEnumerable\u00601\u003CTSource\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions: System.Boolean IsMultiple(System.Collections.Generic.IEnumerable\u00601\u003CT\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.TextEncoderWrapper: System.Void Encode(System.Text.StringBuilder,System.IO.TextWriter)\u003E",
+      "componentType": "HandlebarsDotNet.TextEncoderWrapper",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.TextEncoderWrapper: System.Void Encode(System.String,System.IO.TextWriter)\u003E",
+      "componentType": "HandlebarsDotNet.TextEncoderWrapper",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.TextEncoderWrapper: System.Void Encode(T,System.IO.TextWriter)\u003E",
+      "componentType": "HandlebarsDotNet.TextEncoderWrapper",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.LayoutViewModel/Iterator: System.Void Iterate(HandlebarsDotNet.EncodedTextWriter\u0026,HandlebarsDotNet.BindingContext,HandlebarsDotNet.PathStructure.ChainSegment[],System.Object,HandlebarsDotNet.Compiler.TemplateDelegate,HandlebarsDotNet.Compiler.TemplateDelegate)\u003E",
+      "componentType": "HandlebarsDotNet.BindingContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.LayoutViewModel/Iterator: System.Void HandlebarsDotNet.Iterators.IIterator.Iterate(HandlebarsDotNet.EncodedTextWriter\u0026 modreq(System.Runtime.InteropServices.InAttribute),HandlebarsDotNet.BindingContext,HandlebarsDotNet.PathStructure.ChainSegment[],System.Object,HandlebarsDotNet.Compiler.TemplateDelegate,HandlebarsDotNet.Compiler.TemplateDelegate)\u003E",
+      "componentType": "HandlebarsDotNet.BindingContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory: System.Void OnCompleted()\u003E",
+      "componentType": "HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory: System.Void OnError(System.Exception)\u003E",
+      "componentType": "HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.MemberAccessors.MergedMemberAccessor: System.Boolean TryGetValue(System.Object,HandlebarsDotNet.PathStructure.ChainSegment,System.Object\u0026)\u003E",
+      "componentType": "HandlebarsDotNet.MemberAccessors.MergedMemberAccessor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.FunctionBuilder: Expressions.Shortcuts.ExpressionContainer\u00601\u003CHandlebarsDotNet.Compiler.TemplateDelegate\u003E CreateExpression(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E,HandlebarsDotNet.Compiler.CompilationContext,System.Collections.Generic.IReadOnlyList\u00601\u003CHandlebarsDotNet.Compiler.DecoratorDefinition\u003E\u0026)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.FunctionBuilder: HandlebarsDotNet.Compiler.TemplateDelegate Compile(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E,HandlebarsDotNet.Compiler.CompilationContext,System.Collections.Generic.IReadOnlyList\u00601\u003CHandlebarsDotNet.Compiler.DecoratorDefinition\u003E\u0026)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockAccumulator: System.Linq.Expressions.Expression AccumulateBlock(System.Linq.Expressions.Expression,System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E,HandlebarsDotNet.Compiler.BlockAccumulatorContext)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockAccumulator: System.Linq.Expressions.Expression AccumulateChainedElse(System.Linq.Expressions.Expression,HandlebarsDotNet.Compiler.BlockAccumulatorContext,HandlebarsDotNet.Compiler.HelperExpression,System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.HelperExpression",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockAccumulator/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.BlockAccumulator/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.ConditionalBlockAccumulatorContext: System.Linq.Expressions.Expression SinglifyExpressions(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockParamsConverter: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E ConvertTokens(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.ExpressionScopeConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.ExpressionScopeConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.ExpressionScopeConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParameterConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParameterConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.HashParameterConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParametersAccumulator: System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.Linq.Expressions.Expression\u003E AccumulateParameters(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E,System.Boolean\u0026)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParametersAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParametersAccumulator/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.HashParametersAccumulator/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperArgumentAccumulator: System.Collections.Generic.List\u00601\u003CSystem.Linq.Expressions.Expression\u003E AccumulateArguments(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperArgumentAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperArgumentAccumulator/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.HelperArgumentAccumulator/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperConverter: System.Boolean IsUnregisteredBlockHelperName(System.String,System.Boolean,System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperConverter/\u003CConvertTokens\u003Ed__4: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.HelperConverter/\u003CConvertTokens\u003Ed__4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PartialConverter: System.Collections.Generic.List\u00601\u003CSystem.Linq.Expressions.Expression\u003E AccumulateArguments(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PartialConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PartialConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.PartialConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectParameters\u003Ed__5: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectParameters\u003Ed__5",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.SubExpressionConverter: HandlebarsDotNet.SubExpressionExpression BuildSubExpression(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.SubExpressionConverter: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E AccumulateSubExpression(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.SubExpressionConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerator\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.SubExpressionConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.SubExpressionConverter/\u003CConvertTokens\u003Ed__3",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockHelperFunctionBinder/\u003C\u003Ec__DisplayClass6_0: System.Linq.Expressions.Expression \u003CVisitBlockHelperExpression\u003Eg__BindByRef|3(HandlebarsDotNet.PathStructure.PathInfo,HandlebarsDotNet.Runtime.Ref\u00601\u003CHandlebarsDotNet.Helpers.IHelperDescriptor\u00601\u003CHandlebarsDotNet.BlockHelperOptions\u003E\u003E)\u003E",
+      "componentType": "HandlebarsDotNet.BlockHelperOptions",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.DecoratorDefinitionsExtensions/\u003C\u003Ec__DisplayClass0_0: HandlebarsDotNet.Compiler.TemplateDelegate \u003CCompile\u003Eb__0(HandlebarsDotNet.EncodedTextWriter,HandlebarsDotNet.BindingContext,HandlebarsDotNet.Compiler.TemplateDelegate)\u003E",
+      "componentType": "HandlebarsDotNet.BindingContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.FunctionBinderHelpers: Expressions.Shortcuts.ExpressionContainer\u00601\u003CHandlebarsDotNet.Arguments\u003E CreateArguments(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E,HandlebarsDotNet.Compiler.CompilationContext)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HandlebarsExpressionVisitor: System.Linq.Expressions.Expression VisitHelperExpression(HandlebarsDotNet.Compiler.HelperExpression)\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.HelperExpression",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HandlebarsExpressionVisitor: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E VisitExpressionList(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperFunctionBinder: System.Linq.Expressions.Expression VisitHelperExpression(HandlebarsDotNet.Compiler.HelperExpression)\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.HelperExpression",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperFunctionBinder: HandlebarsDotNet.Compiler.DecoratorDefinition VisitDecoratorExpression(HandlebarsDotNet.Compiler.HelperExpression)\u003E",
+      "componentType": "HandlebarsDotNet.Compiler.HelperExpression",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Void AddOrReplace(TKey\u0026,TValue\u0026)\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: HandlebarsDotNet.Collections.DictionarySlim\u00603\u003CTKey,TValue,TComparer\u003E BeginScope()\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Boolean ContainsKey(TKey\u0026)\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Boolean TryGetValue(TKey\u0026,TValue\u0026)\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Void HandlebarsDotNet.Collections.IIndexed\u003CTKey,TValue\u003E.AddOrReplace(TKey\u0026 modreq(System.Runtime.InteropServices.InAttribute),TValue\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Boolean HandlebarsDotNet.Collections.IReadOnlyIndexed\u003CTKey,TValue\u003E.ContainsKey(TKey\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Boolean HandlebarsDotNet.Collections.IReadOnlyIndexed\u003CTKey,TValue\u003E.TryGetValue(TKey\u0026 modreq(System.Runtime.InteropServices.InAttribute),TValue\u0026)\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21: System.Boolean MoveNext()\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "HandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CExpressions.Shortcuts.ExpressionUtils: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E ReplaceParameters(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E,System.Collections.Generic.IList\u00601\u003CSystem.Linq.Expressions.Expression\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IEnumerable\u00601",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions: System.Boolean IsOneOf(System.Collections.Generic.IEnumerable\u00601\u003CTSource\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions: System.Boolean IsMultiple(System.Collections.Generic.IEnumerable\u00601\u003CT\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CAppend\u003Ed__4\u00602: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.EnumerableExtensions/\u003CApplyOn\u003Ed__3\u00602: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.MemberAccessors.MergedMemberAccessor: System.Boolean TryGetValue(System.Object,HandlebarsDotNet.PathStructure.ChainSegment,System.Object\u0026)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.FunctionBuilder: Expressions.Shortcuts.ExpressionContainer\u00601\u003CHandlebarsDotNet.Compiler.TemplateDelegate\u003E CreateExpression(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E,HandlebarsDotNet.Compiler.CompilationContext,System.Collections.Generic.IReadOnlyList\u00601\u003CHandlebarsDotNet.Compiler.DecoratorDefinition\u003E\u0026)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.FunctionBuilder: HandlebarsDotNet.Compiler.TemplateDelegate Compile(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E,HandlebarsDotNet.Compiler.CompilationContext,System.Collections.Generic.IReadOnlyList\u00601\u003CHandlebarsDotNet.Compiler.DecoratorDefinition\u003E\u0026)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockAccumulator: System.Linq.Expressions.Expression AccumulateBlock(System.Linq.Expressions.Expression,System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E,HandlebarsDotNet.Compiler.BlockAccumulatorContext)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockAccumulator: System.Linq.Expressions.Expression AccumulateChainedElse(System.Linq.Expressions.Expression,HandlebarsDotNet.Compiler.BlockAccumulatorContext,HandlebarsDotNet.Compiler.HelperExpression,System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockAccumulator/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.ConditionalBlockAccumulatorContext: System.Linq.Expressions.Expression SinglifyExpressions(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockParamsConverter: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E ConvertTokens(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.CommentAndLayoutConverter/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.ExpressionScopeConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.ExpressionScopeConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParameterConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParameterConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParametersAccumulator: System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.Linq.Expressions.Expression\u003E AccumulateParameters(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E,System.Boolean\u0026)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParametersAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HashParametersAccumulator/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperArgumentAccumulator: System.Collections.Generic.List\u00601\u003CSystem.Linq.Expressions.Expression\u003E AccumulateArguments(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperArgumentAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperArgumentAccumulator/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperConverter: System.Boolean IsUnregisteredBlockHelperName(System.String,System.Boolean,System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperConverter/\u003CConvertTokens\u003Ed__4: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.LiteralConverter/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PartialConverter: System.Collections.Generic.List\u00601\u003CSystem.Linq.Expressions.Expression\u003E AccumulateArguments(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PartialConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PartialConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.PathConverter/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectBody\u003Ed__6: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CCollectParameters\u003Ed__5: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.RawHelperAccumulator/\u003CHandleRawStart\u003Ed__4: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.StaticConverter/\u003CConvertTokens\u003Ed__3: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.SubExpressionConverter: HandlebarsDotNet.SubExpressionExpression BuildSubExpression(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.SubExpressionConverter: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E AccumulateSubExpression(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.SubExpressionConverter: System.Object GetNext(System.Collections.Generic.IEnumerator\u00601\u003CSystem.Object\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.SubExpressionConverter/\u003CConvertTokens\u003Ed__3: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.BlockHelperFunctionBinder/\u003C\u003Ec__DisplayClass6_0: System.Linq.Expressions.Expression \u003CVisitBlockHelperExpression\u003Eg__BindByRef|3(HandlebarsDotNet.PathStructure.PathInfo,HandlebarsDotNet.Runtime.Ref\u00601\u003CHandlebarsDotNet.Helpers.IHelperDescriptor\u00601\u003CHandlebarsDotNet.BlockHelperOptions\u003E\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.DecoratorDefinitionsExtensions/\u003C\u003Ec__DisplayClass0_0: HandlebarsDotNet.Compiler.TemplateDelegate \u003CCompile\u003Eb__0(HandlebarsDotNet.EncodedTextWriter,HandlebarsDotNet.BindingContext,HandlebarsDotNet.Compiler.TemplateDelegate)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.FunctionBinderHelpers: Expressions.Shortcuts.ExpressionContainer\u00601\u003CHandlebarsDotNet.Arguments\u003E CreateArguments(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E,HandlebarsDotNet.Compiler.CompilationContext)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HandlebarsExpressionVisitor: System.Linq.Expressions.Expression VisitHelperExpression(HandlebarsDotNet.Compiler.HelperExpression)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HandlebarsExpressionVisitor: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E VisitExpressionList(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperFunctionBinder: System.Linq.Expressions.Expression VisitHelperExpression(HandlebarsDotNet.Compiler.HelperExpression)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Compiler.HelperFunctionBinder: HandlebarsDotNet.Compiler.DecoratorDefinition VisitDecoratorExpression(HandlebarsDotNet.Compiler.HelperExpression)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Void AddOrReplace(TKey\u0026,TValue\u0026)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: HandlebarsDotNet.Collections.DictionarySlim\u00603\u003CTKey,TValue,TComparer\u003E BeginScope()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Boolean ContainsKey(TKey\u0026)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Boolean TryGetValue(TKey\u0026,TValue\u0026)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Void HandlebarsDotNet.Collections.IIndexed\u003CTKey,TValue\u003E.AddOrReplace(TKey\u0026 modreq(System.Runtime.InteropServices.InAttribute),TValue\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Boolean HandlebarsDotNet.Collections.IReadOnlyIndexed\u003CTKey,TValue\u003E.ContainsKey(TKey\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603: System.Boolean HandlebarsDotNet.Collections.IReadOnlyIndexed\u003CTKey,TValue\u003E.TryGetValue(TKey\u0026 modreq(System.Runtime.InteropServices.InAttribute),TValue\u0026)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003CGetEnumerator\u003Ed__19: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHandlebarsDotNet.Collections.CascadeIndex\u00603/\u003COuterEnumerable\u003Ed__21: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CExpressions.Shortcuts.ExpressionUtils: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E ReplaceParameters(System.Collections.Generic.IEnumerable\u00601\u003CSystem.Linq.Expressions.Expression\u003E,System.Collections.Generic.IList\u00601\u003CSystem.Linq.Expressions.Expression\u003E)\u003E",
+      "entryPoint": "\u003CHandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate\u00603\u003CSystem.IO.TextWriter,System.Object,System.Object\u003E Compile(System.IO.TextReader)\u003E",
+      "callPathLength": 10
+    }
+  ]
+}

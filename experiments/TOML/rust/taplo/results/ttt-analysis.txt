@@ -1,0 +1,274 @@
+crate taplo
+
+TOPOLOGY: types that can contain themselves
+  dom::node::nodes::KeyInner
+      via errors: util::shared::Shared<std::vec::Vec<dom::error::Error>> -> dom::error::Error
+      drop: compiler-generated, recursive
+  dom::node::nodes::Key
+      via inner: std::sync::Arc<dom::node::nodes::KeyInner> -> dom::node::nodes::KeyInner
+      drop: compiler-generated, recursive
+      returned by public: <dom::node::nodes::Key as dom::from_syntax::FromSyntax>::from_syntax, <dom::node::nodes::Key as std::clone::Clone>::clone, <dom::node::nodes::Key as std::convert::From<dom::node::nodes::KeyInner>>::from, <dom::node::nodes::Key as std::convert::From<S>>::from, dom::node::nodes::Key::new (+1 more in the json)
+  dom::error::Error
+      via ConflictingKeys.key: dom::node::nodes::Key -> dom::node::nodes::Key
+      via ConflictingKeys.other: dom::node::nodes::Key -> dom::node::nodes::Key
+      via ExpectedTable.not_table: dom::node::nodes::Key -> dom::node::nodes::Key
+      via ExpectedTable.required_by: dom::node::nodes::Key -> dom::node::nodes::Key
+      via ExpectedArrayOfTables.not_array_of_tables: dom::node::nodes::Key -> dom::node::nodes::Key
+      via ExpectedArrayOfTables.required_by: dom::node::nodes::Key -> dom::node::nodes::Key
+      drop: compiler-generated, recursive
+      returned by public: <dom::error::Error as std::clone::Clone>::clone, <dom::error::Error as std::convert::From<dom::error::QueryError>>::from, <dom::node::nodes::Table as dom::node::DomNode>::errors, <dom::node::nodes::Table as dom::node::DomNode>::validate_node, <dom::node::nodes::Key as dom::node::DomNode>::errors (+21 more in the json)
+  dom::node::nodes::ArrayInner
+      via items: util::shared::Shared<std::vec::Vec<dom::node::Node>> -> dom::node::Node
+      drop: compiler-generated, recursive
+  dom::node::nodes::Array
+      via inner: std::sync::Arc<dom::node::nodes::ArrayInner> -> dom::node::nodes::ArrayInner
+      drop: compiler-generated, recursive
+      returned by public: <dom::node::nodes::Array as dom::from_syntax::FromSyntax>::from_syntax, <dom::node::nodes::Array as std::clone::Clone>::clone, <dom::node::nodes::Array as std::convert::From<dom::node::nodes::ArrayInner>>::from, dom::node::Node::as_array, dom::node::Node::try_into_array
+  dom::node::nodes::Table
+      via inner: std::sync::Arc<dom::node::nodes::TableInner> -> dom::node::nodes::TableInner
+      drop: compiler-generated, recursive
+      returned by public: <dom::node::nodes::Table as dom::from_syntax::FromSyntax>::from_syntax, <dom::node::nodes::Table as std::clone::Clone>::clone, <dom::node::nodes::Table as std::convert::From<dom::node::nodes::TableInner>>::from, dom::node::Node::as_table, dom::node::Node::try_into_table
+  dom::node::Node
+      via Table.0: dom::node::nodes::Table -> dom::node::nodes::Table
+      via Array.0: dom::node::nodes::Array -> dom::node::nodes::Array
+      drop: compiler-generated, recursive
+      returned by public: dom::serde::<impl serde::Deserialize<'de> for dom::node::Node>::deserialize, <dom::node::Node as dom::from_syntax::FromSyntax>::from_syntax, <dom::KeyOrIndex as dom::index::Index>::index_into, <usize as dom::index::Index>::index_into, <str as dom::index::Index>::index_into (+25 more in the json)
+  dom::Entries
+      via lookup: ahash::AHashMap<dom::node::nodes::Key, dom::node::Node> -> dom::node::Node
+      via all: std::vec::Vec<(dom::node::nodes::Key, dom::node::Node)> -> dom::node::Node
+      drop: compiler-generated, recursive
+      returned by public: dom::node::nodes::Table::entries, <dom::Entries as std::clone::Clone>::clone, <dom::Entries as std::default::Default>::default, <dom::Entries as std::iter::FromIterator<(dom::node::nodes::Key, dom::node::Node)>>::from_iter
+  dom::node::nodes::TableInner
+      via entries: util::shared::Shared<dom::Entries> -> dom::Entries
+      drop: compiler-generated, recursive
+  formatter::OptionParseError
+      via InvalidValue.error: std::boxed::Box<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)> -> formatter::OptionParseError
+      drop: compiler-generated, recursive
+      returned by public: formatter::Options::update_from_str
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: dom::serde::<impl serde::Serialize for dom::node::Node>::serialize passes a part of its argument to dom::serde::<impl serde::Serialize for dom::node::Node>::serialize
+      trigger (input-taking entry): dom::serde::<impl serde::Serialize for dom::node::Node>::serialize
+      dom::serde::<impl serde::Serialize for dom::node::Node>::serialize  (src/dom/serde.rs:13-53)
+          recurses at  src/dom/serde.rs:24  map.serialize_entry(key.value(), entry)
+  #2 [A: child-passing traversal]
+      evidence: dom::node::Node::collect_flat passes a part of its argument to dom::node::Node::collect_flat
+      trigger (input-taking entry): dom::rewrite::Rewrite::add -> dom::node::Node::find_all_matches -> dom::node::Node::flat_iter_impl -> dom::node::Node::collect_flat
+      dom::node::Node::collect_flat  (src/dom/node.rs:350-370)
+          recurses at  src/dom/node.rs:356  entry.collect_flat(parent.join(key.clone()), all)
+          recurses at  src/dom/node.rs:363  item.collect_flat(parent.join(idx), all)
+  #3 [A: child-passing traversal]
+      evidence: dom::node::Node::text_ranges passes a part of its argument to dom::node::Node::text_ranges
+      trigger (input-taking entry): formatter::format_with_path_scopes -> dom::node::Node::text_ranges
+      dom::node::Node::text_ranges  (src/dom/node.rs:247-294)
+          recurses at  src/dom/node.rs:257  entry.text_ranges(true)
+          recurses at  src/dom/node.rs:273  item.text_ranges(true)
+  #4 [A: child-passing traversal]
+      evidence: dom::to_toml::<impl dom::node::Node>::to_toml_impl passes a part of its argument to dom::to_toml::<impl dom::node::Node>::to_toml_impl
+      trigger (input-taking entry): dom::to_toml::<impl dom::node::Node>::to_toml_fmt -> dom::to_toml::<impl dom::node::Node>::to_toml_impl
+      dom::to_toml::<impl dom::node::Node>::to_toml_impl  (src/dom/to_toml.rs:26-184)
+          recurses at  src/dom/to_toml.rs:65  node.to_toml_impl(f, key.clone().into(), true, false, prefer_single_quote)
+          recurses at  src/dom/to_toml.rs:88  node.to_toml_impl( f, key.clone().into(), false, false, prefer_single_quote, )
+          recurses at  src/dom/to_toml.rs:105  node.to_toml_impl( f, parent_keys.join(key.clone()), false, false, prefer_single_quote, )
+          recurses at  src/dom/to_toml.rs:131  node.to_toml_impl(f, Keys::empty(), true, false, prefer_single_quote)
+          recurses at  src/dom/to_toml.rs:143  node.to_toml_impl( f, parent_keys.clone(), false, true, prefer_single_quote, )
+          in callee    <dom::node::nodes::DateTimeValue as std::fmt::Display>::fmt  src/dom/node/nodes.rs:733  dt.time().nanosecond() > 0
+          in callee    <dom::node::nodes::DateTimeValue as std::fmt::Display>::fmt  src/dom/node/nodes.rs:747  time.nanosecond() > 0
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): util::escape::unescape -> <util::escape::Escape as logos::Logos<'s>>::lex -> <util::escape::Escape as logos::Logos<'s>>::lex::goto108 -> <util::escape::Escape as logos::Logos<'s>>::lex::goto107_at1_with2 -> <util::escape::Escape as logos::Logos<'s>>::lex::goto54_ctx3_x -> <util::escape::Escape as logos::Logos<'s>>::lex::goto53_at1_ctx3_x
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto53_at1_ctx3_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto55_ctx3_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto51_at2_ctx3_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto52_at2_ctx3_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto50_at1_ctx3_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto49_at1_ctx3_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto46_ctx3_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto48_at1_ctx3_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      (+1 more functions in the json)
+          in callee    <util::escape::Escape as logos::Logos<'s>>::lex::pattern0  src/util/escape.rs:14  Logos
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): util::escape::unescape -> <util::escape::Escape as logos::Logos<'s>>::lex -> <util::escape::Escape as logos::Logos<'s>>::lex::goto108 -> <util::escape::Escape as logos::Logos<'s>>::lex::goto107_at1_with2 -> <util::escape::Escape as logos::Logos<'s>>::lex::goto86_ctx78_x -> <util::escape::Escape as logos::Logos<'s>>::lex::goto53_at1_ctx78_x
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto53_at1_ctx78_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto55_ctx78_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto51_at2_ctx78_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto52_at2_ctx78_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto50_at1_ctx78_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto49_at1_ctx78_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto46_ctx78_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+      <util::escape::Escape as logos::Logos<'s>>::lex::goto48_at1_ctx78_x  (src/util/escape.rs:14-14)
+          recurses at  src/util/escape.rs:14  Logos
+          in callee    <util::escape::Escape as logos::Logos<'s>>::lex::pattern0  src/util/escape.rs:14  Logos
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5_ctx4_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto6_at1_ctx4_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto6_at1_ctx4_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5_ctx4_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5270_ctx12_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5270_ctx12_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5741_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5295_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5298_ctx48_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5298_ctx48_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5741_ctx29_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5741_ctx29_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5781_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5778_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5774_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5768_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5769_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5767_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5764_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5765_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5759_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5753_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5350_at1_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5351_at2_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5352_at3_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5353_at5_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5354_at6_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5355_at8_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5356_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5358_at1_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5359_ctx2029_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5366_at1_ctx2029_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5367_at2_ctx2029_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5367_at2_ctx2029_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5368_at2_ctx2029_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5366_at1_ctx2029_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5362_at1_ctx2029_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5371_at1_ctx2029_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5360_at1_ctx2029_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5361_at1_ctx2029_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5375_at3_ctx2029_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      (+21 more functions in the json)
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5293_ctx12_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5294_ctx29_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5294_ctx29_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5742_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5743_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5713_at1_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5093_at2_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4926_at3_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4925_at5_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4758_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4755_at1_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4588_ctx4587_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4656_at1_ctx4587_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4652_at2_ctx4587_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4652_at2_ctx4587_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4656_at1_ctx4587_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4736_at2_ctx4587_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4655_at2_ctx4587_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4663_at2_ctx4587_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4752_at2_ctx4587_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4591_at3_ctx4587_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto4589_at3_ctx4587_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      (+21 more functions in the json)
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5289_at1 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5290_ctx29_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5290_ctx29_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #15 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5739_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5283_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5284_ctx37_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5284_ctx37_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5739_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5287_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5288_ctx41_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5288_ctx41_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #17 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5739_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5279_ctx29_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5280_ctx33_x
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5280_ctx33_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+  #18 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <dom::Keys as std::str::FromStr>::from_str -> parser::Parser::<'p>::new -> <syntax::SyntaxKind as logos::Logos<'s>>::lex -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5782 -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5274_ctx25_x -> <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto27_ctx25_x -> syntax::lex_multi_line_string_literal
+      syntax::lex_multi_line_string_literal  (src/syntax.rs:230-277)
+          recurses at  src/syntax.rs:231  lex.remainder()
+          recurses at  src/syntax.rs:245  lex.bump(total_len)
+          recurses at  src/syntax.rs:272  lex.bump(total_len)
+          condition    src/syntax.rs:248  quote_count > 4
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto27_ctx25_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      syntax::lex_string_literal  (src/syntax.rs:215-228)
+          recurses at  src/syntax.rs:216  lex.remainder()
+          recurses at  src/syntax.rs:223  lex.bump(total_len)
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto25_ctx25_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto5274_ctx25_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      syntax::lex_multi_line_string  (src/syntax.rs:153-213)
+          recurses at  src/syntax.rs:154  lex.remainder()
+          recurses at  src/syntax.rs:174  lex.bump(total_len)
+          recurses at  src/syntax.rs:208  lex.bump(total_len)
+          condition    src/syntax.rs:170  quote_count >= 6
+          condition    src/syntax.rs:204  quote_count >= 6
+      <syntax::SyntaxKind as logos::Logos<'s>>::lex::goto23_ctx21_x  (src/syntax.rs:8-8)
+          recurses at  src/syntax.rs:8  Logos
+      syntax::lex_string  (src/syntax.rs:129-151)
+          recurses at  src/syntax.rs:130  lex.remainder()
+          recurses at  src/syntax.rs:144  lex.bump(total_len)
+      (+4 more functions in the json)
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): formatter::format -> formatter::format_impl -> formatter::format_root -> formatter::add_entries -> formatter::format_value -> formatter::format_array
+      formatter::format_array  (src/formatter/mod.rs:952-1166)
+          recurses at  src/formatter/mod.rs:1048  format_value(n, options, &inner_context)
+          condition    src/formatter/mod.rs:1054  node_index < node_count - 1
+          condition    src/formatter/mod.rs:1112  newline_count > 1
+      formatter::format_entry  (src/formatter/mod.rs:747-787)
+          recurses at  src/formatter/mod.rs:759  format_value(n, options, context)
+      formatter::format_inline_table  (src/formatter/mod.rs:855-942)
+          recurses at  src/formatter/mod.rs:902  format_entry(child, options, context)
+      formatter::format_value  (src/formatter/mod.rs:804-853)
+          recurses at  src/formatter/mod.rs:824  format_inline_table(n, options, context)
+          recurses at  src/formatter/mod.rs:811  format_array(n, options, context)
+          in callee    <syntax::Lang as rowan::Language>::kind_from_raw  src/syntax.rs:117  raw.0 <= SyntaxKind::ROOT as u16
+  #20 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::parse -> parser::Parser::<'p>::parse -> parser::Parser::<'p>::parse_root -> parser::Parser::<'p>::parse_entry -> parser::Parser::<'p>::parse_value -> parser::Parser::<'p>::parse_array
+      parser::Parser::<'p>::parse_array  (src/parser/mod.rs:853-896)
+          recurses at  src/parser/mod.rs:887  self.parse_value()
+      parser::Parser::<'p>::parse_inline_table  (src/parser/mod.rs:788-851)
+          recurses at  src/parser/mod.rs:842  self.parse_entry()
+      parser::Parser::<'p>::parse_value  (src/parser/mod.rs:591-786)
+          recurses at  src/parser/mod.rs:774  self.parse_array()
+          recurses at  src/parser/mod.rs:777  self.parse_inline_table()
+      parser::Parser::<'p>::parse_entry  (src/parser/mod.rs:427-433)
+          recurses at  src/parser/mod.rs:430  self.parse_value()
+  #21 [A: child-passing traversal]
+      evidence: dom::node::nodes::Table::add_entry::{closure#0} passes a part of its argument to dom::node::nodes::Table::add_entry
+      trigger (public entry): <dom::node::nodes::Table as dom::from_syntax::FromSyntax>::from_syntax -> dom::node::nodes::Table::add_entry -> dom::node::nodes::Table::add_entry::{closure#0}
+      dom::node::nodes::Table::add_entry::{closure#0}  (src/dom/node/nodes.rs:88-118)
+          recurses at  src/dom/node/nodes.rs:103  existing_table.add_entry(k.clone(), n.clone())
+      dom::node::nodes::Table::add_entry  (src/dom/node/nodes.rs:87-119)
+  #22 [A: child-passing traversal]
+      evidence: dom::node::Node::validate_all_impl passes a part of its argument to dom::node::Node::validate_all_impl
+      trigger (public entry): dom::node::Node::validate -> dom::node::Node::validate_all_impl
+      dom::node::Node::validate_all_impl  (src/dom/node.rs:372-430)
+          recurses at  src/dom/node.rs:384  entry.validate_all_impl(errors)
+  #23 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <dom::node::nodes::Table as dom::from_syntax::FromSyntax>::from_syntax -> dom::from_syntax::root_from_syntax
+      dom::from_syntax::root_from_syntax  (src/dom/from_syntax.rs:460-614)
+          recurses at  src/dom/from_syntax.rs:504  Table::from_syntax(child.into())
+          recurses at  src/dom/from_syntax.rs:546  Table::from_syntax(child.clone().into())
+      <dom::node::nodes::Table as dom::from_syntax::FromSyntax>::from_syntax  (src/dom/from_syntax.rs:50-98)
+          recurses at  src/dom/from_syntax.rs:53  root_from_syntax(syntax)
+          in callee    <syntax::Lang as rowan::Language>::kind_from_raw  src/syntax.rs:117  raw.0 <= SyntaxKind::ROOT as u16
+  #24 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <dom::node::Node as dom::from_syntax::FromSyntax>::from_syntax
+      <dom::node::Node as dom::from_syntax::FromSyntax>::from_syntax  (src/dom/from_syntax.rs:22-46)
+          recurses at  src/dom/from_syntax.rs:26  Node::from_syntax(child)
+          in callee    <syntax::Lang as rowan::Language>::kind_from_raw  src/syntax.rs:117  raw.0 <= SyntaxKind::ROOT as u16
+  #25 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): util::syntax::add_all
+      util::syntax::add_all  (src/util/syntax.rs:5-16)
+          recurses at  src/util/syntax.rs:10  add_all(n, builder)
+          in callee    <syntax::Lang as rowan::Language>::kind_from_raw  src/syntax.rs:117  raw.0 <= SyntaxKind::ROOT as u16

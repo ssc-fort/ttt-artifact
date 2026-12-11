@@ -25,16 +25,16 @@ timeout reached
 --- other exception stacktrace started here --- 
 at input level 5 (consumption)
 ReferenceError: Excessive alias count indicates a resource exhaustion attack
-    at Alias.toJSON ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/Alias.js:76:23)
-    at Object.toJS ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/toJS.js:22:26)
-    at Object.addPairToJSMap ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/addPairToJSMap.js:25:34)
-    at YAMLMap.toJSON ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/YAMLMap.js:124:28)
-    at Object.toJS ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/toJS.js:22:26)
-    at Document.toJS ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/doc/Document.js:302:26)
-    at Object.parse ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/public-api.js:78:16)
-    at consume ($ARTIFACT_ROOT/experiments/YAML/npm/yaml/instances/03-alias-bomb/pov/main.js:12:31)
-    at $ARTIFACT_ROOT/npm/pov-runner.js:92:23
-    at run ($ARTIFACT_ROOT/npm/pov-runner.js:121:7)
+    at Alias.toJSON (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/Alias.js:76:23)
+    at Object.toJS (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/toJS.js:22:26)
+    at Object.addPairToJSMap (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/addPairToJSMap.js:25:34)
+    at YAMLMap.toJSON (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/YAMLMap.js:124:28)
+    at Object.toJS (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/nodes/toJS.js:22:26)
+    at Document.toJS (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/doc/Document.js:302:26)
+    at Object.parse (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/node_modules/.pnpm/yaml@2.9.0/node_modules/yaml/dist/public-api.js:78:16)
+    at consume (/Users/rasheesh/projects/ttt2.0/experiments/YAML/npm/yaml/instances/03-alias-bomb/pov/main.js:12:31)
+    at /Users/rasheesh/projects/ttt2.0/npm/pov-runner.js:92:23
+    at run (/Users/rasheesh/projects/ttt2.0/npm/pov-runner.js:121:7)
 --- other exception stacktrace ends here --- 
 note: ReferenceError first seen at level 5 (consumption); earlier level(s) consumed cleanly
 ```

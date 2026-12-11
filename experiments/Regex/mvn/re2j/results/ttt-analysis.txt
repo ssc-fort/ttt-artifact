@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Regex/mvn/re2j/lib/re2j-1.8.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Regex/mvn/re2j/lib/re2j-1.8.jar
 time: 8.7 s
 ==================================================================
 
@@ -91,5 +91,5 @@ TRIGGER   — traversals reachable from the entry point  [7]
   TriggeredTraversal[<com.google.re2j.Simplify: com.google.re2j.Regexp simplify(com.google.re2j.Regexp)>  reachable from compile  (depth 4)]
       path: compile -> compile -> compileImpl -> simplify
 
-$ARTIFACT_ROOT/experiments/Regex/mvn/re2j/lib/re2j-1.8.jar time=  8.7s  topology=4     methods(composite)=85    traversals=8    triggered=7  
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Regex/mvn/re2j/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Regex/mvn/re2j/lib/re2j-1.8.jar time=  8.7s  topology=4     methods(composite)=85    traversals=8    triggered=7  
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Regex/mvn/re2j/results/findings.json

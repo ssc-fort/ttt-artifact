@@ -1,0 +1,185 @@
+crate regress
+
+TOPOLOGY: types that can contain themselves
+  ir::Node
+      via Cat.0: std::vec::Vec<ir::Node> -> ir::Node
+      via Alt.0: std::boxed::Box<ir::Node> -> ir::Node
+      via Alt.1: std::boxed::Box<ir::Node> -> ir::Node
+      via CaptureGroup.contents: std::boxed::Box<ir::Node> -> ir::Node
+      via LookaroundAssertion.contents: std::boxed::Box<ir::Node> -> ir::Node
+      via Loop.loopee: std::boxed::Box<ir::Node> -> ir::Node
+      via Loop1CharBody.loopee: std::boxed::Box<ir::Node> -> ir::Node
+      drop: compiler-generated, recursive
+      returned by public: <ir::Node as std::clone::Clone>::clone, ir::Node::make_always_fails, ir::Node::try_duplicate, literal::Piece::into_nodes, literal::<impl std::convert::From<literal::Piece> for ir::Node>::from
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: startpredicate::is_start_anchored passes a part of its argument to startpredicate::is_start_anchored
+      trigger (input-taking entry): api::Regex::from_unicode -> emit::emit -> startpredicate::predicate_for_re -> startpredicate::is_start_anchored
+      startpredicate::is_start_anchored  (src/startpredicate.rs:14-30)
+          recurses at  src/startpredicate.rs:26  is_start_anchored(left)
+          recurses at  src/startpredicate.rs:24  is_start_anchored(contents)
+          recurses at  src/startpredicate.rs:26  is_start_anchored(right)
+  #2 [A: child-passing traversal]
+      evidence: startpredicate::compute_start_predicate passes a part of its argument to startpredicate::compute_start_predicate
+      trigger (input-taking entry): api::Regex::from_unicode -> emit::emit -> startpredicate::predicate_for_re -> startpredicate::compute_start_predicate
+      startpredicate::compute_start_predicate  (src/startpredicate.rs:118-213)
+          recurses at  src/startpredicate.rs:189  compute_start_predicate(left)
+          recurses at  src/startpredicate.rs:163  compute_start_predicate(contents)
+          recurses at  src/startpredicate.rs:171  compute_start_predicate(loopee)
+          recurses at  src/startpredicate.rs:180  compute_start_predicate(loopee)
+          recurses at  src/startpredicate.rs:190  compute_start_predicate(right)
+          condition    src/startpredicate.rs:179  quant.min > 0
+          condition    src/startpredicate.rs:170  quant.min > 0
+          in callee    codepointset::CodePointSet::inverted  src/codepointset.rs:260  start < iv.first
+          in callee    codepointset::CodePointSet::inverted  src/codepointset.rs:268  start <= CODE_POINT_MAX
+          in callee    startpredicate::AbstractStartPredicate::disjunction  src/startpredicate.rs:67  shared_len > 0
+  #3 [A: child-passing traversal]
+      evidence: ir::MutWalker::<'_, F>::process_children passes a part of its argument to ir::MutWalker::<'_, F>::process
+      trigger (input-taking entry): parse::try_parse -> parse::Parser::<I>::try_parse -> parse::Parser::<I>::finalize -> ir::walk_mut -> ir::MutWalker::<'_, F>::process -> ir::MutWalker::<'_, F>::process_children -> ir::MutWalker::<'_, F>::process_children::{closure#0}
+      ir::MutWalker::<'_, F>::process_children::{closure#0}  (src/ir.rs:402-402)
+          recurses at  src/ir.rs:402  self.process(node)
+      ir::MutWalker::<'_, F>::process_children  (src/ir.rs:386-425)
+          recurses at  src/ir.rs:405  self.process(left.as_mut())
+          recurses at  src/ir.rs:406  self.process(right.as_mut())
+          recurses at  src/ir.rs:412  self.process(contents.as_mut())
+          recurses at  src/ir.rs:421  self.process(contents.as_mut())
+          recurses at  src/ir.rs:410  self.process(loopee)
+      ir::MutWalker::<'_, F>::process  (src/ir.rs:427-440)
+          recurses at  src/ir.rs:434  self.process_children(n)
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <bytesearch::ByteArraySet<ArraySet> as std::clone::Clone>::clone
+      <bytesearch::ByteArraySet<ArraySet> as std::clone::Clone>::clone  (src/bytesearch.rs:47-47)
+          recurses at  src/bytesearch.rs:47  Clone
+      <insn::Insn as std::clone::Clone>::clone  (src/insn.rs:31-31)
+          recurses at  src/insn.rs:31  Clone
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): api::Regex::from_unicode -> emit::emit -> emit::Emitter::emit_node -> emit::Emitter::emit_string_set -> emit::Emitter::emit_code_point_sequence
+      emit::Emitter::emit_code_point_sequence  (src/emit.rs:107-112)
+          recurses at  src/emit.rs:110  self.emit_node(&Node::from(piece))
+      emit::Emitter::emit_string_set  (src/emit.rs:132-165)
+          recurses at  src/emit.rs:156  self.emit_code_point_sequence(last, icase)
+          recurses at  src/emit.rs:144  self.emit_code_point_sequence(cps, icase)
+      emit::Emitter::emit_node  (src/emit.rs:190-440)
+          recurses at  src/emit.rs:306  self.emit_string_set(alternatives, *icase)
+          condition    src/emit.rs:398  group >= 1
+          condition    src/emit.rs:409  chars.len() <= MAX_CHAR_SET_LENGTH
+          in callee    emit::bracket_as_ascii  src/emit.rs:35  r.first <= r.last
+          in callee    emit::bracket_as_ascii  src/emit.rs:36  r.last >= 128
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parse::try_parse -> parse::Parser::<I>::try_parse -> parse::Parser::<I>::consume_disjunction -> parse::Parser::<I>::consume_term -> parse::Parser::<I>::consume_class_set_expression -> parse::Parser::<I>::consume_class_set_operand
+      parse::Parser::<I>::consume_class_set_operand  (src/parse.rs:1168-1309)
+          recurses at  src/parse.rs:1186  self.consume_class_set_expression(negate_set)
+          condition    src/parse.rs:1181  self.depth > MAX_NESTING_DEPTH
+      parse::Parser::<I>::consume_class_set_expression  (src/parse.rs:1027-1166)
+          recurses at  src/parse.rs:1035  self.consume_class_set_operand(in_negated_class)
+          recurses at  src/parse.rs:1074  self.consume_class_set_operand(in_negated_class)
+          recurses at  src/parse.rs:1107  self.consume_class_set_operand(in_negated_class)
+          recurses at  src/parse.rs:1115  self.consume_class_set_operand(in_negated_class)
+          recurses at  src/parse.rs:1136  self.consume_class_set_operand(in_negated_class)
+          recurses at  src/parse.rs:1152  self.consume_class_set_operand(in_negated_class)
+          condition    src/parse.rs:1078  first > last
+          condition    src/parse.rs:1119  first > last
+          in callee    codepointset::CodePointSet::inverted  src/codepointset.rs:260  start < iv.first
+          in callee    codepointset::CodePointSet::inverted  src/codepointset.rs:268  start <= CODE_POINT_MAX
+          in callee    codepointset::CodePointSet::add  src/codepointset.rs:168  new_iv.first <= new_iv.last
+          in callee    codepointset::CodePointSet::add  src/codepointset.rs:170  idx < mergeable.start
+          in callee    codepointset::CodePointSet::add  src/codepointset.rs:172  idx >= mergeable.end
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parse::try_parse -> parse::Parser::<I>::try_parse -> parse::Parser::<I>::consume_disjunction -> parse::Parser::<I>::consume_term -> parse::Parser::<I>::consume_lookaround_assertion
+      parse::Parser::<I>::consume_lookaround_assertion  (src/parse.rs:1471-1485)
+          recurses at  src/parse.rs:1476  self.consume_disjunction()
+      parse::Parser::<I>::try_consume_modifier_group  (src/parse.rs:749-831)
+          recurses at  src/parse.rs:811  self.consume_disjunction()
+      parse::Parser::<I>::consume_term  (src/parse.rs:523-747)
+          recurses at  src/parse.rs:618  self.consume_lookaround_assertion(LookaroundParams { negate: false, backwards: false, })
+          recurses at  src/parse.rs:625  self.consume_lookaround_assertion(LookaroundParams { negate: true, backwards: false, })
+          recurses at  src/parse.rs:633  self.consume_lookaround_assertion(LookaroundParams { negate: false, backwards: true, })
+          recurses at  src/parse.rs:641  self.consume_lookaround_assertion(LookaroundParams { negate: true, backwards: true, })
+          recurses at  src/parse.rs:647  self.consume_disjunction()
+          recurses at  src/parse.rs:648  self.try_consume_modifier_group()
+          recurses at  src/parse.rs:667  self.consume_disjunction()
+          condition    src/parse.rs:654  self.group_count as usize >= MAX_CAPTURE_GROUPS
+          condition    src/parse.rs:731  quant.min > max
+          condition    src/parse.rs:735  self.loop_count as usize >= MAX_LOOPS
+      parse::Parser::<I>::consume_disjunction  (src/parse.rs:509-520)
+          recurses at  src/parse.rs:514  self.consume_term()
+          recurses at  src/parse.rs:516  self.consume_term()
+          condition    src/parse.rs:511  self.depth > MAX_NESTING_DEPTH
+          in callee    parse::Parser::<I>::consume_class_set_expression  src/parse.rs:1078  first > last
+          in callee    parse::Parser::<I>::consume_class_set_expression  src/parse.rs:1119  first > last
+          in callee    parse::Parser::<I>::consume_atom_escape  src/parse.rs:1661  group <= self.group_count_max as usize
+          in callee    parse::Parser::<I>::consume_atom_escape  src/parse.rs:1678  group <= self.group_count_max as usize
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <classicalbacktrack::BacktrackInsn<Input> as std::clone::Clone>::clone
+      <classicalbacktrack::BacktrackInsn<Input> as std::clone::Clone>::clone  (src/classicalbacktrack.rs:23-23)
+          recurses at  src/classicalbacktrack.rs:23  Clone
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <classicalbacktrack::BacktrackExecutor<'_, Input> as exec::MatchProducer>::next_match -> classicalbacktrack::BacktrackExecutor::<'_, Input>::next_match_anchored -> classicalbacktrack::MatchAttempter::<'a, Input>::try_at_pos
+      classicalbacktrack::MatchAttempter::<'a, Input>::try_at_pos  (src/classicalbacktrack.rs:628-999)
+          recurses at  src/classicalbacktrack.rs:882  self.run_lookaround::<Forward>( input, ip + 1, pos, start_group, end_group, negate, )
+          recurses at  src/classicalbacktrack.rs:903  self.run_lookaround::<Backward>( input, ip + 1, pos, start_group, end_group, negate, )
+      classicalbacktrack::MatchAttempter::<'a, Input>::run_lookaround  (src/classicalbacktrack.rs:449-491)
+          recurses at  src/classicalbacktrack.rs:471  self.try_at_pos(*input, ip, pos, Dir::new())
+          condition    src/classicalbacktrack.rs:481  idx + (start_group as usize) < MAX_CAPTURE_GROUPS
+          in callee    classicalbacktrack::MatchAttempter::<'a, Input>::run_loop  src/classicalbacktrack.rs:129  iteration < loop_fields.max_iters
+          in callee    classicalbacktrack::MatchAttempter::<'a, Input>::run_loop  src/classicalbacktrack.rs:130  iteration >= loop_fields.min_iters
+          in callee    classicalbacktrack::MatchAttempter::<'a, Input>::run_loop  src/classicalbacktrack.rs:139  iteration > loop_fields.min_iters
+          in callee    classicalbacktrack::MatchAttempter::<'a, Input>::run_scm_loop  src/classicalbacktrack.rs:400  min < max
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <pikevm::PikeVMExecutor<'_, Input> as exec::MatchProducer>::next_match -> pikevm::MatchAttempter::<'a, Input>::try_at_pos
+      pikevm::MatchAttempter::<'a, Input>::try_at_pos  (src/pikevm.rs:437-462)
+          recurses at  src/pikevm.rs:447  try_match_state(self.re, &input, s, dir)
+      pikevm::try_match_state  (src/pikevm.rs:105-401)
+          recurses at  src/pikevm.rs:256  MatchAttempter::<Input>::new(re).try_at_pos(*input, s, Forward::new())
+          recurses at  src/pikevm.rs:276  MatchAttempter::new(re).try_at_pos(*input, s, Backward::new())
+          recurses at  src/pikevm.rs:311  try_match_state(re, input, s, dir)
+          condition    src/pikevm.rs:306  iters < max_iters
+          condition    src/pikevm.rs:320  iters >= min_iters
+          in callee    pikevm::run_loop  src/pikevm.rs:56  lf.max_iters >= lf.min_iters
+          in callee    pikevm::run_loop  src/pikevm.rs:64  enter_ok = lf.max_iters > 0
+          in callee    pikevm::run_loop  src/pikevm.rs:71  enter_ok = ld.iters < lf.max_iters
+          in callee    pikevm::run_loop  src/pikevm.rs:75  skip_ok = ld.iters >= lf.min_iters
+          in callee    pikevm::run_loop  src/pikevm.rs:80  ld.iters > lf.min_iters
+  #11 [A: child-passing traversal]
+      evidence: ir::Node::try_duplicate passes a part of its argument to ir::Node::try_duplicate
+      trigger (public entry): ir::Node::try_duplicate
+      ir::Node::try_duplicate  (src/ir.rs:182-271)
+          recurses at  src/ir.rs:199  n.try_duplicate(depth)
+          recurses at  src/ir.rs:227  loopee.as_ref().try_duplicate(depth)
+          recurses at  src/ir.rs:234  loopee.as_ref().try_duplicate(depth)
+          recurses at  src/ir.rs:204  left.try_duplicate(depth)
+          recurses at  src/ir.rs:205  right.try_duplicate(depth)
+          recurses at  src/ir.rs:267  (*contents).try_duplicate(depth)
+          condition    src/ir.rs:183  depth > 100
+          condition    src/ir.rs:223  enclosed_groups.start >= enclosed_groups.end
+  #12 [A: child-passing traversal]
+      evidence: ir::Walker::<'_, F>::process_children passes a part of its argument to ir::Walker::<'_, F>::process
+      trigger (public entry): <ir::Regex as std::fmt::Display>::fmt -> ir::walk -> ir::Walker::<'_, F>::process
+      ir::Walker::<'_, F>::process  (src/ir.rs:356-369)
+          recurses at  src/ir.rs:363  self.process_children(n)
+      ir::Walker::<'_, F>::process_children  (src/ir.rs:315-354)
+          recurses at  src/ir.rs:332  self.process(node)
+          recurses at  src/ir.rs:336  self.process(left.as_ref())
+          recurses at  src/ir.rs:337  self.process(right.as_ref())
+          recurses at  src/ir.rs:341  self.process(contents.as_ref())
+          recurses at  src/ir.rs:350  self.process(contents.as_ref())
+          recurses at  src/ir.rs:340  self.process(loopee)
+  #13 [A: child-passing traversal]
+      evidence: optimizer::is_unrollable passes a part of its argument to optimizer::is_unrollable
+      trigger: none (not reachable from the public API)
+      optimizer::is_unrollable::{closure#0}  (src/optimizer.rs:25-25)
+          recurses at  src/optimizer.rs:25  is_unrollable(n, budget)
+      optimizer::is_unrollable  (src/optimizer.rs:18-31)
+          recurses at  src/optimizer.rs:28  is_unrollable(contents, budget)
+          recurses at  src/optimizer.rs:27  is_unrollable(contents, budget)
+          recurses at  src/optimizer.rs:26  is_unrollable(left, budget)
+          recurses at  src/optimizer.rs:26  is_unrollable(right, budget)
+  #14 [A: child-passing traversal]
+      evidence: optimizer::contains_capture_groups passes a part of its argument to optimizer::contains_capture_groups
+      trigger: none (not reachable from the public API)
+      optimizer::contains_capture_groups  (src/optimizer.rs:199-208)
+          recurses at  src/optimizer.rs:205  contains_capture_groups(contents)
+          recurses at  src/optimizer.rs:204  contains_capture_groups(loopee)
+          recurses at  src/optimizer.rs:203  contains_capture_groups(left)
+          recurses at  src/optimizer.rs:203  contains_capture_groups(right)

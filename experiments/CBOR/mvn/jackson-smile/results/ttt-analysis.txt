@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/CBOR/mvn/jackson-smile/lib/jackson-dataformat-smile-2.22.1.jar,$ARTIFACT_ROOT/experiments/CBOR/mvn/jackson-smile/lib/jackson-databind-2.22.1.jar,$ARTIFACT_ROOT/experiments/CBOR/mvn/jackson-smile/lib/jackson-core-2.22.1.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/CBOR/mvn/jackson-smile/lib/jackson-dataformat-smile-2.22.1.jar,/Users/jens/Development/TTT2.0/experiments/CBOR/mvn/jackson-smile/lib/jackson-databind-2.22.1.jar,/Users/jens/Development/TTT2.0/experiments/CBOR/mvn/jackson-smile/lib/jackson-core-2.22.1.jar
 time: 102.6 s
 ==================================================================
 
@@ -4873,5 +4873,5 @@ TRIGGER   — traversals reachable from the entry point  [1553]
   TriggeredTraversal[<com.fasterxml.jackson.core.util.MinimalPrettyPrinter: void writeEndArray(com.fasterxml.jackson.core.JsonGenerator,int)>  reachable from <init>  (depth 13)]
       path: <init> -> <init> -> <clinit> -> hasNext -> hasNextValue -> nextToken -> toString -> nodeToString -> writeValueAsString -> _writeValueAndClose -> close -> writeEndArray -> writeEndArray
 
-$ARTIFACT_ROOT/experiments/CBOR/mvn/jackson-smile/lib/jackson-dataformat-smile-2.22.1.jar,$ARTIFACT_ROOT/experiments/CBOR/mvn/jackson-smile/lib/jackson-databind-2.22.1.jar,$ARTIFACT_ROOT/experiments/CBOR/mvn/jackson-smile/lib/jackson-core-2.22.1.jar time=102.6s  topology=149   methods(composite)=5495  traversals=1553  triggered=1553
-wrote findings JSON to $ARTIFACT_ROOT/experiments/CBOR/mvn/jackson-smile/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/CBOR/mvn/jackson-smile/lib/jackson-dataformat-smile-2.22.1.jar,/Users/jens/Development/TTT2.0/experiments/CBOR/mvn/jackson-smile/lib/jackson-databind-2.22.1.jar,/Users/jens/Development/TTT2.0/experiments/CBOR/mvn/jackson-smile/lib/jackson-core-2.22.1.jar time=102.6s  topology=149   methods(composite)=5495  traversals=1553  triggered=1553
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/CBOR/mvn/jackson-smile/results/findings.json

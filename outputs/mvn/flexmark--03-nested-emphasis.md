@@ -3,7 +3,7 @@
 - **pov**: `Markdown/mvn/flexmark/instances/03-nested-emphasis/pov`
 - **timestamp**: 2026-08-12T23:07:57+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.flexmark.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.flexmark.Main`)
 
 ## trace
 

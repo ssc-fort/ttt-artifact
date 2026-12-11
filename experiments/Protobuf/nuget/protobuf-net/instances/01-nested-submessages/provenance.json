@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Recursive composite SubItemSerializer -> MetaType; triggered sub-item traversal ProtoReader.Merge -> State.DeserializeRootFallback -> ... -> State.ReadAny reachable from Serializer.Deserialize.",
+  "param": "experiments/Protobuf/nuget/protobuf-net/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on protobuf-net 3.4.51: a length-delimited field-1 sub-message (tag 0x0a) nested n deep, deserialized into a self-referential [ProtoContract] Node type so the reader descends once per nested sub-message. RESULT: guarded — the deserializer caps recursion at TypeModel.MaxDepth (512) and throws a caught InvalidOperationException ('Maximum model depth exceeded (see TypeModel.MaxDepth): 512') at depth 512 rather than overflowing the stack. Protobuf nested-container family, on protobuf-net's length-delimited sub-message path rather than the group path."
+}

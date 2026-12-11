@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/JSONSchema/mvn/networknt/lib/json-schema-validator-3.0.4.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/JSONSchema/mvn/networknt/lib/json-schema-validator-3.0.4.jar
 time: 318.8 s
 ==================================================================
 
@@ -2738,5 +2738,5 @@ TRIGGER   — traversals reachable from the entry point  [799]
   TriggeredTraversal[<tools.jackson.databind.util.internal.UnreflectHandleSupplier$initialize__244: java.lang.Object get()>  reachable from values  (depth 21)]
       path: values -> clone -> <clinit> -> <init> -> <init> -> <init> -> toString -> getMessage -> hasNext -> hasNextValue -> nextToken -> toString -> writeValueAsString -> _configAndWriteValue -> _writeCloseable -> close -> close -> justClose -> checkValidState -> newRuntimeException -> get
 
-$ARTIFACT_ROOT/experiments/JSONSchema/mvn/networknt/lib/json-schema-validator-3.0.4.jar time=318.8s  topology=276   methods(composite)=3944  traversals=799  triggered=799
-wrote findings JSON to $ARTIFACT_ROOT/experiments/JSONSchema/mvn/networknt/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/JSONSchema/mvn/networknt/lib/json-schema-validator-3.0.4.jar time=318.8s  topology=276   methods(composite)=3944  traversals=799  triggered=799
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/JSONSchema/mvn/networknt/results/findings.json

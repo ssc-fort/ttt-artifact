@@ -45,13 +45,13 @@ input at level 6908716 started
 input at level 6908717 started
 at input level 1 (consumption)
 Error: JavaScript does not support arrays, maps, or strings with length over 4294967295
-    at read ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:283:13)
-    at checkedRead ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:206:16)
-    at decode ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:167:10)
-    at consume ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/instances/03-big-length-string/pov/main.js:9:26)
-    at $ARTIFACT_ROOT/npm/pov-runner.js:92:23
-    at run ($ARTIFACT_ROOT/npm/pov-runner.js:121:7)
-    at Object.<anonymous> ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/instances/03-big-length-string/pov/main.js:11:1)
+    at read (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:283:13)
+    at checkedRead (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:206:16)
+    at decode (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:167:10)
+    at consume (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/instances/03-big-length-string/pov/main.js:9:26)
+    at /Users/jens/Development/TTT2.0/npm/pov-runner.js:92:23
+    at run (/Users/jens/Development/TTT2.0/npm/pov-runner.js:121:7)
+    at Object.<anonymous> (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/instances/03-big-length-string/pov/main.js:11:1)
     at Module._compile (node:internal/modules/cjs/loader:1760:14)
     at Object..js (node:internal/modules/cjs/loader:1892:10)
     at Module.load (node:internal/modules/cjs/loader:1480:32)
@@ -66,13 +66,13 @@ input at level 6908716 started
 input at level 6908717 started
 at input level 1 (consumption)
 Error: JavaScript does not support arrays, maps, or strings with length over 4294967295
-    at read ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:283:13)
-    at checkedRead ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:206:16)
-    at decode ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:167:10)
-    at consume ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/instances/03-big-length-string/pov/main.js:9:26)
-    at $ARTIFACT_ROOT/npm/pov-runner.js:92:23
-    at run ($ARTIFACT_ROOT/npm/pov-runner.js:121:7)
-    at Object.<anonymous> ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/instances/03-big-length-string/pov/main.js:11:1)
+    at read (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:283:13)
+    at checkedRead (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:206:16)
+    at decode (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:167:10)
+    at consume (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/instances/03-big-length-string/pov/main.js:9:26)
+    at /Users/jens/Development/TTT2.0/npm/pov-runner.js:92:23
+    at run (/Users/jens/Development/TTT2.0/npm/pov-runner.js:121:7)
+    at Object.<anonymous> (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/instances/03-big-length-string/pov/main.js:11:1)
     at Module._compile (node:internal/modules/cjs/loader:1760:14)
     at Object..js (node:internal/modules/cjs/loader:1892:10)
     at Module.load (node:internal/modules/cjs/loader:1480:32)

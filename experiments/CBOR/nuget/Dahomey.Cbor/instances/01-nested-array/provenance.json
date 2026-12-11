@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/CBOR/mvn/jackson-cbor/instances/01-nested-array",
+  "note": "Ported from the mvn jackson-cbor instance (same nested-array payload family). Dahomey.Cbor is type-driven, so the .NET analysis found 0 triggered traversals from the Deserialize entry (the converter is chosen at runtime by the target type, which a generic entry scan cannot see) — hence ported, not ttt. The port deserializes into the DOM array root CborArray to drive the recursion. RESULT: guarded — the deserializer caps nesting at a configured MaxDepth of 64 and throws a caught CborException ('CBOR nesting depth exceeded the configured maximum of 64') at depth 65 rather than overflowing the stack."
+}

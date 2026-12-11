@@ -3,7 +3,7 @@
 - **pov**: `MessagePack/mvn/msgpack-core/instances/01-nested-array/pov`
 - **timestamp**: 2026-08-12T23:09:02+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.msgpack.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.msgpack.Main`)
 
 ## trace
 

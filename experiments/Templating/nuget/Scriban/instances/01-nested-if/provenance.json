@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential composite ScriptIfStatement -> ScriptStatement (_then via ScriptBlockStatement); triggered parse traversal reachable from Template.Parse that descends once per nested if.",
+  "param": "experiments/Templating/nuget/Scriban/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on Scriban 7.6.1: a template with n nested '{{ if a }}' blocks around 0, parsed by Template.Parse. RESULT: timeout, but robust — no crash, no guard exception, and essentially flat per-level cost (≈0ms even at depth ~37,909 / ~720 KB), so there is no DoS; the escalating run ends in the watchdog timeout only because the loop never stops. Scriban's statement parsing does not consume stack per nesting level at a rate that overflows. Nested-conditional templating family, like the mvn/pypi nested-directives instances."
+}

@@ -12,9 +12,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/flosch/pongo2/v6.Parser).WrapUntilTag (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:261:11"
+        "ALIASED: (*github.com/flosch/pongo2/v6.Parser).WrapUntilTag (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:261:11"
       ],
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/nodes_wrapper.go:5:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/nodes_wrapper.go:5:2"
     },
     {
       "container": "github.com/flosch/pongo2/v6.TemplateSet",
@@ -26,9 +26,9 @@
       "edge": "MAP",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/flosch/pongo2/v6.TemplateSet).FromCache (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:208:20"
+        "ALIASED: (*github.com/flosch/pongo2/v6.TemplateSet).FromCache (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:208:20"
       ],
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:67:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:67:2"
     },
     {
       "container": "github.com/flosch/pongo2/v6.nodeDocument",
@@ -40,9 +40,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/flosch/pongo2/v6.Parser).parseDocument (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:55:7"
+        "ALIASED: (*github.com/flosch/pongo2/v6.Parser).parseDocument (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:55:7"
       ],
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/nodes.go:5:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/nodes.go:5:2"
     },
     {
       "container": "github.com/flosch/pongo2/v6.nodeFilteredVariable",
@@ -54,9 +54,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:735:5"
+        "ALIASED: (*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:735:5"
       ],
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:68:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:68:2"
     },
     {
       "container": "github.com/flosch/pongo2/v6.tagIfNode",
@@ -68,9 +68,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: github.com/flosch/pongo2/v6.tagIfParser (call returns non-fresh) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:46:10"
+        "ALIASED: github.com/flosch/pongo2/v6.tagIfParser (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:46:10"
       ],
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:5:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:5:2"
     }
   ],
   "traversals": [
@@ -79,455 +79,455 @@
       "componentType": "github.com/flosch/pongo2/v6.Error",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/error.go:42:17"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/error.go:42:17"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Expression).Evaluate",
       "componentType": "github.com/flosch/pongo2/v6.Expression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:133:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:133:25"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Expression).FilterApplied",
       "componentType": "github.com/flosch/pongo2/v6.Expression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:43:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:43:25"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Expression).GetPositionToken",
       "componentType": "github.com/flosch/pongo2/v6.Expression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:68:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:68:25"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.NodeWrapper).Execute",
       "componentType": "github.com/flosch/pongo2/v6.NodeWrapper",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/nodes_wrapper.go:8:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/nodes_wrapper.go:8:29"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).ParseExpression",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:494:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:494:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).WrapUntilTag",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:212:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:212:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseDocElement",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:4:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:4:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseDocument",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:47:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:47:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseFactor",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:336:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:336:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseFilter",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/filters.go:101:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/filters.go:101:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parsePower",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:351:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:351:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseRelationalExpression",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:460:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:460:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseSimpleExpression",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:413:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:413:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseTerm",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:376:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:376:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteral",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:519:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:519:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:709:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:709:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Template).ExecuteWriter",
       "componentType": "github.com/flosch/pongo2/v6.Template",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:197:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template.go:197:22"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Template).execute",
       "componentType": "github.com/flosch/pongo2/v6.Template",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:166:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template.go:166:22"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Template).newBufferAndExecute",
       "componentType": "github.com/flosch/pongo2/v6.Template",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:184:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template.go:184:22"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Template).parse",
       "componentType": "github.com/flosch/pongo2/v6.Template",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:37:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:37:22"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.TemplateSet).FromFile",
       "componentType": "github.com/flosch/pongo2/v6.TemplateSet",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:231:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:231:25"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.filterCall).Execute",
       "componentType": "github.com/flosch/pongo2/v6.filterCall",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/filters.go:80:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/filters.go:80:23"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.nodeDocument).Execute",
       "componentType": "github.com/flosch/pongo2/v6.nodeDocument",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/nodes.go:8:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/nodes.go:8:26"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.nodeFilteredVariable).Evaluate",
       "componentType": "github.com/flosch/pongo2/v6.nodeFilteredVariable",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:502:32"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:502:32"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.power).Evaluate",
       "componentType": "github.com/flosch/pongo2/v6.power",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:321:20"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:321:20"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.power).FilterApplied",
       "componentType": "github.com/flosch/pongo2/v6.power",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:63:20"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:63:20"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.power).GetPositionToken",
       "componentType": "github.com/flosch/pongo2/v6.power",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:84:20"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:84:20"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.relationalExpression).Evaluate",
       "componentType": "github.com/flosch/pongo2/v6.relationalExpression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:168:35"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:168:35"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.relationalExpression).FilterApplied",
       "componentType": "github.com/flosch/pongo2/v6.relationalExpression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:48:35"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:48:35"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.relationalExpression).GetPositionToken",
       "componentType": "github.com/flosch/pongo2/v6.relationalExpression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:72:35"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:72:35"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.simpleExpression).Evaluate",
       "componentType": "github.com/flosch/pongo2/v6.simpleExpression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:227:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:227:31"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.simpleExpression).FilterApplied",
       "componentType": "github.com/flosch/pongo2/v6.simpleExpression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:53:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:53:31"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.simpleExpression).GetPositionToken",
       "componentType": "github.com/flosch/pongo2/v6.simpleExpression",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:76:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:76:31"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagAutoescapeNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagAutoescapeNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_autoescape.go:8:32"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_autoescape.go:8:32"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagFilterNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagFilterNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_filter.go:19:28"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_filter.go:19:28"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagIfEqualNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagIfEqualNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ifequal.go:9:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ifequal.go:9:29"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagIfNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagIfNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:8:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:8:24"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagIfNotEqualNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagIfNotEqualNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ifnotequal.go:9:32"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ifnotequal.go:9:32"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagIfchangedNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagIfchangedNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ifchanged.go:31:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ifchanged.go:31:31"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagSpacelessNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagSpacelessNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_spaceless.go:14:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_spaceless.go:14:31"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagWithNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagWithNode",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_with.go:8:26"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_with.go:8:26"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.term).Evaluate",
       "componentType": "github.com/flosch/pongo2/v6.term",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:285:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:285:19"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.term).FilterApplied",
       "componentType": "github.com/flosch/pongo2/v6.term",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:58:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:58:19"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.term).GetPositionToken",
       "componentType": "github.com/flosch/pongo2/v6.term",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:80:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:80:19"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.variableResolver).Evaluate",
       "componentType": "github.com/flosch/pongo2/v6.variableResolver",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:485:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:485:29"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.variableResolver).resolve",
       "componentType": "github.com/flosch/pongo2/v6.variableResolver",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:233:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:233:29"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagAutoescapeParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_autoescape.go:22:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_autoescape.go:22:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagBlockParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:81:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:81:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagExtendsParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_extends.go:11:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_extends.go:11:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagFilterParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_filter.go:50:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_filter.go:50:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagForParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_for.go:86:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_for.go:86:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagIfEqualParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ifequal.go:30:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ifequal.go:30:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagIfNotEqualParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ifnotequal.go:30:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ifnotequal.go:30:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagIfParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:26:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_if.go:26:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagIfchangedParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ifchanged.go:100:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ifchanged.go:100:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagImportParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_import.go:24:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_import.go:24:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagIncludeParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_include.go:75:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_include.go:75:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagMacroParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_macro.go:72:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_macro.go:72:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagSSIParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ssi.go:31:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ssi.go:31:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagSpacelessParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_spaceless.go:36:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_spaceless.go:36:6"
     },
     {
       "method": "github.com/flosch/pongo2/v6.tagWithParser",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_with.go:24:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_with.go:24:6"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.Parser).parseTagElement",
       "componentType": "github.com/flosch/pongo2/v6.Parser",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:86:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags.go:86:18"
     },
     {
       "method": "(*github.com/flosch/pongo2/v6.tagForNode).Execute",
       "componentType": "github.com/flosch/pongo2/v6.tagForNode",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_for.go:24:25"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_for.go:24:25"
     },
     {
       "method": "github.com/flosch/pongo2/v6.newTemplate",
       "componentType": "github.com/flosch/pongo2/v6.TemplateSet",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:59:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template.go:59:6"
     }
   ],
   "triggeredTraversals": [
@@ -1077,220 +1077,220 @@
       "func": "(*github.com/flosch/pongo2/v6.Parser).ParseExpression",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
+        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:495:44"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:495:44"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseDocElement",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
-        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:96:21",
-        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:103:45",
-        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
+        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags.go:96:21",
+        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags.go:103:45",
+        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:27:33"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:27:33"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseDocument",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
-        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:96:21",
-        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:103:45"
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
+        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags.go:96:21",
+        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags.go:103:45"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:51:33"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:51:33"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseFactor",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:731:49",
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
-        "(*github.com/flosch/pongo2/v6.Parser).parseFilter (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/filters.go:115:29"
+        "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:731:49",
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
+        "(*github.com/flosch/pongo2/v6.Parser).parseFilter (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/filters.go:115:29"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:338:33"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:338:33"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseFilter",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).parseFilter (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/filters.go:115:29",
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
+        "(*github.com/flosch/pongo2/v6.Parser).parseFilter (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/filters.go:115:29",
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/filters.go:129:37"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/filters.go:129:37"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parsePower",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:731:49",
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
+        "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:731:49",
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:354:30"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:354:30"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseRelationalExpression",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:461:39"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:461:39"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseSimpleExpression",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
+        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:426:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:426:27"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseTagElement",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:96:21",
-        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:103:45",
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
-        "github.com/flosch/pongo2/v6.newParser (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:50:23"
+        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags.go:96:21",
+        "(*github.com/flosch/pongo2/v6.Parser).parseTagElement (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags.go:103:45",
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
+        "github.com/flosch/pongo2/v6.newParser (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:50:23"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags.go:129:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags.go:129:19"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseTerm",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
+        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:379:30"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_expression.go:379:30"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteral",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
-        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
+        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:652:43"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:652:43"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:731:49",
-        "(*github.com/flosch/pongo2/v6.Parser).parseFilter (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/filters.go:115:29",
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
-        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
+        "(*github.com/flosch/pongo2/v6.Parser).parseVariableOrLiteralWithFilter (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:731:49",
+        "(*github.com/flosch/pongo2/v6.Parser).parseFilter (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/filters.go:115:29",
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21",
+        "(*github.com/flosch/pongo2/v6.Parser).Get (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:166:18"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/variable.go:715:43"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/variable.go:715:43"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Template).ExecuteWriter",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:198:37"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template.go:198:37"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Template).execute",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:173:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template.go:173:31"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Template).newBufferAndExecute",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template.go:188:23"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template.go:188:23"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.Template).parse",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/flosch/pongo2/v6.newParser (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:50:23"
+        "github.com/flosch/pongo2/v6.newParser (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:50:23"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:39:38"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser_document.go:39:38"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.TemplateSet).FromFile",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:251:20"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/template_sets.go:251:20"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.nodeDocument).Execute",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/nodes.go:10:19"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/nodes.go:10:19"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.tagBlockNode).Execute",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.tagBlockNode).Execute (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:41:31",
-        "(*github.com/flosch/pongo2/v6.tagBlockNode).getBlockWrappers (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:17:17"
+        "(*github.com/flosch/pongo2/v6.tagBlockNode).Execute (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:41:31",
+        "(*github.com/flosch/pongo2/v6.tagBlockNode).getBlockWrappers (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:17:17"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:46:29"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_block.go:46:29"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.tagIncludeNode).Execute",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_include.go:55:35"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_include.go:55:35"
     },
     {
       "func": "(*github.com/flosch/pongo2/v6.tagSSINode).Execute",
       "via": "input-derived index",
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ssi.go:20:31"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ssi.go:20:31"
     },
     {
       "func": "github.com/flosch/pongo2/v6.tagExtendsParser",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_extends.go:30:51"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_extends.go:30:51"
     },
     {
       "func": "github.com/flosch/pongo2/v6.tagImportParser",
       "via": "input-derived index",
       "resolutionSites": [
-        "github.com/flosch/pongo2/v6.tagImportParser (map lookup) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_import.go:62:43",
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
+        "github.com/flosch/pongo2/v6.tagImportParser (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_import.go:62:43",
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_import.go:42:39"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_import.go:42:39"
     },
     {
       "func": "github.com/flosch/pongo2/v6.tagIncludeParser",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_include.go:91:48"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_include.go:91:48"
     },
     {
       "func": "github.com/flosch/pongo2/v6.tagSSIParser",
       "via": "input-derived index",
       "resolutionSites": [
-        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at $GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
+        "(*github.com/flosch/pongo2/v6.Parser).Error (slice index) at /Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/parser.go:189:21"
       ],
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/flosch/pongo2/v6@v6.1.0/tags_ssi.go:39:50"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/flosch/pongo2/v6@v6.1.0/tags_ssi.go:39:50"
     }
   ],
   "entryPoints": 183

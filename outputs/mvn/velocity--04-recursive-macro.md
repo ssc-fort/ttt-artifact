@@ -3,7 +3,7 @@
 - **pov**: `Templating/mvn/velocity/instances/04-recursive-macro/pov`
 - **timestamp**: 2026-10-06T13:24:34+1300
 - **result**: timeout
-- **runner**: java (`anon.pov.velocity.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.velocity.Main`)
 
 ## trace
 

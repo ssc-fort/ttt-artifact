@@ -1,0 +1,5 @@
+{
+  "kind": "ported",
+  "param": "experiments/CBOR/mvn/jackson-cbor/instances/01-nested-array",
+  "note": "Ported from the mvn jackson-cbor instance (same nested-array payload family). System.Formats.Cbor is a streaming pull-reader (CborReader) with no composite DOM, so the .NET analysis found 0 composites and 0 triggered traversals — hence ported, not ttt. The port drives CborReader.SkipValue, which walks nested data items internally. RESULT: guarded — the reader caps nesting at a maximum depth of 64 and throws a caught CborContentException ('The depth of the CBOR data exceeded the maximum allowed depth of 64') at depth 65 rather than overflowing the stack."
+}

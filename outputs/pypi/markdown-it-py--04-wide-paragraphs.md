@@ -3,7 +3,7 @@
 - **pov**: `Markdown/pypi/markdown-it-py/instances/04-wide-paragraphs/pov`
 - **timestamp**: 2026-08-13T10:44:21+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/Markdown/pypi/markdown-it-py/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/Markdown/pypi/markdown-it-py/.venv/bin/python`)
 
 ## trace
 

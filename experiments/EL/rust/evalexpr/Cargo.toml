@@ -1,0 +1,22 @@
+[package]
+name = "pov-evalexpr"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+evalexpr = "=14.0.0"
+
+[[bin]]
+name = "pov-01-parens"
+path = "instances/01-parens/pov/main.rs"
+
+[[bin]]
+name = "pov-02-pow"
+path = "instances/02-pow/pov/main.rs"
+
+[[bin]]
+name = "pov-03-unary"
+path = "instances/03-unary/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

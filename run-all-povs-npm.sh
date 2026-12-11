@@ -7,7 +7,7 @@
 #   out-of-memory  ("JavaScript heap out of memory")
 #   other error (<Type>) | timeout | other
 # Needs node. Skips gracefully (exit 0) if node is absent. Each PoV's main.js loads the shared harness
-# npm/pov-runner.js (a worker-thread watchdog) located by walking up the tree.
+# ttt/npm/pov-runner.js (a worker-thread watchdog) located by walking up the tree.
 #
 # Usage:  ./run-all-povs-npm.sh [filter-substring] [--force]     (FORCE=1 also works)
 #
@@ -53,7 +53,7 @@ run_node_pov() {
     fi
 
     # Pin the V8 heap so out-of-memory verdicts are reproducible (default 8192 MB; override with
-    # TTT_NODE_MB). npm/pov-runner.js applies the same value to the worker via resourceLimits, which
+    # TTT_NODE_MB). ttt/npm/pov-runner.js applies the same value to the worker via resourceLimits, which
     # is the definitive cap since the escalating consume() runs there.
     run_out="$(cd "$pov" && NODE_OPTIONS="--max-old-space-size=${TTT_NODE_MB:-8192}" node main.js 2>&1 | tail -n "$CAP_LINES")"; run_rc=${PIPESTATUS[0]}
     if   grep -q "Maximum call stack size exceeded" <<<"$run_out"; then result="stackoverflow"; crashed=$((crashed+1));   SUMMARY+=("stackoverflow $rel")

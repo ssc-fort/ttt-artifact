@@ -3,7 +3,7 @@
 - **pov**: `Markdown/mvn/flexmark/instances/01-nested-blockquote/pov`
 - **timestamp**: 2026-08-12T23:05:53+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.flexmark.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.flexmark.Main`)
 
 ## trace
 

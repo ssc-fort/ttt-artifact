@@ -3,7 +3,7 @@
 - **pov**: `Templating/mvn/handlebars/instances/02-nested-each/pov`
 - **timestamp**: 2026-08-12T23:30:18+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.handlebars.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.handlebars.Main`)
 
 ## trace
 

@@ -1,0 +1,1022 @@
+{
+  "target": "Google.Protobuf@3.36.2",
+  "backend": "cecil",
+  "analysisMillis": 1034,
+  "assemblies": [
+    "Google.Protobuf 3.36.2.0"
+  ],
+  "callGraph": {
+    "methods": 3880,
+    "edges": 19351
+  },
+  "composites": [
+    {
+      "container": "Google.Protobuf.FieldMaskTree/Node",
+      "component": "Google.Protobuf.FieldMaskTree/Node",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Google.Protobuf.JsonTokenizer/JsonReplayTokenizer",
+      "component": "Google.Protobuf.JsonTokenizer",
+      "intermediate": null,
+      "field": "nextTokenizer",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.UnknownField",
+      "component": "Google.Protobuf.UnknownField",
+      "intermediate": "Google.Protobuf.UnknownFieldSet",
+      "field": "groupList",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.UnknownFieldSet",
+      "component": "Google.Protobuf.UnknownFieldSet",
+      "intermediate": "Google.Protobuf.UnknownField",
+      "field": "fields",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.UnknownFieldSet",
+      "component": "Google.Protobuf.UnknownFieldSet",
+      "intermediate": "Google.Protobuf.UnknownField",
+      "field": "lastField",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FileDescriptorSet",
+      "component": "Google.Protobuf.Reflection.FileDescriptorSet",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.DescriptorProto",
+      "component": "Google.Protobuf.Reflection.DescriptorProto",
+      "intermediate": null,
+      "field": "nestedType_",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.ExtensionRangeOptions",
+      "component": "Google.Protobuf.Reflection.ExtensionRangeOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FileOptions",
+      "component": "Google.Protobuf.Reflection.FileOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageOptions",
+      "component": "Google.Protobuf.Reflection.MessageOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FieldOptions",
+      "component": "Google.Protobuf.Reflection.FieldOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.OneofOptions",
+      "component": "Google.Protobuf.Reflection.OneofOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.EnumOptions",
+      "component": "Google.Protobuf.Reflection.EnumOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.EnumValueOptions",
+      "component": "Google.Protobuf.Reflection.EnumValueOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.ServiceOptions",
+      "component": "Google.Protobuf.Reflection.ServiceOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MethodOptions",
+      "component": "Google.Protobuf.Reflection.MethodOptions",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FeatureSet",
+      "component": "Google.Protobuf.Reflection.FeatureSet",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.SourceCodeInfo",
+      "component": "Google.Protobuf.Reflection.SourceCodeInfo",
+      "intermediate": null,
+      "field": "_extensions",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.DescriptorBase",
+      "component": "Google.Protobuf.Reflection.IDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.FileDescriptor",
+      "field": "File",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.DescriptorPool",
+      "component": "Google.Protobuf.Reflection.DescriptorPool",
+      "intermediate": "Google.Protobuf.Reflection.FileDescriptor",
+      "field": "dependencies",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.EnumDescriptor",
+      "component": "Google.Protobuf.Reflection.EnumDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor",
+      "field": "ContainingType",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.EnumDescriptor",
+      "component": "Google.Protobuf.Reflection.EnumDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.EnumValueDescriptor",
+      "field": "Values",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.EnumValueDescriptor",
+      "component": "Google.Protobuf.Reflection.EnumValueDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.EnumDescriptor",
+      "field": "EnumDescriptor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.ExtensionAccessor",
+      "component": "Google.Protobuf.Reflection.IFieldAccessor",
+      "intermediate": "Google.Protobuf.Reflection.FieldDescriptor",
+      "field": "Descriptor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.ExtensionCollection",
+      "component": "Google.Protobuf.Reflection.ExtensionCollection",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor",
+      "field": "extensionsByTypeInDeclarationOrder",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.ExtensionCollection",
+      "component": "Google.Protobuf.Reflection.ExtensionCollection",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor",
+      "field": "extensionsByTypeInNumberOrder",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FieldAccessorBase",
+      "component": "Google.Protobuf.Reflection.IFieldAccessor",
+      "intermediate": "Google.Protobuf.Reflection.FieldDescriptor",
+      "field": "Descriptor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FieldDescriptor",
+      "component": "Google.Protobuf.Reflection.FieldDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor",
+      "field": "extendeeType",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FieldDescriptor",
+      "component": "Google.Protobuf.Reflection.FieldDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor",
+      "field": "messageType",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FieldDescriptor",
+      "component": "Google.Protobuf.Reflection.FieldDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor",
+      "field": "ContainingType",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FieldDescriptor",
+      "component": "Google.Protobuf.Reflection.FieldDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.OneofDescriptor",
+      "field": "ContainingOneof",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FileDescriptor",
+      "component": "Google.Protobuf.Reflection.IDescriptor",
+      "intermediate": null,
+      "field": "declarations",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FileDescriptor",
+      "component": "Google.Protobuf.Reflection.IDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.DescriptorDeclaration",
+      "field": "declarations",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FileDescriptor",
+      "component": "Google.Protobuf.Reflection.FileDescriptor",
+      "intermediate": null,
+      "field": "Dependencies",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FileDescriptor",
+      "component": "Google.Protobuf.Reflection.FileDescriptor",
+      "intermediate": null,
+      "field": "PublicDependencies",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.FileDescriptor",
+      "component": "Google.Protobuf.Reflection.IDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.DescriptorPool",
+      "field": "DescriptorPool",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.GeneratedClrTypeInfo",
+      "component": "Google.Protobuf.Reflection.GeneratedClrTypeInfo",
+      "intermediate": null,
+      "field": "NestedTypes",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.FieldDescriptor",
+      "field": "fieldsInDeclarationOrder",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.FieldDescriptor",
+      "field": "fieldsInNumberOrder",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.FieldDescriptor",
+      "field": "jsonFieldMap",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": null,
+      "field": "ContainingType",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor/FieldCollection",
+      "field": "Fields",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.ExtensionCollection",
+      "field": "Extensions",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": null,
+      "field": "NestedTypes",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.EnumDescriptor",
+      "field": "EnumTypes",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.OneofDescriptor",
+      "field": "Oneofs",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MessageDescriptor/FieldCollection",
+      "component": "Google.Protobuf.Reflection.MessageDescriptor/FieldCollection",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor",
+      "field": "messageDescriptor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.MethodDescriptor",
+      "component": "Google.Protobuf.Reflection.MethodDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.ServiceDescriptor",
+      "field": "Service",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.OneofAccessor",
+      "component": "Google.Protobuf.Reflection.OneofAccessor",
+      "intermediate": "Google.Protobuf.Reflection.OneofDescriptor",
+      "field": "Descriptor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.OneofDescriptor",
+      "component": "Google.Protobuf.Reflection.OneofDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.MessageDescriptor",
+      "field": "containingType",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.OneofDescriptor",
+      "component": "Google.Protobuf.Reflection.OneofDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.FieldDescriptor",
+      "field": "fields",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.OneofDescriptor",
+      "component": "Google.Protobuf.Reflection.OneofDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.OneofAccessor",
+      "field": "accessor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.PackageDescriptor",
+      "component": "Google.Protobuf.Reflection.IDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.FileDescriptor",
+      "field": "File",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Google.Protobuf.Reflection.ServiceDescriptor",
+      "component": "Google.Protobuf.Reflection.ServiceDescriptor",
+      "intermediate": "Google.Protobuf.Reflection.MethodDescriptor",
+      "field": "Methods",
+      "kind": "INDIRECT"
+    }
+  ],
+  "compositeParamMethods": 915,
+  "traversals": [
+    {
+      "method": "\u003CGoogle.Protobuf.FieldMaskTree: System.Void GetFieldPaths(Google.Protobuf.FieldMaskTree/Node,System.String,System.Collections.Generic.List\u00601\u003CSystem.String\u003E)\u003E",
+      "componentType": "Google.Protobuf.FieldMaskTree/Node",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.FieldMaskTree: System.Void Merge(Google.Protobuf.FieldMaskTree/Node,System.String,Google.Protobuf.IMessage,Google.Protobuf.IMessage,Google.Protobuf.WellKnownTypes.FieldMask/MergeOptions)\u003E",
+      "componentType": "Google.Protobuf.FieldMaskTree/Node",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonFormatter: System.Void WriteEnumValue(System.IO.TextWriter,Google.Protobuf.Reflection.FieldDescriptor,System.Object)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonFormatter: System.Void WriteWellKnownTypeValue(System.IO.TextWriter,Google.Protobuf.Reflection.MessageDescriptor,System.Object,System.Int32)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonFormatter: System.Void WriteList(System.IO.TextWriter,System.Collections.IList,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonFormatter: System.Void WriteDictionary(System.IO.TextWriter,System.Collections.IDictionary,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Void Merge(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)\u003E",
+      "componentType": "Google.Protobuf.JsonTokenizer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Void MergeField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Void MergeRepeatedField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Void MergeMapField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Boolean TryParseSingleValue(Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer,System.Object\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonTokenizer: Google.Protobuf.JsonToken Next()\u003E",
+      "componentType": "Google.Protobuf.JsonTokenizer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonTokenizer/JsonReplayTokenizer: Google.Protobuf.JsonToken NextImpl()\u003E",
+      "componentType": "Google.Protobuf.JsonTokenizer/JsonReplayTokenizer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.MessageExtensions/\u003C\u003Ec__DisplayClass14_0: System.Boolean \u003CIsInitialized\u003Eb__0(Google.Protobuf.Reflection.FieldDescriptor)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.ParsingPrimitivesMessages: System.Void ReadGroup(Google.Protobuf.ParseContext\u0026,System.Int32,Google.Protobuf.UnknownFieldSet)\u003E",
+      "componentType": "Google.Protobuf.UnknownFieldSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.UnknownField: System.Void WriteTo(System.Int32,Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.UnknownField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.UnknownField: System.Int32 GetSerializedSize(System.Int32)\u003E",
+      "componentType": "Google.Protobuf.UnknownField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.UnknownFieldSet: System.Void WriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.UnknownFieldSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.UnknownFieldSet: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.UnknownFieldSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.UnknownFieldSet: System.Boolean MergeFieldFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.UnknownFieldSet",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.UnknownFieldSet: System.Void MergeGroupFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.UnknownFieldSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileDescriptorSet: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileDescriptorSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileDescriptorSet: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileDescriptorSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorProto: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.DescriptorProto",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorProto: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.DescriptorProto",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorProto: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.DescriptorProto",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorProto: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.DescriptorProto",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorProto: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.DescriptorProto",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ExtensionRangeOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.ExtensionRangeOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ExtensionRangeOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.ExtensionRangeOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ExtensionRangeOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.ExtensionRangeOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ExtensionRangeOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.ExtensionRangeOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ExtensionRangeOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.ExtensionRangeOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FieldOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FieldOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FieldOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FieldOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FieldOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FieldOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.OneofOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.OneofOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.OneofOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.OneofOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.OneofOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.OneofOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.OneofOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.OneofOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.OneofOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.OneofOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumValueOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumValueOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumValueOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumValueOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumValueOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumValueOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumValueOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumValueOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.EnumValueOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ServiceOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.ServiceOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ServiceOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.ServiceOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ServiceOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.ServiceOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ServiceOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.ServiceOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ServiceOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.ServiceOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MethodOptions: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MethodOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MethodOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalWriteTo(Google.Protobuf.WriteContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MethodOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MethodOptions: System.Int32 CalculateSize()\u003E",
+      "componentType": "Google.Protobuf.Reflection.MethodOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MethodOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MethodOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MethodOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MethodOptions",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FeatureSet: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FeatureSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FeatureSet: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FeatureSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.SourceCodeInfo: System.Void WriteTo(Google.Protobuf.CodedOutputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.SourceCodeInfo",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.SourceCodeInfo: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "componentType": "Google.Protobuf.Reflection.SourceCodeInfo",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorPool: System.Void ImportPublicDependencies(Google.Protobuf.Reflection.FileDescriptor)\u003E",
+      "componentType": "Google.Protobuf.Reflection.DescriptorPool",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorPool: System.Void AddPackage(System.String,Google.Protobuf.Reflection.FileDescriptor)\u003E",
+      "componentType": "Google.Protobuf.Reflection.DescriptorPool",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileDescriptor: System.Collections.Generic.IEnumerable\u00601\u003CGoogle.Protobuf.Extension\u003E GetAllGeneratedExtensions(Google.Protobuf.Reflection.GeneratedClrTypeInfo)\u003E",
+      "componentType": "Google.Protobuf.Reflection.GeneratedClrTypeInfo",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileDescriptor: System.Collections.Generic.IEnumerable\u00601\u003CGoogle.Protobuf.Extension\u003E GetAllDependedExtensions(Google.Protobuf.Reflection.FileDescriptor)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileDescriptor: System.Collections.Generic.IEnumerable\u00601\u003CGoogle.Protobuf.Extension\u003E GetAllDependedExtensionsFromMessage(Google.Protobuf.Reflection.MessageDescriptor)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageDescriptor: System.Void .ctor(Google.Protobuf.Reflection.DescriptorProto,Google.Protobuf.Reflection.FileDescriptor,Google.Protobuf.Reflection.MessageDescriptor,System.Int32,Google.Protobuf.Reflection.GeneratedClrTypeInfo)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageDescriptor: System.Void CrossLink()\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageDescriptor/\u003C\u003Ec__DisplayClass5_0: Google.Protobuf.Reflection.MessageDescriptor \u003C.ctor\u003Eb__1(Google.Protobuf.Reflection.DescriptorProto,System.Int32)\u003E",
+      "componentType": "Google.Protobuf.Reflection.DescriptorProto",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.TypeRegistry/Builder: System.Void AddFile(Google.Protobuf.Reflection.FileDescriptor)\u003E",
+      "componentType": "Google.Protobuf.Reflection.FileDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.TypeRegistry/Builder: System.Void AddMessage(Google.Protobuf.Reflection.MessageDescriptor)\u003E",
+      "componentType": "Google.Protobuf.Reflection.MessageDescriptor",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CGoogle.Protobuf.FieldMaskTree: System.Void GetFieldPaths(Google.Protobuf.FieldMaskTree/Node,System.String,System.Collections.Generic.List\u00601\u003CSystem.String\u003E)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonFormatter: System.Void WriteEnumValue(System.IO.TextWriter,Google.Protobuf.Reflection.FieldDescriptor,System.Object)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonFormatter: System.Void WriteWellKnownTypeValue(System.IO.TextWriter,Google.Protobuf.Reflection.MessageDescriptor,System.Object,System.Int32)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonFormatter: System.Void WriteList(System.IO.TextWriter,System.Collections.IList,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonFormatter: System.Void WriteDictionary(System.IO.TextWriter,System.Collections.IDictionary,Google.Protobuf.Reflection.FieldDescriptor,System.Int32)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Void Merge(Google.Protobuf.IMessage,Google.Protobuf.JsonTokenizer)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Void MergeField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Void MergeRepeatedField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Void MergeMapField(Google.Protobuf.IMessage,Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonParser: System.Boolean TryParseSingleValue(Google.Protobuf.Reflection.FieldDescriptor,Google.Protobuf.JsonTokenizer,System.Object\u0026)\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonTokenizer: Google.Protobuf.JsonToken Next()\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.JsonTokenizer/JsonReplayTokenizer: Google.Protobuf.JsonToken NextImpl()\u003E",
+      "entryPoint": "\u003CGoogle.Protobuf.JsonParser: T Parse(System.String)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.ParsingPrimitivesMessages: System.Void ReadGroup(Google.Protobuf.ParseContext\u0026,System.Int32,Google.Protobuf.UnknownFieldSet)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.UnknownFieldSet: System.Boolean MergeFieldFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.UnknownFieldSet: System.Void MergeGroupFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileDescriptorSet: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorProto: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.DescriptorProto: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ExtensionRangeOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ExtensionRangeOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FileOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MessageOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FieldOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FieldOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.OneofOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.OneofOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.EnumValueOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ServiceOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.ServiceOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MethodOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.MethodOptions: System.Void pb::Google.Protobuf.IBufferMessage.InternalMergeFrom(Google.Protobuf.ParseContext\u0026)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.FeatureSet: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CGoogle.Protobuf.Reflection.SourceCodeInfo: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "entryPoint": "\u003CPb.Enumvalue.JsonEnumValueOptions: System.Void MergeFrom(Google.Protobuf.CodedInputStream)\u003E",
+      "callPathLength": 4
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 - **pov**: `Templating/mvn/freemarker/instances/01-nested-directives/pov`
 - **timestamp**: 2026-08-12T23:25:55+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.freemarker.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.freemarker.Main`)
 
 ## trace
 

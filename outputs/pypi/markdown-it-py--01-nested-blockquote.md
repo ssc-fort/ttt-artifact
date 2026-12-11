@@ -3,7 +3,7 @@
 - **pov**: `Markdown/pypi/markdown-it-py/instances/01-nested-blockquote/pov`
 - **timestamp**: 2026-08-13T10:41:20+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/Markdown/pypi/markdown-it-py/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/Markdown/pypi/markdown-it-py/.venv/bin/python`)
 
 ## trace
 

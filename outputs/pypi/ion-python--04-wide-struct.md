@@ -3,7 +3,7 @@
 - **pov**: `Ion/pypi/ion-python/instances/04-wide-struct/pov`
 - **timestamp**: 2026-08-13T10:35:35+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/Ion/pypi/ion-python/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/Ion/pypi/ion-python/.venv/bin/python`)
 
 ## trace
 

@@ -1,0 +1,1161 @@
+{
+  "target": "SixLabors.Fonts@3.2.1",
+  "backend": "cecil",
+  "analysisMillis": 552,
+  "assemblies": [
+    "SixLabors.Fonts 3.0.0.0"
+  ],
+  "callGraph": {
+    "methods": 5969,
+    "edges": 15029
+  },
+  "composites": [
+    {
+      "container": "UnicodeTrieGenerator.StateAutomation.Node",
+      "component": "UnicodeTrieGenerator.StateAutomation.INode",
+      "intermediate": null,
+      "field": "Enumerator",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UnicodeTrieGenerator.StateAutomation.Node",
+      "component": "UnicodeTrieGenerator.StateAutomation.INode",
+      "intermediate": null,
+      "field": "FollowPos",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UnicodeTrieGenerator.StateAutomation.Variable",
+      "component": "UnicodeTrieGenerator.StateAutomation.INode",
+      "intermediate": null,
+      "field": "UnicodeTrieGenerator.StateAutomation.ILogicalNode.FirstPos",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "UnicodeTrieGenerator.StateAutomation.Variable",
+      "component": "UnicodeTrieGenerator.StateAutomation.INode",
+      "intermediate": null,
+      "field": "UnicodeTrieGenerator.StateAutomation.ILogicalNode.LastPos",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.FontGlyphMetrics",
+      "component": "SixLabors.Fonts.FontGlyphMetrics",
+      "intermediate": "SixLabors.Fonts.StreamFontMetrics",
+      "field": "FontMetrics",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.FontReader",
+      "component": "SixLabors.Fonts.FontReader",
+      "intermediate": "SixLabors.Fonts.Tables.TableLoader",
+      "field": "loader",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.StreamFontMetrics",
+      "component": "SixLabors.Fonts.StreamFontMetrics",
+      "intermediate": "SixLabors.Fonts.FontGlyphMetrics",
+      "field": "glyphCache",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.TableLoader",
+      "component": "SixLabors.Fonts.Tables.TableLoader",
+      "intermediate": "SixLabors.Fonts.FontReader",
+      "field": "loaders",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.TableLoader",
+      "component": "SixLabors.Fonts.Tables.TableLoader",
+      "intermediate": "SixLabors.Fonts.FontReader",
+      "field": "typesLoaders",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintGlyph",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintTransform",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintVarTransform",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintTranslate",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintVarTranslate",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintScale",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintVarScale",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintRotate",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintVarRotate",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintSkew",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintVarSkew",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Child",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintComposite",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Source",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.Colr.PaintComposite",
+      "component": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "intermediate": null,
+      "field": "Backdrop",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap3",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap4",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap3",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap3",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__encodings",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap4",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "component": "SixLabors.Fonts.Rendering.IGlyphRenderer",
+      "intermediate": null,
+      "field": "renderer",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.ShapingStage",
+      "field": "Stages",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.ArabicShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "pauseAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.ArabicShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "recordStretchPartsAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.ArabicShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "fallbackAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.IndicShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "setupSyllablesAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.IndicShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "initialReorderAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.IndicShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "finalReorderAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.KhmerShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "setupAndReorderAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.KhmerShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "clearSyllablesAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.MyanmarShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "setupSyllablesAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.MyanmarShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "initialReorderAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.MyanmarShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "pauseAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.MyanmarShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "clearSyllablesAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.ShapingStage",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.ShapingStage",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "preAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.ShapingStage",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.ShapingStage",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "postAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.UniversalShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "setupSyllablesAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.UniversalShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "reorderAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.UniversalShaper",
+      "component": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "intermediate": "SixLabors.Fonts.Tables.AdvancedTypographic.ShapePlan",
+      "field": "pauseAction",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "component": "SixLabors.Fonts.Rendering.IGlyphRenderer",
+      "intermediate": null,
+      "field": "inner",
+      "kind": "FIELD"
+    },
+    {
+      "container": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "component": "SixLabors.Fonts.Rendering.IGlyphRenderer",
+      "intermediate": null,
+      "field": "primary",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 663,
+  "traversals": [
+    {
+      "method": "\u003CUnicodeTrieGenerator.StateAutomation.Node: System.Void CalcFollowPos()\u003E",
+      "componentType": "UnicodeTrieGenerator.StateAutomation.Node",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CUnicodeTrieGenerator.StateAutomation.SymbolTable: UnicodeTrieGenerator.StateAutomation.INode ProcessExpression(UnicodeTrieGenerator.StateAutomation.INode)\u003E",
+      "componentType": "UnicodeTrieGenerator.StateAutomation.INode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.FileFontMetrics: System.Boolean TryGetGlyphMetrics(SixLabors.Fonts.Unicode.CodePoint,SixLabors.Fonts.TextAttributes,SixLabors.Fonts.TextDecorations,SixLabors.Fonts.LayoutMode,SixLabors.Fonts.ColorFontSupport,SixLabors.Fonts.FontPalette,SixLabors.Fonts.FontGlyphMetrics\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.FontGlyphMetrics",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.FileFontMetrics: System.Boolean TryGetGlyphMetrics(System.UInt16,SixLabors.Fonts.TextAttributes,SixLabors.Fonts.TextDecorations,SixLabors.Fonts.LayoutMode,SixLabors.Fonts.ColorFontSupport,SixLabors.Fonts.FontPalette,SixLabors.Fonts.FontGlyphMetrics\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.FontGlyphMetrics",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.MemoryFontMetrics: System.Boolean TryGetGlyphMetrics(SixLabors.Fonts.Unicode.CodePoint,SixLabors.Fonts.TextAttributes,SixLabors.Fonts.TextDecorations,SixLabors.Fonts.LayoutMode,SixLabors.Fonts.ColorFontSupport,SixLabors.Fonts.FontPalette,SixLabors.Fonts.FontGlyphMetrics\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.FontGlyphMetrics",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.MemoryFontMetrics: System.Boolean TryGetGlyphMetrics(System.UInt16,SixLabors.Fonts.TextAttributes,SixLabors.Fonts.TextDecorations,SixLabors.Fonts.LayoutMode,SixLabors.Fonts.ColorFontSupport,SixLabors.Fonts.FontPalette,SixLabors.Fonts.FontGlyphMetrics\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.FontGlyphMetrics",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.Colr.ColrTable: System.Void FlattenPaintToLayers(SixLabors.Fonts.Tables.General.Colr.Paint,System.Nullable\u00601\u003CSystem.UInt16\u003E,System.Numerics.Matrix3x2,System.Numerics.Matrix3x2,System.Boolean,SixLabors.Fonts.Tables.General.Colr.PaintFlattenState\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.Colr.ColrTable: System.Void FlattenPaintNode(SixLabors.Fonts.Tables.General.Colr.Paint,System.Nullable\u00601\u003CSystem.UInt16\u003E,System.Numerics.Matrix3x2,System.Numerics.Matrix3x2,System.Boolean,SixLabors.Fonts.Tables.General.Colr.PaintFlattenState\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.Colr.Paint",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10: System.Boolean MoveNext()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13: System.Boolean MoveNext()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10: System.Boolean MoveNext()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10: System.Boolean MoveNext()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2: System.Boolean MoveNext()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13: System.Boolean MoveNext()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void BeginFigure()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Boolean BeginGlyph(SixLabors.Fonts.FontRectangle\u0026,SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void BeginText(SixLabors.Fonts.FontRectangle\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndFigure()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndGlyph()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndText()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void LineTo(System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void MoveTo(System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void ArcTo(System.Single,System.Single,System.Single,System.Boolean,System.Boolean,System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void CubicBezierTo(System.Numerics.Vector2,System.Numerics.Vector2,System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void QuadraticBezierTo(System.Numerics.Vector2,System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: SixLabors.Fonts.TextDecorations EnabledDecorations()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void SetDecoration(SixLabors.Fonts.TextDecorations,System.Numerics.Vector2,System.Numerics.Vector2,System.Single,System.ReadOnlyMemory\u00601\u003CSystem.Single\u003E)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void BeginLayer(SixLabors.Fonts.Rendering.Paint,SixLabors.Fonts.Rendering.FillRule)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndLayer()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void BeginGroup(SixLabors.Fonts.Rendering.CompositeMode)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndGroup()\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void SixLabors.Fonts.Rendering.IGlyphRenderer.BeginText(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Boolean SixLabors.Fonts.Rendering.IGlyphRenderer.BeginGlyph(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute),SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "componentType": "SixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.AdvancedTypographic.Shapers.TextNormalizer: System.Boolean TryGather(SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper,SixLabors.Fonts.FontMetrics,SixLabors.Fonts.Unicode.CodePoint,System.Span\u00601\u003CSixLabors.Fonts.Unicode.CodePoint\u003E,System.Span\u00601\u003CSystem.UInt16\u003E,System.Boolean,System.Int32\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void BeginText(SixLabors.Fonts.FontRectangle\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void EndText()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Boolean BeginGlyph(SixLabors.Fonts.FontRectangle\u0026,SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void EndGlyph()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void BeginLayer(SixLabors.Fonts.Rendering.Paint,SixLabors.Fonts.Rendering.FillRule)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void EndLayer()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void BeginGroup(SixLabors.Fonts.Rendering.CompositeMode)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void EndGroup()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: SixLabors.Fonts.TextDecorations EnabledDecorations()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void SetDecoration(SixLabors.Fonts.TextDecorations,System.Numerics.Vector2,System.Numerics.Vector2,System.Single,System.ReadOnlyMemory\u00601\u003CSystem.Single\u003E)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void SixLabors.Fonts.Rendering.IGlyphRenderer.BeginText(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Boolean SixLabors.Fonts.Rendering.IGlyphRenderer.BeginGlyph(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute),SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.EmboldeningGlyphRenderer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void BeginText(SixLabors.Fonts.FontRectangle\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndText()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Boolean BeginGlyph(SixLabors.Fonts.FontRectangle\u0026,SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndGlyph()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void BeginLayer(SixLabors.Fonts.Rendering.Paint,SixLabors.Fonts.Rendering.FillRule)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndLayer()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void BeginGroup(SixLabors.Fonts.Rendering.CompositeMode)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndGroup()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void BeginFigure()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndFigure()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void MoveTo(System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void LineTo(System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void QuadraticBezierTo(System.Numerics.Vector2,System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void CubicBezierTo(System.Numerics.Vector2,System.Numerics.Vector2,System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void ArcTo(System.Single,System.Single,System.Single,System.Boolean,System.Boolean,System.Numerics.Vector2)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: SixLabors.Fonts.TextDecorations EnabledDecorations()\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void SetDecoration(SixLabors.Fonts.TextDecorations,System.Numerics.Vector2,System.Numerics.Vector2,System.Single,System.ReadOnlyMemory\u00601\u003CSystem.Single\u003E)\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void SixLabors.Fonts.Rendering.IGlyphRenderer.BeginText(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Boolean SixLabors.Fonts.Rendering.IGlyphRenderer.BeginGlyph(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute),SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "componentType": "SixLabors.Fonts.Rendering.TeeGlyphRenderer",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CSixLabors.Fonts.FileFontMetrics: System.Boolean TryGetGlyphMetrics(SixLabors.Fonts.Unicode.CodePoint,SixLabors.Fonts.TextAttributes,SixLabors.Fonts.TextDecorations,SixLabors.Fonts.LayoutMode,SixLabors.Fonts.ColorFontSupport,SixLabors.Fonts.FontPalette,SixLabors.Fonts.FontGlyphMetrics\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.TextMeasurer: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics(System.String,SixLabors.Fonts.TextOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.FileFontMetrics: System.Boolean TryGetGlyphMetrics(System.UInt16,SixLabors.Fonts.TextAttributes,SixLabors.Fonts.TextDecorations,SixLabors.Fonts.LayoutMode,SixLabors.Fonts.ColorFontSupport,SixLabors.Fonts.FontPalette,SixLabors.Fonts.FontGlyphMetrics\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.TextMeasurer: SixLabors.Fonts.GlyphMetrics GetGlyphMetrics(System.UInt16,SixLabors.Fonts.GlyphOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.MemoryFontMetrics: System.Boolean TryGetGlyphMetrics(SixLabors.Fonts.Unicode.CodePoint,SixLabors.Fonts.TextAttributes,SixLabors.Fonts.TextDecorations,SixLabors.Fonts.LayoutMode,SixLabors.Fonts.ColorFontSupport,SixLabors.Fonts.FontPalette,SixLabors.Fonts.FontGlyphMetrics\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.TextMeasurer: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics(System.String,SixLabors.Fonts.TextOptions)\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.MemoryFontMetrics: System.Boolean TryGetGlyphMetrics(System.UInt16,SixLabors.Fonts.TextAttributes,SixLabors.Fonts.TextDecorations,SixLabors.Fonts.LayoutMode,SixLabors.Fonts.ColorFontSupport,SixLabors.Fonts.FontPalette,SixLabors.Fonts.FontGlyphMetrics\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.TextMeasurer: SixLabors.Fonts.GlyphMetrics GetGlyphMetrics(System.UInt16,SixLabors.Fonts.GlyphOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.Colr.ColrTable: System.Void FlattenPaintToLayers(SixLabors.Fonts.Tables.General.Colr.Paint,System.Nullable\u00601\u003CSystem.UInt16\u003E,System.Numerics.Matrix3x2,System.Numerics.Matrix3x2,System.Boolean,SixLabors.Fonts.Tables.General.Colr.PaintFlattenState\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.Colr.ColrTable: System.Void FlattenPaintNode(SixLabors.Fonts.Tables.General.Colr.Paint,System.Nullable\u00601\u003CSystem.UInt16\u003E,System.Numerics.Matrix3x2,System.Numerics.Matrix3x2,System.Boolean,SixLabors.Fonts.Tables.General.Colr.PaintFlattenState\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 15
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format0SubTable/\u003CLoad\u003Ed__10: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format10SubTable/\u003CLoad\u003Ed__13: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format12SubTable/\u003CLoad\u003Ed__10: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format13SubTable/\u003CLoad\u003Ed__10: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format14SubTable/\u003CLoad\u003Ed__2: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.General.CMap.Format6SubTable/\u003CLoad\u003Ed__13: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void BeginFigure()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Boolean BeginGlyph(SixLabors.Fonts.FontRectangle\u0026,SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndFigure()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndGlyph()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void LineTo(System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void MoveTo(System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void ArcTo(System.Single,System.Single,System.Single,System.Boolean,System.Boolean,System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void CubicBezierTo(System.Numerics.Vector2,System.Numerics.Vector2,System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void QuadraticBezierTo(System.Numerics.Vector2,System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: SixLabors.Fonts.TextDecorations EnabledDecorations()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void SetDecoration(SixLabors.Fonts.TextDecorations,System.Numerics.Vector2,System.Numerics.Vector2,System.Single,System.ReadOnlyMemory\u00601\u003CSystem.Single\u003E)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void BeginLayer(SixLabors.Fonts.Rendering.Paint,SixLabors.Fonts.Rendering.FillRule)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndLayer()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void BeginGroup(SixLabors.Fonts.Rendering.CompositeMode)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Void EndGroup()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.Cff.TransformingGlyphRenderer: System.Boolean SixLabors.Fonts.Rendering.IGlyphRenderer.BeginGlyph(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute),SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Tables.AdvancedTypographic.Shapers.TextNormalizer: System.Boolean TryGather(SixLabors.Fonts.Tables.AdvancedTypographic.Shapers.BaseShaper,SixLabors.Fonts.FontMetrics,SixLabors.Fonts.Unicode.CodePoint,System.Span\u00601\u003CSixLabors.Fonts.Unicode.CodePoint\u003E,System.Span\u00601\u003CSystem.UInt16\u003E,System.Boolean,System.Int32\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.TextMeasurer: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics(System.String,SixLabors.Fonts.TextOptions)\u003E",
+      "callPathLength": 14
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Boolean BeginGlyph(SixLabors.Fonts.FontRectangle\u0026,SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void EndGlyph()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void BeginLayer(SixLabors.Fonts.Rendering.Paint,SixLabors.Fonts.Rendering.FillRule)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void EndLayer()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void BeginGroup(SixLabors.Fonts.Rendering.CompositeMode)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void EndGroup()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: SixLabors.Fonts.TextDecorations EnabledDecorations()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Void SetDecoration(SixLabors.Fonts.TextDecorations,System.Numerics.Vector2,System.Numerics.Vector2,System.Single,System.ReadOnlyMemory\u00601\u003CSystem.Single\u003E)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.EmboldeningGlyphRenderer: System.Boolean SixLabors.Fonts.Rendering.IGlyphRenderer.BeginGlyph(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute),SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Boolean BeginGlyph(SixLabors.Fonts.FontRectangle\u0026,SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndGlyph()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void BeginLayer(SixLabors.Fonts.Rendering.Paint,SixLabors.Fonts.Rendering.FillRule)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndLayer()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void BeginGroup(SixLabors.Fonts.Rendering.CompositeMode)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndGroup()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 13
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void BeginFigure()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void EndFigure()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void MoveTo(System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void LineTo(System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void QuadraticBezierTo(System.Numerics.Vector2,System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void CubicBezierTo(System.Numerics.Vector2,System.Numerics.Vector2,System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void ArcTo(System.Single,System.Single,System.Single,System.Boolean,System.Boolean,System.Numerics.Vector2)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: SixLabors.Fonts.TextDecorations EnabledDecorations()\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Void SetDecoration(SixLabors.Fonts.TextDecorations,System.Numerics.Vector2,System.Numerics.Vector2,System.Single,System.ReadOnlyMemory\u00601\u003CSystem.Single\u003E)\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CSixLabors.Fonts.Rendering.TeeGlyphRenderer: System.Boolean SixLabors.Fonts.Rendering.IGlyphRenderer.BeginGlyph(SixLabors.Fonts.FontRectangle\u0026 modreq(System.Runtime.InteropServices.InAttribute),SixLabors.Fonts.Rendering.GlyphRendererParameters\u0026 modreq(System.Runtime.InteropServices.InAttribute))\u003E",
+      "entryPoint": "\u003CSixLabors.Fonts.LineLayout: System.ReadOnlyMemory\u00601\u003CSixLabors.Fonts.GlyphMetrics\u003E GetGlyphMetrics()\u003E",
+      "callPathLength": 10
+    }
+  ]
+}

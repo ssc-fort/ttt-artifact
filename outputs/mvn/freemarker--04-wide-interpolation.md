@@ -3,7 +3,7 @@
 - **pov**: `Templating/mvn/freemarker/instances/04-wide-interpolation/pov`
 - **timestamp**: 2026-08-12T23:28:14+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.freemarker.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.freemarker.Main`)
 
 ## trace
 

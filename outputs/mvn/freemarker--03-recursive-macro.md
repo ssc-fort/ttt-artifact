@@ -3,7 +3,7 @@
 - **pov**: `Templating/mvn/freemarker/instances/03-recursive-macro/pov`
 - **timestamp**: 2026-08-12T23:27:59+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.freemarker.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.freemarker.Main`)
 
 ## trace
 

@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov`
 - **timestamp**: 2026-08-13T10:36:36+1200
 - **result**: other error (JsonSchemaValueException)
-- **runner**: python (`$ARTIFACT_ROOT/experiments/JSONSchema/pypi/fastjsonschema/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/fastjsonschema/.venv/bin/python`)
 
 ## trace
 
@@ -50,10 +50,10 @@ reached level 25
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov/main.py", line 103, in main
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov/main.py", line 103, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov/main.py", line 46, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov/main.py", line 46, in consume
     fastjsonschema.compile(d["schema"])(d["instance"])
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
   File "<string>", line 4, in validate
@@ -64,10 +64,10 @@ other error: JsonSchemaValueException (first seen at level 1, consumption)
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov/main.py", line 103, in main
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov/main.py", line 103, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov/main.py", line 46, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/fastjsonschema/instances/02-nested-anyof/pov/main.py", line 46, in consume
     fastjsonschema.compile(d["schema"])(d["instance"])
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
   File "<string>", line 4, in validate

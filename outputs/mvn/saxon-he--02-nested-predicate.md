@@ -3,7 +3,7 @@
 - **pov**: `XSLT-XPath/mvn/saxon-he/instances/02-nested-predicate/pov`
 - **timestamp**: 2026-08-12T23:35:10+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.saxon.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.saxon.Main`)
 
 ## trace
 

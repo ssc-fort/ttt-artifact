@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/mvn/networknt/instances/02-nested-anyof/pov`
 - **timestamp**: 2026-08-12T22:56:54+1200
 - **result**: out-of-memory
-- **runner**: java (`anon.pov.jsonschema.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonschema.Main`)
 
 ## trace
 

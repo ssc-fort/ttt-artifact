@@ -1,0 +1,100 @@
+TTT static analysis: justinrainbow-json-schema-6.15.1
+========================================
+159 classes, 459 callables, 7575 call edges, 300 entry points
+14 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #11  [B (recursive descent)]  mutual recursion  (74 members)
+    \JsonSchema\Constraints\Constraint::checkConst   (Constraint.php:174)
+    \JsonSchema\Constraints\Constraint::checkEnum   (Constraint.php:159)
+    \JsonSchema\Constraints\Constraint::checkNumber   (Constraint.php:144)
+    \JsonSchema\Constraints\Constraint::checkString   (Constraint.php:129)
+    \JsonSchema\Constraints\Constraint::checkObject   (Constraint.php:74)
+    \JsonSchema\Constraints\Constraint::checkArray   (Constraint.php:56)
+    \JsonSchema\Constraints\UndefinedConstraint::validateTypes   (UndefinedConstraint.php:54)
+    \JsonSchema\Constraints\UndefinedConstraint::validateOfProperties   (UndefinedConstraint.php:313)
+    ... +66 more
+  reachable from: \JsonSchema\Constraints\UndefinedConstraint::validateTypes, \JsonSchema\Constraints\UndefinedConstraint::check, \JsonSchema\Validator::validate, \JsonSchema\Validator::check
+  guard-like conditions:
+    L342: $isValid = count($this->getErrors()) === count($initErrors)
+    L369: count($this->getErrors()) === 0
+    L378: count($matchedSchemas) !== 1
+    L171: count($this->getErrors()) == count($initErrors)
+    L183: count($this->getErrors()) == count($initErrors)
+    L31: isset($schema->maxLength) && $this->strlen($element) > $schema->maxLength
+
+CYCLE #4  [B (recursive descent)]  mutual recursion  (3 members)
+    \JsonSchema\SchemaStorage::resolveAnchor   (SchemaStorage.php:356)
+    \JsonSchema\SchemaStorage::resolveRef   (SchemaStorage.php:178)
+    \JsonSchema\SchemaStorage::resolveRefSchema   (SchemaStorage.php:218)
+  reachable from: \JsonSchema\SchemaStorage::resolveRef, \JsonSchema\SchemaStorage::resolveRefSchema
+  guard-like conditions:
+    L188: !strlen($fileName)
+
+CYCLE #0  [B (recursive descent)]  mutual recursion  (2 members)
+    \JsonSchema\Tool\DeepComparer::isArrayEqual   (DeepComparer.php:54)
+    \JsonSchema\Tool\DeepComparer::isEqual   (DeepComparer.php:13)
+  reachable from: \JsonSchema\Tool\DeepComparer::isEqual
+  guard-like conditions:
+    L56: count($left) !== count($right)
+
+CYCLE #1  [B (recursive descent)]  mutual recursion  (2 members)
+    \JsonSchema\Uri\UriRetriever::loadSchema   (UriRetriever.php:213)
+    \JsonSchema\Uri\UriRetriever::retrieve   (UriRetriever.php:170)
+  reachable from: \JsonSchema\Uri\UriRetriever::retrieve
+  guard-like conditions: none found
+
+CYCLE #2  [B (recursive descent)]  mutual recursion  (2 members)
+    \JsonSchema\SchemaStorage::registerAndScanSubschema   (SchemaStorage.php:282)
+    \JsonSchema\SchemaStorage::scanMembersForSubschemas   (SchemaStorage.php:248)
+  reachable from: \JsonSchema\SchemaStorage::addSchema
+  guard-like conditions: none found
+
+CYCLE #3  [B (recursive descent)]  self-recursive  (1 members)
+    \JsonSchema\SchemaStorage::expandRefs   (SchemaStorage.php:117)
+  reachable from: \JsonSchema\SchemaStorage::addSchema
+  guard-like conditions: none found
+
+CYCLE #5  [B (recursive descent)]  self-recursive  (1 members)
+    \JsonSchema\Constraints\Constraint::getTypeCheck   (Constraint.php:200)
+  reachable from: \JsonSchema\Constraints\SchemaConstraint::check
+  guard-like conditions: none found
+
+CYCLE #6  [B (recursive descent)]  self-recursive  (1 members)
+    \JsonSchema\Entity\ErrorBagProxy::getErrors   (ErrorBagProxy.php:20)
+  reachable from: \JsonSchema\Constraints\Drafts\Draft06\AdditionalPropertiesConstraint::check
+  guard-like conditions: none found
+
+CYCLE #7  [B (recursive descent)]  self-recursive  (1 members)
+    \JsonSchema\Constraints\TypeConstraint::toNumber   (TypeConstraint.php:271)
+  reachable from: \JsonSchema\Constraints\TypeConstraint::check
+  guard-like conditions:
+    L279: $this->getTypeCheck()->isArray($value) && count($value) === 1
+
+CYCLE #8  [B (recursive descent)]  self-recursive  (1 members)
+    \JsonSchema\Constraints\TypeConstraint::toBoolean   (TypeConstraint.php:249)
+  reachable from: \JsonSchema\Constraints\TypeConstraint::check
+  guard-like conditions:
+    L257: $this->getTypeCheck()->isArray($value) && count($value) === 1
+
+CYCLE #9  [B (recursive descent)]  self-recursive  (1 members)
+    \JsonSchema\Constraints\TypeConstraint::toString   (TypeConstraint.php:326)
+  reachable from: \JsonSchema\Constraints\TypeConstraint::check
+  guard-like conditions:
+    L340: $this->getTypeCheck()->isArray($value) && count($value) === 1
+
+CYCLE #10  [B (recursive descent)]  self-recursive  (1 members)
+    \JsonSchema\Constraints\TypeConstraint::toNull   (TypeConstraint.php:354)
+  reachable from: \JsonSchema\Constraints\TypeConstraint::check
+  guard-like conditions:
+    L359: $this->getTypeCheck()->isArray($value) && count($value) === 1
+
+CYCLE #12  [A (structure walk)]  self-recursive  (1 members)
+    \JsonSchema\Entity\ErrorBagProxy::addErrors   (ErrorBagProxy.php:26)
+  reachable from: \JsonSchema\Entity\ErrorBagProxy::addErrors
+  guard-like conditions: none found
+
+CYCLE #13  [A (structure walk)]  self-recursive  (1 members)
+    \JsonSchema\Entity\ErrorBagProxy::addError   (ErrorBagProxy.php:34)
+  reachable from: \JsonSchema\Entity\ErrorBagProxy::addError
+  guard-like conditions: none found
+

@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov`
 - **timestamp**: 2026-08-13T10:38:58+1200
 - **result**: other error (ValidationError)
-- **runner**: python (`$ARTIFACT_ROOT/experiments/JSONSchema/pypi/jsonschema/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/jsonschema/.venv/bin/python`)
 
 ## trace
 
@@ -44,13 +44,13 @@ reached level 20
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov/main.py", line 103, in main
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov/main.py", line 103, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov/main.py", line 46, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov/main.py", line 46, in consume
     jsonschema.validate(instance=d["instance"], schema=d["schema"])
     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/jsonschema/.venv/lib/python3.14/site-packages/jsonschema/validators.py", line 1332, in validate
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/jsonschema/.venv/lib/python3.14/site-packages/jsonschema/validators.py", line 1332, in validate
     raise error
 jsonschema.exceptions.ValidationError: 'x' is not valid under any of the given schemas
 
@@ -64,13 +64,13 @@ other error: ValidationError (first seen at level 1, consumption)
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov/main.py", line 103, in main
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov/main.py", line 103, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov/main.py", line 46, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/jsonschema/instances/02-nested-anyof/pov/main.py", line 46, in consume
     jsonschema.validate(instance=d["instance"], schema=d["schema"])
     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "$ARTIFACT_ROOT/experiments/JSONSchema/pypi/jsonschema/.venv/lib/python3.14/site-packages/jsonschema/validators.py", line 1332, in validate
+  File "/Users/jens/Development/TTT2.0/experiments/JSONSchema/pypi/jsonschema/.venv/lib/python3.14/site-packages/jsonschema/validators.py", line 1332, in validate
     raise error
 jsonschema.exceptions.ValidationError: 'x' is not valid under any of the given schemas
 

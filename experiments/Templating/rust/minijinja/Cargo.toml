@@ -1,0 +1,22 @@
+[package]
+name = "pov-minijinja"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+minijinja = "=3.1.0"
+
+[[bin]]
+name = "pov-01-add"
+path = "instances/01-add/pov/main.rs"
+
+[[bin]]
+name = "pov-02-minus"
+path = "instances/02-minus/pov/main.rs"
+
+[[bin]]
+name = "pov-03-not"
+path = "instances/03-not/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

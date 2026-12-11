@@ -3,7 +3,7 @@
 - **pov**: `poi/mvn/poi-ooxml/instances/06-opc-relationship-graph/pov`
 - **timestamp**: 2026-10-07T08:26:31+1300
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.poi.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.poi.Main`)
 
 ## trace
 
@@ -24,17 +24,17 @@ java.lang.StackOverflowError
 	at org.apache.poi.openxml4j.opc.PackagePartName.<init>(PackagePartName.java:82)
 	at org.apache.poi.openxml4j.opc.PackagingURIHelper.createPartName(PackagingURIHelper.java:483)
 	at org.apache.poi.openxml4j.opc.PackagePart.getRelatedPart(PackagePart.java:486)
-	at anon.pov.poi.Main.walk(Main.java:207)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
-	at anon.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:207)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
+	at io.github.ssc_fort.pov.poi.Main.walk(Main.java:210)
 	... (stack frames truncated)
 ```

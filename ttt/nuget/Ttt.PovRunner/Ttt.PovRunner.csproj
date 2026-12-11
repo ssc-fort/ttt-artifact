@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Ttt.PovRunner</RootNamespace>
+    <!-- Dependency-free on purpose: a PoV project references this and the library under test,
+         nothing else. -->
+  </PropertyGroup>
+
+</Project>

@@ -3,7 +3,7 @@
 - **pov**: `Templating/mvn/velocity/instances/03-nested-parens/pov`
 - **timestamp**: 2026-08-12T23:34:00+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.velocity.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.velocity.Main`)
 
 ## trace
 

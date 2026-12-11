@@ -8,12 +8,12 @@ TOPOLOGY — composites with a shareable child edge
   rules.ConflictMessage  SubMessage    rules.ConflictMessage             SELF      SLICE  ALIASABLE
 
   evidence for aliasable edges:
-    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeDefinition (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:364:6
-    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeExtension (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:529:6
-    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseInputObjectTypeDefinition (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:404:6
-    ast.Field.SelectionSet  ALIASED: (*github.com/vektah/gqlparser/v2/ast.Field).UnmarshalJSON (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:197:6
-    ast.InlineFragment.SelectionSet  ALIASED: (*github.com/vektah/gqlparser/v2/ast.InlineFragment).UnmarshalJSON (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:106:6
-    rules.ConflictMessage.SubMessage  ALIASED: (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflict (load) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:549:13
+    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeDefinition (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:364:6
+    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeExtension (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:529:6
+    ast.Definition.Directives  ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseInputObjectTypeDefinition (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:404:6
+    ast.Field.SelectionSet  ALIASED: (*github.com/vektah/gqlparser/v2/ast.Field).UnmarshalJSON (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:197:6
+    ast.InlineFragment.SelectionSet  ALIASED: (*github.com/vektah/gqlparser/v2/ast.InlineFragment).UnmarshalJSON (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:106:6
+    rules.ConflictMessage.SubMessage  ALIASED: (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflict (load) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:549:13
 
 TRAVERSAL / TRIGGER — recursive functions over those types
   FUNCTION                                                                                                                        ON                      HEAP-FLOW  TRIGGERED

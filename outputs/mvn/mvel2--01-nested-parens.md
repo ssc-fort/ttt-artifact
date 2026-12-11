@@ -3,7 +3,7 @@
 - **pov**: `EL/mvn/mvel2/instances/01-nested-parens/pov`
 - **timestamp**: 2026-08-12T22:30:22+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.mvel.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.mvel.Main`)
 
 ## trace
 

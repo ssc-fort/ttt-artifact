@@ -1,0 +1,301 @@
+{
+  "target": "PeterO.Cbor@4.5.5",
+  "backend": "cecil",
+  "analysisMillis": 178,
+  "assemblies": [
+    "CBOR 4.5.5.0"
+  ],
+  "callGraph": {
+    "methods": 1092,
+    "edges": 3223
+  },
+  "composites": [
+    {
+      "container": "PeterO.Cbor.CharacterInputWithCount",
+      "component": "PeterO.Cbor.ICharacterInput",
+      "intermediate": null,
+      "field": "ci",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PeterO.Cbor.CharacterReader",
+      "component": "PeterO.Cbor.ICharacterInput",
+      "intermediate": null,
+      "field": "reader",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "component": "System.Collections.Generic.IDictionary\u00602",
+      "intermediate": null,
+      "field": "dict",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601",
+      "component": "System.Collections.Generic.ICollection\u00601",
+      "intermediate": null,
+      "field": "o",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "PeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "PeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 104,
+  "traversals": [
+    {
+      "method": "\u003CPeterO.Cbor.CBORObject: System.Boolean CBORMapEquals(System.Collections.Generic.IDictionary\u00602\u003CPeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject\u003E,System.Collections.Generic.IDictionary\u00602\u003CPeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IDictionary\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CBORObject: System.Int32 MapCompare(System.Collections.Generic.IDictionary\u00602\u003CPeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject\u003E,System.Collections.Generic.IDictionary\u00602\u003CPeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject\u003E)\u003E",
+      "componentType": "System.Collections.Generic.IDictionary\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CBORObject: System.Void WriteObjectMap(System.Collections.Generic.IDictionary\u00602\u003CPeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject\u003E,System.IO.Stream,PeterO.Cbor.CBOREncodeOptions)\u003E",
+      "componentType": "System.Collections.Generic.IDictionary\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CBORObject: System.Void WriteObjectMap(System.Collections.Generic.IDictionary\u00602\u003CPeterO.Cbor.CBORObject,PeterO.Cbor.CBORObject\u003E,System.IO.Stream,System.Collections.Generic.IList\u00601\u003CSystem.Object\u003E,PeterO.Cbor.CBOREncodeOptions)\u003E",
+      "componentType": "System.Collections.Generic.IDictionary\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CharacterInputWithCount: System.Int32 Read(System.Int32[],System.Int32,System.Int32)\u003E",
+      "componentType": "PeterO.Cbor.CharacterInputWithCount",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CharacterInputWithCount: System.Int32 ReadChar()\u003E",
+      "componentType": "PeterO.Cbor.CharacterInputWithCount",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CharacterReader: System.Int32 ReadChar()\u003E",
+      "componentType": "PeterO.Cbor.CharacterReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CharacterReader: System.Int32 DetectUtf8Or16Or32(System.Int32)\u003E",
+      "componentType": "PeterO.Cbor.CharacterReader",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CharacterReader: System.Int32 DetectUnicodeEncoding()\u003E",
+      "componentType": "PeterO.Cbor.CharacterReader",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.JSONPointer: System.Void GetPointersWithKey(PeterO.Cbor.CBORObject,System.String,System.String,System.Collections.Generic.IDictionary\u00602\u003CSystem.String,PeterO.Cbor.CBORObject\u003E,System.Boolean)\u003E",
+      "componentType": "System.Collections.Generic.IDictionary\u00602",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Void Add(TKey,TValue)\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Void set_Item(TKey,TValue)\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Void Clear()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Boolean Remove(TKey)\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Boolean ContainsKey(TKey)\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Boolean TryGetValue(TKey,TValue\u0026)\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Int32 get_Count()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/OrderedDictionary\u00602",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601: System.Void CopyTo(T[],System.Int32)\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601: System.Boolean Contains(T)\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601: System.Int32 get_Count()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601: System.Collections.Generic.IEnumerator\u00601\u003CT\u003E GetEnumerator()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48: System.Boolean MoveNext()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47: System.Boolean MoveNext()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "PeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CPeterO.Cbor.CharacterInputWithCount: System.Int32 ReadChar()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromJSONBytes(System.Byte[])\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CharacterReader: System.Int32 ReadChar()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromJSONBytes(System.Byte[])\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CharacterReader: System.Int32 DetectUtf8Or16Or32(System.Int32)\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromJSONBytes(System.Byte[])\u003E",
+      "callPathLength": 12
+    },
+    {
+      "method": "\u003CPeterO.Cbor.CharacterReader: System.Int32 DetectUnicodeEncoding()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject FromJSONBytes(System.Byte[])\u003E",
+      "callPathLength": 11
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Void Add(TKey,TValue)\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Void set_Item(TKey,TValue)\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Boolean ContainsKey(TKey)\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Boolean TryGetValue(TKey,TValue\u0026)\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Int32 get_Count()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/OrderedDictionary\u00602: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601: System.Int32 get_Count()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601: System.Collections.Generic.IEnumerator\u00601\u003CT\u003E GetEnumerator()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/ReadOnlyWrapper\u00601: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetProperties\u003Ed__48: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CPeterO.Cbor.PropertyMap/\u003CGetPropertyNames\u003Ed__47: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CPeterO.Cbor.CBORObject: PeterO.Cbor.CBORObject DecodeFromBytes(System.Byte[])\u003E",
+      "callPathLength": 4
+    }
+  ]
+}

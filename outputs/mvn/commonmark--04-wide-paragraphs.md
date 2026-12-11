@@ -3,7 +3,7 @@
 - **pov**: `Markdown/mvn/commonmark/instances/04-wide-paragraphs/pov`
 - **timestamp**: 2026-08-12T23:04:51+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.commonmark.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.commonmark.Main`)
 
 ## trace
 

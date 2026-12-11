@@ -63,7 +63,8 @@ def load():
     for path in sorted(glob.glob(os.path.join(OUT, "mvn", "*.md")) +
                        glob.glob(os.path.join(OUT, "pypi", "*.md")) +
                        glob.glob(os.path.join(OUT, "npm", "*.md")) +
-                       glob.glob(os.path.join(OUT, "go", "*.md"))):
+                       glob.glob(os.path.join(OUT, "go", "*.md")) +
+                       glob.glob(os.path.join(OUT, "nuget", "*.md"))):
         t = open(path, encoding="utf-8", errors="ignore").read()
         mpov = re.search(r'\*\*pov\*\*:\s*`([^`]+)`', t)
         mres = re.search(r'\*\*result\*\*:\s*(.+)', t)
@@ -142,11 +143,11 @@ def by_ecosystem(recs):
     c = collections.Counter((r["eco"], r["status"]) for r in recs)
     out = ["| ecosystem | " + " | ".join(STATUS_ORDER) + " | **total** |",
            "|---|" + "|".join(["---:"] * len(STATUS_ORDER)) + "|---:|"]
-    for eco in ("mvn", "pypi", "npm", "go"):
+    for eco in ("mvn", "pypi", "npm", "go", "nuget"):
         cells = [str(c[(eco, s)] or "") for s in STATUS_ORDER]
         tot = sum(c[(eco, s)] for s in STATUS_ORDER)
         out.append(f"| {eco} | " + " | ".join(cells) + f" | **{tot}** |")
-    grand = ["**%d**" % sum(c[(e, s)] for e in ("mvn", "pypi", "npm", "go")) for s in STATUS_ORDER]
+    grand = ["**%d**" % sum(c[(e, s)] for e in ("mvn", "pypi", "npm", "go", "nuget")) for s in STATUS_ORDER]
     out.append("| **total** | " + " | ".join(grand) + f" | **{len(recs)}** |")
     return "\n".join(out)
 
@@ -174,10 +175,11 @@ def main():
     npypi = sum(1 for r in recs if r["eco"] == "pypi")
     nnpm = sum(1 for r in recs if r["eco"] == "npm")
     ngo = sum(1 for r in recs if r["eco"] == "go")
+    nnuget = sum(1 for r in recs if r["eco"] == "nuget")
     doc = f"""# Analysis Summary
 
 Auto-generated from `outputs/` by `build-analysis-summary.py` on {datetime.date.today().isoformat()}
-({len(recs)} PoVs: {nmvn} mvn + {npypi} pypi + {nnpm} npm + {ngo} go). Do not edit by hand — re-run the script.
+({len(recs)} PoVs: {nmvn} mvn + {npypi} pypi + {nnpm} npm + {ngo} go + {nnuget} nuget). Do not edit by hand — re-run the script.
 
 ## Summaries
 
@@ -202,6 +204,10 @@ Counts by data format, result status and ecosystem.
 ### Go (`go`) — by dataformat
 
 {by_format(recs, "go")}
+
+### .NET / NuGet (`nuget`) — by dataformat
+
+{by_format(recs, "nuget")}
 
 ## Results
 

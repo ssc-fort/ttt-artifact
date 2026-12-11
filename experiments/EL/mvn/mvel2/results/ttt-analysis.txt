@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/EL/mvn/mvel2/lib/mvel2-2.5.2.Final.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/EL/mvn/mvel2/lib/mvel2-2.5.2.Final.jar
 time: 26.6 s
 ==================================================================
 
@@ -1511,5 +1511,5 @@ TRIGGER   — traversals reachable from the entry point  [433]
   TriggeredTraversal[<org.mvel2.asm.SymbolTable: org.mvel2.asm.Symbol addBootstrapMethod(org.mvel2.asm.Handle,java.lang.Object[])>  reachable from eval  (depth 11)]
       path: eval -> parse -> parseAndExecuteInterpreted -> nextToken -> <init> -> optimizeCollection -> _finishJIT -> visitLdcInsn -> addConstant -> addConstantDynamic -> addBootstrapMethod
 
-$ARTIFACT_ROOT/experiments/EL/mvn/mvel2/lib/mvel2-2.5.2.Final.jar time= 26.6s  topology=121   methods(composite)=1754  traversals=459  triggered=433
-wrote findings JSON to $ARTIFACT_ROOT/experiments/EL/mvn/mvel2/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/EL/mvn/mvel2/lib/mvel2-2.5.2.Final.jar time= 26.6s  topology=121   methods(composite)=1754  traversals=459  triggered=433
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/EL/mvn/mvel2/results/findings.json

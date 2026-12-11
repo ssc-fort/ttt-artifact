@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/Markdown/nuget/Markdig/results/ttt-analysis.txt",
+  "match": "composite Markdig.Syntax.ContainerBlock -> Markdig.Syntax.Block [COLLECTION]; triggered traversal RendererBase.WriteChildren(ContainerBlock), reachable from Markdig.Markdown.ToHtml.",
+  "note": "Built from the .NET TTT finding above on Markdig 1.6.0: a Markdown document with n nested blockquotes ('> ' repeated n times before 'x'), rendered by Markdig.Markdown.ToHtml. RESULT: guarded — Markdig caps nesting depth and throws a caught ArgumentException ('Markdown elements in the input are too deeply nested - depth limit exceeded') at depth 128 rather than overflowing the stack. Same nested-blockquote payload family as the marked / commonmark-java / markdown-it-py / goldmark instances of this name."
+}

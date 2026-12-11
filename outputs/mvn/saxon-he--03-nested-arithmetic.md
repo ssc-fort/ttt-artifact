@@ -3,7 +3,7 @@
 - **pov**: `XSLT-XPath/mvn/saxon-he/instances/03-nested-arithmetic/pov`
 - **timestamp**: 2026-08-12T23:36:11+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.saxon.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.saxon.Main`)
 
 ## trace
 

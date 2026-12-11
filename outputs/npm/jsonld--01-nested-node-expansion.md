@@ -24,5 +24,5 @@ input at level 159 started
 RangeError: Maximum call stack size exceeded
 
 Exception in PromiseRejectCallback:
-$ARTIFACT_ROOT/experiments/json-ld/npm/jsonld/node_modules/jsonld/lib/expand.js:926
+/Users/jens/Development/TTT2.0/experiments/json-ld/npm/jsonld/node_modules/jsonld/lib/expand.js:926
 ```

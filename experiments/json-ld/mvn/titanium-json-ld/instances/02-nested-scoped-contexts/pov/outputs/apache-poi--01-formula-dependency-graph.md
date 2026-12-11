@@ -3,7 +3,7 @@
 - **pov**: `poi/instances/01-formula-dependency-graph/pov`
 - **timestamp**: 2026-07-28T14:23:03+1200
 - **result**: timeout
-- **main**: `anon.pov.poi.Main`
+- **main**: `io.github.ssc_fort.pov.poi.Main`
 
 ## trace
 

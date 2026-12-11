@@ -3,7 +3,7 @@
 - **pov**: `CBOR/mvn/jackson-cbor/instances/03-big-length-string/pov`
 - **timestamp**: 2026-08-12T22:22:56+1200
 - **result**: other error (com.fasterxml.jackson.core.io.JsonEOFException)
-- **runner**: java (`anon.pov.cbor.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.cbor.Main`)
 
 ## trace
 
@@ -97,8 +97,8 @@ com.fasterxml.jackson.core.io.JsonEOFException: Unexpected end-of-input for Bina
 	at com.fasterxml.jackson.databind.deser.DefaultDeserializationContext.readRootValue(DefaultDeserializationContext.java:342)
 	at com.fasterxml.jackson.databind.ObjectMapper._readTreeAndClose(ObjectMapper.java:5094)
 	at com.fasterxml.jackson.databind.ObjectMapper.readTree(ObjectMapper.java:3363)
-	at anon.pov.cbor.Main.consume(Main.java:134)
-	at anon.pov.cbor.Main.main(Main.java:99)
+	at io.github.ssc_fort.pov.cbor.Main.consume(Main.java:134)
+	at io.github.ssc_fort.pov.cbor.Main.main(Main.java:99)
 --- other exception stacktrace ends here --- 
 other error: com.fasterxml.jackson.core.io.JsonEOFException (first seen at level 1, consumption)
 ```

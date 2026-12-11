@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/antlr4-runtime-4.11.1.jar,$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/checker-qual-3.21.2.jar,$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/tomlj-1.1.1.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/TOML/mvn/tomlj/lib/antlr4-runtime-4.11.1.jar,/Users/jens/Development/TTT2.0/experiments/TOML/mvn/tomlj/lib/checker-qual-3.21.2.jar,/Users/jens/Development/TTT2.0/experiments/TOML/mvn/tomlj/lib/tomlj-1.1.1.jar
 time: 14.9 s
 ==================================================================
 
@@ -152,5 +152,5 @@ TRIGGER   — traversals reachable from the entry point  [19]
   TriggeredTraversal[<org.tomlj.Parser$1: java.util.Set entrySet()>  reachable from equals  (depth 3)]
       path: equals -> equals -> entrySet
 
-$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/antlr4-runtime-4.11.1.jar,$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/checker-qual-3.21.2.jar,$ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/lib/tomlj-1.1.1.jar time= 14.9s  topology=30    methods(composite)=864   traversals=19   triggered=19 
-wrote findings JSON to $ARTIFACT_ROOT/experiments/TOML/mvn/tomlj/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/TOML/mvn/tomlj/lib/antlr4-runtime-4.11.1.jar,/Users/jens/Development/TTT2.0/experiments/TOML/mvn/tomlj/lib/checker-qual-3.21.2.jar,/Users/jens/Development/TTT2.0/experiments/TOML/mvn/tomlj/lib/tomlj-1.1.1.jar time= 14.9s  topology=30    methods(composite)=864   traversals=19   triggered=19 
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/TOML/mvn/tomlj/results/findings.json

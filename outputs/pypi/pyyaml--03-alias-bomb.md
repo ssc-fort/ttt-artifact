@@ -3,7 +3,7 @@
 - **pov**: `YAML/pypi/pyyaml/instances/03-alias-bomb/pov`
 - **timestamp**: 2026-08-13T10:59:39+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/YAML/pypi/pyyaml/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/YAML/pypi/pyyaml/.venv/bin/python`)
 
 ## trace
 

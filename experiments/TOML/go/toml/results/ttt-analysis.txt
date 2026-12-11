@@ -12,12 +12,12 @@ TRAVERSAL / TRIGGER — recursive functions over those types
 
 BUFFER TRAVERSAL — recursion driven by the input, not the heap
   FUNCTION                                                VIA                  TRIGGERED  SITE
-  (*github.com/BurntSushi/toml.MetaData).unify            input-derived index  yes        $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:276:24
-  (*github.com/BurntSushi/toml.MetaData).unifyArray       input-derived index  yes        $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:397:27
-  (*github.com/BurntSushi/toml.MetaData).unifyMap         input-derived index  yes        $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:366:18
-  (*github.com/BurntSushi/toml.MetaData).unifySlice       input-derived index  yes        $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:413:27
-  (*github.com/BurntSushi/toml.MetaData).unifySliceArray  input-derived index  yes        $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:419:18
-  (*github.com/BurntSushi/toml.MetaData).unifyStruct      input-derived index  yes        $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:330:20
-  github.com/BurntSushi/toml.markDecodedRecursive         input-derived index  yes        $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:206:24
-    resolves via github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:204:22
-    resolves via github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at $GOMODCACHE/github.com/!burnt!sushi/toml@v1.6.0/decode.go:209:22
+  (*github.com/BurntSushi/toml.MetaData).unify            input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:276:24
+  (*github.com/BurntSushi/toml.MetaData).unifyArray       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:397:27
+  (*github.com/BurntSushi/toml.MetaData).unifyMap         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:366:18
+  (*github.com/BurntSushi/toml.MetaData).unifySlice       input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:413:27
+  (*github.com/BurntSushi/toml.MetaData).unifySliceArray  input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:419:18
+  (*github.com/BurntSushi/toml.MetaData).unifyStruct      input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:330:20
+  github.com/BurntSushi/toml.markDecodedRecursive         input-derived index  yes        /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:206:24
+    resolves via github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:204:22
+    resolves via github.com/BurntSushi/toml.markDecodedRecursive (map lookup) at /Users/rasheesh/go/pkg/mod/github.com/!burnt!sushi/toml@v1.6.0/decode.go:209:22

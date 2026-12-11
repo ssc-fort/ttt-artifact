@@ -1,7 +1,7 @@
 # 02 — nested-brackets  (NPM PoV)
 
 > **kind = ttt** — traceable to the Jelly-backed TTT analysis (`experiments/Markdown/npm/marked/results/findings.json`): blockquote / list / emStrong / link / reflink (recursive block & inline lexing), reachable from lex.
-> Node PoV on `marked` via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `marked` via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or `./run-all-povs-npm.sh marked`.
 
 ## 1. What it does

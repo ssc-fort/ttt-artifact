@@ -3,7 +3,7 @@
 - **pov**: `HOCON/mvn/typesafe-config/instances/03-substitution-bomb/pov`
 - **timestamp**: 2026-08-12T22:45:43+1200
 - **result**: out-of-memory
-- **runner**: java (`anon.pov.hocon.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.hocon.Main`)
 
 ## trace
 
@@ -47,6 +47,6 @@ java.lang.OutOfMemoryError: Required array length 1073741824 + 1073741824 is too
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:69)
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:64)
 	at com.typesafe.config.impl.SimpleConfig.resolve(SimpleConfig.java:42)
-	at anon.pov.hocon.Main.consume(Main.java:134)
-	at anon.pov.hocon.Main.main(Main.java:99)
+	at io.github.ssc_fort.pov.hocon.Main.consume(Main.java:134)
+	at io.github.ssc_fort.pov.hocon.Main.main(Main.java:99)
 ```

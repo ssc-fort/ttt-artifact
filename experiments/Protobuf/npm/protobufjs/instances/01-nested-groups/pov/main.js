@@ -1,6 +1,6 @@
 'use strict';
 const path = require('path'), fs = require('fs');
-function findRunner(d){ while(d!==path.dirname(d)){ const p=path.join(d,'npm','pov-runner.js'); if(fs.existsSync(p)) return p; d=path.dirname(d);} throw new Error('pov-runner not found'); }
+function findRunner(d){ while(d!==path.dirname(d)){ const p=path.join(d, 'ttt', 'npm', 'pov-runner.js'); if(fs.existsSync(p)) return p; d=path.dirname(d);} throw new Error('pov-runner not found'); }
 const { run } = require(findRunner(__dirname));
 const protobuf = require('protobufjs');
 

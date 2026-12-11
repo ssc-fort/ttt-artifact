@@ -3,7 +3,7 @@
 - **pov**: `HOCON/mvn/typesafe-config/instances/05-delayed-merge/pov`
 - **timestamp**: 2026-08-12T22:46:47+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.hocon.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.hocon.Main`)
 
 ## trace
 

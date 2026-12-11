@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/YAML/mvn/snakeyaml/lib/snakeyaml-2.6.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/YAML/mvn/snakeyaml/lib/snakeyaml-2.6.jar
 time: 11.9 s
 ==================================================================
 
@@ -457,5 +457,5 @@ TRIGGER   — traversals reachable from the entry point  [113]
   TriggeredTraversal[<org.yaml.snakeyaml.util.MergeUtils: org.yaml.snakeyaml.util.Tuple filter(java.util.List,java.util.Set)>  reachable from <init>  (depth 10)]
       path: <init> -> <init> -> <init> -> <init> -> next -> getNode -> composeNode -> composeMappingNode -> flatten -> filter
 
-$ARTIFACT_ROOT/experiments/YAML/mvn/snakeyaml/lib/snakeyaml-2.6.jar time= 11.9s  topology=53    methods(composite)=457   traversals=113  triggered=113
-wrote findings JSON to $ARTIFACT_ROOT/experiments/YAML/mvn/snakeyaml/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/YAML/mvn/snakeyaml/lib/snakeyaml-2.6.jar time= 11.9s  topology=53    methods(composite)=457   traversals=113  triggered=113
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/YAML/mvn/snakeyaml/results/findings.json

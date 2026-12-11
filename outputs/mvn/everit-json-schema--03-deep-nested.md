@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/mvn/erosb/instances/03-deep-nested/pov`
 - **timestamp**: 2026-08-12T22:53:08+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.jsonschema.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonschema.Main`)
 
 ## trace
 

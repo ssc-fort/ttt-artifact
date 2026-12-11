@@ -1,0 +1,337 @@
+crate ion_rs
+
+TOPOLOGY: types that can contain themselves
+  result::application_error::ApplicationError
+      via error: std::sync::Arc<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)> -> result::application_error::ApplicationError
+      via error: std::sync::Arc<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)> -> result::IonError
+      drop: compiler-generated, recursive
+      returned by public: <result::application_error::ApplicationError as std::clone::Clone>::clone
+  result::IonError
+      via Application.0: result::application_error::ApplicationError -> result::application_error::ApplicationError
+      drop: compiler-generated, recursive
+      returned by public: <W as binary::decimal::DecimalBinaryEncoder>::encode_decimal, <W as binary::decimal::DecimalBinaryEncoder>::encode_decimal_value, binary::int::DecodedInt::write, binary::int::DecodedInt::write_negative_zero, <W as binary::timestamp::TimestampBinaryEncoder>::encode_timestamp (+429 more in the json)
+  types::r#struct::Fields
+      via slots: std::boxed::Box<[(types::symbol::Symbol, element::Element)]> -> element::Element
+      drop: compiler-generated, recursive
+      returned by public: <types::r#struct::Fields as std::clone::Clone>::clone
+  types::r#struct::Struct
+      via fields: types::r#struct::Fields -> types::r#struct::Fields
+      drop: compiler-generated, recursive
+      returned by public: element::builders::StructBuilder::build, element::<impl std::convert::TryFrom<element::Element> for types::r#struct::Struct>::try_from, element::Element::as_struct, element::Element::expect_struct, element::Element::try_into_struct (+5 more in the json)
+  element::sequence::Sequence
+      via elements: std::vec::Vec<element::Element> -> element::Element
+      drop: compiler-generated, recursive
+      returned by public: element::builders::SequenceBuilder::build, <element::sequence::Sequence as std::clone::Clone>::clone, element::sequence::Sequence::new, <element::sequence::Sequence as std::convert::AsRef<element::sequence::Sequence>>::as_ref, <element::sequence::Sequence as std::convert::From<std::vec::Vec<element::Element>>>::from (+20 more in the json)
+  element::Value
+      via List.0: element::sequence::Sequence -> element::sequence::Sequence
+      via SExp.0: element::sequence::Sequence -> element::sequence::Sequence
+      via Struct.0: types::r#struct::Struct -> types::r#struct::Struct
+      drop: compiler-generated, recursive
+      returned by public: <element::Value as std::clone::Clone>::clone, <element::Value as std::convert::From<types::IonType>>::from, <element::Value as std::convert::From<I>>::from, <element::Value as std::convert::From<f64>>::from, <element::Value as std::convert::From<types::decimal::Decimal>>::from (+18 more in the json)
+  element::Element
+      via value: element::Value -> element::Value
+      drop: compiler-generated, recursive
+      returned by public: <shared_symbol_table::SharedSymbolTable as std::convert::TryFrom<element::Element>>::try_from, element::sequence::Sequence::get, <element::sequence::Sequence as std::convert::AsRef<[element::Element]>>::as_ref, element::sequence::<impl std::convert::From<element::sequence::Sequence> for std::vec::Vec<element::Element>>::from, element::IntoAnnotatedElement::with_annotations (+57 more in the json)
+  lazy::encoding::ParsedTextOwner
+      via context: lazy::expanded::EncodingContext -> lazy::expanded::EncodingContext
+      drop: compiler-generated, recursive
+  lazy::expanded::EncodingContext
+      via parsed_text_owner: std::option::Option<std::rc::Weak<lazy::encoding::ParsedTextOwner>> -> lazy::encoding::ParsedTextOwner
+      drop: compiler-generated, recursive
+      returned by public: <lazy::expanded::EncodingContext as std::clone::Clone>::clone, lazy::expanded::EncodingContext::new, lazy::expanded::EncodingContext::for_ion_version, lazy::expanded::EncodingContext::empty
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: <types::r#struct::Struct as ion_data::ion_ord::IonDataOrd>::ion_cmp passes a part of its argument to types::r#struct::Fields::by_field
+      trigger (input-taking entry): <R as ion_data::ion_ord::IonDataOrd>::ion_cmp -> <types::r#struct::Struct as ion_data::ion_ord::IonDataOrd>::ion_cmp
+      <types::r#struct::Struct as ion_data::ion_ord::IonDataOrd>::ion_cmp  (src/types/struct.rs:490-511)
+          recurses at  src/types/struct.rs:491  self.fields.by_field()
+          recurses at  src/types/struct.rs:492  other.fields.by_field()
+          recurses at  src/types/struct.rs:501  ion_cmp_field( &self.fields.slots[a as usize], &other.fields.slots[b as usize], )
+      <element::Value as ion_data::ion_ord::IonDataOrd>::ion_cmp  (src/element/mod.rs:79-119)
+          recurses at  src/element/mod.rs:115  this.ion_cmp(that)
+          recurses at  src/element/mod.rs:116  this.ion_cmp(that)
+          recurses at  src/element/mod.rs:117  this.ion_cmp(that)
+      <R as ion_data::ion_ord::IonDataOrd>::ion_cmp  (src/ion_data/ion_ord.rs:21-23)
+          recurses at  src/ion_data/ion_ord.rs:22  R::Target::ion_cmp(self, other)
+      <element::sequence::Sequence as ion_data::ion_ord::IonDataOrd>::ion_cmp  (src/element/sequence.rs:193-195)
+          recurses at  src/element/sequence.rs:194  self.elements.ion_cmp(&other.elements)
+      <[T] as ion_data::ion_ord::IonDataOrd>::ion_cmp  (src/ion_data/ion_ord.rs:27-43)
+          recurses at  src/ion_data/ion_ord.rs:36  a.ion_cmp(b)
+      <element::annotations::repr::AnnotationsRepr as ion_data::ion_ord::IonDataOrd>::ion_cmp  (src/element/annotations.rs:489-496)
+          recurses at  src/element/annotations.rs:495  self.as_slice().ion_cmp(other.as_slice())
+      <element::annotations::Annotations as ion_data::ion_ord::IonDataOrd>::ion_cmp  (src/element/annotations.rs:146-148)
+          recurses at  src/element/annotations.rs:147  self.symbols.ion_cmp(&other.symbols)
+      <element::Element as ion_data::ion_ord::IonDataOrd>::ion_cmp  (src/element/mod.rs:364-381)
+          recurses at  src/element/mod.rs:373  a1.ion_cmp(a2)
+          recurses at  src/element/mod.rs:380  v1.ion_cmp(v2)
+      (+4 more functions in the json)
+  #2 [A: child-passing traversal]
+      evidence: <element::Element as ion_data::ion_data_hash::IonDataHash>::ion_data_hash passes a part of its argument to <element::Value as ion_data::ion_data_hash::IonDataHash>::ion_data_hash
+      trigger (input-taking entry): <types::sexp::SExp as ion_data::ion_data_hash::IonDataHash>::ion_data_hash
+      <types::sexp::SExp as ion_data::ion_data_hash::IonDataHash>::ion_data_hash  (src/types/sexp.rs:54-56)
+          recurses at  src/types/sexp.rs:55  self.0.ion_data_hash(state)
+      <types::list::List as ion_data::ion_data_hash::IonDataHash>::ion_data_hash  (src/types/list.rs:54-56)
+          recurses at  src/types/list.rs:55  self.0.ion_data_hash(state)
+      <element::Element as ion_data::ion_data_hash::IonDataHash>::ion_data_hash  (src/element/mod.rs:385-388)
+          recurses at  src/element/mod.rs:386  self.annotations.ion_data_hash(state)
+          recurses at  src/element/mod.rs:387  self.value.ion_data_hash(state)
+      <types::r#struct::Struct as ion_data::ion_data_hash::IonDataHash>::ion_data_hash  (src/types/struct.rs:523-529)
+          recurses at  src/types/struct.rs:527  value.ion_data_hash(state)
+      <element::Value as ion_data::ion_data_hash::IonDataHash>::ion_data_hash  (src/element/mod.rs:123-141)
+          recurses at  src/element/mod.rs:139  this.ion_data_hash(state)
+          recurses at  src/element/mod.rs:138  this.ion_data_hash(state)
+          recurses at  src/element/mod.rs:137  this.ion_data_hash(state)
+      <element::sequence::Sequence as ion_data::ion_data_hash::IonDataHash>::ion_data_hash  (src/element/sequence.rs:199-201)
+          recurses at  src/element/sequence.rs:200  self.elements.ion_data_hash(state)
+      <element::annotations::Annotations as ion_data::ion_data_hash::IonDataHash>::ion_data_hash  (src/element/annotations.rs:152-154)
+          recurses at  src/element/annotations.rs:153  self.symbols.as_slice().ion_data_hash(state)
+      <[T] as ion_data::ion_data_hash::IonDataHash>::ion_data_hash  (src/ion_data/ion_data_hash.rs:28-33)
+          recurses at  src/ion_data/ion_data_hash.rs:31  T::ion_data_hash(element, state)
+      (+1 more functions in the json)
+  #3 [A: child-passing traversal]
+      evidence: <element::Element as ion_data::ion_eq::IonEq>::ion_eq passes a part of its argument to <element::Value as ion_data::ion_eq::IonEq>::ion_eq
+      trigger (input-taking entry): <R as ion_data::ion_eq::IonEq>::ion_eq -> <types::sexp::SExp as ion_data::ion_eq::IonEq>::ion_eq
+      <types::sexp::SExp as ion_data::ion_eq::IonEq>::ion_eq  (src/types/sexp.rs:47-50)
+          recurses at  src/types/sexp.rs:49  self.0.ion_eq(&other.0)
+      <types::list::List as ion_data::ion_eq::IonEq>::ion_eq  (src/types/list.rs:47-50)
+          recurses at  src/types/list.rs:49  self.0.ion_eq(&other.0)
+      <element::Element as ion_data::ion_eq::IonEq>::ion_eq  (src/element/mod.rs:354-356)
+          recurses at  src/element/mod.rs:355  self.value.ion_eq(&other.value)
+      <element::Value as ion_data::ion_eq::IonEq>::ion_eq  (src/element/mod.rs:57-75)
+          recurses at  src/element/mod.rs:71  this.ion_eq(that)
+          recurses at  src/element/mod.rs:70  this.ion_eq(that)
+      <element::sequence::Sequence as ion_data::ion_eq::IonEq>::ion_eq  (src/element/sequence.rs:187-189)
+          recurses at  src/element/sequence.rs:188  self.elements.ion_eq(&other.elements)
+      <[T] as ion_data::ion_eq::IonEq>::ion_eq  (src/ion_data/ion_eq.rs:42-52)
+          recurses at  src/ion_data/ion_eq.rs:47  v1.ion_eq(v2)
+      <R as ion_data::ion_eq::IonEq>::ion_eq  (src/ion_data/ion_eq.rs:36-38)
+          recurses at  src/ion_data/ion_eq.rs:37  R::Target::ion_eq(self, other)
+  #4 [A: child-passing traversal]
+      evidence: <element::Element as std::fmt::Display>::fmt passes a part of its argument to <element::Value as std::fmt::Display>::fmt
+      trigger (input-taking entry): <ion_data::IonData<T> as std::fmt::Display>::fmt -> <element::Value as std::fmt::Display>::fmt -> text::text_formatter::FmtValueFormatter::<'_, W>::format_list
+      text::text_formatter::FmtValueFormatter::<'_, W>::format_list  (src/text/text_formatter.rs:477-482)
+          recurses at  src/text/text_formatter.rs:479  self.format_sequence_elements(sequence, ", ")
+      text::text_formatter::FmtValueFormatter::<'_, W>::format_sequence_elements  (src/text/text_formatter.rs:484-498)
+          recurses at  src/text/text_formatter.rs:492  write!(self.output, "{list_value}")
+      text::text_formatter::FmtValueFormatter::<'_, W>::format_sexp  (src/text/text_formatter.rs:470-475)
+          recurses at  src/text/text_formatter.rs:472  self.format_sequence_elements(sequence, " ")
+      <element::Element as std::fmt::Display>::fmt  (src/element/mod.rs:1030-1038)
+          recurses at  src/element/mod.rs:1037  self.value.fmt(f)
+      text::text_formatter::FmtValueFormatter::<'_, W>::format_struct  (src/text/text_formatter.rs:456-468)
+          recurses at  src/text/text_formatter.rs:461  write!(self.output, ": {field_value}")
+      <element::Value as std::fmt::Display>::fmt  (src/element/mod.rs:191-211)
+          recurses at  src/element/mod.rs:206  ivf.format_struct(struct_)
+          recurses at  src/element/mod.rs:205  ivf.format_sexp(sequence)
+          recurses at  src/element/mod.rs:204  ivf.format_list(sequence)
+  #5 [A: child-passing traversal]
+      evidence: <element::Value as lazy::encoder::write_as_ion::WriteAsIon>::write_as_ion passes a part of its argument to lazy::encoder::value_writer::ValueWriter::write_sexp
+      trigger (input-taking entry): lazy::encoder::value_writer::StructWriter::write
+      lazy::encoder::value_writer::StructWriter::write  (src/lazy/encoder/value_writer.rs:334-341)
+          recurses at  src/lazy/encoder/value_writer.rs:339  value.write_as_ion(self.field_writer(name.as_raw_symbol_ref()))
+      lazy::encoder::value_writer::StructWriter::write_all  (src/lazy/encoder/value_writer.rs:343-351)
+          recurses at  src/lazy/encoder/value_writer.rs:348  self.write(field.0, field.1)
+      lazy::encoder::value_writer::ValueWriter::write_struct  (src/lazy/encoder/value_writer.rs:103-110)
+          recurses at  src/lazy/encoder/value_writer.rs:108  strukt.write_all(values)
+      lazy::encoder::value_writer::ValueWriter::write_sexp  (src/lazy/encoder/value_writer.rs:97-101)
+          recurses at  src/lazy/encoder/value_writer.rs:99  sexp.write_all(values)
+          recurses at  src/lazy/encoder/value_writer.rs:100  sexp.close()
+      <lazy::encoder::writer::ApplicationSExpWriter<'_, V> as lazy::encoder::value_writer::SequenceWriter>::close  (src/lazy/encoder/writer.rs:779-781)
+          recurses at  src/lazy/encoder/writer.rs:780  self.raw_sexp_writer.close()
+      <lazy::encoder::writer::ApplicationListWriter<'_, V> as lazy::encoder::value_writer::SequenceWriter>::close  (src/lazy/encoder/writer.rs:734-736)
+          recurses at  src/lazy/encoder/writer.rs:735  self.raw_list_writer.close()
+      lazy::encoder::writer::Writer::<E, Output>::write_lst_append  (src/lazy/encoder/writer.rs:276-297)
+          recurses at  src/lazy/encoder/writer.rs:293  new_symbol_list.write_all(symbols.pending_texts())
+          recurses at  src/lazy/encoder/writer.rs:294  new_symbol_list.close()
+      lazy::encoder::writer::Writer::<E, Output>::flush  (src/lazy/encoder/writer.rs:238-256)
+          recurses at  src/lazy/encoder/writer.rs:240  self.write_lst_append()
+          condition    src/lazy/encoder/writer.rs:239  self.symbols.num_pending() > 0
+      (+6 more functions in the json)
+          in callee    symbol_table::WriterSymbolTable::pending_texts  src/symbol_table.rs:423  self.num_pending <= self.len() - self.num_system_symbols()
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::decoder::LazyRawFieldExpr<'_, D> as lazy::decoder::HasRange>::range
+      <lazy::decoder::LazyRawFieldExpr<'_, D> as lazy::decoder::HasRange>::range  (src/lazy/decoder.rs:231-234)
+          recurses at  src/lazy/decoder.rs:233  name.range()
+          recurses at  src/lazy/decoder.rs:233  value.range()
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <symbol_ref::SymbolRef<'_> as std::cmp::PartialEq<A>>::eq
+      <symbol_ref::SymbolRef<'_> as std::cmp::PartialEq<A>>::eq  (src/symbol_ref.rs:56-59)
+          recurses at  src/symbol_ref.rs:58  self == &other_symbol_ref
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::reader::ElementIterator<'_, Encoding, Input> as std::iter::Iterator>::next
+      <lazy::reader::ElementIterator<'_, Encoding, Input> as std::iter::Iterator>::next  (src/lazy/reader.rs:168-174)
+          recurses at  src/lazy/reader.rs:169  self.lazy_reader.next()
+      <lazy::reader::LazyElementIterator<'_, Encoding, Input> as std::iter::Iterator>::next  (src/lazy/reader.rs:152-158)
+          recurses at  src/lazy/reader.rs:153  self.lazy_reader.next()
+      lazy::expanded::r#struct::LazyExpandedStruct::<'top, D>::find  (src/lazy/expanded/struct.rs:167-177)
+          recurses at  src/lazy/expanded/struct.rs:169  for field_result in self.iter() { let field = field_result?; if field.name().read()?.text() == Some(name) { return Ok...
+      lazy::r#struct::LazyStruct::<'top, D>::find  (src/lazy/struct.rs:123-129)
+          recurses at  src/lazy/struct.rs:124  self.expanded_struct.find(name)
+      lazy::r#struct::LazyStruct::<'top, D>::get  (src/lazy/struct.rs:182-184)
+          recurses at  src/lazy/struct.rs:183  self.find(name)
+      lazy::system_reader::SystemReader::<Encoding, Input>::process_imports  (src/lazy/system_reader.rs:293-366)
+          recurses at  src/lazy/system_reader.rs:310  import.get("name")
+          recurses at  src/lazy/system_reader.rs:315  import.get("version")
+          recurses at  src/lazy/system_reader.rs:332  import.get("max_id")
+          condition    src/lazy/system_reader.rs:350  max_id > shared_table.symbols().len()
+      lazy::r#struct::StructIterator::<'top, D>::next_field  (src/lazy/struct.rs:329-337)
+          recurses at  src/lazy/struct.rs:330  self.expanded_struct_iter.next()
+      <lazy::r#struct::StructIterator<'top, D> as std::iter::Iterator>::next  (src/lazy/struct.rs:319-325)
+          recurses at  src/lazy/struct.rs:320  StructIterator::next_field(self)
+      (+14 more functions in the json)
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_symbol
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_symbol  (src/lazy/encoder/value_writer.rs:181-181)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_symbol  (src/lazy/encoder/value_writer.rs:181-181)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::list_writer
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::list_writer  (src/lazy/encoder/value_writer.rs:184-184)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::list_writer  (src/lazy/encoder/value_writer.rs:184-184)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::struct_writer
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::struct_writer  (src/lazy/encoder/value_writer.rs:186-186)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::struct_writer  (src/lazy/encoder/value_writer.rs:186-186)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::writer::ApplicationStructWriter<'_, V> as lazy::encoder::value_writer::StructWriter>::close
+      <lazy::encoder::writer::ApplicationStructWriter<'_, V> as lazy::encoder::value_writer::StructWriter>::close  (src/lazy/encoder/writer.rs:685-687)
+          recurses at  src/lazy/encoder/writer.rs:686  self.raw_struct_writer.close()
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): result::IonError::application -> result::IonError::application::{closure#0} -> <result::IonError as std::error::Error>::source
+      <result::IonError as std::error::Error>::source  (src/result/mod.rs:41-41)
+          recurses at  src/result/mod.rs:75  transparent
+      <result::application_error::ApplicationError as std::error::Error>::source  (src/result/application_error.rs:14-14)
+          recurses at  src/result/application_error.rs:15  transparent
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <result::conversion::ConversionOperationError<FromType, ToType> as std::cmp::PartialEq>::eq -> <lazy::bytes_ref::BytesRef<'_> as std::cmp::PartialEq<lazy::bytes_ref::BytesRef<'a>>>::eq
+      <lazy::bytes_ref::BytesRef<'_> as std::cmp::PartialEq<lazy::bytes_ref::BytesRef<'a>>>::eq  (src/lazy/bytes_ref.rs:78-80)
+          recurses at  src/lazy/bytes_ref.rs:79  self == other.data()
+  #15 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::value_ref::ValueRef<'top, D> as std::clone::Clone>::clone
+      <lazy::value_ref::ValueRef<'top, D> as std::clone::Clone>::clone  (src/lazy/value_ref.rs:18-18)
+          recurses at  src/lazy/value_ref.rs:18  Clone
+      <lazy::value::LazyValue<'top, D> as std::clone::Clone>::clone  (src/lazy/value.rs:56-56)
+          recurses at  src/lazy/value.rs:56  Clone
+      <lazy::r#struct::LazyField<'top, D> as std::clone::Clone>::clone  (src/lazy/struct.rs:254-254)
+          recurses at  src/lazy/struct.rs:254  Clone
+      <lazy::r#struct::LazyStruct<'top, D> as std::clone::Clone>::clone  (src/lazy/struct.rs:48-48)
+          recurses at  src/lazy/struct.rs:48  Clone
+      <lazy::sequence::LazySExp<'top, D> as std::clone::Clone>::clone  (src/lazy/sequence.rs:190-190)
+          recurses at  src/lazy/sequence.rs:190  Clone
+      <lazy::sequence::LazyList<'top, D> as std::clone::Clone>::clone  (src/lazy/sequence.rs:56-56)
+          recurses at  src/lazy/sequence.rs:56  Clone
+      <lazy::raw_value_ref::RawValueRef<'top, D> as std::clone::Clone>::clone  (src/lazy/raw_value_ref.rs:18-18)
+          recurses at  src/lazy/raw_value_ref.rs:18  Clone
+      <lazy::expanded::ExpandedValueRef<'top, Encoding> as std::clone::Clone>::clone  (src/lazy/expanded/mod.rs:698-698)
+          recurses at  src/lazy/expanded/mod.rs:698  Clone
+      (+13 more functions in the json)
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_null
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_null  (src/lazy/encoder/value_writer.rs:172-172)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_null  (src/lazy/encoder/value_writer.rs:172-172)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #17 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_bool
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_bool  (src/lazy/encoder/value_writer.rs:173-173)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_bool  (src/lazy/encoder/value_writer.rs:173-173)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #18 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_i64
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_i64  (src/lazy/encoder/value_writer.rs:174-174)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_i64  (src/lazy/encoder/value_writer.rs:174-174)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_int
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_int  (src/lazy/encoder/value_writer.rs:175-175)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_int  (src/lazy/encoder/value_writer.rs:175-175)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #20 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_f32
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_f32  (src/lazy/encoder/value_writer.rs:176-176)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_f32  (src/lazy/encoder/value_writer.rs:176-176)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #21 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_f64
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_f64  (src/lazy/encoder/value_writer.rs:177-177)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_f64  (src/lazy/encoder/value_writer.rs:177-177)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #22 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_decimal
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_decimal  (src/lazy/encoder/value_writer.rs:178-178)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_decimal  (src/lazy/encoder/value_writer.rs:178-178)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #23 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_timestamp
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_timestamp  (src/lazy/encoder/value_writer.rs:179-179)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_timestamp  (src/lazy/encoder/value_writer.rs:179-179)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #24 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_string
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_string  (src/lazy/encoder/value_writer.rs:180-180)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_string  (src/lazy/encoder/value_writer.rs:180-180)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #25 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_clob
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_clob  (src/lazy/encoder/value_writer.rs:182-182)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_clob  (src/lazy/encoder/value_writer.rs:182-182)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #26 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_blob
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_blob  (src/lazy/encoder/value_writer.rs:183-183)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::write_blob  (src/lazy/encoder/value_writer.rs:183-183)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #27 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::sexp_writer
+      <lazy::encoder::value_writer::AnnotatedFieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::sexp_writer  (src/lazy/encoder/value_writer.rs:185-185)
+          recurses at  src/lazy/encoder/value_writer.rs:322  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+      <lazy::encoder::value_writer::FieldWriter<'field, StructWriterType> as lazy::encoder::value_writer::ValueWriter>::sexp_writer  (src/lazy/encoder/value_writer.rs:185-185)
+          recurses at  src/lazy/encoder/value_writer.rs:260  delegate_value_writer_to!(fallible closure |self_: Self| { self_.struct_writer.encode_field_name(self_.name)?; let va...
+  #28 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::writer::ApplicationSExpWriter<'_, V> as lazy::encoder::value_writer::internal::MakeValueWriter>::make_value_writer
+      <lazy::encoder::writer::ApplicationSExpWriter<'_, V> as lazy::encoder::value_writer::internal::MakeValueWriter>::make_value_writer  (src/lazy/encoder/writer.rs:767-773)
+          recurses at  src/lazy/encoder/writer.rs:771  self.raw_sexp_writer.make_value_writer()
+      <lazy::encoder::writer::ApplicationListWriter<'_, V> as lazy::encoder::value_writer::internal::MakeValueWriter>::make_value_writer  (src/lazy/encoder/writer.rs:722-728)
+          recurses at  src/lazy/encoder/writer.rs:726  self.raw_list_writer.make_value_writer()
+      <lazy::encoder::writer::ApplicationStructWriter<'_, V> as lazy::encoder::value_writer::internal::MakeValueWriter>::make_value_writer  (src/lazy/encoder/writer.rs:628-634)
+          recurses at  src/lazy/encoder/writer.rs:632  self.raw_struct_writer.make_value_writer()
+      <lazy::encoder::writer::Writer<E, Output> as lazy::encoder::value_writer::internal::MakeValueWriter>::make_value_writer  (src/lazy/encoder/writer.rs:308-317)
+          recurses at  src/lazy/encoder/writer.rs:309  self.data_writer.make_value_writer()
+  #29 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::encoder::writer::ApplicationStructWriter<'_, V> as lazy::encoder::value_writer::internal::FieldEncoder>::encode_field_name
+      <lazy::encoder::writer::ApplicationStructWriter<'_, V> as lazy::encoder::value_writer::internal::FieldEncoder>::encode_field_name  (src/lazy/encoder/writer.rs:638-677)
+          recurses at  src/lazy/encoder/writer.rs:652  self.raw_struct_writer.encode_field_name(symbol_id)
+          recurses at  src/lazy/encoder/writer.rs:662  self.raw_struct_writer.encode_field_name(text)
+          recurses at  src/lazy/encoder/writer.rs:676  self.raw_struct_writer.encode_field_name(token)
+          in callee    symbol_table::WriterSymbolTable::sid_is_valid  src/symbol_table.rs:400  sid < self.len()
+  #30 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <lazy::r#struct::LazyStruct<'_, D> as std::fmt::Debug>::fmt
+      <lazy::r#struct::LazyStruct<'_, D> as std::fmt::Debug>::fmt  (src/lazy/struct.rs:56-67)
+          recurses at  src/lazy/struct.rs:63  write!(f, "{}:{:?},", name.text().unwrap_or("$0"), value)
+      <lazy::sequence::LazySExp<'_, D> as std::fmt::Debug>::fmt  (src/lazy/sequence.rs:196-204)
+          recurses at  src/lazy/sequence.rs:199  write!(f, "{:?} ", value?.read()?)
+      <lazy::sequence::LazyList<'_, D> as std::fmt::Debug>::fmt  (src/lazy/sequence.rs:177-185)
+          recurses at  src/lazy/sequence.rs:180  write!(f, "{:?},", value?.read()?)
+      <lazy::value_ref::ValueRef<'_, D> as std::fmt::Debug>::fmt  (src/lazy/value_ref.rs:59-76)
+          recurses at  src/lazy/value_ref.rs:74  write!(f, "{s:?}")
+          recurses at  src/lazy/value_ref.rs:73  write!(f, "{l:?}")
+          recurses at  src/lazy/value_ref.rs:72  write!(f, "sexp={s:?}")
+          in callee    <types::decimal::Decimal as std::fmt::Display>::fmt  src/types/decimal/mod.rs:460  len > WIDE_NUMBER
+          in callee    <types::decimal::Decimal as std::fmt::Display>::fmt  src/types/decimal/mod.rs:464  self.exponent >= 0
+          in callee    <types::decimal::Decimal as std::fmt::Display>::fmt  src/types/decimal/mod.rs:467  dot_index > 0
+          in callee    <types::decimal::Decimal as std::fmt::Display>::fmt  src/types/decimal/mod.rs:470  dot_index > -(WIDE_NUMBER as i64)

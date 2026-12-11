@@ -1,0 +1,353 @@
+crate json_ld
+
+TOPOLOGY: types that can contain themselves
+  core::object::node::reverse_properties::JsonLdReverseProperties
+      via 0: btree_indexmap::BTreeIndexMap<core::lenient::JsonLdLenient<rdf_syntax::Id>, btree_indexmap::BTreeIndexMultiSet<core::indexed::JsonLdIndexed<core::object::node::JsonLdNode>>> -> core::object::node::JsonLdNode
+      drop: compiler-generated, recursive
+      returned by public: core::object::node::reverse_properties::_::<impl serde::Deserialize<'de> for core::object::node::reverse_properties::JsonLdReverseProperties>::deserialize, <core::object::node::reverse_properties::JsonLdReverseProperties as std::clone::Clone>::clone, <core::object::node::reverse_properties::JsonLdReverseProperties as std::default::Default>::default, core::object::node::reverse_properties::JsonLdReverseProperties::new, <core::object::node::reverse_properties::JsonLdReverseProperties as std::iter::FromIterator<(core::lenient::JsonLdLenient<rdf_syntax::Id>, N)>>::from_iter (+10 more in the json)
+  core::object::node::properties::JsonLdProperties
+      via 0: btree_indexmap::BTreeIndexMap<core::lenient::JsonLdLenient<rdf_syntax::Id>, btree_indexmap::BTreeIndexMultiSet<core::indexed::JsonLdIndexed<core::object::JsonLdObject>>> -> core::object::JsonLdObject
+      drop: compiler-generated, recursive
+      returned by public: core::object::node::properties::_::<impl serde::Deserialize<'de> for core::object::node::properties::JsonLdProperties>::deserialize, <core::object::node::properties::JsonLdProperties as std::clone::Clone>::clone, <core::object::node::properties::JsonLdProperties as std::default::Default>::default, core::object::node::properties::JsonLdProperties::new, <core::object::node::properties::JsonLdProperties as std::iter::FromIterator<(core::lenient::JsonLdLenient<rdf_syntax::Id>, O)>>::from_iter (+5 more in the json)
+  core::object::node::JsonLdNode
+      via graph: std::option::Option<btree_indexmap::BTreeIndexSet<core::indexed::JsonLdIndexed<core::object::JsonLdObject>>> -> core::object::JsonLdObject
+      via included: std::option::Option<btree_indexmap::BTreeIndexSet<core::indexed::JsonLdIndexed<core::object::node::JsonLdNode>>> -> core::object::node::JsonLdNode
+      via properties: core::object::node::properties::JsonLdProperties -> core::object::node::properties::JsonLdProperties
+      via reverse_properties: std::option::Option<core::object::node::reverse_properties::JsonLdReverseProperties> -> core::object::node::reverse_properties::JsonLdReverseProperties
+      drop: compiler-generated, recursive
+      returned by public: algorithms::flattening::node_map::JsonLdNodeMap::flatten, algorithms::flattening::node_map::JsonLdNodeMap::flatten_unordered, algorithms::flattening::<impl core::document::expanded::JsonLdExpandedDocument>::flatten, algorithms::flattening::<impl core::document::expanded::JsonLdExpandedDocument>::flatten_unordered, core::document::expanded::JsonLdExpandedDocument::main_node (+22 more in the json)
+  core::object::list::JsonLdList
+      via entry: std::vec::Vec<core::indexed::JsonLdIndexed<core::object::JsonLdObject>> -> core::object::JsonLdObject
+      drop: compiler-generated, recursive
+      returned by public: core::object::list::_::<impl serde::Deserialize<'de> for core::object::list::JsonLdList>::deserialize, <core::object::list::JsonLdList as std::clone::Clone>::clone, core::object::list::JsonLdList::new, <&'a core::object::list::JsonLdList as std::iter::IntoIterator>::into_iter, <&'a mut core::object::list::JsonLdList as std::iter::IntoIterator>::into_iter (+5 more in the json)
+  core::object::JsonLdObject
+      via List.0: core::object::list::JsonLdList -> core::object::list::JsonLdList
+      via Node.0: std::boxed::Box<core::object::node::JsonLdNode> -> core::object::node::JsonLdNode
+      drop: compiler-generated, recursive
+      returned by public: <algorithms::expansion::expanded::Iter<'a> as std::iter::Iterator>::next, <algorithms::expansion::expanded::IntoIter as std::iter::Iterator>::next, algorithms::serialization::object::<impl linked_data::DeserializeLinkedData for core::object::JsonLdObject>::deserialize_rdf, core::document::expanded::JsonLdExpandedDocument::objects, core::document::expanded::JsonLdExpandedDocument::into_objects (+27 more in the json)
+  syntax::context::definition::term::definition::JsonLdExpandedTermDefinition
+      via context: std::option::Option<std::boxed::Box<syntax::context::JsonLdContext>> -> syntax::context::JsonLdContext
+      drop: compiler-generated, recursive
+      returned by public: syntax::context::definition::term::definition::_::<impl serde::Deserialize<'de> for syntax::context::definition::term::definition::JsonLdExpandedTermDefinition>::deserialize, <syntax::context::definition::term::definition::JsonLdExpandedTermDefinition as std::default::Default>::default, <syntax::context::definition::term::definition::JsonLdExpandedTermDefinition as std::clone::Clone>::clone, syntax::context::definition::term::definition::JsonLdExpandedTermDefinition::new
+  syntax::context::definition::term::definition::JsonLdTermDefinition
+      via Expanded.0: std::boxed::Box<syntax::context::definition::term::definition::JsonLdExpandedTermDefinition> -> syntax::context::definition::term::definition::JsonLdExpandedTermDefinition
+      drop: compiler-generated, recursive
+      returned by public: syntax::context::definition::term::definition::_::<impl serde::Deserialize<'de> for syntax::context::definition::term::definition::JsonLdTermDefinition>::deserialize, <syntax::context::definition::term::definition::JsonLdTermDefinition as std::clone::Clone>::clone, syntax::context::definition::term::definition::JsonLdExpandedTermDefinition::simplify, syntax::context::definition::JsonLdContextDefinition::get_binding, syntax::context::definition::JsonLdContextBindings::insert (+3 more in the json)
+  syntax::context::definition::JsonLdContextBindings
+      via 0: btree_indexmap::BTreeIndexMap<syntax::context::definition::term::JsonLdContextTerm, syntax::nullable::JsonLdNullable<syntax::context::definition::term::definition::JsonLdTermDefinition>> -> syntax::context::definition::term::definition::JsonLdTermDefinition
+      drop: compiler-generated, recursive
+      returned by public: syntax::context::definition::_::<impl serde::Deserialize<'de> for syntax::context::definition::JsonLdContextBindings>::deserialize, <syntax::context::definition::JsonLdContextBindings as std::default::Default>::default, <syntax::context::definition::JsonLdContextBindings as std::clone::Clone>::clone, syntax::context::definition::JsonLdContextBindings::new, <syntax::context::definition::JsonLdContextBindings as std::iter::IntoIterator>::into_iter (+1 more in the json)
+  syntax::context::definition::JsonLdContextDefinition
+      via bindings: syntax::context::definition::JsonLdContextBindings -> syntax::context::definition::JsonLdContextBindings
+      drop: compiler-generated, recursive
+      returned by public: syntax::context::definition::_::<impl serde::Deserialize<'de> for syntax::context::definition::JsonLdContextDefinition>::deserialize, <syntax::context::definition::JsonLdContextDefinition as std::default::Default>::default, <syntax::context::definition::JsonLdContextDefinition as std::clone::Clone>::clone, syntax::context::definition::JsonLdContextDefinition::new
+  syntax::context::JsonLdContextEntry
+      via Definition.0: syntax::context::definition::JsonLdContextDefinition -> syntax::context::definition::JsonLdContextDefinition
+      drop: compiler-generated, recursive
+      returned by public: syntax::context::JsonLdContext::as_slice, syntax::context::JsonLdContext::iter, syntax::context::_::<impl serde::Deserialize<'de> for syntax::context::JsonLdContextEntry>::deserialize, <syntax::context::JsonLdContextEntry as std::clone::Clone>::clone, <syntax::context::JsonLdContextEntry as std::convert::From<rdf_syntax::IriRefBuf>>::from (+4 more in the json)
+  syntax::context::JsonLdContext
+      via One.0: syntax::context::JsonLdContextEntry -> syntax::context::JsonLdContextEntry
+      via Many.0: std::vec::Vec<syntax::context::JsonLdContextEntry> -> syntax::context::JsonLdContextEntry
+      drop: compiler-generated, recursive
+      returned by public: core::context::definition::JsonLdProcessedTermDefinition::context, core::context::definition::JsonLdProcessedTermDefinitionRef::<'a>::context, core::context::JsonLdProcessedContext::<'a>::unprocessed, syntax::context::_::<impl serde::Deserialize<'de> for syntax::context::JsonLdContext>::deserialize, <syntax::context::JsonLdContext as std::clone::Clone>::clone (+14 more in the json)
+  core::context::RawJsonLdProcessedContext
+      via previous_context: std::option::Option<std::boxed::Box<core::context::RawJsonLdProcessedContext>> -> core::context::RawJsonLdProcessedContext
+      drop: compiler-generated, recursive
+      returned by public: core::context::JsonLdProcessedContext::<'a>::as_raw, core::context::JsonLdProcessedContext::<'a>::into_raw, <core::context::RawJsonLdProcessedContext as std::default::Default>::default, core::context::RawJsonLdProcessedContext::new, core::context::RawJsonLdProcessedContext::previous_context (+1 more in the json)
+  algorithms::context_processing::stack::StackNode
+      via previous: std::option::Option<std::sync::Arc<algorithms::context_processing::stack::StackNode>> -> algorithms::context_processing::stack::StackNode
+      drop: compiler-generated, recursive
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: algorithms::context_processing::stack::StackNode::contains passes a part of its argument to algorithms::context_processing::stack::StackNode::contains
+      trigger (input-taking entry): algorithms::context_processing::<impl syntax::context::JsonLdContext>::process_with -> algorithms::context_processing::<impl syntax::context::JsonLdContext>::process_with::{closure#0} -> algorithms::context_processing::ContextProcessor::<'a>::process::{closure#0} -> algorithms::context_processing::stack::ProcessingStack::push -> algorithms::context_processing::stack::ProcessingStack::cycle -> algorithms::context_processing::stack::StackNode::contains
+      algorithms::context_processing::stack::StackNode::contains  (src/algorithms/context_processing/stack.rs:72-81)
+          recurses at  src/algorithms/context_processing/stack.rs:77  prev.contains(url)
+  #2 [A: child-passing traversal]
+      evidence: algorithms::context_processing::ContextProcessor::<'a>::process::{closure#0} passes a part of its argument to algorithms::context_processing::ContextProcessor::<'a>::process
+      trigger (input-taking entry): algorithms::context_processing::<impl syntax::context::JsonLdContext>::process_with -> algorithms::context_processing::<impl syntax::context::JsonLdContext>::process_with::{closure#0} -> algorithms::context_processing::ContextProcessor::<'a>::process::{closure#0} -> algorithms::context_processing::define::<impl algorithms::context_processing::ContextProcessor<'a>>::define::{closure#0} -> algorithms::context_processing::iri::<impl algorithms::context_processing::ContextProcessor<'a>>::expand_iri_recursive::{closure#0}
+      algorithms::context_processing::iri::<impl algorithms::context_processing::ContextProcessor<'a>>::expand_iri_recursive::{closure#0}  (src/algorithms/context_processing/iri.rs:40-142)
+          recurses at  src/algorithms/context_processing/iri.rs:54  self.for_recursive_definition().define( env, result, local_context, value.into(), false, context_loc, )
+          recurses at  src/algorithms/context_processing/iri.rs:95  self.for_recursive_definition().define( env, result, local_context, JsonLdKeyOrKeywordRef::Key(compact_iri.prefix().i...
+      algorithms::context_processing::iri::<impl algorithms::context_processing::ContextProcessor<'a>>::expand_iri_recursive  (src/algorithms/context_processing/iri.rs:33-142)
+      algorithms::context_processing::define::<impl algorithms::context_processing::ContextProcessor<'a>>::define::{closure#0}  (src/algorithms/context_processing/define.rs:111-772)
+          recurses at  src/algorithms/context_processing/define.rs:211  self .expand_iri_recursive( env, result, local_context, type_.cast(), context_loc, )
+          recurses at  src/algorithms/context_processing/define.rs:219  await
+          recurses at  src/algorithms/context_processing/define.rs:262  self .expand_iri_recursive( env, result, local_context, JsonLdNullable::Some(reverse_value.as_str().into()), context_...
+          recurses at  src/algorithms/context_processing/define.rs:270  await
+          recurses at  src/algorithms/context_processing/define.rs:330  self .expand_iri_recursive( env, result, local_context, JsonLdNullable::Some(id_value.into()), context_loc, )
+          recurses at  src/algorithms/context_processing/define.rs:338  await
+          recurses at  src/algorithms/context_processing/define.rs:373  self .expand_iri_recursive( env, result, local_context, JsonLdNullable::Some((&term).into()), context_loc, )
+          recurses at  src/algorithms/context_processing/define.rs:381  await
+          recurses at  src/algorithms/context_processing/define.rs:420  self.for_recursive_definition().define( env, result, local_context, JsonLdKeyOrKeywordRef::Key(compact_iri.prefix().i...
+          recurses at  src/algorithms/context_processing/define.rs:649  self.for_sub_context( result.value, self.base_url, self.options.with_override(), ) .process( env, context, term_loc.o...
+      algorithms::context_processing::define::<impl algorithms::context_processing::ContextProcessor<'a>>::define  (src/algorithms/context_processing/define.rs:103-772)
+      algorithms::context_processing::ContextProcessor::<'a>::process::{closure#0}  (src/algorithms/context_processing/mod.rs:137-471)
+          recurses at  src/algorithms/context_processing/mod.rs:250  self.for_sub_context(&result, Some(&context_iri), new_options) .process(env, &loaded_context, remote_loc)
+          recurses at  src/algorithms/context_processing/mod.rs:438  self.define( env, &mut result, &context, JsonLdKeyOrKeywordRef::Keyword(JsonLdKeyword::Type), protected, entry_loc, )
+          recurses at  src/algorithms/context_processing/mod.rs:446  await
+          recurses at  src/algorithms/context_processing/mod.rs:456  self.define( env, &mut result, &context, key.into(), protected, binding_loc, )
+          recurses at  src/algorithms/context_processing/mod.rs:464  await
+      algorithms::context_processing::ContextProcessor::<'a>::process  (src/algorithms/context_processing/mod.rs:132-471)
+          in callee    algorithms::context_processing::iri::<impl algorithms::context_processing::ContextProcessor<'a>>::expand_iri_recursive::{closure#0}::{closure#0}  src/algorithms/context_processing/iri.rs:80  i > 0
+          in callee    syntax::keyword::is_keyword_like  src/syntax/keyword.rs:229  s.len() > 1
+          in callee    syntax::keyword::is_keyword_like  src/syntax/keyword.rs:231  i > 0
+          in callee    algorithms::context_processing::define::contains_between_boundaries  src/algorithms/context_processing/define.rs:48  i > 0
+          in callee    algorithms::context_processing::define::contains_between_boundaries  src/algorithms/context_processing/define.rs:48  j < id.len() - 1
+  #3 [A: child-passing traversal]
+      evidence: algorithms::compaction::object::node::<impl algorithms::compaction::Compactor<'_>>::compact_indexed_node_with::{closure#0} passes a part of its argument to algorithms::compaction::object::node::property::<impl algorithms::compaction::Compactor<'_>>::compact_property
+      trigger (input-taking entry): algorithms::compaction::object::<impl algorithms::compaction::CompactIndexedFragment for T>::compact_indexed_fragment -> algorithms::compaction::object::<impl algorithms::compaction::CompactIndexedFragment for T>::compact_indexed_fragment::{closure#0} -> algorithms::compaction::object::<impl algorithms::compaction::Compactor<'_>>::compact_any_indexed_object::{closure#0} -> algorithms::compaction::object::node::<impl algorithms::compaction::Compactor<'_>>::compact_indexed_node_with::{closure#0}
+      algorithms::compaction::object::node::<impl algorithms::compaction::Compactor<'_>>::compact_indexed_node_with::{closure#0}  (src/algorithms/compaction/object/node/mod.rs:33-359)
+          recurses at  src/algorithms/compaction/object/node/mod.rs:234  self.with_active_context(&active_context) .compact_property( env, &mut reverse_result, expanded_property.clone().into...
+          recurses at  src/algorithms/compaction/object/node/mod.rs:243  await
+          recurses at  src/algorithms/compaction/object/node/mod.rs:318  self.with_active_context(&active_context) .compact_property( env, &mut result, JsonLdTerm::Keyword(JsonLdKeyword::Gra...
+          recurses at  src/algorithms/compaction/object/node/mod.rs:327  await
+          recurses at  src/algorithms/compaction/object/node/mod.rs:332  self.with_active_context(&active_context) .compact_property( env, &mut result, expanded_property.clone().into(), expa...
+          recurses at  src/algorithms/compaction/object/node/mod.rs:341  await
+          recurses at  src/algorithms/compaction/object/node/mod.rs:346  self.with_active_context(&active_context) .compact_property( env, &mut result, JsonLdTerm::Keyword(JsonLdKeyword::Inc...
+          recurses at  src/algorithms/compaction/object/node/mod.rs:355  await
+      algorithms::compaction::object::node::<impl algorithms::compaction::Compactor<'_>>::compact_indexed_node_with  (src/algorithms/compaction/object/node/mod.rs:27-359)
+      algorithms::compaction::object::<impl algorithms::compaction::Compactor<'_>>::compact_any_indexed_object::{closure#0}  (src/algorithms/compaction/object/mod.rs:26-140)
+          recurses at  src/algorithms/compaction/object/mod.rs:33  self.compact_indexed_node_with(env, node, index, location)
+          recurses at  src/algorithms/compaction/object/mod.rs:34  await
+          recurses at  src/algorithms/compaction/object/mod.rs:92  self.with_active_context(&active_context) .compact_property( env, &mut result, JsonLdTerm::Keyword(JsonLdKeyword::Lis...
+          recurses at  src/algorithms/compaction/object/mod.rs:104  await
+      algorithms::compaction::object::<impl algorithms::compaction::Compactor<'_>>::compact_any_indexed_object  (src/algorithms/compaction/object/mod.rs:20-140)
+      algorithms::compaction::object::<impl algorithms::compaction::CompactIndexedFragment for T>::compact_indexed_fragment::{closure#0}  (src/algorithms/compaction/object/mod.rs:150-154)
+          recurses at  src/algorithms/compaction/object/mod.rs:153  await
+          recurses at  src/algorithms/compaction/object/mod.rs:151  compactor .compact_any_indexed_object(env, self, index, location)
+      algorithms::compaction::object::<impl algorithms::compaction::CompactIndexedFragment for T>::compact_indexed_fragment  (src/algorithms/compaction/object/mod.rs:144-154)
+      algorithms::compaction::object::node::property::<impl algorithms::compaction::Compactor<'_>>::compact_property::{closure#0}  (src/algorithms/compaction/object/node/property.rs:369-760)
+          recurses at  src/algorithms/compaction/object/node/property.rs:684  obj.compact_indexed_fragment( env, &self .with_type_scoped_context(self.active_context) .with_active_property(Some(&i...
+      algorithms::compaction::object::node::property::<impl algorithms::compaction::Compactor<'_>>::compact_property  (src/algorithms/compaction/object/node/property.rs:357-760)
+          in callee    algorithms::compaction::collection::<impl algorithms::compaction::Compactor<'_>>::compact_collection_with::{closure#0}  src/algorithms/compaction/collection.rs:47  result.len() > 1
+          in callee    algorithms::compaction::iri::<impl algorithms::compaction::Compactor<'a>>::compact_iri_with  src/algorithms/compaction/iri.rs:409  candidate.len() <= compact_iri.len()
+          in callee    algorithms::compaction::object::node::property::<impl algorithms::compaction::Compactor<'_>>::compact_property_graph::{closure#0}  src/algorithms/compaction/object/node/property.rs:193  items.len() > 1
+  #4 [A: child-passing traversal]
+      evidence: algorithms::deserialization::object::<impl linked_data::ser::SerializeLinkedDataWith<algorithms::deserialization::RdfSerializationOptions> for core::object::JsonLdObject>::serialize_rdf_with passes a part of its argument to algorithms::deserialization::object::list::<impl linked_data::ser::SerializeLinkedDataWith<algorithms::deserialization::RdfSerializationOptions> for core::object::list::JsonLdList>::serialize_rdf_with
+      trigger (input-taking entry): algorithms::deserialization::<impl linked_data::ser::SerializeLinkedDataWith<algorithms::deserialization::RdfSerializationOptions> for core::document::expanded::JsonLdExpandedDocument>::serialize_rdf_with
+      algorithms::deserialization::<impl linked_data::ser::SerializeLinkedDataWith<algorithms::deserialization::RdfSerializationOptions> for core::document::expanded::JsonLdExpandedDocument>::serialize_rdf_with  (src/algorithms/deserialization/mod.rs:20-34)
+          recurses at  src/algorithms/deserialization/mod.rs:30  object.serialize_rdf_with(opts.clone(), serializer.as_dyn_mut(), graph)
+      algorithms::deserialization::<impl linked_data::SerializeLinkedData for core::document::expanded::JsonLdExpandedDocument>::serialize_rdf  (src/algorithms/deserialization/mod.rs:38-43)
+          recurses at  src/algorithms/deserialization/mod.rs:42  self.serialize_rdf_with(RdfSerializationOptions::default(), serializer, graph)
+      algorithms::deserialization::object::<impl linked_data::ser::SerializeLinkedDataWith<algorithms::deserialization::RdfSerializationOptions> for core::object::JsonLdObject>::serialize_rdf_with  (src/algorithms/deserialization/object/mod.rs:13-27)
+          recurses at  src/algorithms/deserialization/object/mod.rs:24  list.serialize_rdf_with(opts, serializer, graph)
+          recurses at  src/algorithms/deserialization/object/mod.rs:23  node.serialize_rdf_with(opts, serializer, graph)
+      algorithms::deserialization::object::<impl linked_data::SerializeLinkedData for core::object::JsonLdObject>::serialize_rdf  (src/algorithms/deserialization/object/mod.rs:31-36)
+          recurses at  src/algorithms/deserialization/object/mod.rs:35  self.serialize_rdf_with(RdfSerializationOptions::default(), serializer, graph)
+      algorithms::deserialization::object::node::<impl linked_data::SerializeLinkedData for core::object::node::JsonLdNode>::serialize_rdf  (src/algorithms/deserialization/object/node.rs:87-92)
+          recurses at  src/algorithms/deserialization/object/node.rs:91  self.serialize_rdf_with(RdfSerializationOptions::default(), serializer, graph)
+      algorithms::deserialization::object::list::<impl linked_data::SerializeLinkedData for core::object::list::JsonLdList>::serialize_rdf  (src/algorithms/deserialization/object/list.rs:23-28)
+          recurses at  src/algorithms/deserialization/object/list.rs:27  self.serialize_rdf_with(RdfSerializationOptions::default(), serializer, graph)
+      algorithms::deserialization::object::<impl linked_data::SerializeLinkedData for core::indexed::JsonLdIndexed<T>>::serialize_rdf  (src/algorithms/deserialization/object/mod.rs:56-61)
+          recurses at  src/algorithms/deserialization/object/mod.rs:60  self.inner().serialize_rdf(serializer, graph)
+      algorithms::deserialization::object::node::<impl linked_data::ser::SerializeLinkedDataWith<algorithms::deserialization::RdfSerializationOptions> for core::object::node::JsonLdNode>::serialize_rdf_with  (src/algorithms/deserialization/object/node.rs:12-83)
+          recurses at  src/algorithms/deserialization/object/node.rs:40  obj.serialize_rdf_objects_with( opts.clone(), serializer.as_dyn_mut(), &subject, &property, graph, )
+          recurses at  src/algorithms/deserialization/object/node.rs:57  rev_subject .serialize_rdf(IdSerializer::new(serializer.as_dyn_mut()), graph)
+      (+3 more functions in the json)
+  #5 [A: child-passing traversal]
+      evidence: algorithms::expansion::node::<impl algorithms::expansion::environment::Expander<'a>>::expand_node_entries::{closure#0} passes a part of its argument to algorithms::expansion::node::<impl algorithms::expansion::environment::Expander<'a>>::expand_node_entries
+      trigger (input-taking entry): <core::document::JsonLdDocument as algorithms::expansion::JsonLdExpand>::expand_with -> <core::document::JsonLdDocument as algorithms::expansion::JsonLdExpand>::expand_with::{closure#0} -> algorithms::expansion::document::<impl algorithms::expansion::environment::Expander<'a>>::expand_document::{closure#0} -> algorithms::expansion::element::<impl algorithms::expansion::environment::Expander<'a>>::expand_element::{closure#0} -> algorithms::expansion::node::<impl algorithms::expansion::environment::Expander<'a>>::expand_node::{closure#0} -> algorithms::expansion::node::<impl algorithms::expansion::environment::Expander<'a>>::expand_node_entries::{closure#0}
+      algorithms::expansion::node::<impl algorithms::expansion::environment::Expander<'a>>::expand_node_entries::{closure#0}  (src/algorithms/expansion/node.rs:100-964)
+          recurses at  src/algorithms/expansion/node.rs:203  self.with_active_property(Some("@graph")) .expand_element(env, value, false, entry_loc)
+          recurses at  src/algorithms/expansion/node.rs:228  self.with_active_property(Some("@included")) .expand_element(env, value, false, entry_loc)
+          recurses at  src/algorithms/expansion/node.rs:300  self.with_active_property(Some( reverse_key.as_ref(), )) .expand_element( env, reverse_value, false, rev_entry_loc, )
+          recurses at  src/algorithms/expansion/node.rs:438  self.with_active_context(&active_context) .expand_node_entries( env, result, has_value_object_entries, type_scoped_co...
+          recurses at  src/algorithms/expansion/node.rs:728  self.with_active_context_and_property( &map_context, Some(key), ) .expand_element( env, index_value, true, index_entr...
+          recurses at  src/algorithms/expansion/node.rs:878  self.with_active_property(Some(key)) .expand_element(env, value, false, entry_loc)
+      algorithms::expansion::node::<impl algorithms::expansion::environment::Expander<'a>>::expand_node_entries  (src/algorithms/expansion/node.rs:92-964)
+      algorithms::expansion::node::<impl algorithms::expansion::environment::Expander<'a>>::expand_node::{closure#0}  (src/algorithms/expansion/node.rs:39-89)
+          recurses at  src/algorithms/expansion/node.rs:44  self .expand_node_entries( env, JsonLdIndexed::new(JsonLdNode::new(), None), false, type_scoped_context, expanded_ent...
+          recurses at  src/algorithms/expansion/node.rs:53  await
+      algorithms::expansion::node::<impl algorithms::expansion::environment::Expander<'a>>::expand_node  (src/algorithms/expansion/node.rs:33-89)
+      algorithms::expansion::element::<impl algorithms::expansion::environment::Expander<'a>>::expand_element::{closure#0}  (src/algorithms/expansion/element.rs:46-438)
+          recurses at  src/algorithms/expansion/element.rs:70  self.expand_array(env, active_property_definition, element, from_map, location)
+          recurses at  src/algorithms/expansion/element.rs:71  await
+          recurses at  src/algorithms/expansion/element.rs:325  self.with_active_context(&active_context) .expand_element(env, item, false, item_loc)
+          recurses at  src/algorithms/expansion/element.rs:354  self.with_active_context(&active_context) .expand_element(env, &set_value, false, set_loc)
+          recurses at  src/algorithms/expansion/element.rs:376  self .with_active_context(&active_context) .expand_node(env, type_scoped_context, expanded_entries, location)
+          recurses at  src/algorithms/expansion/element.rs:379  await
+      algorithms::expansion::element::<impl algorithms::expansion::environment::Expander<'a>>::expand_element  (src/algorithms/expansion/element.rs:40-438)
+      algorithms::expansion::array::<impl algorithms::expansion::environment::Expander<'a>>::expand_array::{closure#0}  (src/algorithms/expansion/array.rs:19-50)
+          recurses at  src/algorithms/expansion/array.rs:37  self.expand_element(env, item, from_map, item_loc)
+      algorithms::expansion::array::<impl algorithms::expansion::environment::Expander<'a>>::expand_array  (src/algorithms/expansion/array.rs:12-50)
+  #6 [A: child-passing traversal]
+      evidence: algorithms::flattening::node_map::builder::NodeMapBuilder::<G>::extend_node_map_from_node passes a part of its argument to algorithms::flattening::node_map::builder::NodeMapBuilder::<G>::extend_node_map
+      trigger (input-taking entry): algorithms::flattening::node_map::<impl core::document::expanded::JsonLdExpandedDocument>::generate_node_map_with -> algorithms::flattening::node_map::builder::NodeMapBuilder::<G>::extend_node_map -> algorithms::flattening::node_map::builder::NodeMapBuilder::<G>::extend_node_map_from_node
+      algorithms::flattening::node_map::builder::NodeMapBuilder::<G>::extend_node_map_from_node  (src/algorithms/flattening/node_map/builder.rs:82-213)
+          recurses at  src/algorithms/flattening/node_map/builder.rs:116  self.extend_node_map(object, Some(&id), graph_loc.array_index(i))
+          recurses at  src/algorithms/flattening/node_map/builder.rs:135  self.extend_node_map_from_node( inode.inner(), inode.index(), active_graph, included_loc.array_index(i), )
+          recurses at  src/algorithms/flattening/node_map/builder.rs:149  self.extend_node_map(object, active_graph, prop_loc.array_index(i))
+          recurses at  src/algorithms/flattening/node_map/builder.rs:166  self.extend_node_map_from_node( subject.inner(), subject.index(), active_graph, prop_loc.array_index(i), )
+      algorithms::flattening::node_map::builder::NodeMapBuilder::<G>::extend_node_map  (src/algorithms/flattening/node_map/builder.rs:43-80)
+          recurses at  src/algorithms/flattening/node_map/builder.rs:62  self.extend_node_map( item, active_graph, list_loc.array_index(i), )
+          recurses at  src/algorithms/flattening/node_map/builder.rs:76  self.extend_node_map_from_node(node, element.index(), active_graph, location)
+  #7 [A: child-passing traversal]
+      evidence: <core::object::JsonLdObject as core::visit::JsonLdVisit>::visit_with passes a part of its argument to <core::object::list::JsonLdList as core::visit::JsonLdVisit>::visit_with
+      trigger (input-taking entry): <core::object::JsonLdObject as core::visit::JsonLdVisit>::visit_with
+      <core::object::JsonLdObject as core::visit::JsonLdVisit>::visit_with  (src/core/object/mod.rs:373-379)
+          recurses at  src/core/object/mod.rs:376  l.visit_with(f)
+          recurses at  src/core/object/mod.rs:377  n.visit_with(f)
+      <std::option::Option<T> as core::visit::JsonLdVisit>::visit_with  (src/core/visit.rs:145-149)
+          recurses at  src/core/visit.rs:147  t.visit_with(f)
+      <core::object::node::JsonLdNode as core::visit::JsonLdVisit>::visit_with  (src/core/object/node/mod.rs:442-448)
+          recurses at  src/core/object/node/mod.rs:444  self.graph.visit_with(f)
+          recurses at  src/core/object/node/mod.rs:445  self.included.visit_with(f)
+          recurses at  src/core/object/node/mod.rs:446  self.properties.visit_with(f)
+          recurses at  src/core/object/node/mod.rs:447  self.reverse_properties.visit_with(f)
+      <core::object::node::reverse_properties::JsonLdReverseProperties as core::visit::JsonLdVisit>::visit_with  (src/core/object/node/reverse_properties.rs:179-183)
+          recurses at  src/core/object/node/reverse_properties.rs:181  t.visit_with(f)
+      <[T] as core::visit::JsonLdVisit>::visit_with  (src/core/visit.rs:92-96)
+          recurses at  src/core/visit.rs:94  t.visit_with(f)
+      <core::object::node::properties::JsonLdProperties as core::visit::JsonLdVisit>::visit_with  (src/core/object/node/properties.rs:202-206)
+          recurses at  src/core/object/node/properties.rs:204  t.visit_with(&mut *f)
+      <core::indexed::JsonLdIndexed<T> as core::visit::JsonLdVisit>::visit_with  (src/core/indexed.rs:103-105)
+          recurses at  src/core/indexed.rs:104  self.value.visit_with(f)
+      <core::object::list::JsonLdList as core::visit::JsonLdVisit>::visit_with  (src/core/object/list.rs:73-78)
+          recurses at  src/core/object/list.rs:76  t.visit_with(f)
+      (+2 more functions in the json)
+  #8 [A: child-passing traversal]
+      evidence: <core::object::JsonLdObject as core::visit::JsonLdVisit>::visit_mut_with passes a part of its argument to <core::object::list::JsonLdList as core::visit::JsonLdVisit>::visit_mut_with
+      trigger (input-taking entry): <core::object::JsonLdObject as core::visit::JsonLdVisit>::visit_mut_with
+      <core::object::JsonLdObject as core::visit::JsonLdVisit>::visit_mut_with  (src/core/object/mod.rs:381-387)
+          recurses at  src/core/object/mod.rs:384  l.visit_mut_with(f)
+          recurses at  src/core/object/mod.rs:385  n.visit_mut_with(f)
+      <std::option::Option<T> as core::visit::JsonLdVisit>::visit_mut_with  (src/core/visit.rs:151-155)
+          recurses at  src/core/visit.rs:153  t.visit_mut_with(f)
+      <core::object::node::JsonLdNode as core::visit::JsonLdVisit>::visit_mut_with  (src/core/object/node/mod.rs:450-456)
+          recurses at  src/core/object/node/mod.rs:452  self.graph.visit_mut_with(f)
+          recurses at  src/core/object/node/mod.rs:453  self.included.visit_mut_with(f)
+          recurses at  src/core/object/node/mod.rs:454  self.properties.visit_mut_with(f)
+          recurses at  src/core/object/node/mod.rs:455  self.reverse_properties.visit_mut_with(f)
+      <core::object::node::reverse_properties::JsonLdReverseProperties as core::visit::JsonLdVisit>::visit_mut_with  (src/core/object/node/reverse_properties.rs:185-189)
+          recurses at  src/core/object/node/reverse_properties.rs:187  t.visit_mut_with(f)
+      <btree_indexmap::BTreeIndexMultiSet<T> as core::visit::JsonLdVisit>::visit_mut_with  (src/core/visit.rs:133-138)
+          recurses at  src/core/visit.rs:135  t.visit_mut_with(f)
+      <core::object::node::properties::JsonLdProperties as core::visit::JsonLdVisit>::visit_mut_with  (src/core/object/node/properties.rs:208-212)
+          recurses at  src/core/object/node/properties.rs:210  values.visit_mut_with(f)
+      <core::indexed::JsonLdIndexed<T> as core::visit::JsonLdVisit>::visit_mut_with  (src/core/indexed.rs:107-109)
+          recurses at  src/core/indexed.rs:108  self.value.visit_mut_with(f)
+      <core::object::list::JsonLdList as core::visit::JsonLdVisit>::visit_mut_with  (src/core/object/list.rs:80-85)
+          recurses at  src/core/object/list.rs:83  t.visit_mut_with(f)
+      (+2 more functions in the json)
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <core::loader::ToAsyncJsonLdLoader<T> as std::hash::Hash>::hash
+      <core::loader::ToAsyncJsonLdLoader<T> as std::hash::Hash>::hash  (src/core/loader/mod.rs:210-210)
+          recurses at  src/core/loader/mod.rs:210  Hash
+      <core::indexed::JsonLdIndexed<T> as std::hash::Hash>::hash  (src/core/indexed.rs:13-13)
+          recurses at  src/core/indexed.rs:13  Hash
+      <algorithms::ToAsyncJsonLdEnvironment<T> as std::hash::Hash>::hash  (src/algorithms/mod.rs:86-86)
+          recurses at  src/algorithms/mod.rs:86  Hash
+      <core::lenient::JsonLdLenient<T> as std::hash::Hash>::hash  (src/core/lenient.rs:8-8)
+          recurses at  src/core/lenient.rs:8  Hash
+      <core::term::JsonLdTerm as std::hash::Hash>::hash  (src/core/term.rs:7-7)
+          recurses at  src/core/term.rs:7  Hash
+      <syntax::nullable::JsonLdNullable<T> as std::hash::Hash>::hash  (src/syntax/nullable.rs:10-10)
+          recurses at  src/syntax/nullable.rs:10  Hash
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <syntax::nullable::JsonLdNullable<T> as std::clone::Clone>::clone
+      <syntax::nullable::JsonLdNullable<T> as std::clone::Clone>::clone  (src/syntax/nullable.rs:10-10)
+          recurses at  src/syntax/nullable.rs:10  Clone
+      <syntax::keyword::NotAJsonLdKeyword<T> as std::clone::Clone>::clone  (src/syntax/keyword.rs:6-6)
+          recurses at  src/syntax/keyword.rs:6  Clone
+      <syntax::container::InvalidJsonLdContainerItem<T> as std::clone::Clone>::clone  (src/syntax/container.rs:53-53)
+          recurses at  src/syntax/container.rs:53  Clone
+      <core::loader::ToAsyncJsonLdLoader<T> as std::clone::Clone>::clone  (src/core/loader/mod.rs:210-210)
+          recurses at  src/core/loader/mod.rs:210  Clone
+      <core::loader::RemoteJsonLdDocument<T> as std::clone::Clone>::clone  (src/core/loader/mod.rs:31-31)
+          recurses at  src/core/loader/mod.rs:31  Clone
+      <core::indexed::JsonLdIndexed<T> as std::clone::Clone>::clone  (src/core/indexed.rs:13-13)
+          recurses at  src/core/indexed.rs:13  Clone
+      <core::document::JsonLdDocument<T> as std::clone::Clone>::clone  (src/core/document/mod.rs:19-19)
+          recurses at  src/core/document/mod.rs:19  Clone
+      <core::term::JsonLdTerm as std::clone::Clone>::clone  (src/core/term.rs:7-7)
+          recurses at  src/core/term.rs:7  Clone
+      (+3 more functions in the json)
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <core::lenient::JsonLdLenient<T> as std::convert::AsRef<str>>::as_ref
+      <core::lenient::JsonLdLenient<T> as std::convert::AsRef<str>>::as_ref  (src/core/lenient.rs:131-133)
+          recurses at  src/core/lenient.rs:132  self.as_str()
+      core::lenient::JsonLdLenient::<T>::as_str  (src/core/lenient.rs:92-101)
+          recurses at  src/core/lenient.rs:99  s.as_ref()
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): algorithms::compaction::document::<impl core::document::expanded::JsonLdExpandedDocument>::compact_with -> algorithms::compaction::document::<impl core::document::expanded::JsonLdExpandedDocument>::compact_with::{closure#0} -> algorithms::compaction::Compactor::<'_>::wrap_in_graph -> algorithms::compaction::iri::<impl algorithms::compaction::Compactor<'a>>::compact_iri -> algorithms::compaction::iri::<impl algorithms::compaction::Compactor<'a>>::compact_iri_with
+      algorithms::compaction::iri::<impl algorithms::compaction::Compactor<'a>>::compact_iri_with  (src/algorithms/compaction/iri.rs:45-452)
+          recurses at  src/algorithms/compaction/iri.rs:299  self .compact_iri(&id.clone().into_term(), true, false, location)
+          condition    src/algorithms/compaction/iri.rs:409  candidate.len() <= compact_iri.len()
+      algorithms::compaction::iri::<impl algorithms::compaction::Compactor<'a>>::compact_iri  (src/algorithms/compaction/iri.rs:32-40)
+          recurses at  src/algorithms/compaction/iri.rs:39  self.compact_iri_with::<JsonLdObject>(var, vocab, reverse, None, location)
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): algorithms::compaction::object::<impl algorithms::compaction::CompactIndexedFragment for T>::compact_indexed_fragment -> algorithms::compaction::object::<impl algorithms::compaction::CompactIndexedFragment for T>::compact_indexed_fragment::{closure#0} -> algorithms::compaction::object::<impl algorithms::compaction::Compactor<'_>>::compact_any_indexed_object::{closure#0} -> algorithms::compaction::object::node::property::<impl algorithms::compaction::Compactor<'_>>::compact_property::{closure#0} -> algorithms::compaction::object::value::add_value
+      algorithms::compaction::object::value::add_value  (src/algorithms/compaction/object/value.rs:285-317)
+          recurses at  src/algorithms/compaction/object/value.rs:305  add_value(map, key, value, false)
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <syntax::nullable::JsonLdNullable<T> as std::cmp::Ord>::cmp
+      <syntax::nullable::JsonLdNullable<T> as std::cmp::Ord>::cmp  (src/syntax/nullable.rs:10-10)
+          recurses at  src/syntax/nullable.rs:10  Ord
+      <core::loader::ToAsyncJsonLdLoader<T> as std::cmp::Ord>::cmp  (src/core/loader/mod.rs:210-210)
+          recurses at  src/core/loader/mod.rs:210  Ord
+      <algorithms::ToAsyncJsonLdEnvironment<T> as std::cmp::Ord>::cmp  (src/algorithms/mod.rs:86-86)
+          recurses at  src/algorithms/mod.rs:86  Ord
+      <core::lenient::JsonLdLenient<T> as std::cmp::Ord>::cmp  (src/core/lenient.rs:8-8)
+          recurses at  src/core/lenient.rs:8  Ord
+      <core::term::JsonLdTerm as std::cmp::Ord>::cmp  (src/core/term.rs:7-7)
+          recurses at  src/core/term.rs:7  Ord
+      <core::indexed::JsonLdIndexed<T> as std::cmp::Ord>::cmp  (src/core/indexed.rs:13-13)
+          recurses at  src/core/indexed.rs:13  Ord
+  #15 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): core::lenient::JsonLdLenient::<T>::new
+      core::lenient::JsonLdLenient::<T>::new  (src/core/lenient.rs:17-26)
+          recurses at  src/core/lenient.rs:24  T::Invalid::from(value.to_owned())
+      <core::lenient::JsonLdLenient<T> as std::convert::From<&str>>::from  (src/core/lenient.rs:174-177)
+          recurses at  src/core/lenient.rs:175  Self::new(value)
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): algorithms::serialization::object::<impl linked_data::DeserializeLinkedData for core::object::JsonLdObject>::deserialize_rdf -> algorithms::serialization::object::deserialize_object -> algorithms::serialization::object::list::try_deserialize_list_object -> algorithms::serialization::object::list::is_list_object
+      algorithms::serialization::object::list::is_list_object  (src/algorithms/serialization/object/list.rs:58-135)
+          recurses at  src/algorithms/serialization/object/list.rs:134  is_list_object(deserializer, rest, graph)
+          condition    src/algorithms/serialization/object/list.rs:81  deserializer .peek_quads(Quad(None, None, Some(head), Some(graph)))? .filter(Result::is_ok) .count() > 1
+  #17 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): algorithms::serialization::object::<impl linked_data::DeserializeLinkedData for core::object::JsonLdObject>::deserialize_rdf -> algorithms::serialization::object::deserialize_object -> algorithms::serialization::object::node::deserialize_node_object -> algorithms::serialization::object::deserialize_object_ref
+      algorithms::serialization::object::deserialize_object_ref  (src/algorithms/serialization/object/mod.rs:54-72)
+          recurses at  src/algorithms/serialization/object/mod.rs:67  try_deserialize_list_object(deserializer, subject, graph)
+      algorithms::serialization::object::node::deserialize_node_object  (src/algorithms/serialization/object/node.rs:8-59)
+          recurses at  src/algorithms/serialization/object/node.rs:31  deserialize_object( deserializer, &graph_subject, Some(subject), )
+          recurses at  src/algorithms/serialization/object/node.rs:54  deserialize_object_ref(deserializer, &object, graph)
+      algorithms::serialization::object::deserialize_object  (src/algorithms/serialization/object/mod.rs:34-52)
+          recurses at  src/algorithms/serialization/object/mod.rs:47  try_deserialize_list_object(deserializer, subject, graph)
+          recurses at  src/algorithms/serialization/object/mod.rs:51  deserialize_node_object(deserializer, subject, graph)
+      algorithms::serialization::object::list::try_deserialize_list_object  (src/algorithms/serialization/object/list.rs:8-56)
+          recurses at  src/algorithms/serialization/object/list.rs:46  deserialize_object( deserializer, &first.unwrap(), graph, )
+          in callee    algorithms::serialization::object::list::is_list_object  src/algorithms/serialization/object/list.rs:81  deserializer .peek_quads(Quad(None, None, Some(head), Some(graph)))? .filter(Result::is_ok) .count() > 1
+  #18 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): core::lenient::_::<impl serde::Serialize for core::lenient::JsonLdLenient<T>>::serialize
+      core::lenient::_::<impl serde::Serialize for core::lenient::JsonLdLenient<T>>::serialize  (src/core/lenient.rs:9-9)
+          recurses at  src/core/lenient.rs:9  serde::Serialize
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): core::lenient::_::<impl serde::Deserialize<'de> for core::lenient::JsonLdLenient<T>>::deserialize
+      core::lenient::_::<impl serde::Deserialize<'de> for core::lenient::JsonLdLenient<T>>::deserialize  (src/core/lenient.rs:9-9)
+          recurses at  src/core/lenient.rs:9  serde::Deserialize
+  #20 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <core::lenient::JsonLdLenient<T> as std::cmp::PartialOrd>::partial_cmp
+      <core::lenient::JsonLdLenient<T> as std::cmp::PartialOrd>::partial_cmp  (src/core/lenient.rs:8-8)
+          recurses at  src/core/lenient.rs:8  PartialOrd
+  #21 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <core::lenient::JsonLdLenient<T> as std::fmt::Display>::fmt
+      <core::lenient::JsonLdLenient<T> as std::fmt::Display>::fmt  (src/core/lenient.rs:141-146)
+          recurses at  src/core/lenient.rs:144  s.fmt(f)
+  #22 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): processor::document::<impl processor::JsonLdProcessor for core::document::JsonLdDocument>::async_compare_with -> processor::document::<impl processor::JsonLdProcessor for core::document::JsonLdDocument>::async_compare_with::{closure#0} -> <json_syntax::JsonValue as syntax::compare::JsonLdCompare>::compare_json_ld
+      <json_syntax::JsonValue as syntax::compare::JsonLdCompare>::compare_json_ld  (src/syntax/compare.rs:9-48)
+          recurses at  src/syntax/compare.rs:21  item.compare_json_ld(other)
+          recurses at  src/syntax/compare.rs:36  entry.1.compare_json_ld(value)
+  #23 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <core::error::JsonLdError as std::error::Error>::source
+      <core::error::JsonLdError as std::error::Error>::source  (src/core/error/mod.rs:11-11)
+          recurses at  src/core/error/mod.rs:76  transparent
+          recurses at  src/core/error/mod.rs:121  transparent
+  #24 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): core::utils::comparison::simple_json_ld_eq
+      core::utils::comparison::simple_json_ld_eq  (src/core/utils/comparison.rs:3-60)
+          recurses at  src/core/utils/comparison.rs:11  simple_json_ld_eq(item, b.get(i).unwrap())
+          recurses at  src/core/utils/comparison.rs:39  simple_json_ld_eq(value_a, value_b)
+          recurses at  src/core/utils/comparison.rs:44  simple_json_ld_eq(value_a, value_b)

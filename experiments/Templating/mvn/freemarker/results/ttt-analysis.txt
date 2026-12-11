@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Templating/mvn/freemarker/lib/freemarker-2.3.34.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Templating/mvn/freemarker/lib/freemarker-2.3.34.jar
 time: 33.3 s
 ==================================================================
 
@@ -4533,5 +4533,5 @@ TRIGGER   — traversals reachable from the entry point  [1423]
   TriggeredTraversal[<org.slf4j.helpers.BasicMarker: boolean hasReferences()>  reachable from <init>  (depth 9)]
       path: <init> -> <init> -> <init> -> <init> -> Root -> HeaderElement -> getAsString -> toString -> hasReferences
 
-$ARTIFACT_ROOT/experiments/Templating/mvn/freemarker/lib/freemarker-2.3.34.jar time= 33.3s  topology=199   methods(composite)=3274  traversals=1423  triggered=1423
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Templating/mvn/freemarker/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Templating/mvn/freemarker/lib/freemarker-2.3.34.jar time= 33.3s  topology=199   methods(composite)=3274  traversals=1423  triggered=1423
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Templating/mvn/freemarker/results/findings.json

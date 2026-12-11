@@ -12,9 +12,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.ValidationError).output (load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:206:9"
+        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.ValidationError).output (load) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:206:9"
       ],
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:132:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:132:2"
     },
     {
       "container": "github.com/santhosh-tekuri/jsonschema/v6.Schema",
@@ -26,9 +26,9 @@
       "edge": "SLICE",
       "aliasing": "UNKNOWN",
       "evidence": [
-        "UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.dialect).getSchema (phi/phi/cycle) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/draft.go:295:8"
+        "UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.dialect).getSchema (phi/phi/cycle) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/draft.go:295:8"
       ],
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/schema.go:52:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/schema.go:52:2"
     },
     {
       "container": "github.com/santhosh-tekuri/jsonschema/v6.Schema",
@@ -40,9 +40,9 @@
       "edge": "MAP",
       "aliasing": "UNKNOWN",
       "evidence": [
-        "UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.objCompiler).compileDraft4 (other) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/objcompiler.go:124:24"
+        "UNKNOWN: (*github.com/santhosh-tekuri/jsonschema/v6.objCompiler).compileDraft4 (other) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/objcompiler.go:124:24"
       ],
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/schema.go:66:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/schema.go:66:2"
     },
     {
       "container": "github.com/santhosh-tekuri/jsonschema/v6.Schema",
@@ -54,9 +54,9 @@
       "edge": "MAP",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Compiler).compileValue (call returns non-fresh) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/compiler.go:233:23"
+        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Compiler).compileValue (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/compiler.go:233:23"
       ],
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/schema.go:31:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/schema.go:31:2"
     },
     {
       "container": "github.com/santhosh-tekuri/jsonschema/v6.ValidationError",
@@ -68,11 +68,11 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Schema).validate (phi/load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:46:10",
-        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).addErrors (parameter) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:846:6",
-        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).validate (load) at $GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:193:8"
+        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.Schema).validate (phi/load) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:46:10",
+        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).addErrors (parameter) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:846:6",
+        "ALIASED: (*github.com/santhosh-tekuri/jsonschema/v6.validator).validate (load) at /Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:193:8"
       ],
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:971:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:971:2"
     }
   ],
   "traversals": [
@@ -81,42 +81,42 @@
       "componentType": "github.com/santhosh-tekuri/jsonschema/v6.ValidationError",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:46:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:46:27"
     },
     {
       "method": "(*github.com/santhosh-tekuri/jsonschema/v6.ValidationError).output",
       "componentType": "github.com/santhosh-tekuri/jsonschema/v6.ValidationError",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:168:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/output.go:168:27"
     },
     {
       "method": "(*github.com/santhosh-tekuri/jsonschema/v6.validator).validateRef",
       "componentType": "github.com/santhosh-tekuri/jsonschema/v6.Schema",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:754:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:754:22"
     },
     {
       "method": "(*github.com/santhosh-tekuri/jsonschema/v6.Schema).validate",
       "componentType": "github.com/santhosh-tekuri/jsonschema/v6.Schema",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:19:20"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:19:20"
     },
     {
       "method": "(*github.com/santhosh-tekuri/jsonschema/v6.validator).validateSelf",
       "componentType": "github.com/santhosh-tekuri/jsonschema/v6.Schema",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:659:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:659:22"
     },
     {
       "method": "(*github.com/santhosh-tekuri/jsonschema/v6.validator).validateVal",
       "componentType": "github.com/santhosh-tekuri/jsonschema/v6.Schema",
       "flowConfirmed": false,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:684:22"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/santhosh-tekuri/jsonschema/v6@v6.0.3/validator.go:684:22"
     }
   ],
   "triggeredTraversals": [

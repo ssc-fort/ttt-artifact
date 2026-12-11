@@ -1,0 +1,26 @@
+TTT static analysis: yosymfony-toml-v1.0.4
+========================================
+8 classes, 95 callables, 140 call edges, 28 entry points
+4 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #4  [B (recursive descent)]  mutual recursion  (2 members)
+    \Yosymfony\Toml\TomlBuilder::dumpArray   (TomlBuilder.php:337)
+    \Yosymfony\Toml\TomlBuilder::dumpValue   (TomlBuilder.php:263)
+  reachable from: \Yosymfony\Toml\TomlBuilder::addValue
+  guard-like conditions: none found
+
+CYCLE #0  [B (recursive descent)]  self-recursive  (1 members)
+    \Yosymfony\Toml\Lexer::tokenize   (Lexer.php:65)
+  reachable from: \Yosymfony\Toml\Lexer::tokenize
+  guard-like conditions: none found
+
+CYCLE #1  [B (recursive descent)]  self-recursive  (1 members)
+    \Yosymfony\Toml\TomlBuilder::addKey   (TomlBuilder.php:207)
+  reachable from: \Yosymfony\Toml\TomlBuilder::addValue
+  guard-like conditions: none found
+
+CYCLE #3  [B (recursive descent)]  self-recursive  (1 members)
+    \Yosymfony\Toml\TomlBuilder::addTableKey   (TomlBuilder.php:223)
+  reachable from: \Yosymfony\Toml\TomlBuilder::addTable
+  guard-like conditions: none found
+

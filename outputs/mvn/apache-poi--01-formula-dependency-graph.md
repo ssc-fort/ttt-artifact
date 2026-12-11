@@ -3,7 +3,7 @@
 - **pov**: `poi/mvn/poi-ooxml/instances/01-formula-dependency-graph/pov`
 - **timestamp**: 2026-08-12T23:43:52+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.poi.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.poi.Main`)
 
 ## trace
 

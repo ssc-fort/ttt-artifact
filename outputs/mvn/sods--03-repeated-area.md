@@ -3,7 +3,7 @@
 - **pov**: `ODF/mvn/sods/instances/03-repeated-area/pov`
 - **timestamp**: 2026-08-12T23:16:28+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.sods.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.sods.Main`)
 
 ## trace
 

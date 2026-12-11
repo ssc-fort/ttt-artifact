@@ -3,7 +3,7 @@
 - **pov**: `json-ld/mvn/titanium-json-ld/instances/02-nested-scoped-contexts/pov`
 - **timestamp**: 2026-08-12T23:40:47+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.jsonld.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonld.Main`)
 
 ## trace
 

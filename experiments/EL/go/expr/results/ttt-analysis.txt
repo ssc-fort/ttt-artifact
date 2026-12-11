@@ -12,22 +12,22 @@ TOPOLOGY — composites with a shareable child edge
   docgen.Type       Fields     docgen.Type                        SELF      MAP    ALIASABLE
 
   evidence for aliasable edges:
-    ast.ArrayNode.Nodes  ALIASED: github.com/expr-lang/expr/optimizer.sumArrayFold (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/sum_array.go:27:43
-    ast.ArrayNode.Nodes  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseArrayExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:717:39
-    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.countAny).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/count_any.go:33:13
-    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.filterFirst).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/filter_first.go:17:15
-    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.filterFirst).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/optimizer/filter_first.go:32:14
-    ast.CallNode.Arguments  ALIASED: (*github.com/expr-lang/expr/parser.Parser).parseCall (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:638:13
-    ast.CallNode.Arguments  ALIASED: (*github.com/expr-lang/expr/parser.Parser).parsePostfixExpression (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:823:15
-    ast.CallNode.Arguments  ALIASED: (github.com/expr-lang/expr/patcher.WithContext).Visit (load) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/patcher/with_context.go:63:13
-    ast.MapNode.Pairs  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseMapExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:770:37
-    ast.SequenceNode.Nodes  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseSequenceExpression (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/parser/parser.go:216:8
-    nature.TypeData.Fields  ALIASED: github.com/expr-lang/expr/conf.EnvWithCache (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/conf/env.go:64:14
-    nature.TypeData.Fields  ALIASED: github.com/expr-lang/expr/conf.EnvWithCache (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/conf/env.go:67:13
-    nature.TypeData.Fields  UNKNOWN: (github.com/expr-lang/expr/types.Map).Nature (dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/types/types.go:116:12
-    docgen.Type.Arguments  UNKNOWN: (*github.com/expr-lang/expr/docgen.Context).use (phi/dynamic call result) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:197:13
-    docgen.Type.Fields  ALIASED: (*github.com/expr-lang/expr/docgen.Context).use (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:234:12
-    docgen.Type.Fields  ALIASED: (*github.com/expr-lang/expr/docgen.Context).use (call returns non-fresh) at $GOMODCACHE/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:241:12
+    ast.ArrayNode.Nodes  ALIASED: github.com/expr-lang/expr/optimizer.sumArrayFold (load) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/optimizer/sum_array.go:27:43
+    ast.ArrayNode.Nodes  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseArrayExpression (phi/dynamic call result) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/parser/parser.go:717:39
+    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.countAny).Visit (load) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/optimizer/count_any.go:33:13
+    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.filterFirst).Visit (load) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/optimizer/filter_first.go:17:15
+    ast.BuiltinNode.Arguments  ALIASED: (*github.com/expr-lang/expr/optimizer.filterFirst).Visit (load) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/optimizer/filter_first.go:32:14
+    ast.CallNode.Arguments  ALIASED: (*github.com/expr-lang/expr/parser.Parser).parseCall (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/parser/parser.go:638:13
+    ast.CallNode.Arguments  ALIASED: (*github.com/expr-lang/expr/parser.Parser).parsePostfixExpression (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/parser/parser.go:823:15
+    ast.CallNode.Arguments  ALIASED: (github.com/expr-lang/expr/patcher.WithContext).Visit (load) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/patcher/with_context.go:63:13
+    ast.MapNode.Pairs  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseMapExpression (phi/dynamic call result) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/parser/parser.go:770:37
+    ast.SequenceNode.Nodes  UNKNOWN: (*github.com/expr-lang/expr/parser.Parser).parseSequenceExpression (phi/dynamic call result) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/parser/parser.go:216:8
+    nature.TypeData.Fields  ALIASED: github.com/expr-lang/expr/conf.EnvWithCache (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/conf/env.go:64:14
+    nature.TypeData.Fields  ALIASED: github.com/expr-lang/expr/conf.EnvWithCache (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/conf/env.go:67:13
+    nature.TypeData.Fields  UNKNOWN: (github.com/expr-lang/expr/types.Map).Nature (dynamic call result) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/types/types.go:116:12
+    docgen.Type.Arguments  UNKNOWN: (*github.com/expr-lang/expr/docgen.Context).use (phi/dynamic call result) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:197:13
+    docgen.Type.Fields  ALIASED: (*github.com/expr-lang/expr/docgen.Context).use (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:234:12
+    docgen.Type.Fields  ALIASED: (*github.com/expr-lang/expr/docgen.Context).use (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/expr-lang/expr@v1.17.8/docgen/docgen.go:241:12
 
 TRAVERSAL / TRIGGER — recursive functions over those types
   FUNCTION                                                                          ON                          HEAP-FLOW  TRIGGERED

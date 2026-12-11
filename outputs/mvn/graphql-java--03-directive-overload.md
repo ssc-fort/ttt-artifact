@@ -3,7 +3,7 @@
 - **pov**: `GraphQL/mvn/graphql-java/instances/03-directive-overload/pov`
 - **timestamp**: 2026-08-12T22:43:06+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.graphql.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.graphql.Main`)
 
 ## trace
 
@@ -44,8 +44,8 @@ graphql.parser.exceptions.ParseCancelledException: More than 15,000 'grammar' to
 	at graphql.parser.Parser.parseDocumentImpl(Parser.java:172)
 	at graphql.parser.Parser.parseDocument(Parser.java:147)
 	at graphql.parser.Parser.parse(Parser.java:86)
-	at anon.pov.graphql.Main.consume(Main.java:136)
-	at anon.pov.graphql.Main.main(Main.java:104)
+	at io.github.ssc_fort.pov.graphql.Main.consume(Main.java:136)
+	at io.github.ssc_fort.pov.graphql.Main.main(Main.java:104)
 --- other exception stacktrace ends here --- 
 note: graphql.parser.exceptions.ParseCancelledException first seen at level 7498 (consumption); earlier level(s) consumed cleanly
 ```

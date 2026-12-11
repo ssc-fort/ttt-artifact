@@ -1,0 +1,135 @@
+crate boon
+
+TOPOLOGY: types that can contain themselves
+  loader::SchemeUrlLoader
+      via loaders: std::collections::HashMap<&'static str, std::boxed::Box<(dyn loader::UrlLoader + 'static)>> -> loader::SchemeUrlLoader
+      drop: compiler-generated, recursive
+      returned by public: <loader::SchemeUrlLoader as std::default::Default>::default, loader::SchemeUrlLoader::new
+  ErrorKind
+      via Format.err: std::boxed::Box<(dyn std::error::Error + 'static)> -> compiler::CompileError
+      via Format.err: std::boxed::Box<(dyn std::error::Error + 'static)> -> ValidationError
+      via ContentEncoding.err: std::boxed::Box<(dyn std::error::Error + 'static)> -> compiler::CompileError
+      via ContentEncoding.err: std::boxed::Box<(dyn std::error::Error + 'static)> -> ValidationError
+      via ContentMediaType.err: std::boxed::Box<(dyn std::error::Error + 'static)> -> compiler::CompileError
+      via ContentMediaType.err: std::boxed::Box<(dyn std::error::Error + 'static)> -> ValidationError
+      drop: compiler-generated, recursive
+  ValidationError
+      via kind: ErrorKind<'s, 'v> -> ErrorKind
+      via causes: std::vec::Vec<ValidationError<'s, 'v>> -> ValidationError
+      drop: compiler-generated, recursive
+      returned by public: Schemas::validate
+  compiler::CompileError
+      via ParseUrlError.src: std::boxed::Box<(dyn std::error::Error + 'static)> -> compiler::CompileError
+      via ParseUrlError.src: std::boxed::Box<(dyn std::error::Error + 'static)> -> ValidationError
+      via LoadUrlError.src: std::boxed::Box<(dyn std::error::Error + 'static)> -> compiler::CompileError
+      via LoadUrlError.src: std::boxed::Box<(dyn std::error::Error + 'static)> -> ValidationError
+      via InvalidMetaSchemaUrl.src: std::boxed::Box<(dyn std::error::Error + 'static)> -> compiler::CompileError
+      via InvalidMetaSchemaUrl.src: std::boxed::Box<(dyn std::error::Error + 'static)> -> ValidationError
+      via ValidationError.src: ValidationError<'static, 'static> -> ValidationError
+      via InvalidRegex.src: std::boxed::Box<(dyn std::error::Error + 'static)> -> compiler::CompileError
+      via InvalidRegex.src: std::boxed::Box<(dyn std::error::Error + 'static)> -> ValidationError
+      via Bug.0: std::boxed::Box<(dyn std::error::Error + 'static)> -> compiler::CompileError
+      via Bug.0: std::boxed::Box<(dyn std::error::Error + 'static)> -> ValidationError
+      drop: compiler-generated, recursive
+      returned by public: compiler::Compiler::add_resource, compiler::Compiler::compile
+  output::OutputError
+      via Branch.0: std::vec::Vec<output::OutputUnit<'e, 's, 'v>> -> output::OutputUnit
+      drop: compiler-generated, recursive
+  output::OutputUnit
+      via error: output::OutputError<'e, 's, 'v> -> output::OutputError
+      drop: compiler-generated, recursive
+      returned by public: output::<impl ValidationError<'s, '_>>::basic_output, output::<impl ValidationError<'s, '_>>::detailed_output
+  validator::Scope
+      via parent: std::option::Option<&'a validator::Scope<'a>> -> validator::Scope
+      drop: compiler-generated, recursive
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: validator::<impl ValidationError<'s, '_>>::clone_static passes a part of its argument to validator::<impl ValidationError<'s, '_>>::clone_static
+      trigger (input-taking entry): compiler::Compiler::compile -> compiler::Compiler::do_compile -> roots::Roots::ensure_subschema -> draft::Draft::validate -> draft::Draft::validate::{closure#0} -> validator::<impl ValidationError<'s, '_>>::clone_static
+      validator::<impl ValidationError<'s, '_>>::clone_static  (src/validator.rs:1079-1090)
+          recurses at  src/validator.rs:1082  cause.clone_static()
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <loader::SchemeUrlLoader as loader::UrlLoader>::load
+      <loader::SchemeUrlLoader as loader::UrlLoader>::load  (src/loader.rs:62-71)
+          recurses at  src/loader.rs:70  loader.load(url.as_str())
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): compiler::Compiler::compile -> compiler::Compiler::do_compile -> loader::DefaultUrlLoader::load -> loader::load_std_meta
+      loader::load_std_meta  (src/loader.rs:232-243)
+          recurses at  src/loader.rs:238  load_std_meta(latest().url)
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): compiler::Compiler::compile -> compiler::Compiler::do_compile -> roots::Roots::ensure_subschema -> draft::Draft::validate -> Schemas::validate -> validator::validate -> validator::Validator::<'v, 's, '_, '_>::validate -> util::equals
+      util::equals  (src/util.rs:348-388)
+          recurses at  src/util.rs:377  equals(v1, v2)
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <util::HashedValue<'_> as std::hash::Hash>::hash
+      <util::HashedValue<'_> as std::hash::Hash>::hash  (src/util.rs:444-476)
+          recurses at  src/util.rs:460  HashedValue(item).hash(state)
+          recurses at  src/util.rs:470  HashedValue(pvalue).hash(&mut hasher)
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): compiler::Compiler::compile -> compiler::Compiler::do_compile -> roots::Roots::ensure_subschema -> draft::Draft::validate -> Schemas::validate -> validator::validate -> validator::Validator::<'v, 's, '_, '_>::validate -> validator::Validator::<'_, '_, '_, '_>::uneval_validate
+      validator::Validator::<'_, '_, '_, '_>::uneval_validate  (src/validator.rs:750-782)
+          recurses at  src/validator.rs:766  self.validate_val(sch, pvalue, prop!(pname))
+          recurses at  src/validator.rs:777  self.validate_val(sch, pvalue, item!(*i))
+      validator::Validator::<'_, '_, '_, '_>::cond_validate  (src/validator.rs:657-745)
+          recurses at  src/validator.rs:669  self._validate_self(not, None, true)
+          recurses at  src/validator.rs:678  self.validate_self(*sch)
+          recurses at  src/validator.rs:695  self.validate_self(*sch)
+          recurses at  src/validator.rs:716  self._validate_self(*sch, None, matched.is_some())
+          recurses at  src/validator.rs:737  self._validate_self(if_, None, true)
+          recurses at  src/validator.rs:739  self.validate_self(then)
+          recurses at  src/validator.rs:742  self.validate_self(else_)
+      validator::Validator::<'v, 's, '_, '_>::validate_ref  (src/validator.rs:601-617)
+          recurses at  src/validator.rs:606  self._validate_self(sch, kw.into(), false)
+      validator::Validator::<'v, 's, '_, '_>::refs_validate  (src/validator.rs:569-599)
+          recurses at  src/validator.rs:584  self.validate_ref(sch, "$recursiveRef")
+          recurses at  src/validator.rs:597  self.validate_ref(sch, "$dynamicRef")
+      validator::Validator::<'v, '_, '_, '_>::str_validate  (src/validator.rs:450-515)
+          recurses at  src/validator.rs:509  self.schemas.validate(&v, sch)
+          condition    src/validator.rs:457  *len < min
+          condition    src/validator.rs:465  *len > max
+      validator::Validator::<'v, '_, '_, '_>::arr_validate  (src/validator.rs:326-448)
+          recurses at  src/validator.rs:366  self.validate_val(*sch, item, item!(i))
+          recurses at  src/validator.rs:373  self.validate_val(*sch, item, item!(i))
+          recurses at  src/validator.rs:390  self.validate_val(*sch, item, item!(i))
+          recurses at  src/validator.rs:399  self.validate_val(*sch, item, item!(i))
+          recurses at  src/validator.rs:406  self.validate_val(*sch, item, item!(i))
+          recurses at  src/validator.rs:418  self.validate_val(*sch, item, item!(i))
+          condition    src/validator.rs:339  len < min
+          condition    src/validator.rs:346  len > max
+          condition    src/validator.rs:352  len > 1
+          condition    src/validator.rs:358  s.draft_version < 2020
+          condition    src/validator.rs:422  s.draft_version >= 2020
+          condition    src/validator.rs:430  matched.len() < min
+          condition    src/validator.rs:443  matched.len() > max
+      validator::Validator::<'v, 's, '_, '_>::_validate_self  (src/validator.rs:814-837)
+          recurses at  src/validator.rs:822  Validator { v: self.v, vloc: self.vloc, schema, schemas: self.schemas, scope, uneval: Uneval::from(self.v, schema, !s...
+      validator::Validator::<'v, 's, '_, '_>::validate_self  (src/validator.rs:840-842)
+          recurses at  src/validator.rs:841  self._validate_self(sch, None, false)
+      (+5 more functions in the json)
+          in callee    util::duplicates  src/util.rs:408  len <= 20
+          in callee    validator::Uneval::<'v>::from  src/validator.rs:954  sch.num_items_evaluated < arr.len()
+          in callee    validator::Validator::<'v, '_, '_, '_>::num_validate  src/validator.rs:523  numf < minf
+          in callee    validator::Validator::<'v, '_, '_, '_>::num_validate  src/validator.rs:532  numf > maxf
+          in callee    validator::Validator::<'v, '_, '_, '_>::num_validate  src/validator.rs:541  numf <= ex_minf
+          in callee    validator::Validator::<'v, '_, '_, '_>::num_validate  src/validator.rs:550  numf >= ex_maxf
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): compiler::Compiler::compile -> compiler::Compiler::do_compile -> roots::Roots::ensure_subschema -> root::Root::add_subschema -> draft::Draft::collect_resources
+      draft::Draft::collect_resources  (src/draft.rs:300-385)
+          recurses at  src/draft.rs:365  self.collect_resources(v, base, ptr, url, resources)
+          recurses at  src/draft.rs:371  self.collect_resources(item, base, ptr, url, resources)
+          recurses at  src/draft.rs:379  self.collect_resources(pvalue, base, ptr, url, resources)
+          in callee    draft::Draft::get_id  src/draft.rs:192  self.version < 2019
+          in callee    draft::Draft::collect_anchors  src/draft.rs:269  self.version < 2019
+          in callee    draft::Draft::collect_anchors  src/draft.rs:285  self.version >= 2019
+          in callee    draft::Draft::collect_anchors  src/draft.rs:290  self.version >= 2020
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): compiler::Compiler::compile -> roots::Roots::resolve_fragment -> roots::Roots::or_load -> roots::Roots::create_root -> loader::DefaultUrlLoader::get_draft
+      loader::DefaultUrlLoader::get_draft  (src/loader.rs:140-174)
+          recurses at  src/loader.rs:173  self.get_draft(&up, doc, default_draft, cycle)
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): compiler::Compiler::compile -> compiler::Compiler::do_compile -> roots::Roots::ensure_subschema -> draft::Draft::is_subschema
+      draft::Draft::is_subschema  (src/draft.rs:387-424)
+          recurses at  src/draft.rs:404  self.is_subschema(ptr)
+          recurses at  src/draft.rs:410  self.is_subschema(ptr)
+          recurses at  src/draft.rs:416  self.is_subschema(ptr)

@@ -1,0 +1,104 @@
+crate serde_pickle
+
+TOPOLOGY: types that can contain themselves
+  de::Value
+      via List.0: std::vec::Vec<de::Value> -> de::Value
+      via Tuple.0: std::vec::Vec<de::Value> -> de::Value
+      via Set.0: std::vec::Vec<de::Value> -> de::Value
+      via FrozenSet.0: std::vec::Vec<de::Value> -> de::Value
+      via Dict.0: std::vec::Vec<(de::Value, de::Value)> -> de::Value
+      drop: compiler-generated, recursive
+      returned by public: <de::Value as std::clone::Clone>::clone
+  value::HashableValue
+      via Tuple.0: std::vec::Vec<value::HashableValue> -> value::HashableValue
+      via FrozenSet.0: std::collections::BTreeSet<value::HashableValue> -> value::HashableValue
+      drop: compiler-generated, recursive
+      returned by public: <value::HashableValue as std::clone::Clone>::clone, value::Value::into_hashable, value_impls::<impl serde::Deserialize<'de> for value::HashableValue>::deserialize, <value_impls::<impl serde::Deserialize<'de> for value::HashableValue>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_bool, <value_impls::<impl serde::Deserialize<'de> for value::HashableValue>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_i64 (+10 more in the json)
+  value::Value
+      via List.0: std::vec::Vec<value::Value> -> value::Value
+      via Tuple.0: std::vec::Vec<value::Value> -> value::Value
+      via Dict.0: std::collections::BTreeMap<value::HashableValue, value::Value> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: de::Deserializer::<R>::deserialize_value, de::value_from_reader, de::value_from_slice, de::value_from_iter, <value::Value as std::clone::Clone>::clone (+44 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: de::Deserializer::<R>::convert_value passes a part of its argument to de::Deserializer::<R>::convert_value
+      trigger (input-taking entry): de::Deserializer::<R>::deserialize_value -> de::Deserializer::<R>::convert_value -> de::Deserializer::<R>::convert_value::{closure#3}
+      de::Deserializer::<R>::convert_value::{closure#3}  (src/de.rs:1144-1144)
+          recurses at  src/de.rs:1144  self.convert_value(v)
+      de::Deserializer::<R>::convert_value::{closure#2}  (src/de.rs:1137-1137)
+          recurses at  src/de.rs:1137  self.convert_value(v)
+      de::Deserializer::<R>::convert_value::{closure#1}  (src/de.rs:1131-1131)
+          recurses at  src/de.rs:1131  self.convert_value(v)
+      de::Deserializer::<R>::convert_value::{closure#0}  (src/de.rs:1127-1127)
+          recurses at  src/de.rs:1127  self.convert_value(v)
+      de::Deserializer::<R>::convert_value  (src/de.rs:1111-1168)
+          recurses at  src/de.rs:1151  self.convert_value(key)
+          recurses at  src/de.rs:1152  self.convert_value(value)
+          in callee    de::Deserializer::<R>::resolve_recursive  src/de.rs:654  count <= 0
+  #2 [A: child-passing traversal]
+      evidence: ser::Serializer::<W>::serialize_set passes a part of its argument to ser::Serializer::<W>::serialize_hashable_value
+      trigger (input-taking entry): ser::value_to_writer -> ser::value_to_writer::{closure#0} -> ser::Serializer::<W>::serialize_value -> ser::Serializer::<W>::serialize_set
+      ser::Serializer::<W>::serialize_set  (src/ser.rs:221-242)
+          recurses at  src/ser.rs:237  self.serialize_hashable_value(item)
+      ser::Serializer::<W>::serialize_hashable_value  (src/ser.rs:102-118)
+          recurses at  src/ser.rs:113  self.serialize_set(s, b"frozenset")
+          in callee    ser::Serializer::<W>::serialize_bigint  src/ser.rs:169  bytes.len() < n_bytes
+          in callee    ser::Serializer::<W>::serialize_bigint  src/ser.rs:172  *bytes.last().unwrap() < 0x80
+          in callee    ser::Serializer::<W>::serialize_bigint  src/ser.rs:178  *bytes.last().unwrap() >= 0x80
+          in callee    ser::Serializer::<W>::serialize_bigint  src/ser.rs:183  bytes.len() < 256
+          in callee    <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_bytes  src/ser.rs:527  value.len() < 256
+  #3 [A: child-passing traversal]
+      evidence: ser::Serializer::<W>::serialize_value passes a part of its argument to ser::Serializer::<W>::serialize_value
+      trigger (input-taking entry): ser::value_to_writer -> ser::value_to_writer::{closure#0} -> ser::Serializer::<W>::serialize_value
+      ser::Serializer::<W>::serialize_value  (src/ser.rs:120-162)
+          recurses at  src/ser.rs:135  self.serialize_value(item)
+          recurses at  src/ser.rs:150  self.serialize_value(value)
+          in callee    ser::Serializer::<W>::serialize_bigint  src/ser.rs:169  bytes.len() < n_bytes
+          in callee    ser::Serializer::<W>::serialize_bigint  src/ser.rs:172  *bytes.last().unwrap() < 0x80
+          in callee    ser::Serializer::<W>::serialize_bigint  src/ser.rs:178  *bytes.last().unwrap() >= 0x80
+          in callee    ser::Serializer::<W>::serialize_bigint  src/ser.rs:183  bytes.len() < 256
+          in callee    <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_bytes  src/ser.rs:527  value.len() < 256
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <value_impls::<impl serde::Deserialize<'de> for value::HashableValue>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_seq
+      <value_impls::<impl serde::Deserialize<'de> for value::HashableValue>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_seq  (src/value_impls.rs:190-196)
+          recurses at  src/value_impls.rs:192  visitor.next_element()
+      value_impls::<impl serde::Deserialize<'de> for value::HashableValue>::deserialize  (src/value_impls.rs:119-200)
+          recurses at  src/value_impls.rs:199  deser.deserialize_any(ValueVisitor)
+      <value_impls::<impl serde::Deserialize<'de> for value::Value>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_map  (src/value_impls.rs:104-110)
+          recurses at  src/value_impls.rs:106  visitor.next_entry()
+      <&'a mut value_impls::Deserializer as serde::Deserializer<'de>>::deserialize_any  (src/value_impls.rs:218-256)
+          recurses at  src/value_impls.rs:242  visitor.visit_seq(SeqDeserializer { de: self, iter: v.into_iter(), len })
+          recurses at  src/value_impls.rs:245  visitor.visit_seq(SeqDeserializer { de: self, len: v.len(), iter: v.into_iter() })
+          recurses at  src/value_impls.rs:249  visitor.visit_seq(SeqDeserializer { de: self, len: v.len(), iter: v.into_iter() })
+          recurses at  src/value_impls.rs:253  visitor.visit_map(MapDeserializer { de: self, iter: v.into_iter(), value: None, len })
+      value_impls::<impl serde::Deserialize<'de> for value::Value>::deserialize  (src/value_impls.rs:24-114)
+          recurses at  src/value_impls.rs:113  deser.deserialize_any(ValueVisitor)
+      <value_impls::<impl serde::Deserialize<'de> for value::Value>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_seq  (src/value_impls.rs:95-101)
+          recurses at  src/value_impls.rs:97  visitor.next_element()
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <de::VariantAccess<'a, R> as serde::de::EnumAccess<'de>>::variant_seed
+      <de::VariantAccess<'a, R> as serde::de::EnumAccess<'de>>::variant_seed  (src/de.rs:1257-1303)
+          recurses at  src/de.rs:1292  self.variant_seed(seed)
+          in callee    de::Deserializer::<R>::resolve_recursive  src/de.rs:654  count <= 0
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&'a mut de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <&'a mut de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:1229-1233)
+          recurses at  src/de.rs:1232  visitor.visit_newtype_struct(self)
+      <&'a mut de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:1217-1226)
+          recurses at  src/de.rs:1223  visitor.visit_some(self)
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&'a mut value_impls::Deserializer as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <&'a mut value_impls::Deserializer as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/value_impls.rs:268-272)
+          recurses at  src/value_impls.rs:271  visitor.visit_newtype_struct(self)
+      <&'a mut value_impls::Deserializer as serde::Deserializer<'de>>::deserialize_option  (src/value_impls.rs:259-265)
+          recurses at  src/value_impls.rs:262  visitor.visit_some(self)
+  #8 [A: child-passing traversal]
+      evidence: <value::Value as std::fmt::Display>::fmt passes a part of its argument to <value::Value as std::fmt::Display>::fmt
+      trigger (public entry): <value::Value as std::fmt::Display>::fmt
+      <value::Value as std::fmt::Display>::fmt  (src/value.rs:147-178)
+          recurses at  src/value.rs:170  write!(f, "{}: {}, ", key, value)
+          recurses at  src/value.rs:172  write!(f, "{}: {}", key, value)
+          condition    src/value.rs:169  i < v.len() - 1
+          in callee    value::write_elements  src/value.rs:137  i < len - 1

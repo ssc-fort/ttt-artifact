@@ -1,0 +1,46 @@
+crate simple_asn1
+
+TOPOLOGY: types that can contain themselves
+  ASN1Block
+      via Sequence.1: std::vec::Vec<ASN1Block> -> ASN1Block
+      via Set.1: std::vec::Vec<ASN1Block> -> ASN1Block
+      via Explicit.3: std::boxed::Box<ASN1Block> -> ASN1Block
+      drop: compiler-generated, recursive
+      returned by public: <ASN1Block as std::clone::Clone>::clone, from_der, <T as FromASN1WithBody>::from_asn1_with_body, ToASN1::to_asn1
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: to_der passes a part of its argument to to_der
+      trigger (input-taking entry): der_encode -> to_der
+      to_der  (src/lib.rs:678-907)
+          recurses at  src/lib.rs:791  to_der(x)
+          recurses at  src/lib.rs:813  to_der(x)
+          recurses at  src/lib.rs:886  to_der(item)
+          in callee    encode_tag  src/lib.rs:942  x < 31
+          in callee    encode_len  src/lib.rs:997  x < 128
+          in callee    encode_len  src/lib.rs:1004  work > 0
+          in callee    encode_len  src/lib.rs:1006  work >>= 8
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): from_der -> from_der_
+      from_der_  (src/lib.rs:341-590)
+          recurses at  src/lib.rs:361  from_der_(body, start_offset + index)
+          recurses at  src/lib.rs:455  from_der_(body, start_offset + index)
+          recurses at  src/lib.rs:460  from_der_(body, start_offset + index)
+          condition    src/lib.rs:346  index < len
+          condition    src/lib.rs:350  index .checked_add(len)
+          condition    src/lib.rs:353  checklen > i.len()
+          condition    src/lib.rs:530  body.len() < 15
+          condition    src/lib.rs:405  bitcount < rest
+          condition    src/lib.rs:430  body[0] >= 40
+          condition    src/lib.rs:431  body[0] < 80
+          condition    src/lib.rs:442  bindex < body.len()
+          condition    src/lib.rs:508  y >= 50
+          condition    src/lib.rs:546  v.len() < 25
+          in callee    decode_tag  src/lib.rs:594  *index >= i.len()
+          in callee    decode_base127  src/lib.rs:616  *index >= i.len()
+          in callee    decode_length  src/lib.rs:641  *index >= i.len()
+          in callee    decode_length  src/lib.rs:651  startbyte >= 0x80
+          in callee    decode_length  src/lib.rs:655  lenlen > size_of::<usize>()
+          in callee    decode_length  src/lib.rs:659  lenlen > 0
+          in callee    decode_length  src/lib.rs:660  *index >= i.len()
+          in callee    decode_length  src/lib.rs:664  (res << 8)

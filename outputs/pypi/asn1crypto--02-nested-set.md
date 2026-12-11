@@ -3,7 +3,7 @@
 - **pov**: `ASN1/pypi/asn1crypto/instances/02-nested-set/pov`
 - **timestamp**: 2026-08-13T10:20:19+1200
 - **result**: other error (ValueError)
-- **runner**: python (`$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/.venv/bin/python`)
 
 ## trace
 
@@ -43,17 +43,17 @@ reached level 21995
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/instances/02-nested-set/pov/main.py", line 98, in main
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/instances/02-nested-set/pov/main.py", line 98, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/instances/02-nested-set/pov/main.py", line 41, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/instances/02-nested-set/pov/main.py", line 41, in consume
     core.load(data).native
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4044, in native
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4044, in native
     self._parse_children(recurse=True)
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4744, in _parse_children
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4744, in _parse_children
     raise e
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4673, in _parse_children
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4673, in _parse_children
     raise ValueError(unwrap(
     ...<8 lines>...
     ))
@@ -64,17 +64,17 @@ other error: ValueError (first seen at level 1, consumption)
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/instances/02-nested-set/pov/main.py", line 98, in main
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/instances/02-nested-set/pov/main.py", line 98, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/instances/02-nested-set/pov/main.py", line 41, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/instances/02-nested-set/pov/main.py", line 41, in consume
     core.load(data).native
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4044, in native
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4044, in native
     self._parse_children(recurse=True)
     ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4744, in _parse_children
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4744, in _parse_children
     raise e
-  File "$ARTIFACT_ROOT/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4673, in _parse_children
+  File "/Users/jens/Development/TTT2.0/experiments/ASN1/pypi/asn1crypto/.venv/lib/python3.14/site-packages/asn1crypto/core.py", line 4673, in _parse_children
     raise ValueError(unwrap(
     ...<8 lines>...
     ))

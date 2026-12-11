@@ -1,0 +1,17 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): System.Formats.Asn1@11.0.0
+assemblies: System.Formats.Asn1 11.0.0.0
+call graph: 412 methods, 839 edges (CHA)
+time: 0.1 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [0]
+
+METHODS with a composite-typed parameter  [0]
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [0]
+
+TRIGGER   — traversals reachable from the entry point  [0]
+
+System.Formats.Asn1@11.0.0 time=  0.1s  topology=0     methods(composite)=0     traversals=0    triggered=0  
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/ASN1/nuget/System.Formats.Asn1/results/findings.json

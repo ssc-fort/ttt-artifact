@@ -3,7 +3,7 @@
 - **pov**: `poi/mvn/poi-ooxml/instances/05-escher-record-tree/pov`
 - **timestamp**: 2026-08-12T23:47:52+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.poi.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.poi.Main`)
 
 ## trace
 

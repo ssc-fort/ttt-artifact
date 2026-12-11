@@ -3,7 +3,7 @@
 - **pov**: `json-ld/instances/03-term-definition-chain/pov`
 - **timestamp**: 2026-07-28T14:21:11+1200
 - **result**: other (rc=1)
-- **main**: `anon.pov.jsonld.Main`
+- **main**: `io.github.ssc_fort.pov.jsonld.Main`
 
 ## trace
 

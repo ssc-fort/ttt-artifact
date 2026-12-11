@@ -3,7 +3,7 @@
 - **pov**: `EL/mvn/ognl/instances/05-nested-negation/pov`
 - **timestamp**: 2026-08-12T22:35:52+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.ognl.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.ognl.Main`)
 
 ## trace
 

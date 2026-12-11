@@ -4,7 +4,7 @@
   ttt-analysis artifact for the harness classes (BoundedRunner / GrowthClassifier / ...).
 
   Prerequisite: install the analyzer into the local repo first so the harness classes resolve:
-      mvn -q -DskipTests install         (run from the repo root)
+      mvn -q -f ttt/mvn/pom.xml -DskipTests install         (run from the repo root)
 
   Run the sweep:
       mvn -f experiments/poi/mvn/poi-ooxml/bench/pom.xml -q compile exec:java -Dexec.args="20 8000 3"
@@ -14,7 +14,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>anon.experiments</groupId>
+    <groupId>io.github.ssc_fort.experiments</groupId>
     <artifactId>poi-experiment</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
@@ -41,7 +41,7 @@
 
         <!-- harness classes (BoundedRunner, GrowthClassifier, Trial, MetamorphicOracle) -->
         <dependency>
-            <groupId>anon</groupId>
+            <groupId>io.github.ssc_fort</groupId>
             <artifactId>ttt-analysis</artifactId>
             <version>1.0.0</version>
         </dependency>
@@ -54,7 +54,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.2.0</version>
                 <configuration>
-                    <mainClass>anon.experiments.poi.Bench</mainClass>
+                    <mainClass>io.github.ssc_fort.experiments.poi.Bench</mainClass>
                 </configuration>
             </plugin>
         </plugins>

@@ -3,7 +3,7 @@
 - **pov**: `EL/mvn/spring-expression/instances/03-nested-arithmetic/pov`
 - **timestamp**: 2026-08-12T22:38:58+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.spel.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.spel.Main`)
 
 ## trace
 
@@ -32,8 +32,8 @@ org.springframework.expression.spel.SpelEvaluationException: EL1079E: SpEL expre
 	at org.springframework.expression.spel.standard.SpelExpressionParser.doParseExpression(SpelExpressionParser.java:35)
 	at org.springframework.expression.common.TemplateAwareExpressionParser.parseExpression(TemplateAwareExpressionParser.java:63)
 	at org.springframework.expression.common.TemplateAwareExpressionParser.parseExpression(TemplateAwareExpressionParser.java:52)
-	at anon.pov.spel.Main.consume(Main.java:132)
-	at anon.pov.spel.Main.main(Main.java:99)
+	at io.github.ssc_fort.pov.spel.Main.consume(Main.java:132)
+	at io.github.ssc_fort.pov.spel.Main.main(Main.java:99)
 --- other exception stacktrace ends here --- 
 note: org.springframework.expression.spel.SpelEvaluationException first seen at level 2500 (consumption); earlier level(s) consumed cleanly
 ```

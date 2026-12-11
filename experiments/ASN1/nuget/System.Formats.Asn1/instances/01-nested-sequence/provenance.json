@@ -1,0 +1,6 @@
+{
+  "kind": "ported",
+  "param": "experiments/ASN1/mvn/bouncycastle/instances/01-nested-sequence",
+  "match": null,
+  "note": "System.Formats.Asn1's analysis found 0 composites and 0 triggered traversals: AsnReader is a lazy pull-reader — ReadSequence returns a sub-reader for the contents and does not recursively descend the nested structure on its own, so there is no library-internal traversal to drive (the same shape as Go's encoding/asn1). Ported from the mvn BouncyCastle nested-sequence instance (identical nested-SEQUENCE DER payload: 0x30 nested n deep around a NULL 0x05 0x00). RESULT: no DoS — walking the whole tree reaches depth ~9,101 at ≈0ms per level with no StackOverflowException and no guard exception; the escalating run ends in the watchdog timeout only because the loop never stops. Each AsnReader.ReadSequence call is O(1); the per-level cost is flat."
+}

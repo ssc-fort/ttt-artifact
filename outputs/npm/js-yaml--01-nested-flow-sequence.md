@@ -28,16 +28,16 @@ YAMLException: nesting exceeded maxDepth (100) (1:100)
 
  1 |  ... [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]] ...
 -----------------------------------------^
-    at generateError ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:197:10)
-    at throwError ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:201:9)
-    at composeNode ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:1422:5)
-    at readFlowCollection ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:831:5)
-    at composeNode ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:1508:11)
-    at readFlowCollection ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:831:5)
-    at composeNode ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:1508:11)
-    at readFlowCollection ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:831:5)
-    at composeNode ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:1508:11)
-    at readFlowCollection ($ARTIFACT_ROOT/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:831:5)
+    at generateError (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:197:10)
+    at throwError (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:201:9)
+    at composeNode (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:1422:5)
+    at readFlowCollection (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:831:5)
+    at composeNode (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:1508:11)
+    at readFlowCollection (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:831:5)
+    at composeNode (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:1508:11)
+    at readFlowCollection (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:831:5)
+    at composeNode (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:1508:11)
+    at readFlowCollection (/Users/jens/Development/TTT2.0/experiments/YAML/npm/js-yaml/node_modules/js-yaml/lib/loader.js:831:5)
 --- other exception stacktrace ends here --- 
 note: YAMLException first seen at level 100 (consumption); earlier level(s) consumed cleanly
 ```

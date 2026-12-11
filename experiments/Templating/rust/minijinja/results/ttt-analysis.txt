@@ -1,0 +1,428 @@
+crate minijinja
+
+TOPOLOGY: types that can contain themselves
+  debug::DebugInfo
+      via referenced_locals: std::collections::BTreeMap<std::string::String, value::Value> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: <debug::DebugInfo as std::default::Default>::default
+  error::ErrorRepr
+      via source: std::option::Option<std::sync::Arc<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)>> -> error::Error
+      via debug_info: std::option::Option<std::sync::Arc<debug::DebugInfo>> -> debug::DebugInfo
+      drop: compiler-generated, recursive
+      returned by public: <error::ErrorRepr as std::clone::Clone>::clone
+  error::Error
+      via repr: std::boxed::Box<error::ErrorRepr> -> error::ErrorRepr
+      drop: compiler-generated, recursive
+      returned by public: defaults::escape_formatter, environment::Environment::<'source>::add_template, environment::Environment::<'source>::add_template_owned, environment::Environment::<'source>::get_template, environment::Environment::<'source>::template_from_named_str (+195 more in the json)
+  value::ValueRepr
+      via Invalid.0: std::sync::Arc<error::Error> -> error::Error
+      drop: compiler-generated, recursive
+      returned by public: <value::ValueRepr as std::clone::Clone>::clone
+  value::Value
+      via 0: value::ValueRepr -> value::ValueRepr
+      drop: compiler-generated, recursive
+      returned by public: macros::__context::make, macros::__context::build, expression::Expression::<'env, 'source>::eval, <vm::loop_object::Loop as value::object::Object>::call, <vm::loop_object::Loop as value::object::Object>::call_method (+259 more in the json)
+  compiler::ast::Map
+      via keys: std::vec::Vec<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      via values: std::vec::Vec<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::Tuple
+      via items: std::vec::Vec<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::List
+      via items: std::vec::Vec<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::Call
+      via expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via args: std::vec::Vec<compiler::ast::CallArg<'a>> -> compiler::ast::CallArg
+      drop: compiler-generated, recursive
+  compiler::ast::GetItem
+      via expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via subscript_expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::GetAttr
+      via expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::Test
+      via expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via args: std::vec::Vec<compiler::ast::CallArg<'a>> -> compiler::ast::CallArg
+      drop: compiler-generated, recursive
+  compiler::ast::CallArg
+      via Pos.0: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via Kwarg.1: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via PosSplat.0: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via KwargSplat.0: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::Filter
+      via expr: std::option::Option<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      via args: std::vec::Vec<compiler::ast::CallArg<'a>> -> compiler::ast::CallArg
+      drop: compiler-generated, recursive
+  compiler::ast::IfExpr
+      via test_expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via true_expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via false_expr: std::option::Option<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::CompareOp
+      via expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::Compare
+      via expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via ops: std::vec::Vec<compiler::ast::CompareOp<'a>> -> compiler::ast::CompareOp
+      drop: compiler-generated, recursive
+  compiler::ast::BinOp
+      via left: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via right: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::UnaryOp
+      via expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::Slice
+      via expr: compiler::ast::Expr<'a> -> compiler::ast::Expr
+      via start: std::option::Option<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      via stop: std::option::Option<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      via step: std::option::Option<compiler::ast::Expr<'a>> -> compiler::ast::Expr
+      drop: compiler-generated, recursive
+  compiler::ast::Expr
+      via Slice.0: compiler::ast::Spanned<compiler::ast::Slice<'a>> -> compiler::ast::Slice
+      via UnaryOp.0: compiler::ast::Spanned<compiler::ast::UnaryOp<'a>> -> compiler::ast::UnaryOp
+      via BinOp.0: compiler::ast::Spanned<compiler::ast::BinOp<'a>> -> compiler::ast::BinOp
+      via Compare.0: compiler::ast::Spanned<compiler::ast::Compare<'a>> -> compiler::ast::Compare
+      via IfExpr.0: compiler::ast::Spanned<compiler::ast::IfExpr<'a>> -> compiler::ast::IfExpr
+      via Filter.0: compiler::ast::Spanned<compiler::ast::Filter<'a>> -> compiler::ast::Filter
+      via Test.0: compiler::ast::Spanned<compiler::ast::Test<'a>> -> compiler::ast::Test
+      via GetAttr.0: compiler::ast::Spanned<compiler::ast::GetAttr<'a>> -> compiler::ast::GetAttr
+      via GetItem.0: compiler::ast::Spanned<compiler::ast::GetItem<'a>> -> compiler::ast::GetItem
+      via Call.0: compiler::ast::Spanned<compiler::ast::Call<'a>> -> compiler::ast::Call
+      via List.0: compiler::ast::Spanned<compiler::ast::List<'a>> -> compiler::ast::List
+      via Tuple.0: compiler::ast::Spanned<compiler::ast::Tuple<'a>> -> compiler::ast::Tuple
+      via Map.0: compiler::ast::Spanned<compiler::ast::Map<'a>> -> compiler::ast::Map
+      drop: compiler-generated, recursive
+  compiler::ast::CallBlock
+      via macro_decl: compiler::ast::Spanned<compiler::ast::Macro<'a>> -> compiler::ast::Macro
+      drop: compiler-generated, recursive
+  compiler::ast::Macro
+      via body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::Block
+      via body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::FilterBlock
+      via body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::AutoEscape
+      via body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::SetBlock
+      via body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::WithBlock
+      via body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::IfCond
+      via true_body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      via false_body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::ForLoop
+      via body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      via else_body: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::Template
+      via children: std::vec::Vec<compiler::ast::Stmt<'a>> -> compiler::ast::Stmt
+      drop: compiler-generated, recursive
+  compiler::ast::Stmt
+      via Template.0: compiler::ast::Spanned<compiler::ast::Template<'a>> -> compiler::ast::Template
+      via ForLoop.0: compiler::ast::Spanned<compiler::ast::ForLoop<'a>> -> compiler::ast::ForLoop
+      via IfCond.0: compiler::ast::Spanned<compiler::ast::IfCond<'a>> -> compiler::ast::IfCond
+      via WithBlock.0: compiler::ast::Spanned<compiler::ast::WithBlock<'a>> -> compiler::ast::WithBlock
+      via SetBlock.0: compiler::ast::Spanned<compiler::ast::SetBlock<'a>> -> compiler::ast::SetBlock
+      via AutoEscape.0: compiler::ast::Spanned<compiler::ast::AutoEscape<'a>> -> compiler::ast::AutoEscape
+      via FilterBlock.0: compiler::ast::Spanned<compiler::ast::FilterBlock<'a>> -> compiler::ast::FilterBlock
+      via Block.0: compiler::ast::Spanned<compiler::ast::Block<'a>> -> compiler::ast::Block
+      via Macro.0: compiler::ast::Spanned<compiler::ast::Macro<'a>> -> compiler::ast::Macro
+      via CallBlock.0: compiler::ast::Spanned<compiler::ast::CallBlock<'a>> -> compiler::ast::CallBlock
+      drop: compiler-generated, recursive
+  loader::LoadedTemplate
+      via unsafe_self_cell: vendor::self_cell::unsafe_self_cell::UnsafeSelfCell<loader::LoadedTemplate, (std::sync::Arc<str>, std::boxed::Box<str>), template::CompiledTemplate<'static>> -> loader::LoadedTemplate
+      drop: custom Drop impl (check whether it is iterative)
+  value::object::ObjectExt::mapped_rev_key_value_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::DoubleEndedIterator<Item = (value::Value, value::Value)> + std::marker::Send + std::marker::Sync + 'static)> -> value::object::ObjectExt::mapped_rev_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::DoubleEndedIterator<Item = (value::Value, value::Value)> + std::marker::Send + std::marker::Sync + 'static)> -> value::object::ObjectExt::mapped_rev_key_value_enumerator::Iter
+      drop: compiler-generated, recursive
+      returned by public: <value::object::ObjectExt::mapped_rev_key_value_enumerator::Iter as std::iter::Iterator>::next, <value::object::ObjectExt::mapped_rev_key_value_enumerator::Iter as std::iter::DoubleEndedIterator>::next_back
+  value::object::ObjectExt::mapped_rev_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::DoubleEndedIterator<Item = value::Value> + std::marker::Send + std::marker::Sync + 'static)> -> value::object::ObjectExt::mapped_rev_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::DoubleEndedIterator<Item = value::Value> + std::marker::Send + std::marker::Sync + 'static)> -> value::object::ObjectExt::mapped_rev_key_value_enumerator::Iter
+      drop: compiler-generated, recursive
+      returned by public: <value::object::ObjectExt::mapped_rev_enumerator::Iter as std::iter::Iterator>::next, <value::object::ObjectExt::mapped_rev_enumerator::Iter as std::iter::DoubleEndedIterator>::next_back
+  value::mapped_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::Iterator<Item = value::Value> + std::marker::Send + std::marker::Sync + 'static)> -> value::object::ObjectExt::mapped_key_value_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::Iterator<Item = value::Value> + std::marker::Send + std::marker::Sync + 'static)> -> value::mapped_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::Iterator<Item = value::Value> + std::marker::Send + std::marker::Sync + 'static)> -> value::ValueIter
+      drop: compiler-generated, recursive
+      returned by public: <value::mapped_enumerator::Iter as std::iter::Iterator>::next
+  value::object::ObjectExt::mapped_key_value_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::Iterator<Item = (value::Value, value::Value)> + std::marker::Send + std::marker::Sync + 'static)> -> value::object::ObjectExt::mapped_key_value_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::Iterator<Item = (value::Value, value::Value)> + std::marker::Send + std::marker::Sync + 'static)> -> value::mapped_enumerator::Iter
+      via iter: std::boxed::Box<(dyn std::iter::Iterator<Item = (value::Value, value::Value)> + std::marker::Send + std::marker::Sync + 'static)> -> value::ValueIter
+      drop: compiler-generated, recursive
+      returned by public: <value::object::ObjectExt::mapped_key_value_enumerator::Iter as std::iter::Iterator>::next
+  value::ValueIterImpl
+      via Dyn.0: std::boxed::Box<(dyn std::iter::Iterator<Item = value::Value> + std::marker::Send + std::marker::Sync + 'static)> -> value::object::ObjectExt::mapped_key_value_enumerator::Iter
+      via Dyn.0: std::boxed::Box<(dyn std::iter::Iterator<Item = value::Value> + std::marker::Send + std::marker::Sync + 'static)> -> value::mapped_enumerator::Iter
+      via Dyn.0: std::boxed::Box<(dyn std::iter::Iterator<Item = value::Value> + std::marker::Send + std::marker::Sync + 'static)> -> value::ValueIter
+      drop: compiler-generated, recursive
+  value::ValueIter
+      via imp: value::ValueIterImpl -> value::ValueIterImpl
+      drop: compiler-generated, recursive
+      returned by public: value::Value::try_iter, <value::ValueIter as std::iter::Iterator>::next
+  output::Output
+      via w: *mut (dyn std::fmt::Write + 'a) -> output::Output
+      via target: *mut (dyn std::fmt::Write + 'a) -> output::Output
+      drop: compiler-generated, recursive
+  vm::context::Context
+      via env: &'env environment::Environment<'env> -> environment::Environment
+      drop: compiler-generated, recursive
+  vm::state::State
+      via ctx: vm::context::Context<'env> -> vm::context::Context
+      via macro_context_pool: std::vec::Vec<vm::context::Context<'env>> -> vm::context::Context
+      drop: compiler-generated, recursive
+      returned by public: environment::Environment::<'source>::empty_state, template::Captured::<'source>::state, template::Template::<'env, 'source>::new_state, <&vm::state::State<'_, '_> as value::argtypes::ArgType<'a>>::from_value, <&vm::state::State<'_, '_> as value::argtypes::ArgType<'a>>::from_state_and_value
+  environment::Environment
+      via unknown_method_callback: std::option::Option<std::sync::Arc<(dyn for<'a, 'b, 'c, 'd, 'e, 'f> std::ops::Fn(&'a mut vm::state::State<'b, 'c>, &'d value::Value, &'e str, &'f [value::Value]) -> std::result::Result<value::Value, error::Error> + std::marker::Send + std::marker::Sync + 'static)>> -> vm::state::State
+      via formatter: std::sync::Arc<(dyn for<'a, 'b, 'c, 'd, 'e, 'f> std::ops::Fn(&'a mut output::Output<'b>, &'c mut vm::state::State<'d, 'e>, &'f value::Value) -> std::result::Result<(), error::Error> + std::marker::Send + std::marker::Sync + 'static)> -> vm::state::State
+      drop: compiler-generated, recursive
+      returned by public: macros::__context::thread_local_env, <environment::Environment<'source> as std::clone::Clone>::clone, <environment::Environment<'_> as std::default::Default>::default, environment::Environment::<'source>::new, environment::Environment::<'source>::empty (+1 more in the json)
+  loader::OwnedInstructions
+      via unsafe_self_cell: vendor::self_cell::unsafe_self_cell::UnsafeSelfCell<loader::OwnedInstructions, std::boxed::Box<str>, compiler::instructions::Instructions<'static>> -> loader::OwnedInstructions
+      drop: custom Drop impl (check whether it is iterative)
+  template::CapturedCell
+      via unsafe_self_cell: vendor::self_cell::unsafe_self_cell::UnsafeSelfCell<template::CapturedCell<'source>, template::Template<'source, 'source>, template::CapturedData<'static>> -> template::CapturedCell
+      drop: custom Drop impl (check whether it is iterative)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: <value::Value as std::cmp::Ord>::cmp passes a part of its argument to <value::Value as std::cmp::Ord>::cmp
+      trigger (input-taking entry): environment::Environment::<'source>::add_filter -> <value::Value as std::cmp::Ord>::cmp
+      <value::Value as std::cmp::Ord>::cmp  (src/value/mod.rs:895-974)
+          recurses at  src/value/mod.rs:898  Value::from(a as i64).cmp(other)
+          recurses at  src/value/mod.rs:901  self.cmp(&Value::from(b as i64))
+  #2 [A: child-passing traversal]
+      evidence: compiler::ast::Expr::<'_>::as_const passes a part of its argument to compiler::ast::Expr::<'_>::as_const
+      trigger (input-taking entry): environment::Environment::<'source>::compile_expression -> environment::Environment::<'source>::_compile_expression -> environment::Environment::<'source>::_compile_expression::{closure#0} -> compiler::codegen::CodeGenerator::<'source>::compile_expr -> compiler::ast::Expr::<'_>::as_const
+      compiler::ast::Expr::<'_>::as_const  (src/compiler/ast.rs:214-243)
+          recurses at  src/compiler/ast.rs:221  c.expr.as_const()
+          recurses at  src/compiler/ast.rs:222  c.expr.as_const()
+          recurses at  src/compiler/ast.rs:225  c.left.as_const()
+          recurses at  src/compiler/ast.rs:225  c.right.as_const()
+          recurses at  src/compiler/ast.rs:231  c.expr.as_const()
+          recurses at  src/compiler/ast.rs:233  op.expr.as_const()
+          in callee    compiler::ast::eval_binop  src/compiler/ast.rs:258  ops::binop_alloc_estimate(alloc_op, left, right) > MAX_FOLDED_SIZE
+  #3 [A: child-passing traversal]
+      evidence: compiler::meta::tracker_visit_expr::{closure#6} passes a part of its argument to compiler::meta::tracker_visit_expr
+      trigger (input-taking entry): environment::Environment::<'source>::template_from_named_str -> template::CompiledTemplate::<'source>::new -> template::CompiledTemplate::<'source>::_new_impl -> compiler::codegen::CodeGenerator::<'source>::compile_stmt -> compiler::codegen::CodeGenerator::<'source>::compile_macro -> compiler::codegen::CodeGenerator::<'source>::compile_macro_expression -> compiler::meta::find_macro_closure -> compiler::meta::tracker_visit_macro -> compiler::meta::tracker_visit_macro::{closure#1} -> compiler::meta::tracker_visit_expr -> compiler::meta::tracker_visit_expr::{closure#6}
+      compiler::meta::tracker_visit_expr::{closure#6}  (src/compiler/meta.rs:196-199)
+          recurses at  src/compiler/meta.rs:197  tracker_visit_expr(k, state)
+          recurses at  src/compiler/meta.rs:198  tracker_visit_expr(v, state)
+      compiler::meta::tracker_visit_expr::{closure#5}  (src/compiler/meta.rs:195-195)
+          recurses at  src/compiler/meta.rs:195  tracker_visit_expr(x, state)
+      compiler::meta::tracker_visit_expr::{closure#4}  (src/compiler/meta.rs:194-194)
+          recurses at  src/compiler/meta.rs:194  tracker_visit_expr(x, state)
+      compiler::meta::tracker_visit_expr::{closure#3}  (src/compiler/meta.rs:192-192)
+          recurses at  src/compiler/meta.rs:192  tracker_visit_callarg(x, state)
+      compiler::meta::tracker_visit_expr::{closure#2}  (src/compiler/meta.rs:145-145)
+          recurses at  src/compiler/meta.rs:145  tracker_visit_callarg(x, state)
+      compiler::meta::tracker_visit_callarg  (src/compiler/meta.rs:95-102)
+          recurses at  src/compiler/meta.rs:100  tracker_visit_expr(expr, state)
+      compiler::meta::tracker_visit_expr::{closure#1}  (src/compiler/meta.rs:139-139)
+          recurses at  src/compiler/meta.rs:139  tracker_visit_callarg(x, state)
+      compiler::meta::tracker_visit_expr::{closure#0}  (src/compiler/meta.rs:128-128)
+          recurses at  src/compiler/meta.rs:128  tracker_visit_expr(&op.expr, state)
+      (+2 more functions in the json)
+  #4 [A: child-passing traversal]
+      evidence: compiler::meta::track_walk passes a part of its argument to compiler::meta::tracker_visit_macro
+      trigger (input-taking entry): environment::Environment::<'source>::template_from_named_str -> template::CompiledTemplate::<'source>::new -> template::CompiledTemplate::<'source>::_new_impl -> compiler::codegen::CodeGenerator::<'source>::compile_stmt -> compiler::codegen::CodeGenerator::<'source>::compile_macro -> compiler::codegen::CodeGenerator::<'source>::compile_macro_expression -> compiler::meta::find_macro_closure -> compiler::meta::tracker_visit_macro -> compiler::meta::tracker_visit_macro::{closure#2} -> compiler::meta::track_walk -> compiler::meta::track_walk::{closure#9}
+      compiler::meta::track_walk::{closure#9}  (src/compiler/meta.rs:274-274)
+          recurses at  src/compiler/meta.rs:274  track_walk(x, state)
+      compiler::meta::track_walk::{closure#8}  (src/compiler/meta.rs:267-267)
+          recurses at  src/compiler/meta.rs:267  track_walk(x, state)
+      compiler::meta::track_walk::{closure#7}  (src/compiler/meta.rs:261-261)
+          recurses at  src/compiler/meta.rs:261  track_walk(x, state)
+      compiler::meta::track_walk::{closure#6}  (src/compiler/meta.rs:256-256)
+          recurses at  src/compiler/meta.rs:256  track_walk(x, state)
+      compiler::meta::track_walk::{closure#5}  (src/compiler/meta.rs:247-247)
+          recurses at  src/compiler/meta.rs:247  track_walk(x, state)
+      compiler::meta::track_walk::{closure#4}  (src/compiler/meta.rs:238-238)
+          recurses at  src/compiler/meta.rs:238  track_walk(x, state)
+      compiler::meta::track_walk::{closure#3}  (src/compiler/meta.rs:235-235)
+          recurses at  src/compiler/meta.rs:235  track_walk(x, state)
+      compiler::meta::track_walk::{closure#2}  (src/compiler/meta.rs:229-229)
+          recurses at  src/compiler/meta.rs:229  track_walk(x, state)
+      (+5 more functions in the json)
+  #5 [A: child-passing traversal]
+      evidence: compiler::codegen::CodeGenerator::<'source>::compile_for_loop passes a part of its argument to compiler::codegen::CodeGenerator::<'source>::compile_expr
+      trigger (input-taking entry): environment::Environment::<'source>::template_from_named_str -> template::CompiledTemplate::<'source>::new -> template::CompiledTemplate::<'source>::_new_impl -> compiler::codegen::CodeGenerator::<'source>::compile_stmt -> compiler::codegen::CodeGenerator::<'source>::compile_for_loop
+      compiler::codegen::CodeGenerator::<'source>::compile_for_loop  (src/compiler/codegen.rs:599-644)
+          recurses at  src/compiler/codegen.rs:609  self.compile_expr(&for_loop.iter)
+          recurses at  src/compiler/codegen.rs:612  self.compile_assignment(&for_loop.target)
+          recurses at  src/compiler/codegen.rs:613  self.compile_expr(filter_expr)
+          recurses at  src/compiler/codegen.rs:627  self.compile_expr(&for_loop.iter)
+          recurses at  src/compiler/codegen.rs:632  self.compile_assignment(&for_loop.target)
+          recurses at  src/compiler/codegen.rs:634  self.compile_stmt(node)
+          recurses at  src/compiler/codegen.rs:640  self.compile_stmt(node)
+      compiler::codegen::CodeGenerator::<'source>::compile_emit_expr  (src/compiler/codegen.rs:568-597)
+          recurses at  src/compiler/codegen.rs:578  self.compile_call_args(std::slice::from_ref(&call.args[0]), 0, None)
+          recurses at  src/compiler/codegen.rs:591  self.compile_expr(&expr.expr)
+      compiler::codegen::CodeGenerator::<'source>::compile_if_stmt  (src/compiler/codegen.rs:550-566)
+          recurses at  src/compiler/codegen.rs:553  self.compile_expr(&if_cond.expr)
+          recurses at  src/compiler/codegen.rs:557  self.compile_stmt(node)
+          recurses at  src/compiler/codegen.rs:562  self.compile_stmt(node)
+      compiler::codegen::CodeGenerator::<'source>::compile_do  (src/compiler/codegen.rs:546-548)
+          recurses at  src/compiler/codegen.rs:547  self.compile_call(&do_tag.call, None)
+      compiler::codegen::CodeGenerator::<'source>::compile_call_block  (src/compiler/codegen.rs:541-544)
+          recurses at  src/compiler/codegen.rs:542  self.compile_call(&call_block.call, Some(&call_block.macro_decl))
+      compiler::codegen::CodeGenerator::<'source>::compile_bin_op  (src/compiler/codegen.rs:1005-1037)
+          recurses at  src/compiler/codegen.rs:1016  self.compile_expr(&c.left)
+          recurses at  src/compiler/codegen.rs:1018  self.compile_expr(&c.right)
+          recurses at  src/compiler/codegen.rs:1033  self.compile_expr(&c.left)
+          recurses at  src/compiler/codegen.rs:1034  self.compile_expr(&c.right)
+      compiler::codegen::CodeGenerator::<'source>::compile_compare  (src/compiler/codegen.rs:953-988)
+          recurses at  src/compiler/codegen.rs:955  self.compile_expr(&c.expr)
+          recurses at  src/compiler/codegen.rs:958  self.compile_expr(&op.expr)
+      compiler::codegen::CodeGenerator::<'source>::compile_call_args  (src/compiler/codegen.rs:842-951)
+          recurses at  src/compiler/codegen.rs:856  self.compile_expr(expr)
+          recurses at  src/compiler/codegen.rs:865  self.compile_expr(expr)
+          recurses at  src/compiler/codegen.rs:896  self.compile_expr(value)
+          recurses at  src/compiler/codegen.rs:906  self.compile_expr(expr)
+          recurses at  src/compiler/codegen.rs:923  self.compile_macro_expression(caller)
+          condition    src/compiler/codegen.rs:860  pending_args > 0
+          condition    src/compiler/codegen.rs:901  pending_kwargs > 0
+          condition    src/compiler/codegen.rs:927  num_kwargs_batches > 0
+          condition    src/compiler/codegen.rs:928  pending_kwargs > 0
+          condition    src/compiler/codegen.rs:940  num_args_batches > 0
+          condition    src/compiler/codegen.rs:941  pending_args > 0
+      (+7 more functions in the json)
+          in callee    compiler::codegen::get_local_id  src/compiler/codegen.rs:28  ids.len() >= MAX_LOCALS
+  #6 [A: child-passing traversal]
+      evidence: vm::Executor::<'env>::call_block::{closure#0} passes a part of its argument to vm::Executor::<'env>::eval_state
+      trigger (input-taking entry): vm::state::State::<'template, 'env>::render_block -> vm::call_block -> vm::Executor::<'env>::call_block -> vm::Executor::<'env>::call_block::{closure#0}
+      vm::Executor::<'env>::call_block::{closure#0}  (src/vm/mod.rs:1354-1357)
+          recurses at  src/vm/mod.rs:1356  Self::eval_state(state, out)
+      vm::Executor::<'env>::call_block  (src/vm/mod.rs:1335-1365)
+      vm::Executor::<'env>::perform_super::{closure#0}  (src/vm/mod.rs:1289-1289)
+          recurses at  src/vm/mod.rs:1289  Self::eval_state(state, out)
+      vm::Executor::<'env>::perform_super  (src/vm/mod.rs:1252-1302)
+      vm::Executor::<'env>::recurse_loop_from_other_instructions::{closure#0}  (src/vm/mod.rs:1222-1241)
+          recurses at  src/vm/mod.rs:1240  Self::do_eval(state, out, Stack::default(), target.pc + 1)
+      vm::Executor::<'env>::recurse_loop_from_other_instructions  (src/vm/mod.rs:1193-1249)
+      vm::Executor::<'env>::perform_include::{closure#2}  (src/vm/mod.rs:1153-1153)
+          recurses at  src/vm/mod.rs:1153  Self::eval_state(state, out)
+      vm::Executor::<'env>::perform_include  (src/vm/mod.rs:1108-1185)
+      (+3 more functions in the json)
+          in callee    vm::state::BlockStack::<'template, 'env>::push  src/vm/state.rs:920  self.depth + 1 < self.instructions.len()
+          in callee    vm::state::BlockStack::<'template, 'env>::pop  src/vm/state.rs:930  self.depth.checked_sub(1)
+          in callee    value::ops::slice  src/value/ops.rs:368  step > 0
+          in callee    value::ops::slice  src/value/ops.rs:349  step > 0
+          in callee    value::ops::slice  src/value/ops.rs:393  step > 0
+          in callee    value::ops::slice  src/value/ops.rs:409  step > 0
+          in callee    value::ops::add  src/value/ops.rs:534  depth > MergeSeq::MAX_DEPTH
+          in callee    value::ops::add  src/value/ops.rs:543  a.checked_add(b)
+          (+6 more callee conditions in the json)
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): environment::Environment::<'source>::template_from_named_str -> template::CompiledTemplate::<'source>::new -> template::CompiledTemplate::<'source>::_new_impl -> compiler::codegen::CodeGenerator::<'source>::compile_stmt -> compiler::codegen::CodeGenerator::<'source>::compile_macro -> compiler::codegen::CodeGenerator::<'source>::compile_macro_expression -> compiler::meta::find_macro_closure -> compiler::meta::tracker_visit_macro -> compiler::meta::tracker_visit_macro::{closure#0} -> compiler::meta::track_assign -> compiler::meta::track_assign::{closure#1}
+      compiler::meta::track_assign::{closure#1}  (src/compiler/meta.rs:207-207)
+          recurses at  src/compiler/meta.rs:207  track_assign(x, state)
+      compiler::meta::track_assign::{closure#0}  (src/compiler/meta.rs:206-206)
+          recurses at  src/compiler/meta.rs:206  track_assign(x, state)
+      compiler::meta::track_assign  (src/compiler/meta.rs:203-210)
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): environment::Environment::<'source>::compile_expression -> environment::Environment::<'source>::_compile_expression -> compiler::parser::parse_expr -> compiler::parser::Parser::<'a>::parse_standalone_expr -> compiler::parser::Parser::<'a>::parse_expr -> compiler::parser::Parser::<'a>::parse_ifexpr -> compiler::parser::Parser::<'a>::parse_or -> compiler::parser::Parser::<'a>::parse_and -> compiler::parser::Parser::<'a>::parse_not -> compiler::parser::Parser::<'a>::parse_compare -> compiler::parser::Parser::<'a>::parse_math1 -> compiler::parser::Parser::<'a>::parse_concat -> compiler::parser::Parser::<'a>::parse_math2 -> compiler::parser::Parser::<'a>::parse_pow -> compiler::parser::Parser::<'a>::parse_unary -> compiler::parser::Parser::<'a>::parse_filter_expr
+      compiler::parser::Parser::<'a>::parse_filter_expr  (src/compiler/parser.rs:576-647)
+          recurses at  src/compiler/parser.rs:584  self.parse_args()
+          recurses at  src/compiler/parser.rs:602  self.parse_args()
+          recurses at  src/compiler/parser.rs:623  self.parse_unary_only()
+          recurses at  src/compiler/parser.rs:624  self.parse_postfix(expr, span)
+      compiler::parser::Parser::<'a>::parse_tuple_or_expression  (src/compiler/parser.rs:817-845)
+          recurses at  src/compiler/parser.rs:824  self.parse_expr()
+          recurses at  src/compiler/parser.rs:835  self.parse_expr()
+      compiler::parser::Parser::<'a>::parse_map_expr  (src/compiler/parser.rs:794-815)
+          recurses at  src/compiler/parser.rs:807  self.parse_expr()
+          recurses at  src/compiler/parser.rs:809  self.parse_expr()
+      compiler::parser::Parser::<'a>::parse_list_expr  (src/compiler/parser.rs:774-792)
+          recurses at  src/compiler/parser.rs:786  self.parse_expr()
+      compiler::parser::Parser::<'a>::parse_primary_impl  (src/compiler/parser.rs:727-772)
+          recurses at  src/compiler/parser.rs:769  self.parse_map_expr(span)
+          recurses at  src/compiler/parser.rs:768  self.parse_list_expr(span)
+          recurses at  src/compiler/parser.rs:767  self.parse_tuple_or_expression(span)
+      compiler::parser::Parser::<'a>::parse_primary  (src/compiler/parser.rs:723-725)
+          recurses at  src/compiler/parser.rs:724  self.parse_primary_impl()
+      compiler::parser::Parser::<'a>::parse_args  (src/compiler/parser.rs:649-721)
+          recurses at  src/compiler/parser.rs:680  self.parse_expr()
+          recurses at  src/compiler/parser.rs:691  self.parse_expr()
+          condition    src/compiler/parser.rs:715  args.len() > 2000
+      compiler::parser::Parser::<'a>::parse_postfix  (src/compiler/parser.rs:454-552)
+          recurses at  src/compiler/parser.rs:541  self.parse_args()
+          recurses at  src/compiler/parser.rs:503  self.parse_expr()
+          recurses at  src/compiler/parser.rs:508  self.parse_expr()
+          recurses at  src/compiler/parser.rs:513  self.parse_expr()
+      (+12 more functions in the json)
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): environment::Environment::<'source>::template_from_named_str -> template::CompiledTemplate::<'source>::new -> template::CompiledTemplate::<'source>::_new_impl -> compiler::parser::parse -> compiler::parser::Parser::<'a>::parse -> compiler::parser::Parser::<'a>::subparse -> compiler::parser::Parser::<'a>::parse_stmt -> compiler::parser::Parser::<'a>::parse_stmt_unprotected -> compiler::parser::Parser::<'a>::parse_for_stmt -> compiler::parser::Parser::<'a>::parse_assignment
+      compiler::parser::Parser::<'a>::parse_assignment  (src/compiler/parser.rs:937-974)
+          recurses at  src/compiler/parser.rs:953  self.parse_assignment(dotted)
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): environment::Environment::<'source>::template_from_named_str -> template::CompiledTemplate::<'source>::new -> template::CompiledTemplate::<'source>::_new_impl -> compiler::parser::parse -> compiler::parser::Parser::<'a>::parse -> compiler::parser::Parser::<'a>::subparse -> compiler::parser::Parser::<'a>::parse_stmt -> compiler::parser::Parser::<'a>::parse_stmt_unprotected -> compiler::parser::Parser::<'a>::parse_call_block
+      compiler::parser::Parser::<'a>::parse_call_block  (src/compiler/parser.rs:1361-1381)
+          recurses at  src/compiler/parser.rs:1375  self.parse_macro_or_call_block_body(args, defaults, None)
+      compiler::parser::Parser::<'a>::parse_macro_or_call_block_body  (src/compiler/parser.rs:1317-1348)
+          recurses at  src/compiler/parser.rs:1328  self.subparse(&|tok| match tok { Token::Ident("endmacro") if name.is_some() => true, Token::Ident("endcall") if name....
+      compiler::parser::Parser::<'a>::parse_macro  (src/compiler/parser.rs:1351-1358)
+          recurses at  src/compiler/parser.rs:1357  self.parse_macro_or_call_block_body(args, defaults, Some(name))
+      compiler::parser::Parser::<'a>::parse_filter_block  (src/compiler/parser.rs:1198-1210)
+          recurses at  src/compiler/parser.rs:1203  self.subparse(&|tok| matches!(tok, Token::Ident("endfilter")))
+      compiler::parser::Parser::<'a>::parse_auto_escape  (src/compiler/parser.rs:1164-1170)
+          recurses at  src/compiler/parser.rs:1167  self.subparse(&|tok| matches!(tok, Token::Ident("endautoescape")))
+      compiler::parser::Parser::<'a>::parse_block  (src/compiler/parser.rs:1109-1163)
+          recurses at  src/compiler/parser.rs:1131  self.subparse(&|tok| matches!(tok, Token::Ident("endblock")))
+      compiler::parser::Parser::<'a>::parse_set  (src/compiler/parser.rs:1062-1106)
+          recurses at  src/compiler/parser.rs:1072  self.subparse(&|tok| matches!(tok, Token::Ident("endset")))
+      compiler::parser::Parser::<'a>::parse_with_block  (src/compiler/parser.rs:1037-1060)
+          recurses at  src/compiler/parser.rs:1057  self.subparse(&|tok| matches!(tok, Token::Ident("endwith")))
+      (+5 more functions in the json)
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <output::Output<'_> as std::fmt::Write>::write_str
+      <output::Output<'_> as std::fmt::Write>::write_str  (src/output.rs:199-205)
+          recurses at  src/output.rs:204  fmt::Write::write_str(self.target(), s)
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): filters::builtins::join -> value::argtypes::StringInput::<'a>::format -> filters::escape -> utils::write_escaped -> output::Output::<'a>::write_fmt -> <output::Output<'_> as std::fmt::Write>::write_fmt
+      <output::Output<'_> as std::fmt::Write>::write_fmt  (src/output.rs:217-228)
+          recurses at  src/output.rs:226  fmt::Write::write_fmt(self.target(), args)
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): expression::Expression::<'env, 'source>::eval -> expression::Expression::<'env, 'source>::_eval -> vm::eval -> vm::Executor::<'env>::eval -> vm::Executor::<'env>::eval_state -> vm::Executor::<'env>::do_eval -> vm::Executor::<'env>::eval_impl -> vm::process_err -> vm::describe_undefined_origin -> vm::describe_expr_at -> vm::describe_expr_at::base
+      vm::describe_expr_at::base  (src/vm/mod.rs:1586-1597)
+          recurses at  src/vm/mod.rs:1595  describe_expr_at(instructions, pc - operands, jump_targets)
+          condition    src/vm/mod.rs:1592  pc < operands
+      vm::describe_expr_at  (src/vm/mod.rs:1581-1619)
+          recurses at  src/vm/mod.rs:1603  base(instructions, pc, 1, jump_targets)
+          recurses at  src/vm/mod.rs:1613  base(instructions, pc, 2, jump_targets)
+          condition    src/vm/mod.rs:1607  pc.checked_sub(1)
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <value::Value as std::hash::Hash>::hash
+      <value::Value as std::hash::Hash>::hash  (src/value/mod.rs:679-703)
+          recurses at  src/value/mod.rs:689  d.hash(state)
+      <value::object::DynObject as std::hash::Hash>::hash  (src/value/object.rs:955-962)
+          recurses at  src/value/object.rs:958  key.hash(state)
+          recurses at  src/value/object.rs:959  value.hash(state)
+  #15 [A: child-passing traversal]
+      evidence: value::Value::reverse_with_fuel::{closure#6} passes a part of its argument to value::Value::reverse
+      trigger (public entry): value::Value::reverse -> value::Value::reverse_with_fuel -> value::Value::reverse_with_fuel::{closure#6}
+      value::Value::reverse_with_fuel::{closure#6}  (src/value/mod.rs:1740-1757)
+          recurses at  src/value/mod.rs:1750  for_restart.reverse()
+      value::Value::reverse  (src/value/mod.rs:1667-1669)
+          recurses at  src/value/mod.rs:1668  self.reverse_with_fuel(None)
+      value::Value::reverse_with_fuel::{closure#5}  (src/value/mod.rs:1723-1734)
+          recurses at  src/value/mod.rs:1727  for_restart.reverse()
+      value::Value::reverse_with_fuel  (src/value/mod.rs:1673-1775)
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <output::Output<'_> as std::fmt::Write>::write_char
+      <output::Output<'_> as std::fmt::Write>::write_char  (src/output.rs:208-214)
+          recurses at  src/output.rs:213  fmt::Write::write_char(self.target(), c)

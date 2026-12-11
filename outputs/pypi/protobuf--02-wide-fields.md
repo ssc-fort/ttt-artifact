@@ -3,7 +3,7 @@
 - **pov**: `Protobuf/pypi/protobuf/instances/02-wide-fields/pov`
 - **timestamp**: 2026-08-13T10:54:23+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/Protobuf/pypi/protobuf/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/Protobuf/pypi/protobuf/.venv/bin/python`)
 
 ## trace
 

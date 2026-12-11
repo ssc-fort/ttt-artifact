@@ -19,7 +19,7 @@ import (
 
 	"github.com/amazon-ion/ion-go/ion"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

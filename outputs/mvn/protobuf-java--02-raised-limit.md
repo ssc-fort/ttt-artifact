@@ -3,7 +3,7 @@
 - **pov**: `Protobuf/mvn/protobuf-java/instances/02-raised-limit/pov`
 - **timestamp**: 2026-08-12T23:21:38+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.protobuf.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.protobuf.Main`)
 
 ## trace
 

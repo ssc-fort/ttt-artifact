@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/XSLT-XPath/mvn/saxon-he/lib/Saxon-HE-13.0.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/XSLT-XPath/mvn/saxon-he/lib/Saxon-HE-13.0.jar
 time: 378.9 s
 ==================================================================
 
@@ -22519,5 +22519,5 @@ TRIGGER   — traversals reachable from the entry point  [7182]
   TriggeredTraversal[<org.xmlresolver.CatalogManager: void <init>(org.xmlresolver.ResolverConfiguration)>  reachable from setLanguageVersion  (depth 12)]
       path: setLanguageVersion -> setXPathLanguageLevel -> checkLicensedFeature -> valueOf -> toString -> getReceiver -> getReceiver -> getResourceResolver -> <init> -> setFeature -> getFeature -> <init>
 
-$ARTIFACT_ROOT/experiments/XSLT-XPath/mvn/saxon-he/lib/Saxon-HE-13.0.jar time=378.9s  topology=907   methods(composite)=14721  traversals=7183  triggered=7182
-wrote findings JSON to $ARTIFACT_ROOT/experiments/XSLT-XPath/mvn/saxon-he/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/XSLT-XPath/mvn/saxon-he/lib/Saxon-HE-13.0.jar time=378.9s  topology=907   methods(composite)=14721  traversals=7183  triggered=7182
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/XSLT-XPath/mvn/saxon-he/results/findings.json

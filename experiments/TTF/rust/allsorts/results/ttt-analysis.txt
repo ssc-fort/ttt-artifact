@@ -1,0 +1,345 @@
+crate allsorts
+
+TOPOLOGY: types that can contain themselves
+  font_data::DynamicFontTableProvider
+      via provider: std::boxed::Box<(dyn tables::FontTableProvider + std::marker::Send + std::marker::Sync + 'a)> -> font_data::DynamicFontTableProvider
+      drop: compiler-generated, recursive
+      returned by public: font_data::FontData::<'a>::table_provider
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): binary::read::ReadCtxt::<'a>::read_dep -> <woff2::Woff2HmtxTable as binary::read::ReadBinaryDep>::read_dep
+      <woff2::Woff2HmtxTable as binary::read::ReadBinaryDep>::read_dep  (src/woff2.rs:504-573)
+          recurses at  src/woff2.rs:509  ctxt.read::<HmtxTableFlags>()
+          recurses at  src/woff2.rs:571  ctxt.read_dep::<HmtxTable<'a>>((num_glyphs, num_h_metrics))
+          condition    src/woff2.rs:540  num_glyphs .checked_sub(num_h_metrics)
+      <woff2::Woff2LocaTable as binary::read::ReadBinaryDep>::read_dep  (src/woff2.rs:485-494)
+          recurses at  src/woff2.rs:492  ctxt.read_dep::<LocaTable<'_>>((num_glyphs, index_to_loc_format))
+      woff2::Woff2GlyfTable::compute_end_pts_of_contours::{closure#0}  (src/woff2.rs:694-699)
+          recurses at  src/woff2.rs:695  n_points_ctxt.read::<PackedU16>()
+      woff2::Woff2GlyfTable::compute_end_pts_of_contours  (src/woff2.rs:681-703)
+      woff2::Woff2GlyfTable::decode_simple_glyph  (src/woff2.rs:718-759)
+          recurses at  src/woff2.rs:727  Self::compute_end_pts_of_contours(n_points_ctxt, number_of_contours)
+          recurses at  src/woff2.rs:747  glyphs_ctxt.read::<PackedU16>()
+      <woff2::Woff2GlyfTable as binary::read::ReadBinaryDep>::read_dep  (src/woff2.rs:392-478)
+          recurses at  src/woff2.rs:397  ctxt.read::<TransformedGlyphTable<'_>>()
+          recurses at  src/woff2.rs:419  composite_ctxt.read::<CompositeGlyphs>()
+          recurses at  src/woff2.rs:423  glyphs_ctxt.read::<PackedU16>()
+          recurses at  src/woff2.rs:439  bbox_bitmap_ctxt.read::<BoundingBox>()
+          recurses at  src/woff2.rs:450  Self::decode_simple_glyph( &mut n_points_ctxt, &mut flags_ctxt, &mut glyphs_ctxt, &mut instructions_ctxt, number_of_c...
+          recurses at  src/woff2.rs:459  bbox_bitmap_ctxt.read::<BoundingBox>()
+          recurses at  src/woff2.rs:476  ctxt.read_dep::<GlyfTable<'_>>(loca)
+          condition    src/woff2.rs:449  num > 0
+      <woff2::TableDirectoryEntry as binary::read::ReadBinaryDep>::read_dep  (src/woff2.rs:313-337)
+          recurses at  src/woff2.rs:322  ctxt.read::<U32Base128>()
+          recurses at  src/woff2.rs:328  ctxt.read::<U32Base128>()
+          recurses at  src/woff2.rs:326  ctxt.read::<U32Base128>()
+          condition    src/woff2.rs:321  (flags & 0xC0) >> 6
+      <tables::variable_fonts::stat::AxisValue as binary::read::ReadBinaryDep>::read_dep  (src/tables/variable_fonts/stat.rs:511-519)
+          recurses at  src/tables/variable_fonts/stat.rs:517  ctxt.read::<Fixed>()
+          condition    src/tables/variable_fonts/stat.rs:516  axis_index < design_axis_count
+      (+64 more functions in the json)
+          in callee    <binary::read::ReadArrayIter<'_, T> as std::iter::Iterator>::next  src/binary/read.rs:839  self.index >= self.end
+          in callee    <binary::read::ReadArrayCowIter<'_, '_, T> as std::iter::Iterator>::size_hint  src/binary/read.rs:899  self.index < self.array.len()
+          in callee    tables::glyf::GlyfTable::<'a>::new  src/tables/glyf.rs:971  records.len() > usize::from(u16::MAX)
+          in callee    woff2::BitSlice::<'a>::get  src/woff2.rs:796  index >= self.len()
+          in callee    woff2::BitSlice::<'a>::get  src/woff2.rs:807  1 << shl
+          in callee    tables::morx::LookupTableFormat8::<'a>::new  src/tables/morx.rs:987  first_glyph.checked_add(len)
+          in callee    tables::morx::LookupTableFormat10::<'a>::new  src/tables/morx.rs:1021  first_glyph.checked_add(len)
+          in callee    binary::read::ReadScope::<'a>::offset_length  src/binary/read.rs:277  offset < self.data.len()
+          (+2 more callee conditions in the json)
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <gsub::RawGlyph<T> as std::clone::Clone>::clone
+      <gsub::RawGlyph<T> as std::clone::Clone>::clone  (src/gsub.rs:102-102)
+          recurses at  src/gsub.rs:102  Clone
+      <gpos::Info as std::clone::Clone>::clone  (src/gpos.rs:504-504)
+          recurses at  src/gpos.rs:504  Clone
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <tables::glyf::SimpleGlyph as binary::write::WriteBinary>::write -> <tables::glyf::SimpleGlyphFlag as std::ops::BitAnd>::bitand
+      <tables::glyf::SimpleGlyphFlag as std::ops::BitAnd>::bitand  (src/tables/glyf.rs:47-47)
+          recurses at  src/tables/glyf.rs:47  #[enumflags2::bitflags]
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <cff::cff2::CFF2<'_> as binary::write::WriteBinary>::write -> cff::MaybeOwnedIndex::<'a>::write32
+      cff::MaybeOwnedIndex::<'a>::write32  (src/cff.rs:1610-1618)
+          recurses at  src/cff.rs:1616  owned::IndexU32::write(ctxt, index)
+      <binary::write::WriteCounter as binary::write::WriteContext>::write_placeholder_dep  (src/binary/write.rs:432-443)
+          recurses at  src/binary/write.rs:442  T::write_dep(&mut null, val, args)
+      cff::write_cff_variant  (src/cff.rs:2140-2167)
+          recurses at  src/cff.rs:2152  Type1Data::write(ctxt, type1_data)
+          recurses at  src/cff.rs:2147  CIDData::write(ctxt, cid_data)
+      <tables::loca::owned::LocaTable as binary::write::WriteBinaryDep>::write_dep  (src/tables/loca.rs:130-160)
+          recurses at  src/tables/loca.rs:158  ctxt.write_vec::<U32Be, _>(loca.offsets)
+          condition    src/tables/loca.rs:139  (last / 2) > u32::from(u16::MAX)
+      cff::Index::<'a>::calculate_size  (src/cff.rs:1496-1522)
+          recurses at  src/cff.rs:1510  T::write_dep(&mut counter, obj, args.clone())
+      <tables::owned::NameTable<'a> as binary::write::WriteBinary<&tables::owned::NameTable<'a>>>::write  (src/tables.rs:1501-1550)
+          recurses at  src/tables.rs:1530  ctxt.write_placeholder(string_offset, u16::try_from(string_start)?)
+          recurses at  src/tables.rs:1542  ctxt.write_placeholder( placeholder, u16::try_from(ctxt.bytes_written() - string_start)?, )
+      <tables::CvtTable<'_> as binary::write::WriteBinary<&tables::CvtTable<'_>>>::write  (src/tables.rs:1083-1085)
+          recurses at  src/tables.rs:1084  ReadArrayCow::write(ctxt, &table.values)
+      <tables::NameTable<'a> as binary::write::WriteBinary<&tables::NameTable<'a>>>::write  (src/tables.rs:987-1003)
+          recurses at  src/tables.rs:992  <&ReadArray<'a, _>>::write(ctxt, &name.name_records)
+          recurses at  src/tables.rs:996  <&ReadArray<'a, _>>::write(ctxt, lang_tag_records)
+          recurses at  src/tables.rs:999  ctxt.write_placeholder(string_offset, u16::try_from(ctxt.bytes_written())?)
+      (+35 more functions in the json)
+          in callee    <binary::write::WriteSlice<'_> as binary::write::WriteContext>::write_bytes  src/binary/write.rs:359  data_len <= self_len
+          in callee    <binary::read::ReadArrayDepIter<'a, '_, T> as std::iter::Iterator>::next  src/binary/read.rs:912  self.index < self.array.len()
+          in callee    <binary::U24Be as binary::write::WriteBinary<T>>::write  src/binary/write.rs:265  val > 0xFF_FFFF
+          in callee    <cff::cff2::StackValue as binary::write::WriteBinary>::write  src/cff/cff2.rs:1149  (int >> 8)
+          in callee    <cff::cff2::StackValue as binary::write::WriteBinary>::write  src/cff/cff2.rs:1154  (int >> 8)
+          in callee    <cff::Operator as binary::write::WriteBinary>::write  src/cff.rs:887  value > 0xFF
+          in callee    <cff::Operand as binary::write::WriteBinary<&cff::Operand>>::write  src/cff.rs:911  (val >> 8)
+          in callee    <cff::Operand as binary::write::WriteBinary<&cff::Operand>>::write  src/cff.rs:916  (val >> 8)
+          (+5 more callee conditions in the json)
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): cff::charstring::CharStringVisitorContext::<'a, 'data>::visit -> cff::charstring::CharStringVisitorContext::<'a, 'data>::visit_impl
+      cff::charstring::CharStringVisitorContext::<'a, 'data>::visit_impl  (src/cff/charstring.rs:669-1021)
+          recurses at  src/cff/charstring.rs:759  self.visit_impl(font, char_string, depth + 1, stack, visitor)
+          recurses at  src/cff/charstring.rs:826  self.visit_impl(font, base_char_string, depth + 1, stack, visitor)
+          recurses at  src/cff/charstring.rs:834  self.visit_impl( font, accent_char_string, depth + 1, stack, visitor, )
+          recurses at  src/cff/charstring.rs:994  self.visit_impl(font, char_string, depth + 1, stack, visitor)
+          condition    src/cff/charstring.rs:702  len as u32 >> 1
+          condition    src/cff/charstring.rs:944  len as u32 >> 1
+          condition    src/cff/charstring.rs:949  (self.stems_len + 7) >> 3
+          in callee    binary::read::ReadCtxt::<'a>::bytes_available  src/binary/read.rs:452  self.offset < self.scope.data.len()
+          in callee    cff::cff2::blend  src/cff/cff2.rs:1244  stack.len < 1
+          in callee    cff::cff2::blend  src/cff/cff2.rs:1254  stack.len() < num_operands
+          in callee    cff::charstring::argstack::ArgumentsStack::<'a, T>::offset  src/cff/charstring/argstack.rs:72  offset <= self.len
+          in callee    cff::charstring::calc_subroutine_bias  src/cff/charstring.rs:1076  len < 1240
+          in callee    cff::charstring::calc_subroutine_bias  src/cff/charstring.rs:1078  len < 33900
+          in callee    cff::FDSelect::<'_>::font_dict_index  src/cff.rs:1459  glyph_id >= first
+          in callee    cff::FDSelect::<'_>::font_dict_index  src/cff.rs:1459  glyph_id < last
+          (+7 more callee conditions in the json)
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <std::boxed::Box<T> as tables::FontTableProvider>::table_data
+      <std::boxed::Box<T> as tables::FontTableProvider>::table_data  (src/tables.rs:1365-1367)
+          recurses at  src/tables.rs:1366  self.as_ref().table_data(tag)
+      <font_data::DynamicFontTableProvider<'_> as tables::FontTableProvider>::table_data  (src/font_data.rs:44-46)
+          recurses at  src/font_data.rs:45  self.provider.table_data(tag)
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): subset::subset -> subset::subset_cff -> cff::subset::<impl cff::CFF<'a>>::subset -> cff::subset::convert_type1_to_cid -> cff::MaybeOwnedIndex::<'a>::push
+      cff::MaybeOwnedIndex::<'a>::push  (src/cff.rs:1561-1573)
+          recurses at  src/cff.rs:1565  self.push(object)
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): font::Font::<T>::new -> <font::GlyphTableFlag as std::ops::BitOr>::bitor
+      <font::GlyphTableFlag as std::ops::BitOr>::bitor  (src/font.rs:206-206)
+          recurses at  src/font.rs:206  #[enumflags2::bitflags]
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <std::boxed::Box<T> as tables::FontTableProvider>::has_table
+      <std::boxed::Box<T> as tables::FontTableProvider>::has_table  (src/tables.rs:1369-1371)
+          recurses at  src/tables.rs:1370  self.as_ref().has_table(tag)
+      <font_data::DynamicFontTableProvider<'_> as tables::FontTableProvider>::has_table  (src/font_data.rs:48-50)
+          recurses at  src/font_data.rs:49  self.provider.has_table(tag)
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): font::Font::<T>::shape -> gsub::apply -> <gsub::Feature as std::ops::BitOr>::bitor
+      <gsub::Feature as std::ops::BitOr>::bitor  (src/gsub.rs:990-990)
+          recurses at  src/gsub.rs:990  #[enumflags2::bitflags]
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): gsub::gsub_apply_lookup -> gsub::chaincontextsubst
+      gsub::chaincontextsubst  (src/gsub.rs:640-667)
+          recurses at  src/gsub.rs:653  apply_subst_context( recursion_limit, gsub_cache, lookup_list, opt_gdef_table, feature_tag, match_type, &subst, i, gl...
+      gsub::apply_subst  (src/gsub.rs:760-847)
+          recurses at  src/gsub.rs:802  contextsubst( recursion_limit - 1, gsub_cache, lookup_list, opt_gdef_table, subtables, feature_tag, match_type, i, gl...
+          recurses at  src/gsub.rs:823  chaincontextsubst( recursion_limit - 1, gsub_cache, lookup_list, opt_gdef_table, subtables, feature_tag, match_type, ...
+          condition    src/gsub.rs:822  recursion_limit > 0
+          condition    src/gsub.rs:801  recursion_limit > 0
+      gsub::apply_subst_context  (src/gsub.rs:707-750)
+          recurses at  src/gsub.rs:730  apply_subst( recursion_limit, gsub_cache, lookup_list, opt_gdef_table, match_type, usize::from(*subst_index), usize::...
+          condition    src/gsub.rs:746  checked_add(len, changes)
+      gsub::contextsubst  (src/gsub.rs:591-618)
+          recurses at  src/gsub.rs:604  apply_subst_context( recursion_limit, gsub_cache, lookup_list, opt_gdef_table, feature_tag, match_type, &subst, i, gl...
+          in callee    gsub::multiplesubst  src/gsub.rs:468  sequence_table.substitute_glyphs.len() + glyphs.len() >= max_glyphs
+          in callee    gsub::alternatesubst  src/gsub.rs:529  alternate < alternateset.alternate_glyphs.len()
+          in callee    layout::LookupList::<layout::GSUB>::lookup_cache_gsub  src/layout.rs:1035  lookup_index >= lookup_vec.len()
+          in callee    gsub::checked_add  src/gsub.rs:753  changes < 0
+          in callee    gsub::checked_add  src/gsub.rs:754  base.checked_sub(changes.wrapping_abs() as usize)
+          in callee    gsub::checked_add  src/gsub.rs:756  base.checked_add(changes as usize)
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): font::Font::<T>::lookup_glyph_image -> font::Font::<T>::lookup_sbix_glyph_bitmap -> font::Font::<T>::lookup_sbix_glyph_bitmap::{closure#0}
+      font::Font::<T>::lookup_sbix_glyph_bitmap::{closure#0}  (src/font.rs:893-948)
+          recurses at  src/font.rs:909  self.lookup_sbix_glyph_bitmap( sbix, true, flip, dupe_glyph_index, target_ppem, max_bit_depth, )
+          recurses at  src/font.rs:930  self.lookup_sbix_glyph_bitmap( sbix, dupe, true, flip_glyph_index, target_ppem, max_bit_depth, )
+      font::Font::<T>::lookup_sbix_glyph_bitmap  (src/font.rs:884-949)
+          in callee    bitmap::sbix::SbixStrike::<'a>::read_glyph  src/bitmap/sbix.rs:189  end.checked_sub(offset)
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <tables::glyf::outline::GlyfVisitorContext<'_, '_> as outline::OutlineBuilder>::visit -> tables::glyf::outline::GlyfVisitorContext::<'a, 'data>::visit_outline -> tables::glyf::outline::GlyfVisitorContext::<'a, 'data>::visit_composite_glyph_outline
+      tables::glyf::outline::GlyfVisitorContext::<'a, 'data>::visit_composite_glyph_outline  (src/tables/glyf/outline.rs:288-324)
+          recurses at  src/tables/glyf/outline.rs:320  self.visit_outline(composite_glyph.glyph_index, tuple, state, sink)
+      tables::glyf::outline::GlyfVisitorContext::<'a, 'data>::visit_outline  (src/tables/glyf/outline.rs:247-286)
+          recurses at  src/tables/glyf/outline.rs:283  self.visit_composite_glyph_outline(sink, &composite.glyphs, tuple, state.depth)
+          condition    src/tables/glyf/outline.rs:254  state.depth > COMPOSITE_GLYPH_RECURSION_LIMIT
+          in callee    tables::glyf::LocaGlyf::glyph  src/tables/glyf.rs:1118  index .checked_add(1)
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): tables::colr::ColrGlyph::<'a, 'data>::visit -> tables::colr::Paint::<'data>::visit -> tables::colr::Paint::<'data>::visit_transform
+      tables::colr::Paint::<'data>::visit_transform  (src/tables/colr.rs:487-508)
+          recurses at  src/tables/colr.rs:505  paint.visit(painter, glyphs, palette, colr, stack)
+      tables::colr::Paint::<'data>::visit  (src/tables/colr.rs:294-485)
+          recurses at  src/tables/colr.rs:348  layer.visit(painter, glyphs, palette, colr, stack)
+          recurses at  src/tables/colr.rs:407  paint.visit(painter, glyphs, palette, colr, stack)
+          recurses at  src/tables/colr.rs:417  glyph.paint.visit(painter, glyphs, palette, colr, stack)
+          recurses at  src/tables/colr.rs:431  self.visit_transform(&paint, painter, glyphs, palette, colr, stack, |painter| { painter.transform(transform) })
+          recurses at  src/tables/colr.rs:437  self.visit_transform(&paint, painter, glyphs, palette, colr, stack, |painter| { painter.translate(paint_translate.dx,...
+          recurses at  src/tables/colr.rs:448  self.visit_transform(&paint, painter, glyphs, palette, colr, stack, |painter| { painter.scale(f32::from(*sx), f32::fr...
+          recurses at  src/tables/colr.rs:454  self.visit_transform(&paint, painter, glyphs, palette, colr, stack, |painter| { painter.rotate(raw_to_degrees(paint_r...
+          recurses at  src/tables/colr.rs:465  self.visit_transform(&paint, painter, glyphs, palette, colr, stack, |painter| { painter.skew(raw_to_degrees(*sx), raw...
+          recurses at  src/tables/colr.rs:474  paint_backdrop.visit(painter, glyphs, palette, colr, stack)
+          recurses at  src/tables/colr.rs:477  paint_source.visit(painter, glyphs, palette, colr, stack)
+          condition    src/tables/colr.rs:314  first_layer_index .checked_add(*num_layers)
+          condition    src/tables/colr.rs:343  first_layer_index .checked_add(u32::from(*num_layers))
+          in callee    tables::cpal::Palette::<'_, '_>::color  src/tables/cpal.rs:157  index >= self.cpal.num_palette_entries
+  #15 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <std::boxed::Box<T> as tables::FontTableProvider>::table_tags
+      <std::boxed::Box<T> as tables::FontTableProvider>::table_tags  (src/tables.rs:1373-1375)
+          recurses at  src/tables.rs:1374  self.as_ref().table_tags()
+      <font_data::DynamicFontTableProvider<'_> as tables::FontTableProvider>::table_tags  (src/font_data.rs:52-54)
+          recurses at  src/font_data.rs:53  self.provider.table_tags()
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): glyph_position::GlyphLayout::<'f, 'i, T>::glyph_positions -> glyph_position::GlyphLayout::<'f, 'i, T>::adjust_cursive_connections -> glyph_position::adjust_cursive_chain
+      glyph_position::adjust_cursive_chain  (src/glyph_position.rs:303-316)
+          recurses at  src/glyph_position.rs:314  adjust_cursive_chain(delta, direction, usize::from(next_index), infos, positions)
+  #17 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): variations::instance -> variations::apply_gvar -> tables::glyf::variation::<impl tables::glyf::CompositeGlyph>::calculate_bounding_box
+      tables::glyf::variation::<impl tables::glyf::CompositeGlyph>::calculate_bounding_box  (src/tables/glyf/variation.rs:183-233)
+          recurses at  src/tables/glyf/variation.rs:193  child_glyph.calculate_bounding_box(glyf)
+      tables::glyf::variation::<impl tables::glyf::Glyph>::calculate_bounding_box  (src/tables/glyf/variation.rs:131-137)
+          recurses at  src/tables/glyf/variation.rs:135  glyph.calculate_bounding_box(glyf)
+  #18 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <T as binary::read::ReadUnchecked>::read_unchecked
+      <T as binary::read::ReadUnchecked>::read_unchecked  (src/binary/read.rs:112-115)
+          recurses at  src/binary/read.rs:113  T::ReadType::read_unchecked(ctxt)
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): cff::MaybeOwnedIndex::<'a>::replace
+      cff::MaybeOwnedIndex::<'a>::replace  (src/cff.rs:1582-1590)
+          recurses at  src/cff.rs:1586  self.replace(idx, object)
+  #20 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <font::GlyphTableFlag as std::ops::BitAnd>::bitand
+      <font::GlyphTableFlag as std::ops::BitAnd>::bitand  (src/font.rs:206-206)
+          recurses at  src/font.rs:206  #[enumflags2::bitflags]
+  #21 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <font::GlyphTableFlag as std::ops::BitXor>::bitxor
+      <font::GlyphTableFlag as std::ops::BitXor>::bitxor  (src/font.rs:206-206)
+          recurses at  src/font.rs:206  #[enumflags2::bitflags]
+  #22 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <gsub::RawGlyphFlag as std::ops::BitOr>::bitor
+      <gsub::RawGlyphFlag as std::ops::BitOr>::bitor  (src/gsub.rs:113-113)
+          recurses at  src/gsub.rs:113  #[enumflags2::bitflags]
+  #23 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <gsub::RawGlyphFlag as std::ops::BitAnd>::bitand
+      <gsub::RawGlyphFlag as std::ops::BitAnd>::bitand  (src/gsub.rs:113-113)
+          recurses at  src/gsub.rs:113  #[enumflags2::bitflags]
+  #24 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <gsub::RawGlyphFlag as std::ops::BitXor>::bitxor
+      <gsub::RawGlyphFlag as std::ops::BitXor>::bitxor  (src/gsub.rs:113-113)
+          recurses at  src/gsub.rs:113  #[enumflags2::bitflags]
+  #25 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <gsub::Feature as std::ops::BitAnd>::bitand
+      <gsub::Feature as std::ops::BitAnd>::bitand  (src/gsub.rs:990-990)
+          recurses at  src/gsub.rs:990  #[enumflags2::bitflags]
+  #26 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <gsub::Feature as std::ops::BitXor>::bitxor
+      <gsub::Feature as std::ops::BitXor>::bitxor  (src/gsub.rs:990-990)
+          recurses at  src/gsub.rs:990  #[enumflags2::bitflags]
+  #27 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::cpal::PaletteFlag as std::ops::BitOr>::bitor
+      <tables::cpal::PaletteFlag as std::ops::BitOr>::bitor  (src/tables/cpal.rs:31-31)
+          recurses at  src/tables/cpal.rs:31  #[enumflags2::bitflags]
+  #28 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::cpal::PaletteFlag as std::ops::BitAnd>::bitand
+      <tables::cpal::PaletteFlag as std::ops::BitAnd>::bitand  (src/tables/cpal.rs:31-31)
+          recurses at  src/tables/cpal.rs:31  #[enumflags2::bitflags]
+  #29 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::cpal::PaletteFlag as std::ops::BitXor>::bitxor
+      <tables::cpal::PaletteFlag as std::ops::BitXor>::bitxor  (src/tables/cpal.rs:31-31)
+          recurses at  src/tables/cpal.rs:31  #[enumflags2::bitflags]
+  #30 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::glyf::SimpleGlyphFlag as std::ops::BitOr>::bitor
+      <tables::glyf::SimpleGlyphFlag as std::ops::BitOr>::bitor  (src/tables/glyf.rs:47-47)
+          recurses at  src/tables/glyf.rs:47  #[enumflags2::bitflags]
+  #31 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::glyf::SimpleGlyphFlag as std::ops::BitXor>::bitxor
+      <tables::glyf::SimpleGlyphFlag as std::ops::BitXor>::bitxor  (src/tables/glyf.rs:47-47)
+          recurses at  src/tables/glyf.rs:47  #[enumflags2::bitflags]
+  #32 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::glyf::CompositeGlyphFlag as std::ops::BitOr>::bitor
+      <tables::glyf::CompositeGlyphFlag as std::ops::BitOr>::bitor  (src/tables/glyf.rs:73-73)
+          recurses at  src/tables/glyf.rs:73  #[enumflags2::bitflags]
+  #33 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::glyf::CompositeGlyphFlag as std::ops::BitAnd>::bitand
+      <tables::glyf::CompositeGlyphFlag as std::ops::BitAnd>::bitand  (src/tables/glyf.rs:73-73)
+          recurses at  src/tables/glyf.rs:73  #[enumflags2::bitflags]
+  #34 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::glyf::CompositeGlyphFlag as std::ops::BitXor>::bitxor
+      <tables::glyf::CompositeGlyphFlag as std::ops::BitXor>::bitxor  (src/tables/glyf.rs:73-73)
+          recurses at  src/tables/glyf.rs:73  #[enumflags2::bitflags]
+  #35 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::morx::ContextualEntryFlag as std::ops::BitOr>::bitor
+      <tables::morx::ContextualEntryFlag as std::ops::BitOr>::bitor  (src/tables/morx.rs:520-520)
+          recurses at  src/tables/morx.rs:520  #[enumflags2::bitflags]
+  #36 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::morx::ContextualEntryFlag as std::ops::BitAnd>::bitand
+      <tables::morx::ContextualEntryFlag as std::ops::BitAnd>::bitand  (src/tables/morx.rs:520-520)
+          recurses at  src/tables/morx.rs:520  #[enumflags2::bitflags]
+  #37 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::morx::ContextualEntryFlag as std::ops::BitXor>::bitxor
+      <tables::morx::ContextualEntryFlag as std::ops::BitXor>::bitxor  (src/tables/morx.rs:520-520)
+          recurses at  src/tables/morx.rs:520  #[enumflags2::bitflags]
+  #38 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::morx::LigatureEntryFlag as std::ops::BitOr>::bitor
+      <tables::morx::LigatureEntryFlag as std::ops::BitOr>::bitor  (src/tables/morx.rs:638-638)
+          recurses at  src/tables/morx.rs:638  #[enumflags2::bitflags]
+  #39 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::morx::LigatureEntryFlag as std::ops::BitAnd>::bitand
+      <tables::morx::LigatureEntryFlag as std::ops::BitAnd>::bitand  (src/tables/morx.rs:638-638)
+          recurses at  src/tables/morx.rs:638  #[enumflags2::bitflags]
+  #40 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::morx::LigatureEntryFlag as std::ops::BitXor>::bitxor
+      <tables::morx::LigatureEntryFlag as std::ops::BitXor>::bitxor  (src/tables/morx.rs:638-638)
+          recurses at  src/tables/morx.rs:638  #[enumflags2::bitflags]
+  #41 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::os2::FsSelectionFlag as std::ops::BitOr>::bitor
+      <tables::os2::FsSelectionFlag as std::ops::BitOr>::bitor  (src/tables/os2.rs:108-108)
+          recurses at  src/tables/os2.rs:108  #[enumflags2::bitflags]
+  #42 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::os2::FsSelectionFlag as std::ops::BitAnd>::bitand
+      <tables::os2::FsSelectionFlag as std::ops::BitAnd>::bitand  (src/tables/os2.rs:108-108)
+          recurses at  src/tables/os2.rs:108  #[enumflags2::bitflags]
+  #43 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::os2::FsSelectionFlag as std::ops::BitXor>::bitxor
+      <tables::os2::FsSelectionFlag as std::ops::BitXor>::bitxor  (src/tables/os2.rs:108-108)
+          recurses at  src/tables/os2.rs:108  #[enumflags2::bitflags]
+  #44 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::variable_fonts::stat::AxisValueTableFlag as std::ops::BitOr>::bitor
+      <tables::variable_fonts::stat::AxisValueTableFlag as std::ops::BitOr>::bitor  (src/tables/variable_fonts/stat.rs:180-180)
+          recurses at  src/tables/variable_fonts/stat.rs:180  #[enumflags2::bitflags]
+  #45 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::variable_fonts::stat::AxisValueTableFlag as std::ops::BitAnd>::bitand
+      <tables::variable_fonts::stat::AxisValueTableFlag as std::ops::BitAnd>::bitand  (src/tables/variable_fonts/stat.rs:180-180)
+          recurses at  src/tables/variable_fonts/stat.rs:180  #[enumflags2::bitflags]
+  #46 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::variable_fonts::stat::AxisValueTableFlag as std::ops::BitXor>::bitxor
+      <tables::variable_fonts::stat::AxisValueTableFlag as std::ops::BitXor>::bitxor  (src/tables/variable_fonts/stat.rs:180-180)
+          recurses at  src/tables/variable_fonts/stat.rs:180  #[enumflags2::bitflags]
+  #47 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::MacStyleFlag as std::ops::BitOr>::bitor
+      <tables::MacStyleFlag as std::ops::BitOr>::bitor  (src/tables.rs:170-170)
+          recurses at  src/tables.rs:170  #[enumflags2::bitflags]
+  #48 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::MacStyleFlag as std::ops::BitAnd>::bitand
+      <tables::MacStyleFlag as std::ops::BitAnd>::bitand  (src/tables.rs:170-170)
+          recurses at  src/tables.rs:170  #[enumflags2::bitflags]
+  #49 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <tables::MacStyleFlag as std::ops::BitXor>::bitxor
+      <tables::MacStyleFlag as std::ops::BitXor>::bitxor  (src/tables.rs:170-170)
+          recurses at  src/tables.rs:170  #[enumflags2::bitflags]
+  #50 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <woff2::HmtxTableFlag as std::ops::BitOr>::bitor
+      <woff2::HmtxTableFlag as std::ops::BitOr>::bitor  (src/woff2.rs:116-116)
+          recurses at  src/woff2.rs:116  #[enumflags2::bitflags]
+  #51 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <woff2::HmtxTableFlag as std::ops::BitAnd>::bitand
+      <woff2::HmtxTableFlag as std::ops::BitAnd>::bitand  (src/woff2.rs:116-116)
+          recurses at  src/woff2.rs:116  #[enumflags2::bitflags]
+  #52 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <woff2::HmtxTableFlag as std::ops::BitXor>::bitxor
+      <woff2::HmtxTableFlag as std::ops::BitXor>::bitxor  (src/woff2.rs:116-116)
+          recurses at  src/woff2.rs:116  #[enumflags2::bitflags]

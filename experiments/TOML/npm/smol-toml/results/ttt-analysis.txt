@@ -1,6 +1,6 @@
 ==================================================================
 TTT analysis report (Jelly backend): dist
-time: 0.4 s
+time: 0.3 s
 ==================================================================
 
 TOPOLOGY  — composites (self-referential many-to-many types)  [8]
@@ -45,5 +45,5 @@ TRIGGER   — traversals reachable from the entry point  [6]
   parseArray   <- entry parse
       path: parse -> extractValue -> parseArray
 
-dist                     time=0.4s  jelly_functions=84  edges=139  topology=8  traversals=16  triggered=6
-wrote findings JSON to $ARTIFACT_ROOT/experiments/TOML/npm/smol-toml/results/findings.json
+dist                     time=0.3s  jelly_functions=84  edges=139  topology=8  traversals=16  triggered=6
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/TOML/npm/smol-toml/results/findings.json

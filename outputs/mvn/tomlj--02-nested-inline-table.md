@@ -3,7 +3,7 @@
 - **pov**: `TOML/mvn/tomlj/instances/02-nested-inline-table/pov`
 - **timestamp**: 2026-08-12T23:25:51+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.toml.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.toml.Main`)
 
 ## trace
 

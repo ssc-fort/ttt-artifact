@@ -1,0 +1,385 @@
+{
+  "target": "Dahomey.Cbor@1.28.0",
+  "backend": "cecil",
+  "analysisMillis": 160,
+  "assemblies": [
+    "Dahomey.Cbor 1.28.0.0"
+  ],
+  "callGraph": {
+    "methods": 1707,
+    "edges": 3383
+  },
+  "composites": [
+    {
+      "container": "Dahomey.Cbor.CborOptions",
+      "component": "Dahomey.Cbor.CborOptions",
+      "intermediate": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "field": "Registry",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Dahomey.Cbor.Util.ByteBufferDictionary\u00601/Node",
+      "component": "Dahomey.Cbor.Util.ByteBufferDictionary\u00601/Node",
+      "intermediate": "Dahomey.Cbor.Util.ByteBufferDictionary\u00601/NodeCollection",
+      "field": "next",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Dahomey.Cbor.Util.ByteBufferDictionary\u00601/NodeCollection",
+      "component": "Dahomey.Cbor.Util.ByteBufferDictionary\u00601/NodeCollection",
+      "intermediate": "Dahomey.Cbor.Util.ByteBufferDictionary\u00601/Node",
+      "field": "_nodes",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "component": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "intermediate": "Dahomey.Cbor.CborOptions",
+      "field": "Options",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "component": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "intermediate": "Dahomey.Cbor.Serialization.Converters.Mappings.ObjectMappingRegistry",
+      "field": "ObjectMappingRegistry",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "component": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "intermediate": "Dahomey.Cbor.Serialization.Conventions.DiscriminatorConventionRegistry",
+      "field": "DiscriminatorConventionRegistry",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Conventions.DiscriminatorConventionRegistry",
+      "component": "Dahomey.Cbor.Serialization.Conventions.DiscriminatorConventionRegistry",
+      "intermediate": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "field": "_serializationRegistry",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.AbstractCollectionConverter\u00602",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "ItemConverter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.AbstractDictionaryConverter\u00603",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "KeyConverter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.AbstractDictionaryConverter\u00603",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "ValueConverter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.ArrayConverter\u00601",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "ItemConverter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.NullableConverter\u00601",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_cborConverter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple1Converter\u00601",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item1Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple2Converter\u00602",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item1Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple2Converter\u00602",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item2Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple3Converter\u00603",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item1Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple3Converter\u00603",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item2Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple3Converter\u00603",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item3Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple4Converter\u00604",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item1Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple4Converter\u00604",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item2Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple4Converter\u00604",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item3Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple4Converter\u00604",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item4Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple5Converter\u00605",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item1Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple5Converter\u00605",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item2Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple5Converter\u00605",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item3Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple5Converter\u00605",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item4Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple5Converter\u00605",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item5Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple6Converter\u00606",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item1Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple6Converter\u00606",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item2Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple6Converter\u00606",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item3Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple6Converter\u00606",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item4Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple6Converter\u00606",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item5Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple6Converter\u00606",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item6Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple7Converter\u00607",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item1Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple7Converter\u00607",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item2Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple7Converter\u00607",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item3Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple7Converter\u00607",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item4Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple7Converter\u00607",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item5Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple7Converter\u00607",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item6Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple7Converter\u00607",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item7Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item1Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item2Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item3Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item4Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item5Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item6Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborConverter\u00601",
+      "intermediate": null,
+      "field": "_item7Converter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "component": "Dahomey.Cbor.Serialization.Converters.ICborTupleItems\u00601",
+      "intermediate": null,
+      "field": "_restItems",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Dahomey.Cbor.Serialization.Converters.Mappings.ObjectMappingRegistry",
+      "component": "Dahomey.Cbor.Serialization.Converters.Mappings.ObjectMappingRegistry",
+      "intermediate": "Dahomey.Cbor.Serialization.SerializationRegistry",
+      "field": "_registry",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Dahomey.Cbor.ObjectModel.CborArray",
+      "component": "Dahomey.Cbor.ObjectModel.CborValue",
+      "intermediate": null,
+      "field": "_values",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Dahomey.Cbor.ObjectModel.CborObject",
+      "component": "Dahomey.Cbor.ObjectModel.CborValue",
+      "intermediate": null,
+      "field": "_pairs",
+      "kind": "COLLECTION"
+    }
+  ],
+  "compositeParamMethods": 347,
+  "traversals": [
+    {
+      "method": "\u003CDahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608: System.Int32 get_ItemCount()\u003E",
+      "componentType": "Dahomey.Cbor.Serialization.Converters.Tuple8Converter\u00608",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CDahomey.Cbor.ObjectModel.CborObject: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()\u003E",
+      "componentType": "Dahomey.Cbor.ObjectModel.CborObject",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": []
+}

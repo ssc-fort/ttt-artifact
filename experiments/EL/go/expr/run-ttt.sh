@@ -6,11 +6,11 @@
 #
 # The analyser has no dependency on its targets: a target is pinned as a module requirement in a
 # generated targets/ module, which go-ttt loads with -dir. It is regenerated here so the experiment
-# is self-contained and analysing this library never touches the shared go-ttt/targets/targets.go.
+# is self-contained and analysing this library never touches the shared ttt/go/targets/targets.go.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$HERE/../../../.." && pwd)"
-GOTTT="$ROOT/go-ttt"
+GOTTT="$ROOT/ttt/go"
 
 IMPORT="github.com/expr-lang/expr"
 PKGS="github.com/expr-lang/expr/..."

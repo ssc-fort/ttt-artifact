@@ -1,0 +1,130 @@
+TTT static analysis: phpoffice-phppresentation-1.2.0
+========================================
+141 classes, 1189 callables, 5314 call edges, 280 entry points
+19 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #0  [B (recursive descent)]  mutual recursion  (31 members)
+    \PhpOffice\PhpPresentation\Style\Shadow::getHashCode   (Shadow.php:268)
+    \PhpOffice\PhpPresentation\Style\Font::getHashCode   (Font.php:547)
+    \PhpOffice\PhpPresentation\Style\Fill::getHashCode   (Fill.php:177)
+    \PhpOffice\PhpPresentation\Style\Borders::getHashCode   (Borders.php:160)
+    \PhpOffice\PhpPresentation\Style\Border::getHashCode   (Border.php:171)
+    \PhpOffice\PhpPresentation\Shape\Table\Row::getHashCode   (Row.php:178)
+    \PhpOffice\PhpPresentation\Shape\Table\Cell::getHashCode   (Cell.php:372)
+    \PhpOffice\PhpPresentation\Shape\Table::getHashCode   (Table.php:123)
+    ... +23 more
+  reachable from: \PhpOffice\PhpPresentation\AbstractShape::setContainer
+  guard-like conditions: none found
+
+CYCLE #2  [A (structure walk)]  mutual recursion  (7 members)
+    \PhpOffice\PhpPresentation\Slide\Note::getOffsetY   (Note.php:145)
+    \PhpOffice\PhpPresentation\Slide\AbstractSlide::getOffsetY   (AbstractSlide.php:123)
+    \PhpOffice\PhpPresentation\Shape\Group::getOffsetY   (Group.php:74)
+    \PhpOffice\PhpPresentation\Slide\Note::getOffsetX   (Note.php:131)
+    \PhpOffice\PhpPresentation\Slide\AbstractSlide::getOffsetX   (AbstractSlide.php:109)
+    \PhpOffice\PhpPresentation\Shape\Group::getOffsetX   (Group.php:39)
+    \PhpOffice\PhpPresentation\GeometryCalculator::calculateOffsets   (GeometryCalculator.php:36)
+  reachable from: \PhpOffice\PhpPresentation\GeometryCalculator::calculateOffsets
+  guard-like conditions:
+    L40: null !== $container && 0 != count($container->getShapeCollection())
+
+CYCLE #20  [B (recursive descent)]  mutual recursion  (5 members)
+    \PhpOffice\PhpPresentation\Writer\PowerPoint2007::save   (PowerPoint2007.php:73)
+    \PhpOffice\PhpPresentation\Writer\PDF::save   (PDF.php:45)
+    \PhpOffice\PhpPresentation\Writer\PowerPoint2007\PptCharts::writeSpreadsheet   (PptCharts.php:230)
+    \PhpOffice\PhpPresentation\Writer\PowerPoint2007\PptCharts::render   (PptCharts.php:51)
+    \PhpOffice\PhpPresentation\Writer\ODPresentation::save   (ODPresentation.php:75)
+  reachable from: \PhpOffice\PhpPresentation\Writer\PowerPoint2007::save, \PhpOffice\PhpPresentation\Writer\PDF::save, \PhpOffice\PhpPresentation\Writer\ODPresentation::save
+  guard-like conditions:
+    L237: 0 == strlen($title)
+
+CYCLE #1  [A (structure walk)]  mutual recursion  (2 members)
+    \PhpOffice\PhpPresentation\Traits\ShapeCollection::addShape   (ShapeCollection.php:82)
+    \PhpOffice\PhpPresentation\AbstractShape::setContainer   (AbstractShape.php:171)
+  reachable from: \PhpOffice\PhpPresentation\Traits\ShapeCollection::addShape, \PhpOffice\PhpPresentation\AbstractShape::setContainer
+  guard-like conditions: none found
+
+CYCLE #3  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpPresentation\Shape\Group::getExtentX   (Group.php:109)
+    \PhpOffice\PhpPresentation\Shape\Group::getWidth   (Group.php:137)
+  reachable from: \PhpOffice\PhpPresentation\GeometryCalculator::calculateExtents
+  guard-like conditions: none found
+
+CYCLE #4  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpPresentation\Shape\Group::getExtentY   (Group.php:123)
+    \PhpOffice\PhpPresentation\Shape\Group::getHeight   (Group.php:145)
+  reachable from: \PhpOffice\PhpPresentation\GeometryCalculator::calculateExtents
+  guard-like conditions: none found
+
+CYCLE #7  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpPresentation\Shape\Table\Cell::createTextRun   (Cell.php:220)
+    \PhpOffice\PhpPresentation\Shape\RichText::createTextRun   (RichText.php:315)
+  reachable from: \PhpOffice\PhpPresentation\Shape\Table\Cell::createTextRun, \PhpOffice\PhpPresentation\Shape\RichText::createTextRun
+  guard-like conditions: none found
+
+CYCLE #9  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpPresentation\Shape\Table\Cell::createBreak   (Cell.php:208)
+    \PhpOffice\PhpPresentation\Shape\RichText::createBreak   (RichText.php:305)
+  reachable from: \PhpOffice\PhpPresentation\Reader\PowerPoint2007::load
+  guard-like conditions: none found
+
+CYCLE #13  [A (structure walk)]  mutual recursion  (2 members)
+    \PhpOffice\PhpPresentation\Shape\Table\Cell::addText   (Cell.php:184)
+    \PhpOffice\PhpPresentation\Shape\RichText::addText   (RichText.php:285)
+  reachable from: \PhpOffice\PhpPresentation\Shape\Table\Cell::addText, \PhpOffice\PhpPresentation\Shape\RichText::addText
+  guard-like conditions: none found
+
+CYCLE #14  [B (recursive descent)]  mutual recursion  (2 members)
+    \PhpOffice\PhpPresentation\Shape\Table\Cell::createText   (Cell.php:198)
+    \PhpOffice\PhpPresentation\Shape\RichText::createText   (RichText.php:297)
+  reachable from: \PhpOffice\PhpPresentation\Shape\Table\Cell::createText, \PhpOffice\PhpPresentation\Shape\RichText::createText
+  guard-like conditions: none found
+
+CYCLE #19  [A (structure walk)]  mutual recursion  (2 members)
+    \PhpOffice\PhpPresentation\Writer\PowerPoint2007\AbstractSlide::writeShapeGroup   (AbstractSlide.php:1468)
+    \PhpOffice\PhpPresentation\Writer\PowerPoint2007\AbstractSlide::writeShapeCollection   (AbstractSlide.php:126)
+  reachable from: \PhpOffice\PhpPresentation\Writer\ODPresentation::save
+  guard-like conditions:
+    L128: 0 == count($shapes)
+
+CYCLE #5  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpPresentation\Shape\Group::setOffsetX   (Group.php:59)
+  reachable from: \PhpOffice\PhpPresentation\Reader\ODPresentation::load
+  guard-like conditions: none found
+
+CYCLE #6  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpPresentation\Shape\Group::setOffsetY   (Group.php:94)
+  reachable from: \PhpOffice\PhpPresentation\Reader\ODPresentation::load
+  guard-like conditions: none found
+
+CYCLE #8  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpPresentation\Reader\ODPresentation::readList   (ODPresentation.php:714)
+  reachable from: \PhpOffice\PhpPresentation\Reader\ODPresentation::load
+  guard-like conditions: none found
+
+CYCLE #10  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpPresentation\Reader\PowerPoint97::readRecordOfficeArtSpgrContainer   (PowerPoint97.php:1763)
+  reachable from: \PhpOffice\PhpPresentation\Reader\PowerPoint97::load
+  guard-like conditions:
+    L1807: 0 == count($oSlide->getNote()->getShapeCollection())
+
+CYCLE #11  [B (recursive descent)]  self-recursive  (1 members)
+    \PhpOffice\PhpPresentation\IOFactory::load   (IOFactory.php:60)
+  reachable from: \PhpOffice\PhpPresentation\IOFactory::load
+  guard-like conditions: none found
+
+CYCLE #16  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpPresentation\Writer\AbstractWriter::iterateCollection   (AbstractWriter.php:149)
+  reachable from: \PhpOffice\PhpPresentation\Writer\ODPresentation::save
+  guard-like conditions: none found
+
+CYCLE #17  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpPresentation\Writer\ODPresentation\Content::writeShapeGroup   (Content.php:825)
+  reachable from: \PhpOffice\PhpPresentation\Writer\ODPresentation::save
+  guard-like conditions: none found
+
+CYCLE #18  [A (structure walk)]  self-recursive  (1 members)
+    \PhpOffice\PhpPresentation\Writer\ODPresentation\Styles::writeGroupStyle   (Styles.php:295)
+  reachable from: \PhpOffice\PhpPresentation\Writer\ODPresentation::save
+  guard-like conditions: none found
+

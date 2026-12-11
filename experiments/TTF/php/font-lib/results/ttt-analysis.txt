@@ -1,0 +1,53 @@
+TTT static analysis: phenx-php-font-lib-1.0.2
+========================================
+38 classes, 185 callables, 453 call edges, 74 entry points
+8 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #2  [B (recursive descent)]  mutual recursion  (6 members)
+    \FontLib\TrueType\File::readTable   (File.php:416)
+    \FontLib\TrueType\File::parse   (File.php:179)
+    \FontLib\EOT\File::parseHeader   (File.php:29)
+    \FontLib\EOT\File::parse   (File.php:38)
+    \FontLib\TrueType\File::parseHeader   (File.php:372)
+    \FontLib\TrueType\File::parseTableEntries   (File.php:388)
+  reachable from: \FontLib\TrueType\File::getData
+  guard-like conditions: none found
+
+CYCLE #1  [B (recursive descent)]  mutual recursion  (2 members)
+    \FontLib\Glyph\Outline::getFont   (Outline.php:67)
+    \FontLib\Table\Table::getFont   (Table.php:35)
+  reachable from: \FontLib\Glyph\OutlineSimple::encodePoints, \FontLib\Table\Type\glyf::toHTML
+  guard-like conditions: none found
+
+CYCLE #4  [B (recursive descent)]  mutual recursion  (2 members)
+    \FontLib\TrueType\File::encode   (File.php:328)
+    \FontLib\Table\DirectoryEntry::encode   (DirectoryEntry.php:72)
+  reachable from: \FontLib\TrueType\File::encode, \FontLib\Table\DirectoryEntry::encode
+  guard-like conditions: none found
+
+CYCLE #6  [B (recursive descent)]  mutual recursion  (2 members)
+    \FontLib\Table\Type\glyf::getGlyphIDs   (glyf.php:39)
+    \FontLib\Glyph\OutlineComposite::getGlyphIDs   (OutlineComposite.php:33)
+  reachable from: \FontLib\Table\Type\glyf::getGlyphIDs
+  guard-like conditions: none found
+
+CYCLE #0  [B (recursive descent)]  self-recursive  (1 members)
+    \FontLib\BinaryStream::r   (BinaryStream.php:328)
+  reachable from: \FontLib\BinaryStream::r
+  guard-like conditions: none found
+
+CYCLE #3  [B (recursive descent)]  self-recursive  (1 members)
+    \FontLib\BinaryStream::w   (BinaryStream.php:394)
+  reachable from: \FontLib\BinaryStream::w
+  guard-like conditions: none found
+
+CYCLE #5  [B (recursive descent)]  self-recursive  (1 members)
+    \FontLib\Font::load   (Font.php:25)
+  reachable from: \FontLib\Font::load
+  guard-like conditions: none found
+
+CYCLE #7  [B (recursive descent)]  self-recursive  (1 members)
+    \FontLib\Glyph\OutlineComposite::getSVGContours   (OutlineComposite.php:230)
+  reachable from: \FontLib\Table\Type\glyf::toHTML
+  guard-like conditions: none found
+

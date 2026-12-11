@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential statement-block composite (EmptyBlockStatement -> Statement collection); triggered parse traversal reachable from FluidParser.TryParse that descends once per nested if.",
+  "param": "experiments/Templating/nuget/Fluid.Core/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on Fluid.Core 3.0.1: a Liquid template with n nested '{% if a %}' blocks around 0, parsed by FluidParser.TryParse. RESULT: timeout, but robust — no crash, no guard exception, and essentially flat per-level cost (≈0ms even at depth ~28,957 / ~608 KB), so there is no DoS; the escalating run ends in the watchdog timeout only because the loop never stops. Nested-conditional templating family, like the mvn/pypi nested-directives instances."
+}

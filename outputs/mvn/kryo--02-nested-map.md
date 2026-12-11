@@ -3,7 +3,7 @@
 - **pov**: `Kryo/mvn/kryo/instances/02-nested-map/pov`
 - **timestamp**: 2026-08-12T23:00:40+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.kryo.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.kryo.Main`)
 
 ## trace
 

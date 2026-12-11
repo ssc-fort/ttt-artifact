@@ -1,0 +1,1576 @@
+crate jsonschema
+
+TOPOLOGY: types that can contain themselves
+  canonical::ir::ObjectViolation
+      via NameFails.0: canonical::ir::Schema -> canonical::ir::Schema
+      via UndeclaredValueFails.additional: canonical::ir::Schema -> canonical::ir::Schema
+      via PatternValueFails.schema: canonical::ir::Schema -> canonical::ir::Schema
+      drop: compiler-generated, recursive
+      returned by public: <canonical::ir::ObjectViolation as std::clone::Clone>::clone
+  canonical::ir::property_map::PropertyMap
+      via One.0: [(std::sync::Arc<str>, canonical::ir::Schema); 1] -> canonical::ir::Schema
+      via Many.0: std::vec::Vec<(std::sync::Arc<str>, canonical::ir::Schema)> -> canonical::ir::Schema
+      drop: compiler-generated, recursive
+      returned by public: <canonical::ir::property_map::PropertyMap as std::clone::Clone>::clone, <canonical::ir::property_map::PropertyMap as std::default::Default>::default, <canonical::ir::property_map::PropertyMap as std::iter::FromIterator<(std::sync::Arc<str>, canonical::ir::Schema)>>::from_iter, <&'a canonical::ir::property_map::PropertyMap as std::iter::IntoIterator>::into_iter
+  canonical::ir::ObjectLeaf
+      via property_names: std::option::Option<canonical::ir::Schema> -> canonical::ir::Schema
+      via properties: canonical::ir::property_map::PropertyMap -> canonical::ir::property_map::PropertyMap
+      via pattern_properties: canonical::ir::property_map::PropertyMap -> canonical::ir::property_map::PropertyMap
+      via additional: std::option::Option<canonical::ir::Schema> -> canonical::ir::Schema
+      via violations: std::vec::Vec<canonical::ir::ObjectViolation> -> canonical::ir::ObjectViolation
+      drop: compiler-generated, recursive
+      returned by public: <canonical::ir::ObjectLeaf as std::clone::Clone>::clone, <canonical::ir::ObjectLeaf as std::default::Default>::default
+  canonical::ir::ContainsFacet
+      via schema: canonical::ir::Schema -> canonical::ir::Schema
+      drop: compiler-generated, recursive
+      returned by public: <canonical::ir::ContainsFacet as std::clone::Clone>::clone
+  canonical::ir::ArrayLeaf
+      via prefix: std::vec::Vec<canonical::ir::Schema> -> canonical::ir::Schema
+      via items: std::option::Option<canonical::ir::Schema> -> canonical::ir::Schema
+      via contains: std::vec::Vec<canonical::ir::ContainsFacet> -> canonical::ir::ContainsFacet
+      drop: compiler-generated, recursive
+      returned by public: <canonical::ir::ArrayLeaf as std::clone::Clone>::clone, <canonical::ir::ArrayLeaf as std::default::Default>::default
+  canonical::ir::SchemaKind
+      via TypedGroup.body: canonical::ir::Schema -> canonical::ir::Schema
+      via Array.0: canonical::ir::NonEmpty<canonical::ir::ArrayLeaf> -> canonical::ir::ArrayLeaf
+      via Object.0: canonical::ir::NonEmpty<canonical::ir::ObjectLeaf> -> canonical::ir::ObjectLeaf
+      via Not.0: canonical::ir::Schema -> canonical::ir::Schema
+      via AllOf.0: canonical::ir::AtLeastTwo<canonical::ir::Schema> -> canonical::ir::Schema
+      via AnyOf.0: canonical::ir::AtLeastTwo<canonical::ir::Schema> -> canonical::ir::Schema
+      via OneOf.0: std::vec::Vec<canonical::ir::Schema> -> canonical::ir::Schema
+      drop: compiler-generated, recursive
+      returned by public: <canonical::ir::SchemaKind as std::clone::Clone>::clone, <canonical::ir::SchemaKind as strum::IntoDiscriminant>::discriminant
+  canonical::ir::SchemaData
+      via kind: canonical::ir::SchemaKind -> canonical::ir::SchemaKind
+      drop: compiler-generated, recursive
+      returned by public: <canonical::ir::SchemaData as std::clone::Clone>::clone
+  canonical::ir::Schema
+      via 0: std::sync::Arc<canonical::ir::SchemaData> -> canonical::ir::SchemaData
+      drop: compiler-generated, recursive
+      returned by public: <canonical::ir::Schema as std::clone::Clone>::clone
+  error::ValidationErrorKind
+      via AnyOf.context: std::vec::Vec<std::vec::Vec<error::ValidationError<'static>>> -> error::ValidationError
+      via OneOfMultipleValid.context: std::vec::Vec<std::vec::Vec<error::ValidationError<'static>>> -> error::ValidationError
+      via OneOfNotValid.context: std::vec::Vec<std::vec::Vec<error::ValidationError<'static>>> -> error::ValidationError
+      via PropertyNames.error: std::boxed::Box<error::ValidationError<'static>> -> error::ValidationError
+      drop: compiler-generated, recursive
+      returned by public: error::ValidationError::<'a>::kind
+  error::ValidationErrorRepr
+      via kind: error::ValidationErrorKind -> error::ValidationErrorKind
+      drop: compiler-generated, recursive
+  error::ValidationError
+      via repr: std::boxed::Box<error::ValidationErrorRepr<'a>> -> error::ValidationErrorRepr
+      drop: compiler-generated, recursive
+      returned by public: <options::ValidationOptions<'_, R, F> as compiler::CompilationOptions<F>>::get_content_encoding_convert, error::ValidationErrors::<'a>::as_slice, error::ValidationErrors::<'a>::iter, error::ValidationErrors::<'a>::iter_mut, error::ValidationError::<'a>::to_owned (+163 more in the json)
+  canonical::parse::RecordedCause
+      via origin: std::option::Option<std::boxed::Box<canonical::parse::RecordedCause>> -> canonical::parse::RecordedCause
+      drop: compiler-generated, recursive
+      returned by public: <canonical::parse::RecordedCause as std::clone::Clone>::clone
+  node::WeakTarget
+      via inner: std::sync::Weak<node::SchemaNodeInner<F>> -> node::SchemaNodeInner
+      drop: compiler-generated, recursive
+  node::ArrayValidatorEntry
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  node::KeywordValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  node::KeywordList
+      via One.0: node::KeywordValidator<F> -> node::KeywordValidator
+      via Many.0: std::boxed::Box<[node::KeywordValidator<F>]> -> node::KeywordValidator
+      drop: compiler-generated, recursive
+  node::KeywordValidators
+      via validators: node::KeywordList<F> -> node::KeywordList
+      drop: compiler-generated, recursive
+  keywords::unevaluated_properties::Condition
+      via Valid.0: node::SchemaNode<F> -> node::SchemaNode
+      via Invalid.0: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+      returned by public: <keywords::unevaluated_properties::Condition<F> as std::clone::Clone>::clone
+  keywords::unevaluated_properties::Part
+      via conditions: std::vec::Vec<keywords::unevaluated_properties::Condition<F>> -> keywords::unevaluated_properties::Condition
+      drop: compiler-generated, recursive
+  keywords::unevaluated_properties::Contributions
+      via parts: std::vec::Vec<keywords::unevaluated_properties::Part<F>> -> keywords::unevaluated_properties::Part
+      drop: compiler-generated, recursive
+  keywords::unevaluated_properties::ConditionalValidators
+      via condition: node::SchemaNode<F> -> node::SchemaNode
+      via if_: std::option::Option<keywords::unevaluated_properties::PropertyValidators<F>> -> keywords::unevaluated_properties::PropertyValidators
+      via then_: std::option::Option<keywords::unevaluated::Checked<F, keywords::unevaluated_properties::PropertyValidators<F>>> -> keywords::unevaluated::Checked
+      via then_: std::option::Option<keywords::unevaluated::Checked<F, keywords::unevaluated_properties::PropertyValidators<F>>> -> keywords::unevaluated_properties::PropertyValidators
+      via else_: std::option::Option<keywords::unevaluated::Checked<F, keywords::unevaluated_properties::PropertyValidators<F>>> -> keywords::unevaluated::Checked
+      via else_: std::option::Option<keywords::unevaluated::Checked<F, keywords::unevaluated_properties::PropertyValidators<F>>> -> keywords::unevaluated_properties::PropertyValidators
+      drop: compiler-generated, recursive
+      returned by public: <keywords::unevaluated_properties::ConditionalValidators<F> as std::clone::Clone>::clone
+  keywords::unevaluated_properties::PropertyValidators
+      via additional: std::option::Option<node::SchemaNode<F>> -> node::SchemaNode
+      via unevaluated: std::option::Option<node::SchemaNode<F>> -> node::SchemaNode
+      via all_of: std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_properties::PropertyValidators<F>)> -> node::SchemaNode
+      via all_of: std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_properties::PropertyValidators<F>)> -> keywords::unevaluated_properties::PropertyValidators
+      via any_of: std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_properties::PropertyValidators<F>)> -> node::SchemaNode
+      via any_of: std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_properties::PropertyValidators<F>)> -> keywords::unevaluated_properties::PropertyValidators
+      via one_of: std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_properties::PropertyValidators<F>)> -> node::SchemaNode
+      via one_of: std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_properties::PropertyValidators<F>)> -> keywords::unevaluated_properties::PropertyValidators
+      via conditional: std::option::Option<std::boxed::Box<keywords::unevaluated_properties::ConditionalValidators<F>>> -> keywords::unevaluated_properties::ConditionalValidators
+      via ref_: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_properties::PropertyValidators<F>>>>> -> keywords::unevaluated::Checked
+      via ref_: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_properties::PropertyValidators<F>>>>> -> keywords::unevaluated_properties::PropertyValidators
+      via dynamic_ref: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_properties::PropertyValidators<F>>>>> -> keywords::unevaluated::Checked
+      via dynamic_ref: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_properties::PropertyValidators<F>>>>> -> keywords::unevaluated_properties::PropertyValidators
+      via recursive_ref: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_properties::PropertyValidators<F>>>>> -> keywords::unevaluated::Checked
+      via recursive_ref: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_properties::PropertyValidators<F>>>>> -> keywords::unevaluated_properties::PropertyValidators
+      via dependent: std::vec::Vec<(std::sync::Arc<<F as jsonschema_value::Json>::PreparedKey>, keywords::unevaluated::Checked<F, keywords::unevaluated_properties::PropertyValidators<F>>)> -> keywords::unevaluated::Checked
+      via dependent: std::vec::Vec<(std::sync::Arc<<F as jsonschema_value::Json>::PreparedKey>, keywords::unevaluated::Checked<F, keywords::unevaluated_properties::PropertyValidators<F>>)> -> keywords::unevaluated_properties::PropertyValidators
+      drop: compiler-generated, recursive
+      returned by public: <keywords::unevaluated_properties::PropertyValidators<F> as std::clone::Clone>::clone
+  keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via validators: keywords::unevaluated_properties::PropertyValidators<F> -> keywords::unevaluated_properties::PropertyValidators
+      via own: std::option::Option<keywords::properties::SmallPropertiesValidator<F>> -> keywords::properties::SmallPropertiesValidator
+      via contributions: std::sync::OnceLock<std::option::Option<keywords::unevaluated_properties::Contributions<F>>> -> keywords::unevaluated_properties::Contributions
+      via report_contributions: std::sync::OnceLock<std::option::Option<keywords::unevaluated_properties::Contributions<F>>> -> keywords::unevaluated_properties::Contributions
+      drop: compiler-generated, recursive
+  keywords::unevaluated_items::ConditionalValidators
+      via condition: node::SchemaNode<F> -> node::SchemaNode
+      via if_: std::option::Option<keywords::unevaluated_items::ItemsValidators<F>> -> keywords::unevaluated_items::ItemsValidators
+      via then_: std::option::Option<keywords::unevaluated::Checked<F, keywords::unevaluated_items::ItemsValidators<F>>> -> keywords::unevaluated::Checked
+      via then_: std::option::Option<keywords::unevaluated::Checked<F, keywords::unevaluated_items::ItemsValidators<F>>> -> keywords::unevaluated_items::ItemsValidators
+      via else_: std::option::Option<keywords::unevaluated::Checked<F, keywords::unevaluated_items::ItemsValidators<F>>> -> keywords::unevaluated::Checked
+      via else_: std::option::Option<keywords::unevaluated::Checked<F, keywords::unevaluated_items::ItemsValidators<F>>> -> keywords::unevaluated_items::ItemsValidators
+      drop: compiler-generated, recursive
+      returned by public: <keywords::unevaluated_items::ConditionalValidators<F> as std::clone::Clone>::clone
+  keywords::unevaluated::Checked
+      via check: std::option::Option<node::SchemaNode<F>> -> node::SchemaNode
+      drop: compiler-generated, recursive
+      returned by public: <keywords::unevaluated::Checked<F, V> as std::clone::Clone>::clone
+  keywords::unevaluated_items::ItemsValidators
+      via unevaluated: std::option::Option<node::SchemaNode<F>> -> node::SchemaNode
+      via contains: std::option::Option<node::SchemaNode<F>> -> node::SchemaNode
+      via ref_: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_items::ItemsValidators<F>>>>> -> keywords::unevaluated::Checked
+      via ref_: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_items::ItemsValidators<F>>>>> -> keywords::unevaluated_items::ItemsValidators
+      via dynamic_ref: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_items::ItemsValidators<F>>>>> -> keywords::unevaluated::Checked
+      via dynamic_ref: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_items::ItemsValidators<F>>>>> -> keywords::unevaluated_items::ItemsValidators
+      via recursive_ref: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_items::ItemsValidators<F>>>>> -> keywords::unevaluated::Checked
+      via recursive_ref: std::option::Option<keywords::unevaluated::Checked<F, std::sync::Arc<std::sync::OnceLock<keywords::unevaluated_items::ItemsValidators<F>>>>> -> keywords::unevaluated_items::ItemsValidators
+      via conditional: std::option::Option<std::boxed::Box<keywords::unevaluated_items::ConditionalValidators<F>>> -> keywords::unevaluated_items::ConditionalValidators
+      via all_of: std::option::Option<std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_items::ItemsValidators<F>)>> -> node::SchemaNode
+      via all_of: std::option::Option<std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_items::ItemsValidators<F>)>> -> keywords::unevaluated_items::ItemsValidators
+      via any_of: std::option::Option<std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_items::ItemsValidators<F>)>> -> node::SchemaNode
+      via any_of: std::option::Option<std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_items::ItemsValidators<F>)>> -> keywords::unevaluated_items::ItemsValidators
+      via one_of: std::option::Option<std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_items::ItemsValidators<F>)>> -> node::SchemaNode
+      via one_of: std::option::Option<std::vec::Vec<(node::SchemaNode<F>, keywords::unevaluated_items::ItemsValidators<F>)>> -> keywords::unevaluated_items::ItemsValidators
+      drop: compiler-generated, recursive
+      returned by public: <keywords::unevaluated_items::ItemsValidators<F> as std::clone::Clone>::clone
+  keywords::unevaluated_items::UnevaluatedItemsValidator
+      via validators: keywords::unevaluated_items::ItemsValidators<F> -> keywords::unevaluated_items::ItemsValidators
+      drop: compiler-generated, recursive
+  keywords::required::CheckedBySiblingValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::required::EveryDeclaredRequiredValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::ref_::RefValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via inner: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::property_names::PropertyNamesObjectValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::properties::BigPropertiesValidator
+      via properties: properties::NameBuckets<node::SchemaNode<F>> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::properties::SmallPropertiesWithRequired2Validator
+      via properties: std::vec::Vec<(properties::PropertyName, <F as jsonschema_value::Json>::PreparedKey, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::properties::SmallPropertiesValidator
+      via properties: std::vec::Vec<(properties::PropertyName, <F as jsonschema_value::Json>::PreparedKey, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::prefix_items::PrefixItemsValidator
+      via schemas: std::vec::Vec<node::SchemaNode<F>> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::pattern_properties::PatternPropertiesValidator
+      via patterns: std::vec::Vec<(std::sync::Arc<R>, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::one_of::OneOfValidator
+      via schemas: std::vec::Vec<node::SchemaNode<F>> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::one_of::SingleOneOfValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::not::NotValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::items::FusedItems
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via Number.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via String.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via Boolean.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via IntegerDraft4.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via IntegerDraft7.0: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      via Generic.0: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::items::ArrayShapeValidator
+      via items: keywords::items::FusedItems<F> -> keywords::items::FusedItems
+      drop: compiler-generated, recursive
+  keywords::items::ItemsTypeValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::AllOfValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::all_of::SingleValueAllOfValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::AnyOfValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::any_of::SingleAnyOfValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::ContainsValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinContainsValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MaxContainsValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::contains::MinMaxContainsValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependenciesValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentRequiredValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::dependencies::DependentSchemasValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfElseValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::if_::IfThenElseValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsArrayValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ItemsTypeValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::items::ArrayShapeValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::not::NotValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::SingleOneOfValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::one_of::OneOfValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::PatternPropertiesValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::prefix_items::PrefixItemsValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::properties::BigPropertiesValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::property_names::PropertyNamesObjectValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::ref_::RefValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::EveryDeclaredRequiredValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::required::CheckedBySiblingValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::PendingSchemaNode
+      via type_validator: std::boxed::Box<(dyn validator::Validate<F> + 'static)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::items::ItemsObjectSkipPrefixValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::items::ItemsObjectValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::items::ItemsArrayValidator
+      via items: std::vec::Vec<node::SchemaNode<F>> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::if_::IfThenElseValidator
+      via schema: node::SchemaNode<F> -> node::SchemaNode
+      via then_schema: node::SchemaNode<F> -> node::SchemaNode
+      via else_schema: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::if_::IfElseValidator
+      via schema: node::SchemaNode<F> -> node::SchemaNode
+      via else_schema: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::if_::IfThenValidator
+      via schema: node::SchemaNode<F> -> node::SchemaNode
+      via then_schema: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::dependencies::DependentSchemasValidator
+      via dependencies: std::vec::Vec<(<F as jsonschema_value::Json>::PreparedKey, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::dependencies::DependentRequiredValidator
+      via dependencies: std::vec::Vec<(<F as jsonschema_value::Json>::PreparedKey, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::dependencies::Dependency
+      via Names.0: node::SchemaNode<F> -> node::SchemaNode
+      via Schema.0: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::dependencies::DependenciesValidator
+      via dependencies: std::vec::Vec<(<F as jsonschema_value::Json>::PreparedKey, keywords::dependencies::Dependency<F>)> -> keywords::dependencies::Dependency
+      drop: compiler-generated, recursive
+  keywords::contains::MinMaxContainsValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::contains::MaxContainsValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::contains::MinContainsValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::contains::ContainsValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::any_of::SingleAnyOfValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::any_of::AnyOfValidator
+      via schemas: std::vec::Vec<node::SchemaNode<F>> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::all_of::SingleValueAllOfValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::all_of::Merged
+      via nodes: std::vec::Vec<node::SchemaNode<F>> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::all_of::MergedNames
+      via Scan.0: std::vec::Vec<(properties::PropertyName, keywords::all_of::Merged<F>)> -> keywords::all_of::Merged
+      via Buckets.0: properties::NameBuckets<keywords::all_of::Merged<F>> -> keywords::all_of::Merged
+      drop: compiler-generated, recursive
+  keywords::all_of::ObjectBranches
+      via names: keywords::all_of::MergedNames<F> -> keywords::all_of::MergedNames
+      drop: compiler-generated, recursive
+  keywords::all_of::AllOfValidator
+      via schemas: std::vec::Vec<node::SchemaNode<F>> -> node::SchemaNode
+      via objects: std::sync::OnceLock<std::option::Option<keywords::all_of::ObjectBranches<F>>> -> keywords::all_of::ObjectBranches
+      drop: compiler-generated, recursive
+  keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via patterns: std::vec::Vec<(R, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      via patterns: std::vec::Vec<(R, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via patterns: std::vec::Vec<(R, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      via patterns: std::vec::Vec<(R, node::SchemaNode<F>)> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::additional_properties::AdditionalPropertiesValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  keywords::additional_items::AdditionalItemsObjectValidator
+      via node: node::SchemaNode<F> -> node::SchemaNode
+      drop: compiler-generated, recursive
+  node::NodeValidators
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::additional_items::AdditionalItemsObjectValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::additional_properties::AdditionalPropertiesValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::additional_properties::AdditionalPropertiesNotEmptyValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::additional_properties::AdditionalPropertiesWithPatternsValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::additional_properties::AdditionalPropertiesWithPatternsFalseValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::all_of::AllOfValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::all_of::SingleValueAllOfValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::any_of::AnyOfValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::any_of::SingleAnyOfValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::contains::ContainsValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::contains::MinContainsValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::contains::MaxContainsValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::contains::MinMaxContainsValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::dependencies::DependenciesValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::dependencies::DependentRequiredValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::dependencies::DependentSchemasValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::if_::IfThenValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::if_::IfElseValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::if_::IfThenElseValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::items::ItemsArrayValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::items::ItemsObjectValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::items::ItemsObjectSkipPrefixValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::items::ItemsTypeValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::items::ArrayShapeValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::not::NotValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::one_of::SingleOneOfValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::one_of::OneOfValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::pattern_properties::PatternPropertiesValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::pattern_properties::SingleValuePatternPropertiesValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::prefix_items::PrefixItemsValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::properties::SmallPropertiesValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::properties::SmallPropertiesWithRequired2Validator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::properties::BigPropertiesValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::property_names::PropertyNamesObjectValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::ref_::RefValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::required::EveryDeclaredRequiredValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::required::CheckedBySiblingValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::unevaluated_items::UnevaluatedItemsValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> node::PendingSchemaNode
+      via Boolean.validator: std::option::Option<std::boxed::Box<(dyn validator::Validate<F> + 'static)>> -> node::SchemaNode
+      via Keyword.0: node::KeywordValidators<F> -> node::KeywordValidators
+      via Array.validators: std::vec::Vec<node::ArrayValidatorEntry<F>> -> node::ArrayValidatorEntry
+      drop: compiler-generated, recursive
+  node::SchemaNodeInner
+      via validators: node::NodeValidators<F> -> node::NodeValidators
+      drop: compiler-generated, recursive
+  node::SchemaNode
+      via inner: std::sync::Arc<node::SchemaNodeInner<F>> -> node::SchemaNodeInner
+      drop: compiler-generated, recursive
+      returned by public: <keywords::ref_::DirectRefValidator<T> as validator::Validate<F>>::owned_ref_target, <node::SchemaNode<F> as std::clone::Clone>::clone, <node::SchemaNode<F> as validator::Validate<F>>::as_owned_node, <std::vec::Vec<(properties::PropertyName, node::SchemaNode<F>)> as properties::PropertiesValidatorsMap<F>>::get_validator, <std::vec::Vec<(properties::PropertyName, node::SchemaNode<F>)> as properties::PropertiesValidatorsMap<F>>::get_key_validator (+4 more in the json)
+  node::PendingTarget
+      via Strong.0: node::SchemaNode<F> -> node::SchemaNode
+      via Weak.0: node::WeakTarget<F> -> node::WeakTarget
+      drop: compiler-generated, recursive
+  node::PendingSchemaNode
+      via cell: std::sync::Arc<std::sync::OnceLock<node::PendingTarget<F>>> -> node::PendingTarget
+      drop: compiler-generated, recursive
+      returned by public: <node::PendingSchemaNode<F> as std::clone::Clone>::clone
+  compiler::InProgressTarget
+      via shadowed: std::option::Option<std::boxed::Box<compiler::InProgressTarget<F>>> -> compiler::InProgressTarget
+      drop: compiler-generated, recursive
+      returned by public: <compiler::InProgressTarget<F> as std::clone::Clone>::clone
+  paths::RefTracker
+      via parent: std::option::Option<&'a paths::RefTracker<'a>> -> paths::RefTracker
+      drop: compiler-generated, recursive
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: <canonical::ir::SchemaKind as std::hash::Hash>::hash passes a part of its argument to <canonical::ir::NonEmpty<T> as std::hash::Hash>::hash
+      trigger (input-taking entry): <canonical::ir::NonEmpty<T> as std::hash::Hash>::hash
+      <canonical::ir::NonEmpty<T> as std::hash::Hash>::hash  (src/canonical/ir/mod.rs:700-700)
+          recurses at  src/canonical/ir/mod.rs:700  Hash
+      <canonical::ir::SchemaKind as std::hash::Hash>::hash  (src/canonical/ir/mod.rs:254-254)
+          recurses at  src/canonical/ir/mod.rs:254  Hash
+  #2 [A: child-passing traversal]
+      evidence: <canonical::ir::SchemaData as std::clone::Clone>::clone passes a part of its argument to <canonical::ir::SchemaKind as std::clone::Clone>::clone
+      trigger (input-taking entry): <canonical::ir::NonEmpty<T> as std::clone::Clone>::clone -> <canonical::ir::SchemaData as std::clone::Clone>::clone
+      <canonical::ir::SchemaData as std::clone::Clone>::clone  (src/canonical/ir/mod.rs:1014-1014)
+          recurses at  src/canonical/ir/mod.rs:1014  Clone
+      <canonical::ir::NonEmpty<T> as std::clone::Clone>::clone  (src/canonical/ir/mod.rs:700-700)
+          recurses at  src/canonical/ir/mod.rs:700  Clone
+      <canonical::ir::SchemaKind as std::clone::Clone>::clone  (src/canonical/ir/mod.rs:254-254)
+          recurses at  src/canonical/ir/mod.rs:254  Clone
+  #3 [A: child-passing traversal]
+      evidence: canonical::algebra::unreadable_reference passes a part of its argument to canonical::algebra::unreadable_reference
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::algebra::intersect -> canonical::algebra::intersect::{closure#2} -> canonical::algebra::intersect_pair -> canonical::algebra::restrict_members -> canonical::algebra::restrict_object_member -> canonical::algebra::rejects_value -> canonical::algebra::holds_unreadable_reference -> canonical::algebra::unreadable_reference -> canonical::algebra::unreadable_reference::{closure#5}
+      canonical::algebra::unreadable_reference::{closure#5}  (src/canonical/algebra.rs:4814-4814)
+          recurses at  src/canonical/algebra.rs:4814  unreadable_reference(schema, ctx, walked)
+      canonical::algebra::unreadable_reference::{closure#3}  (src/canonical/algebra.rs:4800-4800)
+          recurses at  src/canonical/algebra.rs:4800  unreadable_reference(schema, ctx, walked)
+      canonical::algebra::unreadable_reference::{closure#1}  (src/canonical/algebra.rs:4793-4793)
+          recurses at  src/canonical/algebra.rs:4793  unreadable_reference(branch, ctx, walked)
+      canonical::algebra::unreadable_reference::{closure#0}  (src/canonical/algebra.rs:4790-4790)
+          recurses at  src/canonical/algebra.rs:4790  unreadable_reference(branch, ctx, walked)
+      canonical::algebra::unreadable_reference  (src/canonical/algebra.rs:4768-4826)
+          recurses at  src/canonical/algebra.rs:4782  unreadable_reference(target, ctx, walked)
+          recurses at  src/canonical/algebra.rs:4785  unreadable_reference(inner, ctx, walked)
+  #4 [A: child-passing traversal]
+      evidence: canonical::algebra::collect_uncheckable_string_facets passes a part of its argument to canonical::algebra::collect_uncheckable_string_facets::{closure#0}
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::algebra::intersect -> canonical::algebra::intersect::{closure#2} -> canonical::algebra::intersect_pair -> canonical::algebra::restrict_members -> canonical::algebra::restrict_object_member -> canonical::algebra::accepts_value -> canonical::algebra::has_uncheckable_string_facet -> canonical::algebra::uncheckable_string_facets -> canonical::algebra::uncheckable_string_facets::{closure#0} -> canonical::algebra::collect_uncheckable_string_facets -> canonical::algebra::collect_uncheckable_string_facets::{closure#0}
+      canonical::algebra::collect_uncheckable_string_facets::{closure#0}  (src/canonical/algebra.rs:4937-4939)
+          recurses at  src/canonical/algebra.rs:4938  collect_uncheckable_string_facets(schema, ctx, walked, found)
+      canonical::algebra::collect_uncheckable_string_facets  (src/canonical/algebra.rs:4931-5030)
+          recurses at  src/canonical/algebra.rs:4983  walk(inner, walked, found)
+          recurses at  src/canonical/algebra.rs:4949  walk(target, walked, found)
+          recurses at  src/canonical/algebra.rs:4975  walk(branch, walked, found)
+          recurses at  src/canonical/algebra.rs:4980  walk(branch, walked, found)
+          recurses at  src/canonical/algebra.rs:4993  walk(schema, walked, found)
+          recurses at  src/canonical/algebra.rs:5002  walk(additional, walked, found)
+          recurses at  src/canonical/algebra.rs:4999  walk(schema, walked, found)
+          recurses at  src/canonical/algebra.rs:5015  walk(schema, walked, found)
+  #5 [A: child-passing traversal]
+      evidence: canonical::emptiness::collect_classified_references passes a part of its argument to canonical::emptiness::collect_classified_references
+      trigger (input-taking entry): <canonical::ir::NonEmpty<T> as std::cmp::PartialEq>::eq -> <canonical::schema::CanonicalSchema as std::cmp::PartialEq>::eq -> canonical::schema::CanonicalSchema::reads_same_document_as -> canonical::schema::pointers_read -> canonical::emptiness::collect_classified_references
+      canonical::emptiness::collect_classified_references  (src/canonical/emptiness.rs:37-106)
+          recurses at  src/canonical/emptiness.rs:45  collect_classified_references(inner, position, out)
+          recurses at  src/canonical/emptiness.rs:49  collect_classified_references(branch, position, out)
+          recurses at  src/canonical/emptiness.rs:54  collect_classified_references(branch, position, out)
+          recurses at  src/canonical/emptiness.rs:60  collect_classified_references(schema, Position::Consuming, out)
+          recurses at  src/canonical/emptiness.rs:63  collect_classified_references(schema, Position::Consuming, out)
+          recurses at  src/canonical/emptiness.rs:66  collect_classified_references(&facet.schema, Position::Consuming, out)
+          recurses at  src/canonical/emptiness.rs:73  collect_classified_references(schema, Position::Consuming, out)
+          recurses at  src/canonical/emptiness.rs:76  collect_classified_references(schema, Position::Consuming, out)
+          recurses at  src/canonical/emptiness.rs:79  collect_classified_references(schema, Position::Consuming, out)
+          recurses at  src/canonical/emptiness.rs:82  collect_classified_references(schema, Position::Consuming, out)
+          recurses at  src/canonical/emptiness.rs:91  collect_classified_references(additional, Position::Consuming, out)
+          recurses at  src/canonical/emptiness.rs:88  collect_classified_references(schema, Position::Consuming, out)
+  #6 [A: child-passing traversal]
+      evidence: canonical::algebra::additional_leaves_named_entries_alone::{closure#0}::{closure#1} passes a part of its argument to canonical::containment::covers
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::algebra::intersect -> canonical::algebra::intersect::{closure#2} -> canonical::algebra::intersect_pair -> canonical::containment::narrower
+      canonical::containment::narrower  (src/canonical/containment.rs:99-119)
+          recurses at  src/canonical/containment.rs:118  contained_by_assumption(first, second, ctx)
+      canonical::algebra::additional_leaves_named_entries_alone::{closure#0}::{closure#1}  (src/canonical/algebra.rs:5253-5255)
+          recurses at  src/canonical/algebra.rs:5254  containment::covers(additional, entry, ctx)
+      canonical::algebra::additional_leaves_named_entries_alone::{closure#0}  (src/canonical/algebra.rs:5248-5256)
+      canonical::algebra::additional_leaves_named_entries_alone  (src/canonical/algebra.rs:5236-5257)
+      canonical::algebra::entries_capture_both_leaves  (src/canonical/algebra.rs:5213-5232)
+          recurses at  src/canonical/algebra.rs:5230  additional_leaves_named_entries_alone(first, second, properties, ctx)
+          recurses at  src/canonical/algebra.rs:5231  additional_leaves_named_entries_alone(second, first, properties, ctx)
+      canonical::algebra::intersect_pattern_entries  (src/canonical/algebra.rs:5177-5204)
+          recurses at  src/canonical/algebra.rs:5185  intersect(existing, schema.clone(), ctx)
+          recurses at  src/canonical/algebra.rs:5200  intersect(entry.clone(), additional.clone(), ctx)
+      canonical::algebra::intersect_property_entries::{closure#0}  (src/canonical/algebra.rs:5167-5167)
+          recurses at  src/canonical/algebra.rs:5167  intersect(held, applicable, ctx)
+      canonical::algebra::intersect_property_entries  (src/canonical/algebra.rs:5112-5172)
+      (+161 more functions in the json)
+          in callee    canonical::ir::constructors::canonicalize_value_set  src/canonical/ir/constructors.rs:36  type_set.len() >= 2
+          in callee    canonical::negate::length_windows  src/canonical/negate.rs:669  maximum.clone().checked_increment()
+          in callee    canonical::ir::bound_integer::BoundInteger::checked_decrement  src/canonical/ir/bound_integer.rs:126  self.0.checked_sub(1)
+          in callee    <canonical::ir::bound_integer::BoundInteger as canonical::ir::Discrete>::checked_increment  src/canonical/ir/bound_integer.rs:164  self.0.checked_add(1)
+          in callee    canonical::candidates::keep_accepted  src/canonical/candidates/mod.rs:172  attempts > 0
+          in callee    canonical::candidates::string::string  src/canonical/candidates/string.rs:18  per_pattern.len() > 1
+          in callee    canonical::context::CanonicalizationContext::assuming_contained  src/canonical/context.rs:263  assumed.len() >= ASSUMED_PAIRS
+          in callee    canonical::ir::bound_cardinality::BoundCardinality::checked_add  src/canonical/ir/bound_cardinality.rs:73  self.0.checked_add(other.0)
+          (+3 more callee conditions in the json)
+  #7 [A: child-passing traversal]
+      evidence: canonical::algebra::tagged_leaves::{closure#0}::{closure#0} passes a part of its argument to canonical::algebra::tagged_leaves
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_capturing::{closure#0} -> canonical::algebra::choice_folds -> canonical::algebra::choice_folds::{closure#1} -> canonical::algebra::targets_are_disjoint -> canonical::algebra::tagged_bodies_are_disjoint -> canonical::algebra::tagged_leaves -> canonical::algebra::tagged_leaves::{closure#0} -> canonical::algebra::tagged_leaves::{closure#0}::{closure#0}
+      canonical::algebra::tagged_leaves::{closure#0}::{closure#0}  (src/canonical/algebra.rs:803-803)
+          recurses at  src/canonical/algebra.rs:803  tagged_leaves(body, resolve, left, leaves)
+      canonical::algebra::tagged_leaves::{closure#0}  (src/canonical/algebra.rs:802-804)
+      canonical::algebra::tagged_leaves  (src/canonical/algebra.rs:792-828)
+          condition    src/canonical/algebra.rs:798  left.checked_sub(1)
+  #8 [A: child-passing traversal]
+      evidence: canonical::algebra::contains_reference passes a part of its argument to canonical::algebra::contains_reference
+      trigger (input-taking entry): <canonical::ir::NonEmpty<T> as std::cmp::PartialEq>::eq -> <canonical::schema::CanonicalSchema as std::cmp::PartialEq>::eq -> canonical::schema::CanonicalSchema::reads_same_document_as -> canonical::schema::CanonicalSchema::reads_no_document -> canonical::algebra::contains_reference
+      canonical::algebra::contains_reference  (src/canonical/algebra.rs:4828-4909)
+          recurses at  src/canonical/algebra.rs:4832  contains_reference(inner)
+          recurses at  src/canonical/algebra.rs:4836  contains_reference(branch)
+          recurses at  src/canonical/algebra.rs:4844  contains_reference(branch)
+          recurses at  src/canonical/algebra.rs:4853  contains_reference(schema)
+          recurses at  src/canonical/algebra.rs:4858  contains_reference(schema)
+          recurses at  src/canonical/algebra.rs:4863  contains_reference(&facet.schema)
+          recurses at  src/canonical/algebra.rs:4872  contains_reference(schema)
+          recurses at  src/canonical/algebra.rs:4877  contains_reference(schema)
+          recurses at  src/canonical/algebra.rs:4882  contains_reference(schema)
+          recurses at  src/canonical/algebra.rs:4887  contains_reference(schema)
+  #9 [A: child-passing traversal]
+      evidence: canonical::emptiness::may_fold::{closure#12} passes a part of its argument to canonical::emptiness::may_fold
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::emptiness::fold_definitions -> canonical::emptiness::resolve_empty_definitions -> canonical::emptiness::plausible_assumptions -> canonical::emptiness::foldable_closure -> canonical::emptiness::may_fold -> canonical::emptiness::may_fold::{closure#12} -> canonical::emptiness::may_fold::{closure#12}::{closure#1}
+      canonical::emptiness::may_fold::{closure#12}::{closure#1}  (src/canonical/emptiness.rs:770-770)
+          recurses at  src/canonical/emptiness.rs:770  may_fold(schema, assumed)
+      canonical::emptiness::may_fold::{closure#12}::{closure#0}  (src/canonical/emptiness.rs:766-766)
+          recurses at  src/canonical/emptiness.rs:766  may_fold(schema, assumed)
+      canonical::emptiness::may_fold::{closure#12}  (src/canonical/emptiness.rs:761-772)
+          recurses at  src/canonical/emptiness.rs:762  may_fold(schema, assumed)
+      canonical::emptiness::may_fold::{closure#11}  (src/canonical/emptiness.rs:756-756)
+          recurses at  src/canonical/emptiness.rs:756  may_fold(schema, assumed)
+      canonical::emptiness::may_fold::{closure#10}  (src/canonical/emptiness.rs:752-752)
+          recurses at  src/canonical/emptiness.rs:752  may_fold(schema, assumed)
+      canonical::emptiness::may_fold::{closure#8}  (src/canonical/emptiness.rs:734-734)
+          recurses at  src/canonical/emptiness.rs:734  may_fold(schema, assumed)
+      canonical::emptiness::may_fold::{closure#6}  (src/canonical/emptiness.rs:716-718)
+          recurses at  src/canonical/emptiness.rs:717  may_fold(&facet.schema, assumed)
+      canonical::emptiness::may_fold::{closure#5}  (src/canonical/emptiness.rs:715-715)
+          recurses at  src/canonical/emptiness.rs:715  may_fold(schema, assumed)
+      (+5 more functions in the json)
+  #10 [A: child-passing traversal]
+      evidence: canonical::rename::rename_object::{closure#3} passes a part of its argument to canonical::rename::rename_references
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse::{closure#0} -> canonical::parse::Seed::grown -> canonical::rename::rename_references -> canonical::rename::rename_object -> canonical::rename::rename_object::{closure#3}
+      canonical::rename::rename_object::{closure#3}  (src/canonical/rename.rs:185-204)
+          recurses at  src/canonical/rename.rs:187  rename_references(schema, renames)
+          recurses at  src/canonical/rename.rs:196  rename_references(additional, renames)
+          recurses at  src/canonical/rename.rs:201  rename_references(schema, renames)
+      canonical::rename::rename_object::{closure#2}  (src/canonical/rename.rs:181-181)
+          recurses at  src/canonical/rename.rs:181  rename_references(schema, renames)
+      canonical::rename::rename_object::{closure#1}  (src/canonical/rename.rs:175-175)
+          recurses at  src/canonical/rename.rs:175  rename_references(schema, renames)
+      canonical::rename::rename_object::{closure#0}::{closure#0}  (src/canonical/rename.rs:166-166)
+          recurses at  src/canonical/rename.rs:166  rename_references(schema, renames)
+      canonical::rename::rename_object::{closure#0}  (src/canonical/rename.rs:164-168)
+      canonical::rename::rename_object  (src/canonical/rename.rs:159-214)
+          recurses at  src/canonical/rename.rs:176  entries(&leaf.properties)
+          recurses at  src/canonical/rename.rs:177  entries(&leaf.pattern_properties)
+      canonical::rename::rename_array::{closure#2}  (src/canonical/rename.rs:141-145)
+          recurses at  src/canonical/rename.rs:142  rename_references(&facet.schema, renames)
+      canonical::rename::rename_array::{closure#1}  (src/canonical/rename.rs:134-134)
+          recurses at  src/canonical/rename.rs:134  rename_references(schema, renames)
+      (+7 more functions in the json)
+          in callee    canonical::ir::AtLeastTwo::<T>::new  src/canonical/ir/mod.rs:615  items.len() < 2
+  #11 [A: child-passing traversal]
+      evidence: canonical::parse::RecordedCause::relabel passes a part of its argument to canonical::parse::RecordedCause::relabel
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::parse::ParseState::<'a, 'b>::move_recorded -> canonical::parse::RecordedReason::relabel -> canonical::parse::RecordedCause::relabel
+      canonical::parse::RecordedCause::relabel  (src/canonical/parse.rs:375-382)
+          recurses at  src/canonical/parse.rs:380  origin.relabel(from, to)
+  #12 [A: child-passing traversal]
+      evidence: <canonical::ir::SchemaData as std::cmp::PartialEq>::eq passes a part of its argument to <canonical::ir::SchemaKind as std::cmp::PartialEq>::eq
+      trigger (input-taking entry): <canonical::ir::NonEmpty<T> as std::cmp::PartialEq>::eq -> <canonical::ir::SchemaData as std::cmp::PartialEq>::eq
+      <canonical::ir::SchemaData as std::cmp::PartialEq>::eq  (src/canonical/ir/mod.rs:1022-1024)
+          recurses at  src/canonical/ir/mod.rs:1023  self.kind == other.kind
+      <canonical::ir::NonEmpty<T> as std::cmp::PartialEq>::eq  (src/canonical/ir/mod.rs:700-700)
+          recurses at  src/canonical/ir/mod.rs:700  PartialEq
+      <canonical::ir::SchemaKind as std::cmp::PartialEq>::eq  (src/canonical/ir/mod.rs:254-254)
+          recurses at  src/canonical/ir/mod.rs:254  PartialEq
+  #13 [A: child-passing traversal]
+      evidence: <canonical::ir::SchemaData as std::cmp::Ord>::cmp passes a part of its argument to <canonical::ir::SchemaKind as std::cmp::Ord>::cmp
+      trigger (input-taking entry): <canonical::ir::NonEmpty<T> as std::cmp::Ord>::cmp -> <canonical::ir::SchemaData as std::cmp::Ord>::cmp
+      <canonical::ir::SchemaData as std::cmp::Ord>::cmp  (src/canonical/ir/mod.rs:1036-1041)
+          recurses at  src/canonical/ir/mod.rs:1040  self.kind.cmp(&other.kind)
+      <canonical::ir::NonEmpty<T> as std::cmp::Ord>::cmp  (src/canonical/ir/mod.rs:700-700)
+          recurses at  src/canonical/ir/mod.rs:700  Ord
+      <canonical::ir::SchemaKind as std::cmp::Ord>::cmp  (src/canonical/ir/mod.rs:254-254)
+          recurses at  src/canonical/ir/mod.rs:254  Ord
+  #14 [A: child-passing traversal]
+      evidence: <node::PendingSchemaNode<F> as validator::Validate<F>>::collect_object_part passes a part of its argument to <node::SchemaNode<F> as validator::Validate<F>>::collect_object_part
+      trigger (input-taking entry): <node::PendingSchemaNode<F> as validator::Validate<F>>::collect_object_part
+      <node::PendingSchemaNode<F> as validator::Validate<F>>::collect_object_part  (src/node.rs:376-385)
+          recurses at  src/node.rs:381  node.collect_object_part(part)
+      <keywords::ref_::RefValidator<F> as validator::Validate<F>>::collect_object_part  (src/keywords/ref_.rs:33-35)
+          recurses at  src/keywords/ref_.rs:34  self.inner.collect_object_part(part)
+      <node::SchemaNode<F> as validator::Validate<F>>::collect_object_part::{closure#0}  (src/node.rs:1026-1026)
+          recurses at  src/node.rs:1026  validator.collect_object_part(part)
+      <node::SchemaNode<F> as validator::Validate<F>>::collect_object_part  (src/node.rs:1021-1027)
+  #15 [A: child-passing traversal]
+      evidence: keywords::unevaluated_properties::PropertyValidators::<F>::collect_static passes a part of its argument to keywords::unevaluated_properties::PropertyValidators::<F>::collect_static
+      trigger (input-taking entry): <keywords::unevaluated_properties::UnevaluatedPropertiesValidator<F> as validator::Validate<F>>::is_valid -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator::<F>::static_evaluated -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator::<F>::static_evaluated::{closure#0} -> keywords::unevaluated_properties::PropertyValidators::<F>::collect_static
+      keywords::unevaluated_properties::PropertyValidators::<F>::collect_static  (src/keywords/unevaluated_properties.rs:635-671)
+          recurses at  src/keywords/unevaluated_properties.rs:663  branch.collect_static(false, out, visited)
+          recurses at  src/keywords/unevaluated_properties.rs:668  initialized(&ref_.validators).collect_static(false, out, visited)
+  #16 [A: child-passing traversal]
+      evidence: keywords::unevaluated_properties::PropertyValidators::<F>::collect_contributions_inner passes a part of its argument to keywords::unevaluated_properties::PropertyValidators::<F>::collect_part
+      trigger (input-taking entry): <keywords::unevaluated_properties::UnevaluatedPropertiesValidator<F> as validator::Validate<F>>::is_valid -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator::<F>::contributions -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator::<F>::contributions::{closure#0} -> keywords::unevaluated_properties::UnevaluatedPropertiesValidator::<F>::collect_contributions -> keywords::unevaluated_properties::PropertyValidators::<F>::collect_contributions -> keywords::unevaluated_properties::PropertyValidators::<F>::collect_contributions_inner -> keywords::unevaluated_properties::PropertyValidators::<F>::collect_part
+      keywords::unevaluated_properties::PropertyValidators::<F>::collect_part  (src/keywords/unevaluated_properties.rs:608-631)
+          recurses at  src/keywords/unevaluated_properties.rs:616  branch.collect_contributions( false, &mut evaluated, &conditions, collected, path, marking, )
+      keywords::unevaluated_properties::PropertyValidators::<F>::collect_contributions_inner  (src/keywords/unevaluated_properties.rs:443-606)
+          recurses at  src/keywords/unevaluated_properties.rs:465  Self::collect_part( branch, guarded(Condition::Valid(node.clone())), collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:473  branch.collect_contributions( false, out, conditions, collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:496  target.collect_contributions( false, out, conditions, collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:489  Self::collect_part( target, guarded(Condition::Valid(check.clone())), collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:514  Self::collect_part( &dependent.validators, nested, collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:528  if_.collect_contributions( false, &mut evaluated, &when_valid, collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:544  Self::collect_part( &then_.validators, nested, collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:552  then_.validators.collect_contributions( false, &mut evaluated, &when_valid, collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:574  Self::collect_part( &else_.validators, when_invalid, collected, path, Marking::Verdict, )
+          recurses at  src/keywords/unevaluated_properties.rs:591  branch.collect_contributions( false, &mut evaluated, &[], &mut nested, path, Marking::Verdict, )
+      keywords::unevaluated_properties::PropertyValidators::<F>::collect_contributions  (src/keywords/unevaluated_properties.rs:416-441)
+          recurses at  src/keywords/unevaluated_properties.rs:438  self.collect_contributions_inner(out, conditions, collected, path, marking)
+  #17 [A: child-passing traversal]
+      evidence: <keywords::additional_properties::AdditionalPropertiesValidator<F> as validator::Validate<F>>::is_valid::{closure#2} passes a part of its argument to node::SchemaNode::<F>::is_valid_child
+      trigger (input-taking entry): <node::PendingSchemaNode<F> as validator::Validate<F>>::is_valid -> node::NodeValidators::<F>::is_valid -> node::NodeValidators::<F>::is_valid::{closure#0}
+      node::NodeValidators::<F>::is_valid::{closure#0}  (src/node.rs:166-166)
+          recurses at  src/node.rs:166  entry.validator.is_valid(instance, ctx)
+      <keywords::additional_properties::AdditionalPropertiesValidator<F> as validator::Validate<F>>::is_valid::{closure#2}  (src/keywords/additional_properties.rs:228-228)
+          recurses at  src/keywords/additional_properties.rs:228  self.node.is_valid_child(&value, ctx)
+      <keywords::additional_properties::AdditionalPropertiesNotEmptyValidator<M, F> as validator::Validate<F>>::is_valid::{closure#1}  (src/keywords/additional_properties.rs:864-866)
+          recurses at  src/keywords/additional_properties.rs:865  self.node.is_valid(instance, ctx)
+      <keywords::items::ItemsObjectValidator<F> as validator::Validate<F>>::is_valid::{closure#1}  (src/keywords/items.rs:154-154)
+          recurses at  src/keywords/items.rs:154  self.node.is_valid(&item, ctx)
+      <keywords::items::ItemsObjectSkipPrefixValidator<F> as validator::Validate<F>>::is_valid::{closure#1}  (src/keywords/items.rs:233-233)
+          recurses at  src/keywords/items.rs:233  self.node.is_valid(&item, ctx)
+      <keywords::items::ArrayShapeValidator<F> as validator::Validate<F>>::is_valid::{closure#6}  (src/keywords/items.rs:876-876)
+          recurses at  src/keywords/items.rs:876  node.is_valid(&item, ctx)
+      <node::PendingSchemaNode<F> as validator::Validate<F>>::is_valid  (src/node.rs:387-416)
+          recurses at  src/node.rs:389  node.is_valid(instance, ctx)
+          recurses at  src/node.rs:410  inner.validators.is_valid(instance, ctx)
+      keywords::unevaluated_properties::Condition::<F>::holds  (src/keywords/unevaluated_properties.rs:157-168)
+          recurses at  src/keywords/unevaluated_properties.rs:166  node.is_valid(instance, ctx)
+          recurses at  src/keywords/unevaluated_properties.rs:165  node.is_valid(instance, ctx)
+      (+83 more functions in the json)
+          in callee    <keywords::additional_items::AdditionalItemsBooleanValidator as validator::Validate<F>>::is_valid  src/keywords/additional_items.rs:124  array.len() > self.items_count
+          in callee    <keywords::max_items::MaxItemsValidator as validator::Validate<F>>::is_valid  src/keywords/max_items.rs:36  (array.len() as u64) > self.limit
+          in callee    <keywords::max_properties::MaxPropertiesValidator as validator::Validate<F>>::is_valid  src/keywords/max_properties.rs:36  (object.len() as u64) > self.limit
+          in callee    <keywords::min_items::MinItemsValidator as validator::Validate<F>>::is_valid  src/keywords/min_items.rs:36  (array.len() as u64) < self.limit
+          in callee    <keywords::min_properties::MinPropertiesValidator as validator::Validate<F>>::is_valid  src/keywords/min_properties.rs:36  (object.len() as u64) < self.limit
+          in callee    <keywords::required::RequiredValidator<F> as validator::Validate<F>>::is_valid  src/keywords/required.rs:241  object.len() < self.required.len()
+          in callee    <keywords::required::RequiredValidator<F> as validator::Validate<F>>::is_valid  src/keywords/required.rs:245  count <= MAX_SCANNED_REQUIRED
+          in callee    <keywords::required::RequiredValidator<F> as validator::Validate<F>>::is_valid  src/keywords/required.rs:245  object.len() <= F::KEYS_PER_LOOKUP * count
+          (+21 more callee conditions in the json)
+  #18 [A: child-passing traversal]
+      evidence: <node::PendingSchemaNode<F> as validator::Validate<F>>::collect_errors passes a part of its argument to <node::SchemaNode<F> as validator::Validate<F>>::collect_errors
+      trigger (input-taking entry): <node::PendingSchemaNode<F> as validator::Validate<F>>::collect_errors
+      <node::PendingSchemaNode<F> as validator::Validate<F>>::collect_errors  (src/node.rs:455-490)
+          recurses at  src/node.rs:465  node.collect_errors(instance, location, tracker, ctx, errors)
+          recurses at  src/node.rs:479  target .materialize() .collect_errors(instance, location, tracker, ctx, errors)
+          recurses at  src/node.rs:485  target .materialize() .collect_errors(instance, location, tracker, ctx, errors)
+      <keywords::required::CheckedBySiblingValidator<F> as validator::Validate<F>>::collect_errors  (src/keywords/required.rs:97-107)
+          recurses at  src/keywords/required.rs:105  self.inner .collect_errors(instance, location, tracker, ctx, errors)
+      <keywords::required::EveryDeclaredRequiredValidator<F> as validator::Validate<F>>::collect_errors  (src/keywords/required.rs:46-56)
+          recurses at  src/keywords/required.rs:54  self.inner .collect_errors(instance, location, tracker, ctx, errors)
+      <keywords::ref_::RefValidator<F> as validator::Validate<F>>::collect_errors  (src/keywords/ref_.rs:53-64)
+          recurses at  src/keywords/ref_.rs:62  self.inner .collect_errors(instance, location, Some(&child_tracker), ctx, errors)
+      <keywords::property_names::PropertyNamesObjectValidator<F> as validator::Validate<F>>::collect_errors::{closure#0}  (src/keywords/property_names.rs:90-102)
+          recurses at  src/keywords/property_names.rs:92  self.node .collect_errors(&node, location, tracker, ctx, &mut collected)
+      <keywords::property_names::PropertyNamesObjectValidator<F> as validator::Validate<F>>::collect_errors  (src/keywords/property_names.rs:77-103)
+      <keywords::properties::BigPropertiesValidator<F> as validator::Validate<F>>::collect_errors  (src/keywords/properties.rs:647-664)
+          recurses at  src/keywords/properties.rs:661  node.collect_errors(&prop, &instance_path, tracker, ctx, errors)
+      <keywords::properties::SmallPropertiesWithRequired2Validator<F> as validator::Validate<F>>::collect_errors  (src/keywords/properties.rs:459-518)
+          recurses at  src/keywords/properties.rs:486  node.collect_errors(&value, &instance_path, tracker, ctx, errors)
+          recurses at  src/keywords/properties.rs:514  node.collect_errors(&prop, &instance_path, tracker, ctx, errors)
+      (+30 more functions in the json)
+          in callee    validator::ValidationContext::enter  src/validator.rs:319  self.validating.len() > SCANNED_GUARD_ENTRIES
+          in callee    validator::ValidationContext::enter  src/validator.rs:320  self.validating.len() > COUNTED_GUARD_FLOOR
+          in callee    validator::ValidationContext::enter  src/validator.rs:328  self.validating.len() > SCANNED_GUARD_ENTRIES
+          in callee    validator::ValidationContext::exit  src/validator.rs:420  self.validating.len() >= COUNTED_GUARD_FLOOR
+          in callee    validator::ValidationContext::finish_errors_visit  src/validator.rs:541  self.lowest_entangled >= self.validating.len()
+          in callee    validator::ValidationContext::finish_errors_visit  src/validator.rs:545  self.ref_visits.wrapping_sub(visit.visit) >= MEMO_MIN_VISITS
+          in callee    <keywords::min_length::LengthRangeValidator as validator::Validate<F>>::collect_errors  src/keywords/min_length.rs:132  length < self.minimum
+          in callee    <keywords::min_length::LengthRangeValidator as validator::Validate<F>>::collect_errors  src/keywords/min_length.rs:135  length > self.maximum
+          (+31 more callee conditions in the json)
+  #19 [A: child-passing traversal]
+      evidence: <node::PendingSchemaNode<F> as validator::Validate<F>>::validate passes a part of its argument to <node::SchemaNode<F> as validator::Validate<F>>::validate
+      trigger (input-taking entry): <node::PendingSchemaNode<F> as validator::Validate<F>>::validate
+      <node::PendingSchemaNode<F> as validator::Validate<F>>::validate  (src/node.rs:418-453)
+          recurses at  src/node.rs:426  node.validate(instance, location, tracker, ctx)
+          recurses at  src/node.rs:440  target .materialize() .validate(instance, location, tracker, ctx)
+          recurses at  src/node.rs:447  target .materialize() .validate(instance, location, tracker, ctx)
+      <keywords::required::CheckedBySiblingValidator<F> as validator::Validate<F>>::validate  (src/keywords/required.rs:87-95)
+          recurses at  src/keywords/required.rs:94  self.inner.validate(instance, location, tracker, ctx)
+      <keywords::required::EveryDeclaredRequiredValidator<F> as validator::Validate<F>>::validate  (src/keywords/required.rs:36-44)
+          recurses at  src/keywords/required.rs:43  self.inner.validate(instance, location, tracker, ctx)
+      <keywords::ref_::RefValidator<F> as validator::Validate<F>>::validate  (src/keywords/ref_.rs:41-51)
+          recurses at  src/keywords/ref_.rs:49  self.inner .validate(instance, location, Some(&child_tracker), ctx)
+      <keywords::property_names::PropertyNamesObjectValidator<F> as validator::Validate<F>>::validate::{closure#0}  (src/keywords/property_names.rs:60-65)
+          recurses at  src/keywords/property_names.rs:61  self.node.validate(&node, location, tracker, ctx)
+      <keywords::property_names::PropertyNamesObjectValidator<F> as validator::Validate<F>>::validate  (src/keywords/property_names.rs:51-75)
+      <keywords::properties::BigPropertiesValidator<F> as validator::Validate<F>>::validate  (src/keywords/properties.rs:630-645)
+          recurses at  src/keywords/properties.rs:640  node.validate(&value, &location.push(name.as_ref()), tracker, ctx)
+      <keywords::properties::SmallPropertiesWithRequired2Validator<F> as validator::Validate<F>>::validate  (src/keywords/properties.rs:407-457)
+          recurses at  src/keywords/properties.rs:432  node.validate(&value, &location.push(name), tracker, ctx)
+          recurses at  src/keywords/properties.rs:452  node.validate(&prop, &location.push(name.as_str()), tracker, ctx)
+      (+28 more functions in the json)
+          in callee    validator::ValidationContext::enter  src/validator.rs:319  self.validating.len() > SCANNED_GUARD_ENTRIES
+          in callee    validator::ValidationContext::enter  src/validator.rs:320  self.validating.len() > COUNTED_GUARD_FLOOR
+          in callee    validator::ValidationContext::enter  src/validator.rs:328  self.validating.len() > SCANNED_GUARD_ENTRIES
+          in callee    validator::ValidationContext::exit  src/validator.rs:420  self.validating.len() >= COUNTED_GUARD_FLOOR
+          in callee    validator::ValidationContext::finish_errors_visit  src/validator.rs:541  self.lowest_entangled >= self.validating.len()
+          in callee    validator::ValidationContext::finish_errors_visit  src/validator.rs:545  self.ref_visits.wrapping_sub(visit.visit) >= MEMO_MIN_VISITS
+          in callee    <keywords::additional_items::AdditionalItemsBooleanValidator as validator::Validate<F>>::validate  src/keywords/additional_items.rs:139  array.len() > self.items_count
+          in callee    <keywords::contains::MinContainsValidator<F> as validator::Validate<F>>::validate  src/keywords/contains.rs:275  matches >= self.min_contains
+          (+41 more callee conditions in the json)
+  #20 [A: child-passing traversal]
+      evidence: canonical::refold::each::{closure#0} passes a part of its argument to canonical::refold::folded
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::refold::through_targets -> canonical::refold::Settled::of -> canonical::refold::settle -> canonical::refold::folded -> canonical::refold::each -> canonical::refold::each::{closure#0}
+      canonical::refold::each::{closure#0}  (src/canonical/refold.rs:357-357)
+          recurses at  src/canonical/refold.rs:357  folded(branch, definitions, ctx, plain)
+      canonical::refold::each  (src/canonical/refold.rs:349-359)
+      canonical::refold::folded::{closure#10}  (src/canonical/refold.rs:322-322)
+          recurses at  src/canonical/refold.rs:322  folded(schema, definitions, ctx, plain)
+      canonical::refold::folded::{closure#9}::{closure#0}  (src/canonical/refold.rs:307-309)
+          recurses at  src/canonical/refold.rs:308  folded(schema, definitions, ctx, plain)
+      canonical::refold::folded::{closure#9}  (src/canonical/refold.rs:304-312)
+      canonical::refold::folded::{closure#6}  (src/canonical/refold.rs:280-284)
+          recurses at  src/canonical/refold.rs:281  folded(&facet.schema, definitions, ctx, plain)
+      canonical::refold::folded::{closure#5}  (src/canonical/refold.rs:276-276)
+          recurses at  src/canonical/refold.rs:276  folded(schema, definitions, ctx, plain)
+      canonical::refold::folded  (src/canonical/refold.rs:217-347)
+          recurses at  src/canonical/refold.rs:258  folded(inner, definitions, ctx, plain)
+          recurses at  src/canonical/refold.rs:225  each(branches.as_slice(), definitions, ctx, plain)
+          recurses at  src/canonical/refold.rs:238  each(branches.as_slice(), definitions, ctx, plain)
+          recurses at  src/canonical/refold.rs:245  each(branches, definitions, ctx, plain)
+          recurses at  src/canonical/refold.rs:272  each(&leaf.prefix, definitions, ctx, plain)
+          recurses at  src/canonical/refold.rs:317  entries(&leaf.properties)
+          recurses at  src/canonical/refold.rs:318  entries(&leaf.pattern_properties)
+          in callee    canonical::algebra::union  src/canonical/algebra.rs:1277  objects.len() <= OBJECT_BRANCH_LIMIT
+          in callee    canonical::algebra::union  src/canonical/algebra.rs:1644  all_of_branches_held(&out) < held
+  #21 [A: child-passing traversal]
+      evidence: node::SchemaNode::<F>::evaluate_with_absorbed passes a part of its argument to node::SchemaNode::<F>::push_subschemas
+      trigger (input-taking entry): <node::SchemaNode<F> as validator::Validate<F>>::evaluate_with_location -> node::SchemaNode::<F>::evaluate_at -> node::SchemaNode::<F>::evaluate_with_absorbed
+      node::SchemaNode::<F>::evaluate_with_absorbed  (src/node.rs:780-828)
+          recurses at  src/node.rs:801  Self::push_subschemas( instance, location, instance_loc, tracker, metadata_before .iter() .zip(before) .map(|(m, v)| ...
+          recurses at  src/node.rs:814  Self::push_subschemas( instance, location, instance_loc, tracker, metadata_after .iter() .zip(after) .map(|(m, v)| m....
+      <keywords::properties::SmallPropertiesWithRequired2Validator<F> as validator::Validate<F>>::evaluate_units  (src/keywords/properties.rs:525-601)
+          recurses at  src/keywords/properties.rs:573  node.evaluate_instance_below(&value, &path, tracker, ctx)
+          recurses at  src/keywords/properties.rs:584  node.evaluate_instance_below(&prop, &path, tracker, ctx)
+      <keywords::if_::IfThenElseValidator<F> as validator::Validate<F>>::evaluate_units  (src/keywords/if_.rs:346-368)
+          recurses at  src/keywords/if_.rs:355  evaluate_conditional( &Conditional { condition: (&self.schema, &self.if_site), then: Some((&self.then_schema, &self.t...
+      <keywords::if_::IfElseValidator<F> as validator::Validate<F>>::evaluate_units  (src/keywords/if_.rs:240-262)
+          recurses at  src/keywords/if_.rs:249  evaluate_conditional( &Conditional { condition: (&self.schema, &self.if_site), then: None, otherwise: Some((&self.els...
+      keywords::if_::evaluate_conditional  (src/keywords/if_.rs:24-73)
+          recurses at  src/keywords/if_.rs:34  condition.evaluate_instance_at(instance, location, instance_location, tracker, ctx)
+          recurses at  src/keywords/if_.rs:59  schema.evaluate_instance_at(instance, location, instance_location, tracker, ctx)
+      <keywords::if_::IfThenValidator<F> as validator::Validate<F>>::evaluate_units  (src/keywords/if_.rs:145-167)
+          recurses at  src/keywords/if_.rs:154  evaluate_conditional( &Conditional { condition: (&self.schema, &self.if_site), then: Some((&self.then_schema, &self.t...
+      <keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyFalseValidator<M, R, F> as validator::Validate<F>>::evaluate_units  (src/keywords/additional_properties.rs:1760-1815)
+          recurses at  src/keywords/additional_properties.rs:1779  node.evaluate_instance_below(&value, &path, tracker, ctx)
+          recurses at  src/keywords/additional_properties.rs:1795  node.evaluate_instance_below(&value, &path, tracker, ctx)
+          recurses at  src/keywords/additional_properties.rs:1806  node.evaluate_instance_below(&value, &path, tracker, ctx)
+      <keywords::additional_properties::AdditionalPropertiesWithPatternsNotEmptyValidator<M, R, F> as validator::Validate<F>>::evaluate_units  (src/keywords/additional_properties.rs:1475-1540)
+          recurses at  src/keywords/additional_properties.rs:1494  node.evaluate_instance_below(&value, &path, tracker, ctx)
+          recurses at  src/keywords/additional_properties.rs:1510  node.evaluate_instance_below(&value, &path, tracker, ctx)
+          recurses at  src/keywords/additional_properties.rs:1521  node.evaluate_instance_below(&value, &path, tracker, ctx)
+          recurses at  src/keywords/additional_properties.rs:1526  self .node .evaluate_instance_below(&value, &path, tracker, ctx)
+      (+48 more functions in the json)
+          in callee    <evaluation::OutputUnitChildren<'a> as std::iter::Iterator>::next  src/evaluation.rs:1546  item + 1 < run.count
+          in callee    <evaluation::ErrorIter<'a> as std::iter::Iterator>::next  src/evaluation.rs:1973  idx < node.errors.len()
+          in callee    properties::scan_members  src/properties.rs:100  members <= properties.saturating_mul(F::MEMBERS_PER_PROPERTY)
+          in callee    properties::KeyHead::of  src/properties.rs:154  len >= 8
+          in callee    properties::KeyHead::of  src/properties.rs:156  len >= 4
+          in callee    properties::KeyHead::of  src/properties.rs:161  u64::from(*byte) << (index * 8)
+          in callee    properties::PropertyName::matches  src/properties.rs:198  head.len <= KeyHead::INLINE_BYTES
+          in callee    keywords::additional_properties::ObjectUnits::pattern  src/keywords/additional_properties.rs:114  self.patterns.len() <= index
+          (+15 more callee conditions in the json)
+  #22 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): options::ValidationOptions::<'_, std::sync::Arc<(dyn referencing::Retrieve + 'static)>, F>::bundle -> bundler::bundle_with_options -> bundler::bundle_from_registry -> bundler::walk
+      bundler::walk  (src/bundler.rs:132-184)
+          recurses at  src/bundler.rs:163  walk( &embedded, root_draft, inner_draft, &inner_resolver, defs, visited, )
+          recurses at  src/bundler.rs:180  walk(subresource, root_draft, draft, &resolver, defs, visited)
+  #23 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <canonical::json::CanonicalValue<'_> as serde::Serialize>::serialize
+      <canonical::json::CanonicalValue<'_> as serde::Serialize>::serialize  (src/canonical/json.rs:477-532)
+          recurses at  src/canonical/json.rs:520  output.serialize_entry( entry.key, &CanonicalValue::new( entry.value, self.recursion_depth + 1, self.scratch_pool, ), )
+          in callee    canonical::json::ObjectEntryScratch::<'value, 'pool>::with_capacity  src/canonical/json.rs:171  entries.capacity() < capacity
+  #24 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <canonical::ir::raw::RawJson as std::hash::Hash>::hash -> canonical::ir::raw::hash_value
+      canonical::ir::raw::hash_value  (src/canonical/ir/raw.rs:93-133)
+          recurses at  src/canonical/ir/raw.rs:121  hash_value(item, state)
+          recurses at  src/canonical/ir/raw.rs:129  hash_value(item, state)
+  #25 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <std::sync::Arc<R> as regex::RegexEngine>::is_match
+      <std::sync::Arc<R> as regex::RegexEngine>::is_match  (src/regex.rs:114-116)
+          recurses at  src/regex.rs:115  (**self).is_match(text)
+      <regex::AllMatch as regex::RegexEngine>::is_match  (src/regex.rs:188-199)
+          recurses at  src/regex.rs:191  sequence.is_match(text)
+          recurses at  src/regex.rs:192  RegexEngine::is_match(&**regex, text)
+      <regex::Compiled<R> as regex::RegexEngine>::is_match  (src/regex.rs:91-96)
+          recurses at  src/regex.rs:94  regex.is_match(text)
+  #26 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <keywords::additional_properties::AdditionalPropertiesValidator<F> as validator::Validate<F>>::validate -> <error::ErrorIterator<'a> as std::iter::Iterator>::next
+      <error::ErrorIterator<'a> as std::iter::Iterator>::next  (src/error.rs:229-231)
+          recurses at  src/error.rs:230  self.iter.as_mut().next()
+          in callee    <evaluation::OutputUnitChildren<'a> as std::iter::Iterator>::next  src/evaluation.rs:1546  item + 1 < run.count
+          in callee    <evaluation::ErrorIter<'a> as std::iter::Iterator>::next  src/evaluation.rs:1973  idx < node.errors.len()
+  #27 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <keywords::format::EmailValidator as validator::Validate<F>>::is_valid -> keywords::format::is_valid_email -> keywords::format::is_valid_email_impl
+      keywords::format::is_valid_email_impl  (src/keywords/format.rs:523-566)
+          recurses at  src/keywords/format.rs:534  is_valid_email_impl( &format!("\"a\"@{domain}"), is_valid_hostname_impl, options, allow_non_ascii_local_part, )
+  #28 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::refold::through_targets -> canonical::refold::Settled::of -> canonical::refold::settle -> canonical::refold::folded -> canonical::algebra::object_leaf -> canonical::algebra::object_leaf::{closure#0} -> canonical::algebra::accepts_key -> canonical::algebra::accepts_key::{closure#2}
+      canonical::algebra::accepts_key::{closure#2}  (src/canonical/algebra.rs:4684-4684)
+          recurses at  src/canonical/algebra.rs:4684  accepts_key(branch, key, ctx)
+      canonical::algebra::accepts_key::{closure#1}  (src/canonical/algebra.rs:4678-4678)
+          recurses at  src/canonical/algebra.rs:4678  accepts_key(branch, key, ctx)
+      canonical::algebra::accepts_key  (src/canonical/algebra.rs:4657-4703)
+  #29 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <canonical::ir::NonEmpty<T> as std::cmp::Ord>::cmp -> <canonical::ir::raw::RawJson as std::cmp::Ord>::cmp -> canonical::ir::raw::compare_values -> canonical::ir::raw::compare_values::{closure#0}
+      canonical::ir::raw::compare_values::{closure#0}  (src/canonical/ir/raw.rs:163-163)
+          recurses at  src/canonical/ir/raw.rs:163  compare_values(left_value, right_value)
+      canonical::ir::raw::compare_values  (src/canonical/ir/raw.rs:135-172)
+          recurses at  src/canonical/ir/raw.rs:152  compare_values(left, right)
+  #30 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::algebra::one_of
+      canonical::algebra::one_of  (src/canonical/algebra.rs:613-695)
+          recurses at  src/canonical/algebra.rs:647  one_of(singles, definitions, finished, pending, ctx)
+          in callee    canonical::algebra::partition_by_multiplicity  src/canonical/algebra.rs:592  start < branches.len()
+          in callee    canonical::algebra::partition_by_multiplicity  src/canonical/algebra.rs:594  end < branches.len()
+          in callee    canonical::algebra::partition_by_multiplicity  src/canonical/algebra.rs:597  end - start >= 2
+          in callee    canonical::algebra::union  src/canonical/algebra.rs:1277  objects.len() <= OBJECT_BRANCH_LIMIT
+          in callee    canonical::algebra::union  src/canonical/algebra.rs:1644  all_of_branches_held(&out) < held
+  #31 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::emptiness::fold_definitions -> canonical::emptiness::unconstrained_members -> canonical::emptiness::unconstrained_members::{closure#0} -> canonical::emptiness::names_only -> canonical::emptiness::names_only::{closure#0}
+      canonical::emptiness::names_only::{closure#0}  (src/canonical/emptiness.rs:612-612)
+          recurses at  src/canonical/emptiness.rs:612  names_only(branch, members)
+      canonical::emptiness::names_only  (src/canonical/emptiness.rs:606-629)
+  #32 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::parse::degrade_unevaluated -> canonical::parse::split_conditionals -> canonical::parse::applied_conditionals -> canonical::parse::hoistable -> canonical::parse::hoistable::{closure#1}
+      canonical::parse::hoistable::{closure#1}  (src/canonical/parse.rs:2266-2266)
+          recurses at  src/canonical/parse.rs:2266  hoistable(subresource, scoped, draft)
+      canonical::parse::hoistable  (src/canonical/parse.rs:2256-2267)
+  #33 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::parse::degrade_unevaluated -> canonical::parse::split_conditionals -> canonical::parse::sibling_property_cover
+      canonical::parse::sibling_property_cover  (src/canonical/parse.rs:3348-3372)
+          recurses at  src/canonical/parse.rs:3356  fold_referenced_property_cover(reference, ctx, resolver, walk, &mut cover)
+          recurses at  src/canonical/parse.rs:3363  property_cover(branch, ctx, resolver, walk, &mut cover)
+          recurses at  src/canonical/parse.rs:3368  alternative_property_cover(map, ctx, resolver, walk, &mut cover)
+      canonical::parse::fold_referenced_property_cover::{closure#0}  (src/canonical/parse.rs:3161-3163)
+          recurses at  src/canonical/parse.rs:3162  property_cover_in_scope(map, ctx, resolver, walk, cover)
+      canonical::parse::fold_referenced_property_cover  (src/canonical/parse.rs:3154-3164)
+      canonical::parse::agreed_property_cover::{closure#0}  (src/canonical/parse.rs:3108-3123)
+          recurses at  src/canonical/parse.rs:3112  property_cover(branch, ctx, resolver, walk, &mut reached)
+      canonical::parse::agreed_property_cover  (src/canonical/parse.rs:3100-3126)
+          recurses at  src/canonical/parse.rs:3108  (|| { let mut agreed: Option<PropertyCover> = None; for branch in branches { let mut reached = PropertyCover::default...
+      canonical::parse::alternative_property_cover  (src/canonical/parse.rs:3131-3149)
+          recurses at  src/canonical/parse.rs:3142  agreed_property_cover(branches, ctx, resolver, walk)
+      canonical::parse::property_cover_in_scope  (src/canonical/parse.rs:3052-3096)
+          recurses at  src/canonical/parse.rs:3070  sibling_property_cover(map, ctx, resolver, walk)
+          recurses at  src/canonical/parse.rs:3084  property_cover(branch, ctx, resolver, walk, cover)
+          recurses at  src/canonical/parse.rs:3090  fold_referenced_property_cover(reference, ctx, resolver, walk, cover)
+          recurses at  src/canonical/parse.rs:3095  alternative_property_cover(map, ctx, resolver, walk, cover)
+      canonical::parse::property_cover  (src/canonical/parse.rs:3031-3048)
+          recurses at  src/canonical/parse.rs:3047  property_cover_in_scope(map, ctx, &resolver, walk, cover)
+          in callee    canonical::parse::fold_reference  src/canonical/parse.rs:3005  walk.budget.checked_sub(1)
+  #34 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::parse::degrade_unevaluated -> canonical::parse::split_conditionals -> canonical::parse::sibling_item_cover
+      canonical::parse::sibling_item_cover  (src/canonical/parse.rs:3376-3402)
+          recurses at  src/canonical/parse.rs:3386  fold_referenced_item_cover(reference, draft, ctx, resolver, walk, &mut cover)
+          recurses at  src/canonical/parse.rs:3393  item_cover(branch, draft, ctx, resolver, walk, &mut cover)
+          recurses at  src/canonical/parse.rs:3398  alternative_item_cover(map, draft, ctx, resolver, walk, &mut cover)
+      canonical::parse::fold_referenced_item_cover::{closure#0}  (src/canonical/parse.rs:3339-3341)
+          recurses at  src/canonical/parse.rs:3340  item_cover_in_scope(map, draft, ctx, resolver, walk, cover)
+      canonical::parse::fold_referenced_item_cover  (src/canonical/parse.rs:3331-3342)
+      canonical::parse::agreed_item_cover::{closure#0}  (src/canonical/parse.rs:3289-3303)
+          recurses at  src/canonical/parse.rs:3293  item_cover(branch, draft, ctx, resolver, walk, &mut reached)
+      canonical::parse::agreed_item_cover  (src/canonical/parse.rs:3280-3306)
+          recurses at  src/canonical/parse.rs:3289  (|| { let mut agreed: Option<ItemCover> = None; for branch in branches { let mut reached = ItemCover::default(); let ...
+      canonical::parse::alternative_item_cover  (src/canonical/parse.rs:3309-3328)
+          recurses at  src/canonical/parse.rs:3321  agreed_item_cover(branches, draft, ctx, resolver, walk)
+      canonical::parse::item_cover_in_scope  (src/canonical/parse.rs:3218-3277)
+          recurses at  src/canonical/parse.rs:3235  sibling_item_cover(map, draft, ctx, resolver, walk)
+          recurses at  src/canonical/parse.rs:3265  item_cover(branch, draft, ctx, resolver, walk, cover)
+          recurses at  src/canonical/parse.rs:3271  fold_referenced_item_cover(reference, draft, ctx, resolver, walk, cover)
+          recurses at  src/canonical/parse.rs:3276  alternative_item_cover(map, draft, ctx, resolver, walk, cover)
+      canonical::parse::item_cover  (src/canonical/parse.rs:3199-3215)
+          recurses at  src/canonical/parse.rs:3214  item_cover_in_scope(map, draft, ctx, &resolver, walk, cover)
+          in callee    canonical::parse::fold_reference  src/canonical/parse.rs:3005  walk.budget.checked_sub(1)
+  #35 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::parse::degrade_unevaluated -> canonical::parse::split_conditionals -> canonical::parse::applied_conditionals -> canonical::parse::branch_conditionals
+      canonical::parse::branch_conditionals  (src/canonical/parse.rs:2483-2501)
+          recurses at  src/canonical/parse.rs:2500  applied_conditionals(map, ctx, &resolver, walk, scoped, base, false, skipped, out)
+      canonical::parse::applied_conditionals::{closure#4}  (src/canonical/parse.rs:2471-2474)
+          recurses at  src/canonical/parse.rs:2473  applied_conditionals(map, ctx, target, walk, scoped, base, false, skipped, out)
+      canonical::parse::applied_conditionals  (src/canonical/parse.rs:2351-2480)
+          recurses at  src/canonical/parse.rs:2463  branch_conditionals(branch, ctx, resolver, walk, scoped, base, skipped, out)
+          in callee    canonical::parse::fold_reference  src/canonical/parse.rs:3005  walk.budget.checked_sub(1)
+  #36 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::parse::degrade_unevaluated -> canonical::parse::split_conditionals -> canonical::parse::expand_cases
+      canonical::parse::expand_cases  (src/canonical/parse.rs:2549-2775)
+          recurses at  src/canonical/parse.rs:2578  expand_cases( absent, pending.clone(), ctx, resolver, walk, base, skipped, out, )
+          recurses at  src/canonical/parse.rs:2599  expand_cases(held, nested, ctx, resolver, walk, base, skipped, out)
+          recurses at  src/canonical/parse.rs:2618  expand_cases(passed, nested, ctx, resolver, walk, base, skipped, out)
+          recurses at  src/canonical/parse.rs:2627  expand_cases(failed, nested, ctx, resolver, walk, base, skipped, out)
+          recurses at  src/canonical/parse.rs:2700  expand_cases(passed, nested, ctx, resolver, walk, base, skipped, out)
+          recurses at  src/canonical/parse.rs:2712  expand_cases(failed, nested, ctx, resolver, walk, base, skipped, out)
+          recurses at  src/canonical/parse.rs:2724  expand_cases(other, nested, ctx, resolver, walk, base, skipped, out)
+          recurses at  src/canonical/parse.rs:2767  expand_cases(passed, nested, ctx, resolver, walk, base, skipped, out)
+          condition    src/canonical/parse.rs:2560  out.len() >= CONDITIONAL_CASE_BUDGET
+          condition    src/canonical/parse.rs:2569  case.len() > CASE_SUBSCHEMA_BUDGET
+          condition    src/canonical/parse.rs:2753  1 << count
+  #37 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::parse::resolve_recursive_reference -> canonical::parse::reference_to_definition -> canonical::parse::dynamic_scope_digest -> canonical::parse::dynamic_anchor_digest -> canonical::parse::resource_dynamic_anchor_names
+      canonical::parse::resource_dynamic_anchor_names  (src/canonical/parse.rs:965-978)
+          recurses at  src/canonical/parse.rs:975  resource_dynamic_anchor_names(subresource, draft, names)
+  #38 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::parse::parse -> canonical::parse::parse_capturing -> canonical::parse::parse_once -> canonical::parse::parse_schema_in_scope -> canonical::parse::parse_prefix
+      canonical::parse::parse_prefix  (src/canonical/parse.rs:4066-4080)
+          recurses at  src/canonical/parse.rs:4074  parse_schema(schema, ctx, false, resolver, state)
+      canonical::parse::resolve_dynamic_reference  (src/canonical/parse.rs:3616-3626)
+          recurses at  src/canonical/parse.rs:3625  reference_to_definition(reference, location.as_str(), resolved, ctx, state)
+      canonical::parse::resolve_reference  (src/canonical/parse.rs:3602-3612)
+          recurses at  src/canonical/parse.rs:3611  reference_to_definition(reference, location.as_str(), resolved, ctx, state)
+      canonical::parse::ensure_definition  (src/canonical/parse.rs:3771-3819)
+          recurses at  src/canonical/parse.rs:3801  parse_schema_in_scope(target, ctx, false, resolver, state)
+      canonical::parse::reference_to_definition  (src/canonical/parse.rs:3632-3698)
+          recurses at  src/canonical/parse.rs:3669  ensure_definition(&raw_key, target, ctx, &target_resolver, &env, state)
+      canonical::parse::resolve_recursive_reference  (src/canonical/parse.rs:3591-3600)
+          recurses at  src/canonical/parse.rs:3599  reference_to_definition("#", location.as_str(), resolved, ctx, state)
+      canonical::parse::parse_schema_in_scope::{closure#3}  (src/canonical/parse.rs:1179-1179)
+          recurses at  src/canonical/parse.rs:1179  parse_schema(&siblings, ctx, is_root, resolver, state)
+      canonical::parse::parse_schema_in_scope::{closure#2}  (src/canonical/parse.rs:1101-1101)
+          recurses at  src/canonical/parse.rs:1101  parse_schema_in_scope(&degraded, ctx, is_root, resolver, state)
+      (+2 more functions in the json)
+          in callee    canonical::algebra::union  src/canonical/algebra.rs:1277  objects.len() <= OBJECT_BRANCH_LIMIT
+          in callee    canonical::algebra::union  src/canonical/algebra.rs:1644  all_of_branches_held(&out) < held
+          in callee    canonical::ir::constructors::canonicalize_value_set  src/canonical/ir/constructors.rs:36  type_set.len() >= 2
+  #39 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): options::ValidationOptions::<'_, std::sync::Arc<(dyn referencing::Retrieve + 'static)>, F>::build -> compiler::build_validator -> compiler::validate_schema -> compiler::collect_nested_dialects
+      compiler::collect_nested_dialects  (src/compiler.rs:1653-1667)
+          recurses at  src/compiler.rs:1664  collect_nested_dialects(subschema_draft, meta_draft, subschema, nested)
+  #40 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): options::ValidationOptions::<'_, std::sync::Arc<(dyn referencing::Retrieve + 'static)>, F>::build -> compiler::build_validator -> compiler::validate_schema -> compiler::without_nested_dialects -> compiler::without_nested_dialects::{closure#2}
+      compiler::without_nested_dialects::{closure#2}  (src/compiler.rs:1698-1700)
+          recurses at  src/compiler.rs:1699  without_nested_dialects(child, nested, &location.join(idx), replaced)
+      compiler::without_nested_dialects::{closure#1}  (src/compiler.rs:1687-1691)
+          recurses at  src/compiler.rs:1689  without_nested_dialects(child, nested, &location.join(key), replaced)
+      compiler::without_nested_dialects  (src/compiler.rs:1671-1705)
+  #41 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): options::ValidationOptions::<'_, std::sync::Arc<(dyn referencing::Retrieve + 'static)>, F>::build -> compiler::build_validator -> compiler::validate_schema
+      compiler::validate_schema  (src/compiler.rs:1585-1618)
+          recurses at  src/compiler.rs:1614  validate_schema(draft, contents)
+  #42 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::options::PreparedDocument::<'_>::reduce::{closure#2} -> canonical::options::pointer_to -> canonical::options::pointer_to::{closure#0}
+      canonical::options::pointer_to::{closure#0}  (src/canonical/options.rs:521-531)
+          recurses at  src/canonical/options.rs:525  pointer_to(child, pointer, address)
+      canonical::options::pointer_to  (src/canonical/options.rs:516-546)
+          recurses at  src/canonical/options.rs:533  children(Box::new(map.iter().map(|(key, child)| { let mut segment = String::new(); referencing::write_escaped_str(&mu...
+          recurses at  src/canonical/options.rs:538  children(Box::new( items .iter() .enumerate() .map(|(index, child)| (index.to_string(), child)), ))
+  #43 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): canonical::options::PreparedDocument::<'_>::canonicalize_at -> canonical::options::PreparedDocument::<'_>::reduce -> canonical::refold::through_targets -> canonical::refold::Settled::of -> canonical::refold::settle -> canonical::refold::folded -> canonical::refold::folded::{closure#0} -> canonical::refold::names_a_body -> canonical::refold::names_a_body::{closure#0}
+      canonical::refold::names_a_body::{closure#0}  (src/canonical/refold.rs:364-364)
+          recurses at  src/canonical/refold.rs:364  names_a_body(branch, ctx)
+      canonical::refold::names_a_body  (src/canonical/refold.rs:362-367)
+  #44 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): options::ValidationOptions::<'_, std::sync::Arc<(dyn referencing::Retrieve + 'static)>, F>::build -> compiler::build_validator -> compiler::build_validator_with_registry -> compiler::compile_validator -> compiler::compile_root -> compiler::compile_with_internal -> compiler::compile_without_cache -> keywords::ref_::compile_ref -> keywords::ref_::compile_impl -> keywords::ref_::compile_reference_validator -> keywords::ref_::named_target_base -> compiler::Context::<'a, F>::anchor_location -> compiler::Context::<'a, F>::anchor_location::{closure#0} -> compiler::index_anchors
+      compiler::index_anchors  (src/compiler.rs:1710-1741)
+          recurses at  src/compiler.rs:1728  index_anchors(child, path, index)
+          recurses at  src/compiler.rs:1735  index_anchors(child, path, index)
+  #45 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): options::ValidationOptions::<'_, std::sync::Arc<(dyn referencing::Retrieve + 'static)>, F>::build -> compiler::build_validator -> compiler::build_validator_with_registry -> compiler::compile_validator -> compiler::compile_root -> compiler::compile_with_internal -> compiler::compile_without_cache -> keywords::ref_::compile_ref -> keywords::ref_::compile_impl -> keywords::ref_::compile_reference_validator -> keywords::ref_::compile_reference_validator::{closure#1}
+      keywords::ref_::compile_reference_validator::{closure#1}  (src/keywords/ref_.rs:389-391)
+          recurses at  src/keywords/ref_.rs:390  compiler::compile_with_identity(&inner_ctx, resource_ref, &identity)
+      keywords::ref_::compile_reference_validator  (src/keywords/ref_.rs:290-403)
+      keywords::ref_::compile_impl  (src/keywords/ref_.rs:490-501)
+          recurses at  src/keywords/ref_.rs:497  compile_reference_validator(ctx, parent, reference, keyword)
+      keywords::ref_::compile_ref  (src/keywords/ref_.rs:513-519)
+          recurses at  src/keywords/ref_.rs:518  compile_impl(ctx, parent, schema, "$ref")
+      compiler::compile  (src/compiler.rs:1744-1750)
+          recurses at  src/compiler.rs:1749  compile_with_internal(&ctx, resource, None)
+      keywords::items::FusedItems::<F>::compile  (src/keywords/items.rs:648-673)
+          recurses at  src/keywords/items.rs:670  compiler::compile(&ctx, ctx.as_resource_ref(items))
+      keywords::items::ArrayShapeValidator::compile  (src/keywords/items.rs:699-723)
+          recurses at  src/keywords/items.rs:704  FusedItems::compile(ctx, items)
+      compiler::compile_without_cache  (src/compiler.rs:1851-1944)
+          recurses at  src/compiler.rs:1871  keywords::ref_::compile_ref(ctx, schema, reference)
+          recurses at  src/compiler.rs:1894  keywords::items::ArrayShapeValidator::compile(ctx, schema, value)
+      (+2 more functions in the json)
+          in callee    compiler::Context::<'a, F>::defers_ref_target  src/compiler.rs:1262  self.shared.nested_ref_compilations.get() >= MAX_NESTED_REF_COMPILATIONS
+  #46 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): options::ValidationOptions::<'_, std::sync::Arc<(dyn referencing::Retrieve + 'static)>, F>::dereference -> dereferencer::dereference_with_options -> dereferencer::dereference_from_registry -> dereferencer::walk -> dereferencer::walk_keyword -> dereferencer::walk_keyword::{closure#0}
+      dereferencer::walk_keyword::{closure#0}  (src/dereferencer.rs:196-196)
+          recurses at  src/dereferencer.rs:196  walk_keyword(v, subschemas, draft, resolver, visited)
+      dereferencer::walk_keyword  (src/dereferencer.rs:173-200)
+          recurses at  src/dereferencer.rs:181  walk(value, draft, resolver, visited)
+          recurses at  src/dereferencer.rs:189  walk_keyword(v, subschemas, draft, resolver, visited)
+      dereferencer::walk  (src/dereferencer.rs:83-170)
+          recurses at  src/dereferencer.rs:116  walk(contents, inner_draft, &inner_resolver, visited)
+          recurses at  src/dereferencer.rs:139  walk_keyword(v, &subschemas, draft, &resolver, visited)
+          recurses at  src/dereferencer.rs:152  walk_keyword(v, &subschemas, draft, &resolver, visited)
+          recurses at  src/dereferencer.rs:165  walk_keyword(value, &subschemas, draft, &resolver, visited)
+          condition    src/dereferencer.rs:121  obj.len() > 1
+  #47 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <keywords::additional_items::AdditionalItemsObjectValidator<F> as validator::Validate<F>>::evaluate -> node::SchemaNode::<F>::evaluate_instance_below -> evaluation::EvaluationArena::render -> evaluation::InstancePositions::render
+      evaluation::InstancePositions::render  (src/evaluation.rs:324-334)
+          recurses at  src/evaluation.rs:332  self.render(InstancePosition(entry.parent))
+  #48 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <evaluation::ListOutput<'_> as serde::Serialize>::serialize -> evaluation::serialize_list -> evaluation::collect_list_entries
+      evaluation::collect_list_entries  (src/evaluation.rs:1294-1312)
+          recurses at  src/evaluation.rs:1301  collect_list_entries(arena, link, out)
+  #49 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <keywords::all_of::AllOfValidator<F> as validator::Validate<F>>::evaluate_with_location -> node::SchemaNode::<F>::evaluate_instance_at -> paths::evaluation_path -> validator::ValidationContext::evaluation_path -> validator::EvaluationPathCache::evaluation_path -> validator::EvaluationPathCache::prefix_identifier -> validator::EvaluationPathCache::prefix_identifier::{closure#0}
+      validator::EvaluationPathCache::prefix_identifier::{closure#0}  (src/validator.rs:49-49)
+          recurses at  src/validator.rs:49  self.prefix_identifier(parent)
+      validator::EvaluationPathCache::prefix_identifier  (src/validator.rs:43-61)
+  #50 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <paths::Location as std::iter::FromIterator<paths::LocationSegment<'a>>>::from_iter -> <paths::Location as std::iter::FromIterator<paths::LocationSegment<'a>>>::from_iter::inner
+      <paths::Location as std::iter::FromIterator<paths::LocationSegment<'a>>>::from_iter::inner  (src/paths.rs:721-730)
+          recurses at  src/paths.rs:729  inner(path_iter, &location)
+          in callee    <evaluation::OutputUnitChildren<'a> as std::iter::Iterator>::next  src/evaluation.rs:1546  item + 1 < run.count
+          in callee    <evaluation::ErrorIter<'a> as std::iter::Iterator>::next  src/evaluation.rs:1973  idx < node.errors.len()
+  #51 [A: child-passing traversal]
+      evidence: canonical::emit::draft4_key_clauses passes a part of its argument to canonical::emit::draft4_key_clauses
+      trigger (public entry): canonical::schema::CanonicalSchema::to_json_schema -> canonical::emit::to_json_schema -> canonical::emit::emit -> canonical::emit::emit_object -> canonical::emit::draft4_keys -> canonical::emit::draft4_key_clauses
+      canonical::emit::draft4_key_clauses  (src/canonical/emit.rs:836-919)
+          recurses at  src/canonical/emit.rs:891  draft4_key_clauses(branch)
+  #52 [A: child-passing traversal]
+      evidence: canonical::emit::insert_entries::{closure#1} passes a part of its argument to canonical::emit::emit
+      trigger (public entry): canonical::schema::CanonicalSchema::to_json_schema -> canonical::emit::to_json_schema -> canonical::emit::emit -> canonical::emit::emit_object -> canonical::emit::insert_entries -> canonical::emit::insert_entries::{closure#1}
+      canonical::emit::insert_entries::{closure#1}  (src/canonical/emit.rs:709-709)
+          recurses at  src/canonical/emit.rs:709  emit(schema.kind(), draft)
+      canonical::emit::insert_entries::{closure#0}  (src/canonical/emit.rs:701-701)
+          recurses at  src/canonical/emit.rs:701  emit(schema.kind(), draft)
+      canonical::emit::insert_entries  (src/canonical/emit.rs:696-719)
+          recurses at  src/canonical/emit.rs:716  emit(additional.kind(), draft)
+      canonical::emit::insert_fused_map::{closure#3}  (src/canonical/emit.rs:687-687)
+          recurses at  src/canonical/emit.rs:687  emit(schema.kind(), draft)
+      canonical::emit::insert_fused_map::{closure#1}  (src/canonical/emit.rs:674-674)
+          recurses at  src/canonical/emit.rs:674  emit(schema.kind(), draft)
+      canonical::emit::insert_fused_map  (src/canonical/emit.rs:660-693)
+      canonical::emit::emit_every_key_holds  (src/canonical/emit.rs:750-776)
+          recurses at  src/canonical/emit.rs:763  emit(names.kind(), draft)
+      canonical::emit::emit_object::{closure#1}::{closure#1}  (src/canonical/emit.rs:613-615)
+          recurses at  src/canonical/emit.rs:614  emit(&SchemaKind::True, draft)
+      (+10 more functions in the json)
+  #53 [A: child-passing traversal]
+      evidence: canonical::emptiness::inverts passes a part of its argument to canonical::emptiness::inverts
+      trigger (public entry): canonical::schema::CanonicalSchema::intersect -> canonical::schema::CanonicalSchema::combine -> canonical::emptiness::root_inverts_on_an_in_place_cycle -> canonical::emptiness::root_inverts_on_an_in_place_cycle::{closure#1} -> canonical::emptiness::root_inverts_on_an_in_place_cycle::{closure#1}::{closure#0} -> canonical::emptiness::inverts
+      canonical::emptiness::inverts  (src/canonical/emptiness.rs:569-603)
+          recurses at  src/canonical/emptiness.rs:572  inverts(body)
+  #54 [A: child-passing traversal]
+      evidence: canonical::options::resolve_cause passes a part of its argument to canonical::options::resolve_cause
+      trigger (public entry): canonical::options::PreparedDocument::<'_>::unsatisfiable -> canonical::options::PreparedDocument::<'_>::unsatisfiable::{closure#3} -> canonical::options::resolve_reason -> canonical::options::resolve_cause
+      canonical::options::resolve_cause  (src/canonical/options.rs:677-701)
+          recurses at  src/canonical/options.rs:691  resolve_cause(origin, enclosing, enclosing_value, located)
+  #55 [A: child-passing traversal]
+      evidence: canonical::parse::RecordedCause::for_each_node passes a part of its argument to canonical::parse::RecordedCause::for_each_node
+      trigger (public entry): canonical::options::PreparedDocument::<'_>::unsatisfiable -> canonical::parse::RecordedReason::for_each_node -> canonical::parse::RecordedCause::for_each_node
+      canonical::parse::RecordedCause::for_each_node  (src/canonical/parse.rs:368-373)
+          recurses at  src/canonical/parse.rs:371  origin.for_each_node(visit)
+  #56 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): canonical::schema::CanonicalSchema::to_json_schema -> canonical::emit::rebind_document_root -> canonical::emit::rebind_root_pointers
+      canonical::emit::rebind_root_pointers  (src/canonical/emit.rs:210-248)
+          recurses at  src/canonical/emit.rs:244  rebind_root_pointers(child, pointer)
+  #57 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): canonical::options::PreparedDocument::<'_>::unsatisfiable -> canonical::options::settle_nodes
+      canonical::options::settle_nodes  (src/canonical/options.rs:557-596)
+          recurses at  src/canonical/options.rs:586  settle_nodes(child, unsettled, settled, kept, out)
+          recurses at  src/canonical/options.rs:591  settle_nodes(child, unsettled, settled, kept, out)
+  #58 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): canonical::options::PreparedDocument::<'_>::unsatisfiable -> canonical::options::locate_unsatisfiable
+      canonical::options::locate_unsatisfiable  (src/canonical/options.rs:600-647)
+          recurses at  src/canonical/options.rs:632  locate_unsatisfiable(child, pointer, parsed, settled, named, empties, located)
+          recurses at  src/canonical/options.rs:641  locate_unsatisfiable(child, pointer, parsed, settled, named, empties, located)
+  #59 [A: child-passing traversal]
+      evidence: canonical::refold::settled passes a part of its argument to canonical::refold::settled
+      trigger: none (not reachable from the public API)
+      canonical::refold::settled  (src/canonical/refold.rs:163-210)
+          recurses at  src/canonical/refold.rs:166  settled(inner)
+  #60 [B: other recursion (e.g. recursive descent)]
+      trigger: none (not reachable from the public API)
+      keywords::discriminator::Pins::<'a>::collect  (src/keywords/discriminator.rs:219-259)
+          recurses at  src/keywords/discriminator.rs:233  self.collect(&resolver, draft, contents, depth + 1)
+          recurses at  src/keywords/discriminator.rs:255  self.collect(&resolver, draft, item, depth + 1)
+          condition    src/keywords/discriminator.rs:228  depth > MAX_DEPTH
+  #61 [B: other recursion (e.g. recursive descent)]
+      trigger: none (not reachable from the public API)
+      keywords::discriminator::pinned_values  (src/keywords/discriminator.rs:314-345)
+          recurses at  src/keywords/discriminator.rs:328  pinned_values(&resolver, draft, contents, depth + 1)
+          condition    src/keywords/discriminator.rs:323  depth > MAX_DEPTH
+  #62 [B: other recursion (e.g. recursive descent)]
+      trigger: none (not reachable from the public API)
+      keywords::discriminator::exact_values  (src/keywords/discriminator.rs:375-404)
+          recurses at  src/keywords/discriminator.rs:399  exact_values(&resolver, draft, contents, depth + 1)
+          condition    src/keywords/discriminator.rs:384  depth > MAX_DEPTH
+          in callee    keywords::discriminator::pinned_values  src/keywords/discriminator.rs:323  depth > MAX_DEPTH
+  #63 [B: other recursion (e.g. recursive descent)]
+      trigger: none (not reachable from the public API)
+      keywords::discriminator::negated_values  (src/keywords/discriminator.rs:348-372)
+          recurses at  src/keywords/discriminator.rs:362  negated_values(&resolver, draft, contents, depth + 1)
+          condition    src/keywords/discriminator.rs:357  depth > MAX_DEPTH
+          in callee    keywords::discriminator::exact_values  src/keywords/discriminator.rs:384  depth > MAX_DEPTH
+  #64 [B: other recursion (e.g. recursive descent)]
+      trigger: none (not reachable from the public API)
+      keywords::unevaluated_items::compile_one_of  (src/keywords/unevaluated_items.rs:733-762)
+          recurses at  src/keywords/unevaluated_items.rs:752  compile_items_validators(&inner_ctx, parent, false)
+      keywords::unevaluated_items::compile_any_of  (src/keywords/unevaluated_items.rs:702-731)
+          recurses at  src/keywords/unevaluated_items.rs:721  compile_items_validators(&inner_ctx, parent, false)
+      keywords::unevaluated_items::compile_all_of  (src/keywords/unevaluated_items.rs:671-700)
+          recurses at  src/keywords/unevaluated_items.rs:690  compile_items_validators(&inner_ctx, parent, false)
+      keywords::unevaluated_items::compile_branch  (src/keywords/unevaluated_items.rs:611-636)
+          recurses at  src/keywords/unevaluated_items.rs:634  compile_items_validators(&inner_ctx, schema, false)
+      keywords::unevaluated_items::compile_conditional  (src/keywords/unevaluated_items.rs:638-667)
+          recurses at  src/keywords/unevaluated_items.rs:654  compile_items_validators(&if_inner_ctx, if_parent, false)
+          recurses at  src/keywords/unevaluated_items.rs:664  compile_branch(ctx, parent, "then", root)
+          recurses at  src/keywords/unevaluated_items.rs:665  compile_branch(ctx, parent, "else", root)
+      keywords::unevaluated_items::compile_recursive_ref  (src/keywords/unevaluated_items.rs:516-557)
+          recurses at  src/keywords/unevaluated_items.rs:551  compile_pending_items_validators(&ref_ctx, subschema, false)
+      keywords::unevaluated_items::compile_dynamic_ref  (src/keywords/unevaluated_items.rs:477-514)
+          recurses at  src/keywords/unevaluated_items.rs:508  compile_pending_items_validators(&ref_ctx, subschema, false)
+      keywords::unevaluated_items::compile_ref  (src/keywords/unevaluated_items.rs:440-475)
+          recurses at  src/keywords/unevaluated_items.rs:469  compile_pending_items_validators(&ref_ctx, subschema, false)
+      (+2 more functions in the json)
+  #65 [B: other recursion (e.g. recursive descent)]
+      trigger: none (not reachable from the public API)
+      keywords::unevaluated_properties::compile_dependent  (src/keywords/unevaluated_properties.rs:1310-1342)
+          recurses at  src/keywords/unevaluated_properties.rs:1333  compile_property_validators(&inner_ctx, obj, false)
+      keywords::unevaluated_properties::compile_recursive_ref  (src/keywords/unevaluated_properties.rs:1262-1303)
+          recurses at  src/keywords/unevaluated_properties.rs:1297  compile_pending_property_validators(&ref_ctx, subschema, false)
+      keywords::unevaluated_properties::compile_dynamic_ref  (src/keywords/unevaluated_properties.rs:1223-1260)
+          recurses at  src/keywords/unevaluated_properties.rs:1254  compile_pending_property_validators(&ref_ctx, subschema, false)
+      keywords::unevaluated_properties::compile_ref  (src/keywords/unevaluated_properties.rs:1186-1221)
+          recurses at  src/keywords/unevaluated_properties.rs:1215  compile_pending_property_validators(&ref_ctx, subschema, false)
+      keywords::unevaluated_properties::compile_branch  (src/keywords/unevaluated_properties.rs:1124-1149)
+          recurses at  src/keywords/unevaluated_properties.rs:1147  compile_property_validators(&inner_ctx, schema, false)
+      keywords::unevaluated_properties::compile_conditional  (src/keywords/unevaluated_properties.rs:1151-1184)
+          recurses at  src/keywords/unevaluated_properties.rs:1166  compile_property_validators( &if_inner_ctx, if_schema, false, )
+          recurses at  src/keywords/unevaluated_properties.rs:1175  compile_branch(ctx, parent, "then", root)
+          recurses at  src/keywords/unevaluated_properties.rs:1176  compile_branch(ctx, parent, "else", root)
+      keywords::unevaluated_properties::compile_one_of  (src/keywords/unevaluated_properties.rs:1093-1120)
+          recurses at  src/keywords/unevaluated_properties.rs:1114  compile_property_validators(&inner_ctx, obj, false)
+      keywords::unevaluated_properties::compile_any_of  (src/keywords/unevaluated_properties.rs:1064-1091)
+          recurses at  src/keywords/unevaluated_properties.rs:1085  compile_property_validators(&inner_ctx, obj, false)
+      (+3 more functions in the json)

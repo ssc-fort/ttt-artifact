@@ -3,7 +3,7 @@
 > **kind = ported** — payload shape ported from `experiments/YAML/npm/js-yaml/instances/01-nested-flow-sequence`;
 > see `provenance.json`. The later TTT run (`experiments/YAML/npm/yaml/results/ttt-analysis.txt`)
 > independently confirms the matching traversal.
-> Node PoV on `yaml` (eemeli/yaml) via the shared harness (`npm/pov-runner.js`): worker-thread
+> Node PoV on `yaml` (eemeli/yaml) via the shared harness (`ttt/npm/pov-runner.js`): worker-thread
 > watchdog, `generate`/`consume` + escalating loop. Run `node pov/main.js` or
 > `./run-all-povs-npm.sh "npm/yaml/"`.
 

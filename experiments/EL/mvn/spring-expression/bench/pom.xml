@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Spel experiment bench. Depends on the target library + the ttt-analysis artifact (harness).
-  Prerequisite: mvn -q -DskipTests install   (from the repo root)
+  Prerequisite: mvn -q -f ttt/mvn/pom.xml -DskipTests install   (from the repo root)
   Run:          mvn -f experiments/EL/mvn/spring-expression/bench/pom.xml -q compile exec:java \
                     -Dexec.args="20 8000 3 experiments/EL/mvn/spring-expression"
 -->
@@ -10,7 +10,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>anon.experiments</groupId>
+    <groupId>io.github.ssc_fort.experiments</groupId>
     <artifactId>spel-experiment</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
@@ -27,7 +27,7 @@
             <version>7.0.8</version>
         </dependency>
         <dependency>
-            <groupId>anon</groupId>
+            <groupId>io.github.ssc_fort</groupId>
             <artifactId>ttt-analysis</artifactId>
             <version>1.0.0</version>
         </dependency>
@@ -40,7 +40,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.2.0</version>
                 <configuration>
-                    <mainClass>anon.experiments.spel.Bench</mainClass>
+                    <mainClass>io.github.ssc_fort.experiments.spel.Bench</mainClass>
                 </configuration>
             </plugin>
         </plugins>

@@ -1,0 +1,554 @@
+{
+  "target": "Hocon@2.0.4",
+  "backend": "cecil",
+  "analysisMillis": 111,
+  "assemblies": [
+    "Hocon 2.0.4.0"
+  ],
+  "callGraph": {
+    "methods": 677,
+    "edges": 2007
+  },
+  "composites": [
+    {
+      "container": "Hocon.HoconArray",
+      "component": "Hocon.IHoconElement",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Hocon.HoconField",
+      "component": "Hocon.IHoconElement",
+      "intermediate": "Hocon.HoconValue",
+      "field": "_internalValues",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Hocon.HoconField",
+      "component": "Hocon.IHoconElement",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Hocon.HoconLiteral",
+      "component": "Hocon.IHoconElement",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Hocon.HoconMergedObject",
+      "component": "Hocon.HoconObject",
+      "intermediate": null,
+      "field": "Objects",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Hocon.HoconObject",
+      "component": "Hocon.IHoconElement",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Hocon.HoconSubstitution",
+      "component": "Hocon.IHoconElement",
+      "intermediate": "Hocon.HoconValue",
+      "field": "_resolvedValue",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Hocon.HoconSubstitution",
+      "component": "Hocon.IHoconElement",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Hocon.HoconSubstitution",
+      "component": "Hocon.IHoconElement",
+      "intermediate": "Hocon.HoconValue",
+      "field": "_parentsToResolveFor",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Hocon.HoconValue",
+      "component": "Hocon.IHoconElement",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 279,
+  "traversals": [
+    {
+      "method": "\u003CHocon.HoconParser: System.Void ParseObject(Hocon.HoconValue\u0026)\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconParser: System.Void ParseField(Hocon.HoconObject)\u003E",
+      "componentType": "Hocon.HoconObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconParser: Hocon.HoconValue ParseValue(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconParser: Hocon.HoconArray ParsePlusEqualAssignArray(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconParser: Hocon.HoconArray ParseArray(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconRoot: System.Void Flatten(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconArray/\u003C\u003Ec: System.Int32 \u003CGetHashCode\u003Eb__20_0(System.Int32,Hocon.HoconValue)\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconField: Hocon.HoconValue get_Value()\u003E",
+      "componentType": "Hocon.HoconField",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconField: Hocon.HoconType get_Type()\u003E",
+      "componentType": "Hocon.HoconField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconField: System.String get_Raw()\u003E",
+      "componentType": "Hocon.HoconField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconField: Hocon.HoconObject GetObject()\u003E",
+      "componentType": "Hocon.HoconField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconField: System.String GetString()\u003E",
+      "componentType": "Hocon.HoconField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconField: System.Collections.Generic.IList\u00601\u003CHocon.HoconValue\u003E GetArray()\u003E",
+      "componentType": "Hocon.HoconField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: System.Void .ctor(Hocon.IHoconElement,System.Collections.Generic.List\u00601\u003CHocon.HoconObject\u003E)\u003E",
+      "componentType": "Hocon.HoconMergedObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: Hocon.HoconField TraversePath(Hocon.HoconPath)\u003E",
+      "componentType": "Hocon.HoconMergedObject",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: Hocon.HoconField GetOrCreateKey(System.String)\u003E",
+      "componentType": "Hocon.HoconMergedObject",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: System.Void SetField(System.String,Hocon.HoconField)\u003E",
+      "componentType": "Hocon.HoconMergedObject",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: System.Void Merge(Hocon.HoconObject)\u003E",
+      "componentType": "Hocon.HoconMergedObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconObject: Hocon.HoconField get_Item(System.String)\u003E",
+      "componentType": "Hocon.HoconObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconObject: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_Unwrapped()\u003E",
+      "componentType": "Hocon.HoconObject",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconObject: Hocon.HoconField GetField(System.String)\u003E",
+      "componentType": "Hocon.HoconObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconObject: Hocon.HoconField GetField(Hocon.HoconPath)\u003E",
+      "componentType": "Hocon.HoconObject",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconObject: System.Void Merge(Hocon.HoconObject)\u003E",
+      "componentType": "Hocon.HoconObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconObject: System.Void FallbackMerge(Hocon.HoconObject)\u003E",
+      "componentType": "Hocon.HoconObject",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconObject/\u003C\u003Ec: System.Object \u003Cget_Unwrapped\u003Eb__15_1(System.Collections.Generic.KeyValuePair\u00602\u003CSystem.String,Hocon.HoconField\u003E)\u003E",
+      "componentType": "Hocon.HoconField",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconSubstitution: System.String GetString()\u003E",
+      "componentType": "Hocon.HoconSubstitution",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconSubstitution: System.String get_Raw()\u003E",
+      "componentType": "Hocon.HoconSubstitution",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconSubstitution: System.Collections.Generic.IList\u00601\u003CHocon.HoconValue\u003E GetArray()\u003E",
+      "componentType": "Hocon.HoconSubstitution",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconSubstitution: Hocon.HoconObject GetObject()\u003E",
+      "componentType": "Hocon.HoconSubstitution",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.Void .ctor(Hocon.IHoconElement,System.Collections.Generic.IList\u00601\u003CHocon.HoconValue\u003E)\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconValue: Hocon.HoconObject GetObject()\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.String GetString()\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.String get_Raw()\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.Collections.Generic.IList\u00601\u003CHocon.HoconValue\u003E GetArray()\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.Void Add(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.Void AddRange(System.Collections.Generic.IEnumerable\u00601\u003CHocon.IHoconElement\u003E)\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.String ConcatString()\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.String ConcatRawString()\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec: Hocon.HoconObject \u003CGetObject\u003Eb__12_1(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec: System.String \u003CConcatString\u003Eb__26_0(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec: System.String \u003CConcatRawString\u003Eb__27_0(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec: System.Int32 \u003CGetHashCode\u003Eb__34_0(System.Int32,Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec__DisplayClass20_0: System.String \u003CToString\u003Eb__0(Hocon.HoconValue)\u003E",
+      "componentType": "Hocon.HoconValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.Utils: System.Boolean IsSubstitution(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.Utils/\u003C\u003Ec: System.Boolean \u003CIsSubstitution\u003Eb__7_0(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.Utils/\u003C\u003Ec: System.Boolean \u003CIsSubstitution\u003Eb__7_1(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.Utils/\u003C\u003Ec: System.Boolean \u003CIsSubstitution\u003Eb__7_2(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.Utils/\u003C\u003Ec: System.Boolean \u003CIsSubstitution\u003Eb__7_3(Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CHocon.Extensions.HoconElementExtensions: System.Boolean IsMergeable(Hocon.IHoconElement,Hocon.IHoconElement)\u003E",
+      "componentType": "Hocon.IHoconElement",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CHocon.HoconParser: System.Void ParseObject(Hocon.HoconValue\u0026)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconParser: System.Void ParseField(Hocon.HoconObject)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconParser: Hocon.HoconValue ParseValue(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconParser: Hocon.HoconArray ParsePlusEqualAssignArray(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.HoconParser: Hocon.HoconArray ParseArray(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconRoot: System.Void Flatten(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CHocon.HoconField: Hocon.HoconValue get_Value()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconField: Hocon.HoconType get_Type()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconField: System.String get_Raw()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CHocon.HoconField: Hocon.HoconObject GetObject()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconField: System.String GetString()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHocon.HoconField: System.Collections.Generic.IList\u00601\u003CHocon.HoconValue\u003E GetArray()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: System.Void .ctor(Hocon.IHoconElement,System.Collections.Generic.List\u00601\u003CHocon.HoconObject\u003E)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: Hocon.HoconField TraversePath(Hocon.HoconPath)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: Hocon.HoconField GetOrCreateKey(System.String)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: System.Void SetField(System.String,Hocon.HoconField)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHocon.HoconMergedObject: System.Void Merge(Hocon.HoconObject)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconObject: Hocon.HoconField get_Item(System.String)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconObject: Hocon.HoconField GetField(System.String)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.HoconObject: Hocon.HoconField GetField(Hocon.HoconPath)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHocon.HoconObject: System.Void Merge(Hocon.HoconObject)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconSubstitution: System.String GetString()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHocon.HoconSubstitution: System.String get_Raw()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CHocon.HoconSubstitution: System.Collections.Generic.IList\u00601\u003CHocon.HoconValue\u003E GetArray()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconSubstitution: Hocon.HoconObject GetObject()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.Void .ctor(Hocon.IHoconElement,System.Collections.Generic.IList\u00601\u003CHocon.HoconValue\u003E)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconValue: Hocon.HoconObject GetObject()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.String GetString()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.String get_Raw()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.Collections.Generic.IList\u00601\u003CHocon.HoconValue\u003E GetArray()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.Void Add(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.Void AddRange(System.Collections.Generic.IEnumerable\u00601\u003CHocon.IHoconElement\u003E)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.String ConcatString()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconValue: System.String ConcatRawString()\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec: Hocon.HoconObject \u003CGetObject\u003Eb__12_1(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec: System.String \u003CConcatString\u003Eb__26_0(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec: System.String \u003CConcatRawString\u003Eb__27_0(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CHocon.HoconValue/\u003C\u003Ec__DisplayClass20_0: System.String \u003CToString\u003Eb__0(Hocon.HoconValue)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CHocon.Utils: System.Boolean IsSubstitution(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CHocon.Utils/\u003C\u003Ec: System.Boolean \u003CIsSubstitution\u003Eb__7_0(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.Utils/\u003C\u003Ec: System.Boolean \u003CIsSubstitution\u003Eb__7_1(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.Utils/\u003C\u003Ec: System.Boolean \u003CIsSubstitution\u003Eb__7_2(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.Utils/\u003C\u003Ec: System.Boolean \u003CIsSubstitution\u003Eb__7_3(Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CHocon.Extensions.HoconElementExtensions: System.Boolean IsMergeable(Hocon.IHoconElement,Hocon.IHoconElement)\u003E",
+      "entryPoint": "\u003CHocon.HoconParser: Hocon.HoconRoot Parse(System.String,Hocon.HoconIncludeCallbackAsync)\u003E",
+      "callPathLength": 5
+    }
+  ]
+}

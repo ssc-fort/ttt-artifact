@@ -1,0 +1,22 @@
+[package]
+name = "pov-json-ld"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+json-ld = "=0.23.0"
+
+[[bin]]
+name = "pov-01-array"
+path = "instances/01-array/pov/main.rs"
+
+[[bin]]
+name = "pov-02-graph"
+path = "instances/02-graph/pov/main.rs"
+
+[[bin]]
+name = "pov-03-node"
+path = "instances/03-node/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

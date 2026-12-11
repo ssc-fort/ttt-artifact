@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/TTF/nuget/SixLabors.Fonts/results/ttt-analysis.txt",
+  "match": "self-referential glyph composite; triggered TrueType glyph-rendering traversal (TextLayout.LayoutText self-recursion -> Glyph.RenderTo -> TrueTypeGlyphMetrics.RenderOutlineTo) reachable from text layout/measurement, which expands the composite glyph tree.",
+  "note": "Built from the .NET TTT finding above on SixLabors.Fonts 3.2.1: a TTF whose top glyph (codepoint 'A') is a composite glyph referencing a composite glyph referencing ... a leaf, with each level referencing its child twice (a shared-node DAG: N^L leaf resolutions, linear stack depth L). Consumed by loading the font and measuring text 'A', which expands the composite tree. VERDICT NOT CAPTURED ON THIS HOST — SixLabors.Fonts 3.x enforces a build-time Six Labors Split License check, so the PoV cannot be compiled or run in an unlicensed environment. The static analysis (Cecil, reads the cached DLL's IL, no build-time check) did run and found 66 triggered traversals including the glyph-rendering recursion. The committed input/ payloads were generated independently with the bundled fontTools script (pov/make_dag_ttf.py). Same composite-glyph-dag payload family as the mvn fontbox / go sfnt / go typesetting instances."
+}

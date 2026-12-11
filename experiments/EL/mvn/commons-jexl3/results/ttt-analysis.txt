@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/EL/mvn/commons-jexl3/lib/commons-jexl3-3.6.2.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/EL/mvn/commons-jexl3/lib/commons-jexl3-3.6.2.jar
 time: 14.9 s
 ==================================================================
 
@@ -371,5 +371,5 @@ TRIGGER   — traversals reachable from the entry point  [96]
   TriggeredTraversal[<org.apache.commons.jexl3.parser.Parser: void SwitchExpressionCase(org.apache.commons.jexl3.parser.JexlParser$SwitchSet)>  reachable from create  (depth 27)]
       path: create -> <init> -> getLog -> getFactory -> getConfigurationFile -> parseDouble -> parseDouble -> doubleValue -> rightInplaceSub -> <init> -> valueOf -> toString -> debug -> accept -> jjtAccept -> visit -> print -> evaluate -> prepare -> jxltParse -> jxltParse -> parse -> JexlScript -> Statement -> StatementSink -> SwitchStatement -> SwitchExpressionCase
 
-$ARTIFACT_ROOT/experiments/EL/mvn/commons-jexl3/lib/commons-jexl3-3.6.2.jar time= 14.9s  topology=18    methods(composite)=476   traversals=96   triggered=96 
-wrote findings JSON to $ARTIFACT_ROOT/experiments/EL/mvn/commons-jexl3/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/EL/mvn/commons-jexl3/lib/commons-jexl3-3.6.2.jar time= 14.9s  topology=18    methods(composite)=476   traversals=96   triggered=96 
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/EL/mvn/commons-jexl3/results/findings.json

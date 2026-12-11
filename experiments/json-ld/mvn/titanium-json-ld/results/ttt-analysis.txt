@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/json-ld/mvn/titanium-json-ld/lib/titanium-json-ld-1.7.0.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/json-ld/mvn/titanium-json-ld/lib/titanium-json-ld-1.7.0.jar
 time: 9.2 s
 ==================================================================
 
@@ -77,5 +77,5 @@ TRIGGER   — traversals reachable from the entry point  [2]
   TriggeredTraversal[<com.apicatalog.jsonld.serialization.RefJsonObject: jakarta.json.JsonValue get(java.lang.Object)>  reachable from expand  (depth 8)]
       path: expand -> <init> -> <init> -> <clinit> -> set -> put -> put -> get
 
-$ARTIFACT_ROOT/experiments/json-ld/mvn/titanium-json-ld/lib/titanium-json-ld-1.7.0.jar time=  9.2s  topology=5     methods(composite)=165   traversals=3    triggered=2  
-wrote findings JSON to $ARTIFACT_ROOT/experiments/json-ld/mvn/titanium-json-ld/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/json-ld/mvn/titanium-json-ld/lib/titanium-json-ld-1.7.0.jar time=  9.2s  topology=5     methods(composite)=165   traversals=3    triggered=2  
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/json-ld/mvn/titanium-json-ld/results/findings.json

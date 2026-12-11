@@ -1,0 +1,45 @@
+crate yaml_rust
+
+TOPOLOGY: types that can contain themselves
+  yaml::Yaml
+      via Array.0: std::vec::Vec<yaml::Yaml> -> yaml::Yaml
+      via Hash.0: linked_hash_map::LinkedHashMap<yaml::Yaml, yaml::Yaml> -> yaml::Yaml
+      drop: compiler-generated, recursive
+      returned by public: <yaml::Yaml as std::clone::Clone>::clone, yaml::YamlLoader::load_from_str, yaml::Yaml::as_hash, yaml::Yaml::as_vec, yaml::Yaml::into_hash (+6 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::Parser::<T>::peek
+      parser::Parser::<T>::peek  (src/parser.rs:109-117)
+          recurses at  src/parser.rs:114  self.peek()
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::Parser::<T>::load -> parser::Parser::<T>::load_document -> parser::Parser::<T>::load_node -> parser::Parser::<T>::load_sequence
+      parser::Parser::<T>::load_sequence  (src/parser.rs:270-282)
+          recurses at  src/parser.rs:273  self.load_node(ev, mark, recv)
+      parser::Parser::<T>::load_mapping  (src/parser.rs:251-268)
+          recurses at  src/parser.rs:255  self.load_node(key_ev, key_mark, recv)
+          recurses at  src/parser.rs:259  self.load_node(ev, mark, recv)
+      parser::Parser::<T>::load_node  (src/parser.rs:225-249)
+          recurses at  src/parser.rs:238  self.load_sequence(recv)
+          recurses at  src/parser.rs:242  self.load_mapping(recv)
+  #3 [A: child-passing traversal]
+      evidence: emitter::YamlEmitter::<'a>::emit_hash passes a part of its argument to emitter::YamlEmitter::<'a>::emit_val
+      trigger (public entry): emitter::YamlEmitter::<'a>::dump -> emitter::YamlEmitter::<'a>::emit_node -> emitter::YamlEmitter::<'a>::emit_hash
+      emitter::YamlEmitter::<'a>::emit_hash  (src/emitter.rs:207-237)
+          recurses at  src/emitter.rs:223  self.emit_val(true, k)
+          recurses at  src/emitter.rs:227  self.emit_val(true, v)
+          recurses at  src/emitter.rs:229  self.emit_node(k)
+          recurses at  src/emitter.rs:231  self.emit_val(false, v)
+          condition    src/emitter.rs:217  cnt > 0
+      emitter::YamlEmitter::<'a>::emit_val  (src/emitter.rs:243-272)
+          recurses at  src/emitter.rs:254  self.emit_array(v)
+          recurses at  src/emitter.rs:265  self.emit_hash(h)
+          recurses at  src/emitter.rs:269  self.emit_node(val)
+      emitter::YamlEmitter::<'a>::emit_array  (src/emitter.rs:189-205)
+          recurses at  src/emitter.rs:200  self.emit_val(true, x)
+          condition    src/emitter.rs:195  cnt > 0
+      emitter::YamlEmitter::<'a>::emit_node  (src/emitter.rs:152-187)
+          recurses at  src/emitter.rs:155  self.emit_hash(h)
+          recurses at  src/emitter.rs:154  self.emit_array(v)
+          in callee    emitter::YamlEmitter::<'a>::write_indent  src/emitter.rs:141  self.level <= 0
+          in callee    emitter::escape_str  src/emitter.rs:89  start < i

@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Protobuf/mvn/protobuf-java/lib/protobuf-java-4.35.1.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Protobuf/mvn/protobuf-java/lib/protobuf-java-4.35.1.jar
 time: 22.0 s
 ==================================================================
 
@@ -4347,5 +4347,5 @@ TRIGGER   — traversals reachable from the entry point  [1381]
   TriggeredTraversal[<com.google.protobuf.compiler.PluginProtos$Version: void <init>(com.google.protobuf.GeneratedMessage$Builder,com.google.protobuf.compiler.PluginProtos$1)>  reachable from newInstance  (depth 12)]
       path: newInstance -> newInstance -> <init> -> next -> getValue -> getValue -> ensureInitialized -> parseFrom -> parsePartialFrom -> parsePartialFrom -> buildPartial -> <init>
 
-$ARTIFACT_ROOT/experiments/Protobuf/mvn/protobuf-java/lib/protobuf-java-4.35.1.jar time= 22.0s  topology=138   methods(composite)=5390  traversals=1382  triggered=1381
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Protobuf/mvn/protobuf-java/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Protobuf/mvn/protobuf-java/lib/protobuf-java-4.35.1.jar time= 22.0s  topology=138   methods(composite)=5390  traversals=1382  triggered=1381
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Protobuf/mvn/protobuf-java/results/findings.json

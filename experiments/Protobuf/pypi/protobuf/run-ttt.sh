@@ -3,7 +3,7 @@
 # may be low — the PoVs are hand-crafted from CVE-2024-7254.) Mirrors the mvn/pypi run-ttt.sh convention.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ANALYZER="$(cd "$HERE/../../../../pypi" && pwd)/ttt_pycg.py"
+ANALYZER="$(cd "$HERE/../../../../ttt/pypi" && pwd)/ttt_pycg.py"
 VENV="$HERE/.venv"
 [ -x "$VENV/bin/python" ] || python3 -m venv "$VENV"
 "$VENV/bin/python" -m pip -q install "pycg==0.0.7" >/dev/null 2>&1 || true

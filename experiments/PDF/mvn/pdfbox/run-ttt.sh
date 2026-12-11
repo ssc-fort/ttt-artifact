@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Run TTT on pdfbox (org.apache.pdfbox:pdfbox:3.0.7). Entry class(es): org.apache.pdfbox.pdfparser.COSParser, org.apache.pdfbox.Loader. Needs a JDK + Maven with Maven Central.
 set -euo pipefail
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT/ttt/mvn"
 [ -f target/ttt-analysis.jar ] || mvn -q -DskipTests package
 mvn -q -DskipTests install
 mvn -q -f "$HERE/bench/pom.xml" dependency:copy-dependencies -DoutputDirectory="$HERE/lib"

@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Templating/mvn/handlebars/lib/handlebars-4.4.0.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Templating/mvn/handlebars/lib/handlebars-4.4.0.jar
 time: 13.7 s
 ==================================================================
 
@@ -361,5 +361,5 @@ TRIGGER   — traversals reachable from the entry point  [81]
   TriggeredTraversal[<org.apache.commons.lang3.text.translate.AggregateTranslator: int translate(java.lang.CharSequence,int,java.io.Writer)>  reachable from compile  (depth 19)]
       path: compile -> compile -> compile -> get -> parse -> visit -> visit -> accept -> visitRawBlock -> toString -> toString -> appendFieldsIn -> append -> append -> appendFieldStart -> escapeJson -> translate -> translate -> translate
 
-$ARTIFACT_ROOT/experiments/Templating/mvn/handlebars/lib/handlebars-4.4.0.jar time= 13.7s  topology=53    methods(composite)=1269  traversals=81   triggered=81 
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Templating/mvn/handlebars/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Templating/mvn/handlebars/lib/handlebars-4.4.0.jar time= 13.7s  topology=53    methods(composite)=1269  traversals=81   triggered=81 
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Templating/mvn/handlebars/results/findings.json

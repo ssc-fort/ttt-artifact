@@ -22,7 +22,7 @@ input at level 253 is 10121 bytes, generated in 9ms and consumed in 5040ms
 input at level 254 started
 ...
 RangeError: Maximum call stack size exceeded
-    at _loadValue ($ARTIFACT_ROOT/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/dom/index.js:61:20)
-    at _loadSequence ($ARTIFACT_ROOT/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/dom/index.js:130:23)
-    at _loadSExpression ($ARTIFACT_ROOT/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/dom/index.js:124:42)
+    at _loadValue (/Users/jens/Development/TTT2.0/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/dom/index.js:61:20)
+    at _loadSequence (/Users/jens/Development/TTT2.0/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/dom/index.js:130:23)
+    at _loadSExpression (/Users/jens/Development/TTT2.0/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/dom/index.js:124:42)
 ```

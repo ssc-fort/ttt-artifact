@@ -22,7 +22,7 @@ input at level 2815 is 14076 bytes, generated in 13ms and consumed in 2146ms
 input at level 2816 started
 ...
 RangeError: Maximum call stack size exceeded
-    at ParserTextRaw._read_value ($ARTIFACT_ROOT/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/IonParserTextRaw.js:716:16)
-    at ParserTextRaw._run ($ARTIFACT_ROOT/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/IonParserTextRaw.js:1440:16)
-    at ParserTextRaw.next ($ARTIFACT_ROOT/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/IonParserTextRaw.js:574:18)
+    at ParserTextRaw._read_value (/Users/jens/Development/TTT2.0/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/IonParserTextRaw.js:716:16)
+    at ParserTextRaw._run (/Users/jens/Development/TTT2.0/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/IonParserTextRaw.js:1440:16)
+    at ParserTextRaw.next (/Users/jens/Development/TTT2.0/experiments/Ion/npm/ion-js/node_modules/ion-js/dist/commonjs/es6/IonParserTextRaw.js:574:18)
 ```

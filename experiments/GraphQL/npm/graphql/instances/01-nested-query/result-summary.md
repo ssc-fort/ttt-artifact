@@ -1,7 +1,7 @@
 # 01 — nested-query  (NPM PoV)
 
 > **kind = ttt** — traceable to the Jelly-backed TTT analysis (`experiments/GraphQL/npm/graphql/results/findings.json`): Parser.parseSelectionSet / parseValueLiteral / parseList / parseObject (recursive query parse), reachable from parse.
-> Node PoV on `graphql` via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `graphql` via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or `./run-all-povs-npm.sh graphql`.
 
 ## 1. What it does

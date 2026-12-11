@@ -1,0 +1,1225 @@
+{
+  "target": "GraphQL@8.8.5",
+  "backend": "cecil",
+  "analysisMillis": 1053,
+  "assemblies": [
+    "GraphQL 8.8.5.0",
+    "GraphQLParser 9.5.0.0"
+  ],
+  "callGraph": {
+    "methods": 7214,
+    "edges": 50361
+  },
+  "composites": [
+    {
+      "container": "GraphQL.DocumentExecuter\u00601",
+      "component": "GraphQL.IDocumentExecuter",
+      "intermediate": null,
+      "field": "_documentExecuter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.ExecutionErrors",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": "GraphQL.ExecutionError",
+      "field": "List",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.ExecutionOptions",
+      "component": "GraphQL.ExecutionOptions",
+      "intermediate": "GraphQL.Execution.UnhandledExceptionContext",
+      "field": "UnhandledExceptionDelegate",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.ExecutionResult",
+      "component": "GraphQL.ExecutionResult",
+      "intermediate": null,
+      "field": "Streams",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "GraphQL.ReadonlyResolveFieldContext",
+      "component": "GraphQL.IResolveFieldContext",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.ResolveFieldContext",
+      "component": "GraphQL.IResolveFieldContext",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "component": "GraphQL.IResolveFieldContext",
+      "intermediate": null,
+      "field": "_baseContext",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Validation.CompositeVariableVisitor",
+      "component": "GraphQL.Validation.IVariableVisitor",
+      "intermediate": null,
+      "field": "_visitors",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "GraphQL.Validation.FieldArgumentsValidationContext",
+      "component": "GraphQL.Validation.FieldArgumentsValidationContext",
+      "intermediate": "GraphQL.Types.FieldType",
+      "field": "FieldDefinition",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Validation.NodeVisitors",
+      "component": "GraphQL.Validation.INodeVisitor",
+      "intermediate": null,
+      "field": "_nodeVisitors",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason",
+      "component": "GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason",
+      "intermediate": "GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message",
+      "field": "Message",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message",
+      "component": "GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message",
+      "intermediate": "GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason",
+      "field": "Msgs",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Validation.Complexity.ComplexityOptions",
+      "component": "GraphQL.Validation.Complexity.ComplexityOptions",
+      "intermediate": "GraphQL.Validation.Complexity.ComplexityValidationContext",
+      "field": "ValidateComplexityDelegate",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Validation.Complexity.ComplexityValidationContext",
+      "component": "GraphQL.Validation.Complexity.ComplexityValidationContext",
+      "intermediate": "GraphQL.Validation.Complexity.ComplexityOptions",
+      "field": "Configuration",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Types.SchemaTypes",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": "GraphQL.Types.TypeCollectionContext",
+      "field": "_context",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "members",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "GraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E3__members",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "GraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Types.InterfaceGraphType\u00601",
+      "component": "GraphQL.Types.IInterfaceGraphType",
+      "intermediate": "GraphQL.Types.ResolvedInterfaces",
+      "field": "ResolvedInterfaces",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Types.ListGraphType",
+      "component": "GraphQL.Types.IGraphType",
+      "intermediate": null,
+      "field": "ResolvedType",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Types.NonNullGraphType",
+      "component": "GraphQL.Types.IGraphType",
+      "intermediate": null,
+      "field": "ResolvedType",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Types.FieldType",
+      "component": "GraphQL.Types.FieldType",
+      "intermediate": "GraphQL.Validation.FieldArgumentsValidationContext",
+      "field": "ValidateArguments",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Types.Schema/\u003Cget_BuiltInTypeMappings\u003Ed__89",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Types.TypeCollectionContext",
+      "component": "GraphQL.Types.TypeCollectionContext",
+      "intermediate": null,
+      "field": "AddType",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Telemetry.GraphQLTelemetryProvider/TelemetryListener",
+      "component": "GraphQL.Execution.IDocumentExecutionListener",
+      "intermediate": "GraphQL.ExecutionOptions",
+      "field": "_options",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "component": "GraphQL.IResolveFieldContext",
+      "intermediate": null,
+      "field": "_context",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Resolvers.ResolveFieldContextAccessorResolver",
+      "component": "GraphQL.Resolvers.IFieldResolver",
+      "intermediate": null,
+      "field": "_innerResolver",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Resolvers.ResolveFieldContextAccessorStreamResolver",
+      "component": "GraphQL.Resolvers.ISourceStreamResolver",
+      "intermediate": null,
+      "field": "_innerResolver",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Instrumentation.InstrumentFieldsMiddleware/CompleteDataLoaderResult",
+      "component": "GraphQL.DataLoader.IDataLoaderResult",
+      "intermediate": null,
+      "field": "_baseDataLoaderResult",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "component": "GraphQL.IResolveFieldContext",
+      "intermediate": null,
+      "field": "_context",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "component": "GraphQL.IResolveFieldContext",
+      "intermediate": null,
+      "field": "_context",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Execution.ErrorInfoProvider/\u003CGetCodesForError\u003Ed__6",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": "GraphQL.ExecutionError",
+      "field": "executionError",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Execution.ErrorInfoProvider/\u003CGetCodesForError\u003Ed__6",
+      "component": "System.Collections.Generic.IEnumerable\u00601",
+      "intermediate": "GraphQL.ExecutionError",
+      "field": "\u003C\u003E3__executionError",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Execution.ExecutionContext",
+      "component": "GraphQL.Execution.IExecutionContext",
+      "intermediate": "GraphQL.Execution.UnhandledExceptionContext",
+      "field": "UnhandledExceptionDelegate",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQL.Execution.ArrayExecutionNode",
+      "component": "GraphQL.Execution.ExecutionNode",
+      "intermediate": null,
+      "field": "Items",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "GraphQL.Execution.ExecutionNode",
+      "component": "GraphQL.Execution.ExecutionNode",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Execution.ObjectExecutionNode",
+      "component": "GraphQL.Execution.ExecutionNode",
+      "intermediate": null,
+      "field": "SubFields",
+      "kind": "ARRAY"
+    },
+    {
+      "container": "GraphQL.Execution.SubscriptionExecutionStrategy",
+      "component": "GraphQL.Execution.IExecutionStrategy",
+      "intermediate": null,
+      "field": "_baseExecutionStrategy",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQL.Execution.UnhandledExceptionContext",
+      "component": "GraphQL.Execution.UnhandledExceptionContext",
+      "intermediate": "GraphQL.ExecutionOptions",
+      "field": "ExecutionOptions",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLExecutableDefinition",
+      "component": "GraphQLParser.AST.ASTNode",
+      "intermediate": "GraphQLParser.AST.GraphQLSelectionSet",
+      "field": "SelectionSet",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLDocument",
+      "component": "GraphQLParser.AST.ASTNode",
+      "intermediate": null,
+      "field": "Definitions",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLField",
+      "component": "GraphQLParser.AST.ASTNode",
+      "intermediate": "GraphQLParser.AST.GraphQLSelectionSet",
+      "field": "SelectionSet",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLInlineFragment",
+      "component": "GraphQLParser.AST.ASTNode",
+      "intermediate": "GraphQLParser.AST.GraphQLSelectionSet",
+      "field": "SelectionSet",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLSelectionSet",
+      "component": "GraphQLParser.AST.ASTNode",
+      "intermediate": null,
+      "field": "Selections",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLListType",
+      "component": "GraphQLParser.AST.GraphQLType",
+      "intermediate": null,
+      "field": "Type",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLNonNullType",
+      "component": "GraphQLParser.AST.GraphQLType",
+      "intermediate": null,
+      "field": "Type",
+      "kind": "FIELD"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLListValue",
+      "component": "GraphQLParser.AST.GraphQLValue",
+      "intermediate": null,
+      "field": "Values",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "GraphQLParser.AST.GraphQLObjectValue",
+      "component": "GraphQLParser.AST.GraphQLValue",
+      "intermediate": "GraphQLParser.AST.GraphQLObjectField",
+      "field": "Fields",
+      "kind": "INDIRECT"
+    }
+  ],
+  "compositeParamMethods": 1586,
+  "traversals": [
+    {
+      "method": "\u003CGraphQL.DocumentExecuter\u00601: System.Threading.Tasks.Task\u00601\u003CGraphQL.ExecutionResult\u003E ExecuteAsync(GraphQL.ExecutionOptions)\u003E",
+      "componentType": "GraphQL.DocumentExecuter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.GraphQLExtensions: System.ValueTuple\u00602\u003CGraphQL.Types.IGraphType,System.Type\u003E GetNamedTypes(GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.GraphQLExtensions: System.Boolean IsSubtypeOf(GraphQL.Types.IGraphType,GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.GraphQLExtensions: System.Boolean IsSubtypeOf(GraphQL.Types.IGraphType,GraphQL.Types.IGraphType,System.Boolean)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.GraphQLExtensions: System.Boolean IsValidDefault(GraphQL.Types.IGraphType,System.Object)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.GraphQLExtensions: GraphQLParser.AST.GraphQLValue ToAST(GraphQL.Types.IGraphType,System.Object)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.GraphQLExtensions: System.Object ParseAnyLiteral(GraphQLParser.AST.GraphQLValue)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.GraphQLExtensions: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E ParseObject(GraphQLParser.AST.GraphQLObjectValue)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLObjectValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.GraphQLExtensions: System.Collections.Generic.IList\u00601\u003CSystem.Object\u003E ParseList(GraphQLParser.AST.GraphQLListValue)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLListValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.ObjectExtensions: System.Object ToObject(System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E,System.Type,GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ObjectExtensions: System.Object GetPropertyValue(System.Object,System.Type,GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.ObjectExtensions: System.Linq.Expressions.Expression \u003CCompileToObject\u003Eg__CoerceExpression|1_4(System.Linq.Expressions.Expression,System.Type,GraphQL.Types.IGraphType,System.Boolean,System.String)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.ObjectExtensions: System.Linq.Expressions.Expression \u003CCompileToObject\u003Eg__CoerceExpressionInternal|1_5(System.Linq.Expressions.Expression,System.Type,GraphQL.Types.IGraphType,System.Boolean,System.String)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ReadonlyResolveFieldContext: GraphQL.Types.IObjectGraphType get_ParentType()\u003E",
+      "componentType": "GraphQL.ReadonlyResolveFieldContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQLParser.AST.GraphQLField get_FieldAst()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.Types.FieldType get_FieldDefinition()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.Types.IObjectGraphType get_ParentType()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.IResolveFieldContext get_Parent()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,GraphQL.Execution.ArgumentValue\u003E get_Arguments()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,GraphQL.Execution.DirectiveInfo\u003E get_Directives()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Object get_RootValue()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.Types.ISchema get_Schema()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQLParser.AST.GraphQLDocument get_Document()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQLParser.AST.GraphQLOperationDefinition get_Operation()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.Validation.Variables get_Variables()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Threading.CancellationToken get_CancellationToken()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.Instrumentation.Metrics get_Metrics()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.ExecutionErrors get_Errors()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E get_Path()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E get_ResponsePath()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.ValueTuple\u00602\u003CGraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType\u003E\u003E get_SubFields()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_UserContext()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.Object\u003E get_InputExtensions()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_OutputExtensions()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.IServiceProvider get_RequestServices()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.Execution.IExecutionArrayPool get_ArrayPool()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: System.Security.Claims.ClaimsPrincipal get_User()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextAdapter\u00601: GraphQL.Execution.IExecutionContext get_ExecutionContext()\u003E",
+      "componentType": "GraphQL.ResolveFieldContextAdapter\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextExtensions: TType GetArgument(GraphQL.IResolveFieldContext,System.String,TType)\u003E",
+      "componentType": "GraphQL.IResolveFieldContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.ResolveFieldContextExtensions: System.Boolean TryGetArgument(GraphQL.IResolveFieldContext,System.Type,System.String,System.Object\u0026)\u003E",
+      "componentType": "GraphQL.IResolveFieldContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Validation.ValidationContext: System.String IsValidLiteralValue(GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLValue)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict FindConflict(GraphQL.Validation.ValidationContext,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField\u003E,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,GraphQLParser.ROM,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLSelectionSet",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Collections.Generic.List\u00601\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict\u003E FindConflictsBetweenSubSelectionSets(GraphQL.Validation.ValidationContext,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField\u003E,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLSelectionSet,GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLSelectionSet)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLSelectionSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Void CollectConflictsBetweenFragments(GraphQL.Validation.ValidationContext,System.Collections.Generic.List\u00601\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict\u003E\u0026,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField\u003E,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,GraphQLParser.ROM,GraphQLParser.ROM)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLSelectionSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Void CollectConflictsBetweenFieldsAndFragment(GraphQL.Validation.ValidationContext,System.Collections.Generic.List\u00601\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict\u003E\u0026,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField\u003E,System.Collections.Generic.HashSet\u00601\u003CGraphQLParser.ROM\u003E,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.ROM,System.Collections.Generic.List\u00601\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair\u003E\u003E,GraphQLParser.ROM)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLSelectionSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Void CollectConflictsBetween(GraphQL.Validation.ValidationContext,System.Collections.Generic.List\u00601\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Conflict\u003E\u0026,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.AST.GraphQLSelectionSet,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/CachedField\u003E,GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/PairSet,System.Boolean,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.ROM,System.Collections.Generic.List\u00601\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair\u003E\u003E,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.ROM,System.Collections.Generic.List\u00601\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair\u003E\u003E)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLSelectionSet",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Boolean DoTypesConflict(GraphQL.Types.IGraphType,GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged: System.Void CollectFieldsAndFragmentNames(GraphQL.Validation.ValidationContext,GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLSelectionSet,System.Collections.Generic.Dictionary\u00602\u003CGraphQLParser.ROM,System.Collections.Generic.List\u00601\u003CGraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/FieldDefPair\u003E\u003E,System.Collections.Generic.HashSet\u00601\u003CGraphQLParser.ROM\u003E)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Errors.OverlappingFieldsCanBeMergedError: System.String ReasonMessage(GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message)\u003E",
+      "componentType": "GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/Message",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Validation.Errors.OverlappingFieldsCanBeMergedError/\u003C\u003Ec: System.String \u003CReasonMessage\u003Eb__3_0(GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason)\u003E",
+      "componentType": "GraphQL.Validation.Rules.OverlappingFieldsCanBeMerged/ConflictReason",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Utilities.SchemaBuilder: GraphQL.Types.IGraphType ToGraphType(GraphQLParser.AST.GraphQLType)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Utilities.SchemaExporter: GraphQLParser.AST.GraphQLType ExportTypeReference(GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Utilities.SchemaPrinter: System.String FormatDefaultValue(System.Object,GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Utilities.SchemaValidationVisitor: System.Void \u003CVisitInterface\u003Eg__CheckCyclicReferences|7_1(GraphQL.Types.IInterfaceGraphType,GraphQL.Utilities.SchemaValidationVisitor/\u003C\u003Ec__DisplayClass7_0\u0026,GraphQL.Utilities.SchemaValidationVisitor/\u003C\u003Ec__DisplayClass7_1\u0026)\u003E",
+      "componentType": "GraphQL.Types.IInterfaceGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Utilities.TransitiveInterfaceVisitor: System.Void FindTransitiveInterfaces(GraphQL.Types.IImplementInterfaces,GraphQL.Types.IImplementInterfaces,System.Collections.Generic.HashSet\u00601\u003CGraphQL.Types.IInterfaceGraphType\u003E,System.Collections.Generic.HashSet\u00601\u003CGraphQL.Types.IInterfaceGraphType\u003E)\u003E",
+      "componentType": "GraphQL.Types.IInterfaceGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: System.Void .ctor(GraphQL.Types.ISchema,System.IServiceProvider,System.Collections.Generic.IEnumerable\u00601\u003CGraphQL.Types.IGraphTypeMappingProvider\u003E,System.Action\u00601\u003CGraphQL.Types.IGraphType\u003E)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: System.Void Initialize(GraphQL.Types.ISchema,System.IServiceProvider,System.Collections.Generic.IEnumerable\u00601\u003CGraphQL.Types.IGraphTypeMappingProvider\u003E)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: GraphQL.Types.IGraphType BuildGraphQLType(System.Type,System.Func\u00602\u003CSystem.Type,GraphQL.Types.IGraphType\u003E)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: System.Void AddType(GraphQL.Types.IGraphType,GraphQL.Types.TypeCollectionContext)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: System.Void HandleField(GraphQL.Types.IComplexGraphType,GraphQL.Types.FieldType,GraphQL.Types.TypeCollectionContext,System.Boolean)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: System.Void AddTypeWithLoopCheck(GraphQL.Types.IGraphType,GraphQL.Types.TypeCollectionContext,System.Type)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: GraphQL.Types.IGraphType AddTypeIfNotRegistered(System.Type,GraphQL.Types.TypeCollectionContext)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: System.Void AddTypeIfNotRegistered(GraphQL.Types.IGraphType,GraphQL.Types.TypeCollectionContext)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: System.Object RebuildType(System.Type,System.Boolean,System.Collections.Generic.IEnumerable\u00601\u003CGraphQL.Types.IGraphTypeMappingProvider\u003E)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes: GraphQL.Types.IGraphType ConvertTypeReference(GraphQL.Types.INamedType,GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18: System.Boolean MoveNext()\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "GraphQL.Types.SchemaTypes/\u003CGetSchemaTypeInstances\u003Ed__18",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "GraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16: System.Boolean MoveNext()\u003E",
+      "componentType": "GraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "GraphQL.Types.AutoRegisteringHelper/\u003CProvideFields\u003Ed__16",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Types.Schema: GraphQL.Types.IGraphType \u003CCoerceInputTypeDefaultValues\u003Eg__GetNamedTypeNoError|97_0(GraphQL.Types.IGraphType)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.Schema: System.Void \u003CCoerceInputTypeDefaultValues\u003Eg__ExamineType|97_1(GraphQL.Types.IInputObjectGraphType,System.Collections.Generic.HashSet\u00601\u003CGraphQL.Types.IInputObjectGraphType\u003E,System.Collections.Generic.Stack\u00601\u003CGraphQL.Types.FieldType\u003E,System.Collections.Generic.HashSet\u00601\u003CGraphQL.Types.IInputObjectGraphType\u003E\u0026)\u003E",
+      "componentType": "GraphQL.Types.FieldType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.Schema: System.Collections.Generic.IReadOnlyList\u00601\u003CGraphQL.Types.IInputObjectGraphType\u003E \u003CCoerceInputTypeDefaultValues\u003Eg__InputObjectDefaultValueHasCycle|97_2(GraphQL.Types.IInputObjectGraphType,GraphQLParser.AST.GraphQLValue,System.Collections.Generic.Stack\u00601\u003CSystem.ValueTuple\u00602\u003CGraphQL.Types.FieldType,GraphQL.Types.IInputObjectGraphType\u003E\u003E)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.Schema: System.Collections.Generic.IReadOnlyList\u00601\u003CGraphQL.Types.IInputObjectGraphType\u003E \u003CCoerceInputTypeDefaultValues\u003Eg__InputFieldDefaultValueHasCycle|97_3(GraphQL.Types.FieldType,GraphQL.Types.IInputObjectGraphType,GraphQLParser.AST.GraphQLObjectValue,System.Collections.Generic.Stack\u00601\u003CSystem.ValueTuple\u00602\u003CGraphQL.Types.FieldType,GraphQL.Types.IInputObjectGraphType\u003E\u003E)\u003E",
+      "componentType": "GraphQL.Types.FieldType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.Schema/\u003Cget_BuiltInTypeMappings\u003Ed__89: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "GraphQL.Types.Schema/\u003Cget_BuiltInTypeMappings\u003Ed__89",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.Schema/\u003Cget_BuiltInTypeMappings\u003Ed__89: System.Boolean MoveNext()\u003E",
+      "componentType": "GraphQL.Types.Schema/\u003Cget_BuiltInTypeMappings\u003Ed__89",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Types.Schema/\u003Cget_BuiltInTypeMappings\u003Ed__89: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "GraphQL.Types.Schema/\u003Cget_BuiltInTypeMappings\u003Ed__89",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Types.TypeExtensions: GraphQL.Types.IGraphType NamedGraphTypeFromType(GraphQLParser.AST.GraphQLType,GraphQL.Types.ISchema)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.TypeExtensions: GraphQL.Types.IGraphType GraphTypeFromType(GraphQLParser.AST.GraphQLType,GraphQL.Types.ISchema)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.TypeExtensions: System.String Name(GraphQLParser.AST.GraphQLType)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Types.TypeExtensions: System.String FullName(GraphQLParser.AST.GraphQLType)\u003E",
+      "componentType": "GraphQLParser.AST.GraphQLType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.NameFieldResolver: System.Threading.Tasks.ValueTask\u00601\u003CSystem.Object\u003E ResolveAsync(GraphQL.IResolveFieldContext)\u003E",
+      "componentType": "GraphQL.IResolveFieldContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.NameFieldResolver: System.Threading.Tasks.ValueTask\u00601\u003CSystem.Object\u003E Resolve(GraphQL.IResolveFieldContext,System.String)\u003E",
+      "componentType": "GraphQL.IResolveFieldContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQLParser.AST.GraphQLField get_FieldAst()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.Types.FieldType get_FieldDefinition()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.Types.IObjectGraphType get_ParentType()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.IResolveFieldContext get_Parent()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,GraphQL.Execution.ArgumentValue\u003E get_Arguments()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,GraphQL.Execution.DirectiveInfo\u003E get_Directives()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Object get_RootValue()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Object get_Source()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.Types.ISchema get_Schema()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQLParser.AST.GraphQLDocument get_Document()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQLParser.AST.GraphQLOperationDefinition get_Operation()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.Validation.Variables get_Variables()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.Instrumentation.Metrics get_Metrics()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.ExecutionErrors get_Errors()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E get_Path()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E get_ResponsePath()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.ValueTuple\u00602\u003CGraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType\u003E\u003E get_SubFields()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.Object\u003E get_InputExtensions()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_OutputExtensions()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.IServiceProvider get_RequestServices()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.Execution.IExecutionArrayPool get_ArrayPool()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Security.Claims.ClaimsPrincipal get_User()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_UserContext()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext: GraphQL.Execution.IExecutionContext get_ExecutionContext()\u003E",
+      "componentType": "GraphQL.Resolvers.ObservableFromAsyncEnumerable\u00601/OverrideCancellationContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Introspection.TypeMetaFieldType/\u003C\u003Ec: System.Object \u003C.ctor\u003Eb__0_0(GraphQL.IResolveFieldContext)\u003E",
+      "componentType": "GraphQL.IResolveFieldContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Introspection.TypeNameMetaFieldType/\u003C\u003Ec: System.Object \u003C.ctor\u003Eb__0_0(GraphQL.IResolveFieldContext)\u003E",
+      "componentType": "GraphQL.IResolveFieldContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver: System.Object \u003CDeserialize\u003Eg__ParseValue|0_0(GraphQL.Types.IGraphType,GraphQL.VariableName,System.Object)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver: System.Object \u003CDeserialize\u003Eg__ParseValueList|0_1(GraphQL.Types.ListGraphType,GraphQL.VariableName,System.Collections.IList)\u003E",
+      "componentType": "GraphQL.Types.ListGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQLParser.AST.GraphQLField get_FieldAst()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Types.IObjectGraphType get_ParentType()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.IResolveFieldContext get_Parent()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,GraphQL.Execution.DirectiveInfo\u003E get_Directives()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Object get_RootValue()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Types.ISchema get_Schema()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQLParser.AST.GraphQLDocument get_Document()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQLParser.AST.GraphQLOperationDefinition get_Operation()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Validation.Variables get_Variables()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Threading.CancellationToken get_CancellationToken()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Instrumentation.Metrics get_Metrics()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.ExecutionErrors get_Errors()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E get_Path()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E get_ResponsePath()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.ValueTuple\u00602\u003CGraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType\u003E\u003E get_SubFields()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.Object\u003E get_InputExtensions()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_OutputExtensions()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.IServiceProvider get_RequestServices()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Execution.IExecutionArrayPool get_ArrayPool()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Security.Claims.ClaimsPrincipal get_User()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_UserContext()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context: GraphQL.Execution.IExecutionContext get_ExecutionContext()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQLParser.AST.GraphQLField get_FieldAst()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Types.FieldType get_FieldDefinition()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Types.IObjectGraphType get_ParentType()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.IResolveFieldContext get_Parent()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,GraphQL.Execution.DirectiveInfo\u003E get_Directives()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Object get_RootValue()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Types.ISchema get_Schema()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQLParser.AST.GraphQLDocument get_Document()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQLParser.AST.GraphQLOperationDefinition get_Operation()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Validation.Variables get_Variables()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Threading.CancellationToken get_CancellationToken()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Instrumentation.Metrics get_Metrics()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.ExecutionErrors get_Errors()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E get_Path()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IEnumerable\u00601\u003CSystem.Object\u003E get_ResponsePath()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.ValueTuple\u00602\u003CGraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType\u003E\u003E get_SubFields()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IReadOnlyDictionary\u00602\u003CSystem.String,System.Object\u003E get_InputExtensions()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_OutputExtensions()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.IServiceProvider get_RequestServices()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Execution.IExecutionArrayPool get_ArrayPool()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Security.Claims.ClaimsPrincipal get_User()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: System.Collections.Generic.IDictionary\u00602\u003CSystem.String,System.Object\u003E get_UserContext()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context: GraphQL.Execution.IExecutionContext get_ExecutionContext()\u003E",
+      "componentType": "GraphQL.Federation.FederationResolverAttribute/FederationNonStaticResolver/Context",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Federation.Resolvers.FederationResolverBase: System.Object Deserialize(System.String,GraphQL.Types.IGraphType,System.Type,System.Object)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ExecutionContext: System.Void ClearContext()\u003E",
+      "componentType": "GraphQL.Execution.ExecutionContext",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ExecutionHelper: GraphQL.Execution.ArgumentValue CoerceValue(GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLValue,GraphQL.Execution.ExecutionHelper/CoerceValueContext,System.Object)\u003E",
+      "componentType": "GraphQL.Types.IGraphType",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ExecutionStrategy: System.Void \u003CCollectFieldsFrom\u003Eg__CollectFields|10_0(GraphQL.Execution.ExecutionContext,GraphQL.Types.IGraphType,GraphQLParser.AST.GraphQLSelectionSet,System.Collections.Generic.Dictionary\u00602\u003CSystem.String,System.ValueTuple\u00602\u003CGraphQLParser.AST.GraphQLField,GraphQL.Types.FieldType\u003E\u003E,GraphQLParser.ROM[],System.Int32)\u003E",
+      "componentType": "GraphQL.Execution.ExecutionContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ExecutionStrategy: System.Int32 \u003CCollectFieldsFrom\u003Eg__GetFragmentSpreads|10_3(GraphQL.Execution.ExecutionContext,GraphQLParser.AST.GraphQLSelectionSet)\u003E",
+      "componentType": "GraphQL.Execution.ExecutionContext",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ArrayExecutionNode: System.Object ToValue()\u003E",
+      "componentType": "GraphQL.Execution.ArrayExecutionNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ArrayExecutionNode: System.Boolean PropagateNull()\u003E",
+      "componentType": "GraphQL.Execution.ArrayExecutionNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ExecutionNode: GraphQL.Types.IObjectGraphType GetParentType(GraphQL.Types.ISchema)\u003E",
+      "componentType": "GraphQL.Execution.ExecutionNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ObjectExecutionNode: System.Object ToValue()\u003E",
+      "componentType": "GraphQL.Execution.ObjectExecutionNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Execution.ObjectExecutionNode: System.Boolean PropagateNull()\u003E",
+      "componentType": "GraphQL.Execution.ObjectExecutionNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQL.Execution.SubscriptionExecutionStrategy: System.Threading.Tasks.Task ExecuteNodeTreeAsync(GraphQL.Execution.ExecutionContext,GraphQL.Execution.ExecutionNode)\u003E",
+      "componentType": "GraphQL.Execution.SubscriptionExecutionStrategy",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CGraphQLParser.Visitors.SDLSorterOptions: System.Int32 System.Collections.Generic.IComparer\u003CGraphQLParser.AST.ASTNode\u003E.Compare(GraphQLParser.AST.ASTNode,GraphQLParser.AST.ASTNode)\u003E",
+      "componentType": "GraphQLParser.AST.ASTNode",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CGraphQL.DocumentExecuter\u00601: System.Threading.Tasks.Task\u00601\u003CGraphQL.ExecutionResult\u003E ExecuteAsync(GraphQL.ExecutionOptions)\u003E",
+      "entryPoint": "\u003CGraphQL.DocumentExecuterExtensions: System.Threading.Tasks.Task\u00601\u003CGraphQL.ExecutionResult\u003E ExecuteAsync(GraphQL.IDocumentExecuter,System.Action\u00601\u003CGraphQL.ExecutionOptions\u003E)\u003E",
+      "callPathLength": 2
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/mvn/erosb/instances/02-nested-anyof/pov`
 - **timestamp**: 2026-08-12T22:52:06+1200
 - **result**: other error (org.everit.json.schema.ValidationException)
-- **runner**: java (`anon.pov.jsonschema.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonschema.Main`)
 
 ## trace
 
@@ -24,8 +24,8 @@ input at level 23 started
 	at org.everit.json.schema.ValidationException.copy(ValidationException.java:486)
 	at org.everit.json.schema.DefaultValidator.performValidation(Validator.java:76)
 	at org.everit.json.schema.Schema.validate(Schema.java:152)
-	at anon.pov.jsonschema.Main.consume(Main.java:144)
-	at anon.pov.jsonschema.Main.main(Main.java:108)
+	at io.github.ssc_fort.pov.jsonschema.Main.consume(Main.java:144)
+	at io.github.ssc_fort.pov.jsonschema.Main.main(Main.java:108)
 --- other exception stacktrace ends here --- 
 input at level 2 started
 input at level 3 started
@@ -57,8 +57,8 @@ org.everit.json.schema.ValidationException: #: #: no subschema matched out of th
 	at org.everit.json.schema.ValidationException.copy(ValidationException.java:486)
 	at org.everit.json.schema.DefaultValidator.performValidation(Validator.java:76)
 	at org.everit.json.schema.Schema.validate(Schema.java:152)
-	at anon.pov.jsonschema.Main.consume(Main.java:144)
-	at anon.pov.jsonschema.Main.main(Main.java:108)
+	at io.github.ssc_fort.pov.jsonschema.Main.consume(Main.java:144)
+	at io.github.ssc_fort.pov.jsonschema.Main.main(Main.java:108)
 --- other exception stacktrace ends here --- 
 other error: org.everit.json.schema.ValidationException (first seen at level 1, consumption)
 --- other exception stacktrace started here --- 
@@ -67,8 +67,8 @@ org.everit.json.schema.ValidationException: #: #: no subschema matched out of th
 	at org.everit.json.schema.ValidationException.copy(ValidationException.java:486)
 	at org.everit.json.schema.DefaultValidator.performValidation(Validator.java:76)
 	at org.everit.json.schema.Schema.validate(Schema.java:152)
-	at anon.pov.jsonschema.Main.consume(Main.java:144)
-	at anon.pov.jsonschema.Main.main(Main.java:108)
+	at io.github.ssc_fort.pov.jsonschema.Main.consume(Main.java:144)
+	at io.github.ssc_fort.pov.jsonschema.Main.main(Main.java:108)
 --- other exception stacktrace ends here --- 
 other error: org.everit.json.schema.ValidationException (first seen at level 1, consumption)
 ```

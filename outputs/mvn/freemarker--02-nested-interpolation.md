@@ -3,7 +3,7 @@
 - **pov**: `Templating/mvn/freemarker/instances/02-nested-interpolation/pov`
 - **timestamp**: 2026-08-12T23:26:57+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.freemarker.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.freemarker.Main`)
 
 ## trace
 

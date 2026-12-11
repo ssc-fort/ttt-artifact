@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """review_app.py — a tiny desktop UI to manually review the category assigned to each PoV output.
 
-One record per report file in `outputs/{mvn,pypi,npm}/*.md`. For each record the app shows the full
+One record per report file in `outputs/{mvn,pypi,npm,go,nuget,rust,php}/*.md`. For each record the app shows the full
 report (including the stacktrace, scrollable), the category currently assigned by the analysis
 pipeline (computed with the SAME `classify()` used by `build-analysis-summary.py`, so it always
 matches `analysis-summary.md`), and lets the reviewer confirm/override that category from a dropdown
-and add a free-text note. Reviews are persisted to `reviewed.csv`.
+and add a free-text note. Reviews are persisted to `reviewed.csv`. The filter bar can show only
+unreviewed records (those missing a reviewed category, reviewer, or review timestamp), combined
+with a text or regex query. An automatically assigned category alone is not a human review.
 
 reviewed.csv columns:
     package_manager, file, summary_category, reviewed_category, note, reviewer,
@@ -26,7 +28,7 @@ import os, re, csv, sys, glob, hashlib, getpass, subprocess, importlib.util, dat
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUTPUTS = os.path.join(HERE, "outputs")
 REVIEWED_CSV = os.path.join(HERE, "reviewed.csv")
-ECOS = ["mvn", "pypi", "npm", "go"]              # display / sort order
+ECOS = ["mvn", "pypi", "npm", "go", "nuget", "rust", "php"]  # display / sort order
 CSV_FIELDS = ["package_manager", "file", "summary_category", "reviewed_category",
               "note", "reviewer", "file_sha256", "git_commit", "timestamp"]
 
@@ -168,7 +170,7 @@ def run_ui():
 
     records = discover_records()
     if not records:
-        print("No reviewable reports found under outputs/{mvn,pypi,npm}/*.md — run the PoVs first.")
+        print(f"No reviewable reports found under outputs/{{{','.join(ECOS)}}}/*.md — run the PoVs first.")
         return 1
     reviews = load_reviews()
 
@@ -176,7 +178,7 @@ def run_ui():
     root.title("PoV category review")
     root.geometry("1100x760")
 
-    state = {"i": 0}                                 # current record index
+    state = {"i": 0, "filter": ("", False)}           # current index and applied filters
     reviewer_var = tk.StringVar(value=getpass.getuser())
     category_var = tk.StringVar()
     pos_var = tk.StringVar()
@@ -184,6 +186,7 @@ def run_ui():
     summary_var = tk.StringVar()
     status_var = tk.StringVar()
     filter_var = tk.StringVar(value="")
+    unreviewed_var = tk.BooleanVar(value=False)
     view = list(records)                                 # the currently-navigable subset (filtered)
 
     # ---- layout ---------------------------------------------------------------------------------
@@ -268,6 +271,8 @@ def run_ui():
     filt_entry.pack(side="left", fill="x", expand=True, padx=6)
     btn_filter = ttk.Button(filt, text="Apply", width=8)
     btn_filter.pack(side="left")
+    unreviewed_check = ttk.Checkbutton(filt, text="Show only unreviewed", variable=unreviewed_var)
+    unreviewed_check.pack(side="left", padx=(6, 0))
     btn_unfilter = ttk.Button(filt, text="Remove filter", width=14)
     btn_unfilter.pack(side="left", padx=(6, 0))
 
@@ -277,9 +282,32 @@ def run_ui():
 
     def load_index(i):
         state["i"] = i
+        has_record = bool(view)
+        for button in (btn_save, btn_revert, btn_addcat):
+            button.configure(state="normal" if has_record else "disabled")
+        for button, enabled in ((btn_first, has_record and i > 0),
+                                (btn_prev, has_record and i > 0),
+                                (btn_next, has_record and i < len(view) - 1),
+                                (btn_last, has_record and i < len(view) - 1)):
+            button.configure(state="normal" if enabled else "disabled")
+        btn_savenext.configure(state="normal" if has_record and
+                               (state["filter"][1] or i < len(view) - 1) else "disabled")
+        combo.configure(state="readonly" if has_record else "disabled")
+        note.configure(state="normal")
+        if not has_record:
+            pos_var.set("0 / 0")
+            file_var.set("No matching records")
+            summary_var.set("")
+            category_var.set("")
+            txt.configure(state="normal")
+            txt.delete("1.0", "end"); txt.configure(state="disabled")
+            note.delete("1.0", "end"); note.configure(state="disabled")
+            meta_var.set("No records match the current filters.")
+            warn_var.set(""); warn_lbl.pack_forget()
+            state["saved"] = current_widget_state()
+            return
         r = view[i]
         pos_var.set(f"{i + 1} / {len(view)}")
-        btn_savenext.configure(state=("normal" if i < len(view) - 1 else "disabled"))
         file_var.set(f"[{r['package_manager']}]  {r['file']}")
         summary_var.set(r["summary_category"])
         txt.configure(state="normal")
@@ -291,11 +319,14 @@ def run_ui():
         else:
             warn_var.set(""); warn_lbl.pack_forget()
         prev = reviews.get((r["package_manager"], r["file"]))
-        if prev:                                    # already reviewed -> prefill from csv
-            category_var.set(prev.get("reviewed_category") or r["summary_category"])
+        if prev:                                    # prefill from csv, including reset reviews
+            category_var.set((prev.get("reviewed_category") or "").strip() or r["summary_category"])
             note.delete("1.0", "end"); note.insert("1.0", prev.get("note", ""))
-            meta_var.set(f"reviewed by {prev.get('reviewer','?')} at {prev.get('timestamp','?')}\n"
-                         f"sha256 {prev.get('file_sha256','')[:16]}…  git {prev.get('git_commit','n/a')}")
+            if is_unreviewed(r):
+                meta_var.set("not yet reviewed")
+            else:
+                meta_var.set(f"reviewed by {prev.get('reviewer','?')} at {prev.get('timestamp','?')}\n"
+                             f"sha256 {prev.get('file_sha256','')[:16]}…  git {prev.get('git_commit','n/a')}")
         else:                                       # unreviewed -> default dropdown to the auto category
             category_var.set(r["summary_category"])
             note.delete("1.0", "end")
@@ -330,6 +361,8 @@ def run_ui():
         combo.configure(values=all_categories())
 
     def add_category():
+        if not view:
+            return
         from tkinter import simpledialog
         name = simpledialog.askstring("New category", "Name of the new category:", parent=root)
         if name is None:
@@ -349,6 +382,8 @@ def run_ui():
     # ---- actions --------------------------------------------------------------------------------
     def do_save():
         """Persist the current record. Returns True on success (Save never fails/prompts)."""
+        if not view:
+            return False
         r = view[state["i"]]
         row = {
             "package_manager": r["package_manager"],
@@ -367,10 +402,15 @@ def run_ui():
         meta_var.set(f"reviewed by {row['reviewer']} at {row['timestamp']}\n"
                      f"sha256 {row['file_sha256'][:16]}…  git {row['git_commit']}")
         status_var.set(f"Saved → {os.path.basename(REVIEWED_CSV)}  ({len(reviews)} reviewed)")
+        if state["filter"][1]:
+            newview, _ = filtered_records(*state["filter"])
+            view[:] = newview
+            load_index(min(state["i"], max(0, len(view) - 1)))
+            status_var.set(f"Saved — {len(view)} unreviewed records match the current filters.")
         return True
 
     def do_save_and_next():
-        if do_save():                                    # only advance on a real save (not on cancel)
+        if do_save() and not state["filter"][1]:         # filtered save already selects the next record
             go(+1)
 
     def do_revert():
@@ -389,17 +429,23 @@ def run_ui():
         load_index(j)
 
     def jump(j):
+        if not view:
+            return
         j = max(0, min(len(view) - 1, j))
         if j == state["i"] or not confirm_discard():
             return
         load_index(j)
 
+    def is_unreviewed(r):
+        prev = reviews.get((r["package_manager"], r["file"]))
+        return not prev or any(not (prev.get(field) or "").strip()
+                               for field in ("reviewed_category", "reviewer", "timestamp"))
+
     def first_unreviewed():
-        """Index (into the current view) of the first record without a saved reviewed_category;
+        """Index (into the current view) of the first record without a complete human review;
         0 if every record in the view is already reviewed."""
         for idx, r in enumerate(view):
-            prev = reviews.get((r["package_manager"], r["file"]))
-            if not prev or not (prev.get("reviewed_category") or "").strip():
+            if is_unreviewed(r):
                 return idx
         return 0
 
@@ -415,30 +461,37 @@ def run_ui():
             parts.extend(str(v) for v in prev.values())
         return "\n".join(p for p in parts if p)
 
-    def apply_filter(*_):
-        q = filter_var.get().strip()
-        if not q:
-            remove_filter(); return
+    def filtered_records(q, only_unreviewed):
         try:
             rx = re.compile(q, re.IGNORECASE)
             match = lambda h: rx.search(h) is not None
             mode = "regex"
         except re.error:
             ql = q.lower(); match = lambda h: ql in h.lower(); mode = "text"
-        newview = [r for r in records if match(haystack(r))]
-        if not newview:
-            messagebox.showinfo("No matches", f"No records match the {mode} filter:\n\n{q}")
-            return
+        return [r for r in records if (not only_unreviewed or is_unreviewed(r))
+                and (not q or match(haystack(r)))], mode
+
+    def apply_filter(*_):
         if not confirm_discard():
+            unreviewed_var.set(state["filter"][1])
             return
+        q = filter_var.get().strip()
+        only_unreviewed = unreviewed_var.get()
+        newview, mode = filtered_records(q, only_unreviewed)
+        state["filter"] = (q, only_unreviewed)
         view[:] = newview                                # mutate in place (closures share this list)
         load_index(first_unreviewed())
-        status_var.set(f"Filter [{mode}] “{q}” — {len(view)} of {len(records)} records match.")
+        label = "Unreviewed only" if only_unreviewed else "All records"
+        if q:
+            label += f" [{mode}] “{q}”"
+        status_var.set(f"{label} — {len(view)} of {len(records)} records match.")
 
     def remove_filter(*_):
         if not confirm_discard():
             return
         filter_var.set("")
+        unreviewed_var.set(False)
+        state["filter"] = ("", False)
         view[:] = records
         load_index(first_unreviewed())
         status_var.set(f"Filter removed — {len(records)} records.")
@@ -452,6 +505,7 @@ def run_ui():
     btn_revert.configure(command=do_revert)
     btn_addcat.configure(command=add_category)
     btn_filter.configure(command=apply_filter)
+    unreviewed_check.configure(command=apply_filter)
     btn_unfilter.configure(command=remove_filter)
     filt_entry.bind("<Return>", apply_filter)
 

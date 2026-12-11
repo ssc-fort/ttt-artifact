@@ -12,11 +12,11 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeDefinition (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:364:6",
-        "ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeExtension (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:529:6",
-        "ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseInputObjectTypeDefinition (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:404:6"
+        "ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeDefinition (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:364:6",
+        "ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseEnumTypeExtension (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:529:6",
+        "ALIASED: (*github.com/vektah/gqlparser/v2/parser.parser).parseInputObjectTypeDefinition (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/parser/schema.go:404:6"
       ],
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/definition.go:28:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/definition.go:28:2"
     },
     {
       "container": "github.com/vektah/gqlparser/v2/ast.Field",
@@ -28,9 +28,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/vektah/gqlparser/v2/ast.Field).UnmarshalJSON (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:197:6"
+        "ALIASED: (*github.com/vektah/gqlparser/v2/ast.Field).UnmarshalJSON (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:197:6"
       ],
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/selection.go:23:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/selection.go:23:2"
     },
     {
       "container": "github.com/vektah/gqlparser/v2/ast.InlineFragment",
@@ -42,9 +42,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/vektah/gqlparser/v2/ast.InlineFragment).UnmarshalJSON (call returns non-fresh) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:106:6"
+        "ALIASED: (*github.com/vektah/gqlparser/v2/ast.InlineFragment).UnmarshalJSON (call returns non-fresh) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/decode.go:106:6"
       ],
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/fragment.go:18:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/fragment.go:18:2"
     },
     {
       "container": "github.com/vektah/gqlparser/v2/validator/rules.ConflictMessage",
@@ -56,9 +56,9 @@
       "edge": "SLICE",
       "aliasing": "ALIASABLE",
       "evidence": [
-        "ALIASED: (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflict (load) at $GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:549:13"
+        "ALIASED: (*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflict (load) at /Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:549:13"
       ],
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:210:2"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:210:2"
     }
   ],
   "traversals": [
@@ -67,189 +67,189 @@
       "componentType": "github.com/vektah/gqlparser/v2/ast.Type",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/type.go:46:16"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/type.go:46:16"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/ast.Type).Name",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Type",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/type.go:26:16"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/type.go:26:16"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/ast.Type).String",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Type",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/type.go:34:16"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/type.go:34:16"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/ast.Value).String",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Value",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/value.go:93:17"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/value.go:93:17"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/ast.Value).Value",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Value",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/ast/value.go:45:17"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/ast/value.go:45:17"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/formatter.formatter).FormatField",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Field",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/formatter/formatter.go:766:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/formatter/formatter.go:766:21"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/formatter.formatter).FormatInlineFragment",
       "componentType": "github.com/vektah/gqlparser/v2/ast.InlineFragment",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/formatter/formatter.go:797:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/formatter/formatter.go:797:21"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/formatter.formatter).FormatSelection",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Selection",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/formatter/formatter.go:748:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/formatter/formatter.go:748:21"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/formatter.formatter).FormatSelectionSet",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Selection",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/formatter/formatter.go:732:21"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/formatter/formatter.go:732:21"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator.varValidator).validateVarType",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Type",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/vars.go:111:24"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/vars.go:111:24"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/core.Walker).walkSelection",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Definition",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/core/walk.go:231:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/core/walk.go:231:18"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/core.Walker).walkSelectionSet",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Definition",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/core/walk.go:225:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/core/walk.go:225:18"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/core.Walker).walkValue",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Value",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/core/walk.go:175:18"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/core/walk.go:175:18"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/rules.ConflictMessage).String",
       "componentType": "github.com/vektah/gqlparser/v2/validator/rules.ConflictMessage",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:214:27"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:214:27"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).collectConflictsBetweenFieldsAndFragment",
       "componentType": "github.com/vektah/gqlparser/v2/ast.FragmentSpread",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:288:47"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:288:47"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).collectConflictsBetweenFragments",
       "componentType": "github.com/vektah/gqlparser/v2/ast.FragmentSpread",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:330:47"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:330:47"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).collectConflictsBetweenFragments$1",
       "componentType": "github.com/vektah/gqlparser/v2/ast.FragmentSpread",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:337:10"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:337:10"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflict",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Field",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:476:47"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:476:47"
     },
     {
       "method": "(*github.com/vektah/gqlparser/v2/validator/rules.overlappingFieldsCanBeMergedManager).findConflictsBetweenSubSelectionSets",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Selection",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:380:47"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:380:47"
     },
     {
       "method": "github.com/vektah/gqlparser/v2/validator.isCovariant",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Type",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/schema.go:687:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/schema.go:687:6"
     },
     {
       "method": "github.com/vektah/gqlparser/v2/validator/rules.checkDepthField",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Field",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/max_introspection_depth.go:56:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/max_introspection_depth.go:56:6"
     },
     {
       "method": "github.com/vektah/gqlparser/v2/validator/rules.checkDepthFragmentSpread",
       "componentType": "github.com/vektah/gqlparser/v2/ast.FragmentSpread",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/max_introspection_depth.go:69:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/max_introspection_depth.go:69:6"
     },
     {
       "method": "github.com/vektah/gqlparser/v2/validator/rules.checkDepthSelectionSet",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Selection",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/max_introspection_depth.go:31:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/max_introspection_depth.go:31:6"
     },
     {
       "method": "github.com/vektah/gqlparser/v2/validator/rules.doTypesConflict",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Type",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:583:6"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:583:6"
     },
     {
       "method": "github.com/vektah/gqlparser/v2/validator/rules.getFieldsAndFragmentNames$1",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Selection",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:619:9"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/overlapping_fields_can_be_merged.go:619:9"
     },
     {
       "method": "github.com/vektah/gqlparser/v2/validator/rules.init$13$1$1",
       "componentType": "github.com/vektah/gqlparser/v2/ast.FragmentDefinition",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/no_fragment_cycles.go:22:16"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/no_fragment_cycles.go:22:16"
     },
     {
       "method": "github.com/vektah/gqlparser/v2/validator/rules.retrieveTopFieldNames$1",
       "componentType": "github.com/vektah/gqlparser/v2/ast.Selection",
       "flowConfirmed": true,
       "triggered": true,
-      "pos": "$GOMODCACHE/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/single_field_subscriptions.go:55:9"
+      "pos": "/Users/rasheesh/go/pkg/mod/github.com/vektah/gqlparser/v2@v2.5.36/validator/rules/single_field_subscriptions.go:55:9"
     }
   ],
   "triggeredTraversals": [

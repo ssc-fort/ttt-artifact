@@ -3,7 +3,7 @@
 - **pov**: `json-ld/mvn/titanium-json-ld/instances/03-term-definition-chain/pov`
 - **timestamp**: 2026-08-12T23:41:49+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.jsonld.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonld.Main`)
 
 ## trace
 

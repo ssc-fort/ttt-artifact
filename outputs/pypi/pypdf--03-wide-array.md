@@ -3,7 +3,7 @@
 - **pov**: `PDF/pypi/pypdf/instances/03-wide-array/pov`
 - **timestamp**: 2026-08-13T10:50:22+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/PDF/pypi/pypdf/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/PDF/pypi/pypdf/.venv/bin/python`)
 
 ## trace
 

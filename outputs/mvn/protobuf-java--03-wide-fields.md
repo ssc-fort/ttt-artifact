@@ -3,7 +3,7 @@
 - **pov**: `Protobuf/mvn/protobuf-java/instances/03-wide-fields/pov`
 - **timestamp**: 2026-08-12T23:21:40+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.protobuf.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.protobuf.Main`)
 
 ## trace
 

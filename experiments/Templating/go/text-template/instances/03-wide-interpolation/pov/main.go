@@ -19,7 +19,7 @@ import (
 	"text/template"
 	"time"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

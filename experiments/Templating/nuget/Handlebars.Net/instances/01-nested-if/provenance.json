@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential block-context composite (BindingContext -> BindingContext via BlockHelperOptions); triggered compile traversal reachable from Handlebars.Compile that descends once per nested {{#if}} block.",
+  "param": "experiments/Templating/nuget/Handlebars.Net/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on Handlebars.Net 2.5.0: a template with n nested {{#if a}} blocks around 0, compiled by Handlebars.Compile. RESULT: timeout — no crash and no guard exception; compilation consumed every level cleanly to depth ~746 within a 25s budget, but per-level compile cost rises with depth (≈0ms shallow to ≈76ms at 746), so total work is superlinear and the escalating run ends in the watchdog timeout rather than a stack overflow. Same nested-if payload family as the mvn/npm handlebars instances."
+}

@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Ion/mvn/ion-java/lib/ion-java-1.12.0.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Ion/mvn/ion-java/lib/ion-java-1.12.0.jar
 time: 150.3 s
 ==================================================================
 
@@ -904,5 +904,5 @@ TRIGGER   — traversals reachable from the entry point  [265]
   TriggeredTraversal[<com.amazon.ion.util.IonStreamUtils: void writeStringList(com.amazon.ion.IonWriter,java.lang.String[])>  reachable from writeStringList  (depth 2)]
       path: writeStringList -> writeStringList
 
-$ARTIFACT_ROOT/experiments/Ion/mvn/ion-java/lib/ion-java-1.12.0.jar time=150.3s  topology=44    methods(composite)=1324  traversals=265  triggered=265
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Ion/mvn/ion-java/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Ion/mvn/ion-java/lib/ion-java-1.12.0.jar time=150.3s  topology=44    methods(composite)=1324  traversals=265  triggered=265
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Ion/mvn/ion-java/results/findings.json

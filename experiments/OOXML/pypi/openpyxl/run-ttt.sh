@@ -2,7 +2,7 @@
 # PyCG-based TTT analysis on openpyxl. PoVs are added after the container-format (zip-bomb/entity) harness.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ANALYZER="$(cd "$HERE/../../../../pypi" && pwd)/ttt_pycg.py"
+ANALYZER="$(cd "$HERE/../../../../ttt/pypi" && pwd)/ttt_pycg.py"
 VENV="$HERE/.venv"
 [ -x "$VENV/bin/python" ] || python3 -m venv "$VENV"
 "$VENV/bin/python" -m pip -q install "pycg==0.0.7" >/dev/null 2>&1 || true

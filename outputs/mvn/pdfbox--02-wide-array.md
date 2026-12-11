@@ -3,7 +3,7 @@
 - **pov**: `PDF/mvn/pdfbox/instances/02-wide-array/pov`
 - **timestamp**: 2026-08-12T23:19:34+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.pdf.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.pdf.Main`)
 
 ## trace
 

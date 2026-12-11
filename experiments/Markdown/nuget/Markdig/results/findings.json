@@ -1,0 +1,380 @@
+{
+  "target": "Markdig@1.6.0",
+  "backend": "cecil",
+  "analysisMillis": 265,
+  "assemblies": [
+    "Markdig 1.6.0.0"
+  ],
+  "callGraph": {
+    "methods": 2364,
+    "edges": 7262
+  },
+  "composites": [
+    {
+      "container": "Markdig.MarkdownPipeline",
+      "component": "Markdig.MarkdownPipeline",
+      "intermediate": "Markdig.MarkdownPipeline/HtmlRendererCache",
+      "field": "_rendererCache",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Markdig.MarkdownPipeline",
+      "component": "Markdig.MarkdownPipeline",
+      "intermediate": "Markdig.MarkdownPipeline/HtmlRendererCache",
+      "field": "_rendererCacheForCustomWriter",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Markdig.MarkdownPipeline/HtmlRendererCache",
+      "component": "Markdig.MarkdownPipeline/HtmlRendererCache",
+      "intermediate": "Markdig.MarkdownPipeline",
+      "field": "_pipeline",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Markdig.Syntax.ContainerBlock",
+      "component": "Markdig.Syntax.Block",
+      "intermediate": "Markdig.Helpers.BlockWrapper",
+      "field": "_children",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Markdig.Syntax.ContainerBlock/BlockComparerWrapper",
+      "component": "System.Collections.Generic.IComparer\u00601",
+      "intermediate": null,
+      "field": "_comparer",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Markdig.Syntax.LeafBlock",
+      "component": "Markdig.Syntax.LeafBlock",
+      "intermediate": "Markdig.Syntax.Inlines.ContainerInline",
+      "field": "inline",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Markdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Markdig.Syntax.Inlines.ContainerInline",
+      "component": "Markdig.Syntax.Inlines.ContainerInline",
+      "intermediate": "Markdig.Syntax.LeafBlock",
+      "field": "ParentBlock",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Markdig.Syntax.Inlines.ContainerInline",
+      "component": "Markdig.Syntax.Inlines.Inline",
+      "intermediate": null,
+      "field": "FirstChild",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Markdig.Syntax.Inlines.ContainerInline",
+      "component": "Markdig.Syntax.Inlines.Inline",
+      "intermediate": null,
+      "field": "LastChild",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Markdig.Syntax.Inlines.Inline",
+      "component": "Markdig.Syntax.Inlines.Inline",
+      "intermediate": "Markdig.Syntax.Inlines.ContainerInline",
+      "field": "Parent",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Markdig.Syntax.Inlines.Inline",
+      "component": "Markdig.Syntax.Inlines.Inline",
+      "intermediate": null,
+      "field": "PreviousSibling",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Markdig.Syntax.Inlines.Inline",
+      "component": "Markdig.Syntax.Inlines.Inline",
+      "intermediate": null,
+      "field": "NextSibling",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Markdig.Renderers.RendererBase",
+      "component": "Markdig.Renderers.IMarkdownRenderer",
+      "intermediate": null,
+      "field": "ObjectWriteBefore",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Markdig.Renderers.RendererBase",
+      "component": "Markdig.Renderers.IMarkdownRenderer",
+      "intermediate": null,
+      "field": "ObjectWriteAfter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Markdig.Extensions.TableOfContents.TableOfContentsEntry",
+      "component": "Markdig.Extensions.TableOfContents.TableOfContentsEntry",
+      "intermediate": null,
+      "field": "Children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Markdig.Extensions.Footnotes.Footnote",
+      "component": "Markdig.Extensions.Footnotes.Footnote",
+      "intermediate": "Markdig.Extensions.Footnotes.FootnoteLink",
+      "field": "Links",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Markdig.Extensions.Footnotes.FootnoteLink",
+      "component": "Markdig.Extensions.Footnotes.FootnoteLink",
+      "intermediate": "Markdig.Extensions.Footnotes.Footnote",
+      "field": "Footnote",
+      "kind": "INDIRECT"
+    }
+  ],
+  "compositeParamMethods": 375,
+  "traversals": [
+    {
+      "method": "\u003CMarkdig.Syntax.BlockExtensions: Markdig.Syntax.Block FindBlockAtPosition(Markdig.Syntax.Block,System.Int32)\u003E",
+      "componentType": "Markdig.Syntax.Block",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.BlockExtensions: Markdig.Syntax.Block FindClosestBlock(Markdig.Syntax.Block,System.Int32)\u003E",
+      "componentType": "Markdig.Syntax.Block",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.BlockExtensions: Markdig.Syntax.Block FindClosestChild(Markdig.Syntax.ContainerBlock,System.Int32,System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.ContainerBlock",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.BlockExtensions: Markdig.Syntax.Block FindGroupChildAtLine(Markdig.Syntax.MarkdownDocument,Markdig.Syntax.ContainerBlock,System.Int32)\u003E",
+      "componentType": "Markdig.Syntax.ContainerBlock",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.ContainerBlock: System.Boolean HasValidSpan(System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.ContainerBlock",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.ContainerBlock: System.Boolean UpdateSpanFromChildren(System.Boolean,System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.ContainerBlock",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "Markdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601: System.Boolean MoveNext()\u003E",
+      "componentType": "Markdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "Markdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.Inlines.ContainerInline: System.Void DumpChildTo(System.IO.TextWriter,System.Int32)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.ContainerInline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.Inlines.ContainerInline: System.Boolean HasValidSpan(System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.ContainerInline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.Inlines.ContainerInline: System.Boolean UpdateSpanFromChildren(System.Boolean,System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.ContainerInline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.Inlines.Inline: System.Void DumpTo(System.IO.TextWriter,System.Int32)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.Inline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Renderers.RendererBase: System.Void WriteChildren(Markdig.Syntax.ContainerBlock)\u003E",
+      "componentType": "Markdig.Renderers.RendererBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Renderers.RendererBase: System.Void WriteChildren(Markdig.Syntax.Inlines.ContainerInline)\u003E",
+      "componentType": "Markdig.Renderers.RendererBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Renderers.RendererBase: System.Void Write(Markdig.Syntax.MarkdownObject)\u003E",
+      "componentType": "Markdig.Renderers.RendererBase",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Parsers.BlockProcessor: System.Void Close(Markdig.Syntax.Block)\u003E",
+      "componentType": "Markdig.Syntax.Block",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMarkdig.Parsers.InlineProcessor: System.Void PostProcessInlines(System.Int32,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.Inline",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMarkdig.Parsers.ListBlockParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)\u003E",
+      "componentType": "Markdig.Syntax.Block",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.GridTableParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)\u003E",
+      "componentType": "Markdig.Syntax.Block",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.GridTableParser: System.Boolean Close(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)\u003E",
+      "componentType": "Markdig.Syntax.Block",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.PipeTableParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.Inline",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.PipeTableParser: System.Boolean IsEmptyInline(Markdig.Syntax.Inlines.Inline,System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.Inline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.PipeTableParser: System.Void AppendCellInline(Markdig.Syntax.Inlines.ContainerInline,Markdig.Syntax.Inlines.Inline)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.ContainerInline",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.TableOfContents.HtmlTableOfContentsRenderer: System.Void WriteList(Markdig.Renderers.HtmlRenderer,System.Collections.Generic.IReadOnlyList\u00601\u003CMarkdig.Extensions.TableOfContents.TableOfContentsEntry\u003E,System.Boolean)\u003E",
+      "componentType": "Markdig.Extensions.TableOfContents.TableOfContentsEntry",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.TableOfContents.HtmlTableOfContentsRenderer: System.Void WritePlainText(Markdig.Renderers.HtmlRenderer,System.Collections.Generic.IReadOnlyList\u00601\u003CMarkdig.Extensions.TableOfContents.TableOfContentsEntry\u003E)\u003E",
+      "componentType": "Markdig.Extensions.TableOfContents.TableOfContentsEntry",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.PragmaLines.PragmaLineExtension: System.Void AddPragmas(Markdig.Syntax.Block,System.Int32\u0026)\u003E",
+      "componentType": "Markdig.Syntax.Block",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Footnotes.FootnoteParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)\u003E",
+      "componentType": "Markdig.Syntax.Block",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Emoji.EmojiParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)\u003E",
+      "componentType": "Markdig.Syntax.Inlines.Inline",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CMarkdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.MarkdownObjectExtensions/\u003CInlineDescendantsInternal\u003Ed__5\u00601: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMarkdig.Syntax.Inlines.ContainerInline: System.Boolean UpdateSpanFromChildren(System.Boolean,System.Boolean)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMarkdig.Renderers.RendererBase: System.Void WriteChildren(Markdig.Syntax.ContainerBlock)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CMarkdig.Renderers.RendererBase: System.Void WriteChildren(Markdig.Syntax.Inlines.ContainerInline)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CMarkdig.Renderers.RendererBase: System.Void Write(Markdig.Syntax.MarkdownObject)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CMarkdig.Parsers.BlockProcessor: System.Void Close(Markdig.Syntax.Block)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMarkdig.Parsers.InlineProcessor: System.Void PostProcessInlines(System.Int32,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Boolean)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CMarkdig.Parsers.ListBlockParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.GridTableParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.GridTableParser: System.Boolean Close(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.PipeTableParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.PipeTableParser: System.Boolean IsEmptyInline(Markdig.Syntax.Inlines.Inline,System.Boolean)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Tables.PipeTableParser: System.Void AppendCellInline(Markdig.Syntax.Inlines.ContainerInline,Markdig.Syntax.Inlines.Inline)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.PragmaLines.PragmaLineExtension: System.Void AddPragmas(Markdig.Syntax.Block,System.Int32\u0026)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Footnotes.FootnoteParser: Markdig.Parsers.BlockState TryContinue(Markdig.Parsers.BlockProcessor,Markdig.Syntax.Block)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CMarkdig.Extensions.Emoji.EmojiParser: System.Boolean PostProcess(Markdig.Parsers.InlineProcessor,Markdig.Syntax.Inlines.Inline,Markdig.Syntax.Inlines.Inline,System.Int32,System.Boolean)\u003E",
+      "entryPoint": "\u003CMarkdig.Markdown: System.String ToHtml(System.String,Markdig.MarkdownPipeline,Markdig.MarkdownParserContext)\u003E",
+      "callPathLength": 6
+    }
+  ]
+}

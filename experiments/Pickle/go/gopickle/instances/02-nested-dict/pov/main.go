@@ -18,7 +18,7 @@ import (
 
 	"github.com/nlpodyssey/gopickle/pickle"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

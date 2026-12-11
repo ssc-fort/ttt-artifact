@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "CBORObject array composite (self-referential item list); triggered decode traversal CBORObject.DecodeFromBytes -> Read recursing over the nested array items.",
+  "param": "experiments/CBOR/nuget/PeterO.Cbor/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on PeterO.Cbor 4.5.5 (peteroupc/CBOR): a CBOR array-of-one header (0x81) nested n deep around a 0 integer (0x00), parsed by CBORObject.DecodeFromBytes. RESULT: guarded — the decoder caps nesting depth at 500 and throws a caught CBORException ('Too deeply nested') at level 501 rather than overflowing the stack. Same nested-array payload family as the mvn/pypi/npm CBOR instances."
+}

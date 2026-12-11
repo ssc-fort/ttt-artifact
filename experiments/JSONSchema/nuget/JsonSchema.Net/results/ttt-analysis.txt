@@ -1,0 +1,257 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): JsonSchema.Net@9.7.1
+assemblies: Json.More 3.0.0.0, JsonPointer.Net 7.0.0.0, JsonSchema.Net 9.0.0.0
+call graph: 2285 methods, 5149 edges (CHA)
+time: 0.2 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [6]
+  Json.More.ValueWriter/<Unwrap8>d__8`8 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  Json.Schema.EvaluationResults -> Json.Schema.EvaluationResults [COLLECTION] (Details)
+  Json.Schema.EvaluationResults -> Json.Schema.EvaluationResults [FIELD] (Parent)
+  Json.Schema.JsonSchemaNode -> Json.Schema.JsonSchemaNode [INDIRECT] (Keywords via KeywordData)
+  Json.Schema.KeywordData -> Json.Schema.KeywordData [INDIRECT] (Subschemas via JsonSchemaNode)
+  Json.Schema.SchemaRegistry -> Json.Schema.SchemaRegistry [FIELD] (_fetch)
+
+METHODS with a composite-typed parameter  [306]
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Boolean MoveNext()>
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Collections.Generic.IEnumerator`1<System.ValueTuple`2<System.Object,System.Type>> System.Collections.Generic.IEnumerable<System.ValueTuple<System.Object,System.Type>>.GetEnumerator()>
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()>
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Object System.Collections.IEnumerator.get_Current()>
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.ValueTuple`2<System.Object,System.Type> System.Collections.Generic.IEnumerator<System.ValueTuple<System.Object,System.Type>>.get_Current()>
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Void .ctor(System.Int32)>
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Void <>m__Finally1()>
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Void System.Collections.IEnumerator.Reset()>
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Void System.IDisposable.Dispose()>
+  <Json.Schema.BuildContext: Json.Schema.BuildContext From(Json.Schema.KeywordData)>
+  <Json.Schema.BuildOptions: System.Void set_SchemaRegistry(Json.Schema.SchemaRegistry)>
+  <Json.Schema.DialectRegistry/<>c: System.Boolean <Get>b__7_0(Json.Schema.KeywordData)>
+  <Json.Schema.DialectRegistry: Json.Schema.Dialect Get(System.Uri,Json.Schema.SchemaRegistry,Json.Schema.VocabularyRegistry,Json.Schema.Dialect)>
+  <Json.Schema.EvaluationContext: System.Void modreq(System.Runtime.CompilerServices.IsExternalInit) set_EvaluatedNodes(System.Collections.Generic.Stack`1<System.ValueTuple`2<Json.Schema.JsonSchemaNode,Json.Pointer.JsonPointer>>)>
+  <Json.Schema.EvaluationContext: System.Void modreq(System.Runtime.CompilerServices.IsExternalInit) set_SchemaRegistry(Json.Schema.SchemaRegistry)>
+  <Json.Schema.EvaluationResults: Json.Pointer.JsonPointer get_EvaluationPath()>
+  <Json.Schema.EvaluationResults: Json.Pointer.JsonPointer get_InstanceLocation()>
+  <Json.Schema.EvaluationResults: Json.Schema.EvaluationResults get_Parent()>
+  <Json.Schema.EvaluationResults: Json.Schema.OutputFormat get_Format()>
+  <Json.Schema.EvaluationResults: System.Boolean <get_AnnotationsToSerialize>b__39_0(System.Collections.Generic.KeyValuePair`2<System.String,System.Text.Json.JsonElement>)>
+  <Json.Schema.EvaluationResults: System.Boolean get_IncludeDroppedAnnotations()>
+  <Json.Schema.EvaluationResults: System.Boolean get_IsValid()>
+  <Json.Schema.EvaluationResults: System.Collections.Generic.Dictionary`2<System.String,System.String> get_Errors()>
+  <Json.Schema.EvaluationResults: System.Collections.Generic.Dictionary`2<System.String,System.Text.Json.JsonElement> get_Annotations()>
+  <Json.Schema.EvaluationResults: System.Collections.Generic.IReadOnlyDictionary`2<System.String,System.Text.Json.JsonElement> get_AnnotationsToSerialize()>
+  <Json.Schema.EvaluationResults: System.Collections.Generic.List`1<Json.Schema.EvaluationResults> GetAllChildren()>
+  <Json.Schema.EvaluationResults: System.Collections.Generic.List`1<Json.Schema.EvaluationResults> get_Details()>
+  <Json.Schema.EvaluationResults: System.Uri BuildSchemaLocation()>
+  <Json.Schema.EvaluationResults: System.Uri get_SchemaLocation()>
+  <Json.Schema.EvaluationResults: System.Void .ctor()>
+  <Json.Schema.EvaluationResults: System.Void .ctor(Json.Pointer.JsonPointer,System.Uri,Json.Pointer.JsonPointer,Json.Schema.EvaluationOptions)>
+  <Json.Schema.EvaluationResults: System.Void .ctor(Json.Schema.EvaluationResults)>
+  <Json.Schema.EvaluationResults: System.Void ToFlag()>
+  <Json.Schema.EvaluationResults: System.Void ToList()>
+  <Json.Schema.EvaluationResults: System.Void set_Annotations(System.Collections.Generic.Dictionary`2<System.String,System.Text.Json.JsonElement>)>
+  <Json.Schema.EvaluationResults: System.Void set_Details(System.Collections.Generic.List`1<Json.Schema.EvaluationResults>)>
+  <Json.Schema.EvaluationResults: System.Void set_Errors(System.Collections.Generic.Dictionary`2<System.String,System.String>)>
+  <Json.Schema.EvaluationResults: System.Void set_Format(Json.Schema.OutputFormat)>
+  <Json.Schema.EvaluationResults: System.Void set_IsValid(System.Boolean)>
+  <Json.Schema.EvaluationResults: System.Void set_Parent(Json.Schema.EvaluationResults)>
+  <Json.Schema.EvaluationResultsJsonConverter: System.Void Write(System.Text.Json.Utf8JsonWriter,Json.Schema.EvaluationResults,System.Text.Json.JsonSerializerOptions)>
+  <Json.Schema.IKeywordHandler: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>
+  <Json.Schema.IKeywordHandler: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>
+  <Json.Schema.JsonSchema/<>c: System.Boolean <BuildNode>b__25_3(Json.Schema.KeywordData)>
+  <Json.Schema.JsonSchema/<>c: System.Boolean <BuildNode>b__25_4(Json.Schema.KeywordData)>
+  <Json.Schema.JsonSchema/<>c: System.Boolean <BuildNode>b__25_5(Json.Schema.KeywordData)>
+  <Json.Schema.JsonSchema/<>c: System.Boolean <BuildNode>b__25_6(Json.Schema.KeywordData)>
+  <Json.Schema.JsonSchema/<>c: System.Boolean <DetectCycles>b__28_0(Json.Schema.KeywordData)>
+  <Json.Schema.JsonSchema/<>c: System.Boolean <DetectCycles>b__28_1(Json.Schema.KeywordData)>
+  <Json.Schema.JsonSchema/<>c: System.Boolean <ToDebugString>b__32_0(Json.Schema.KeywordData)>
+  ... (256 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [61]
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Void System.IDisposable.Dispose()>   (component Json.More.ValueWriter/<Unwrap8>d__8`8) [confirmed]
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Boolean MoveNext()>   (component Json.More.ValueWriter/<Unwrap8>d__8`8) [unconfirmed]
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Void <>m__Finally1()>   (component Json.More.ValueWriter/<Unwrap8>d__8`8) [unconfirmed]
+  <Json.Schema.JsonSchema: System.Boolean TryResolveReferences(Json.Schema.JsonSchemaNode,Json.Schema.BuildContext,System.Collections.Generic.HashSet`1<Json.Schema.JsonSchemaNode>)>   (component Json.Schema.JsonSchemaNode) [confirmed]
+  <Json.Schema.JsonSchema: System.Void DetectCycles(Json.Schema.JsonSchemaNode,System.Collections.Generic.HashSet`1<Json.Schema.JsonSchemaNode>)>   (component Json.Schema.JsonSchemaNode) [confirmed]
+  <Json.Schema.JsonSchemaNode: Json.Schema.EvaluationResults Evaluate(Json.Schema.EvaluationContext)>   (component Json.Schema.JsonSchemaNode) [unconfirmed]
+  <Json.Schema.Keywords.AdditionalPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.AdditionalPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.AllOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.AllOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.AnyOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.AnyOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.ContainsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.ContainsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.DefsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.DependentSchemasKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.DependentSchemasKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.DynamicRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.ElseKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.ElseKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.IfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.IfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.ItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.ItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.NotKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.NotKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.OneOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.OneOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.PatternPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.PatternPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.PrefixItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.PrefixItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.PropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.PropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.PropertyDependenciesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.PropertyDependenciesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.PropertyNamesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.PropertyNamesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.RefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.ThenKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.ThenKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.UnevaluatedItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.UnevaluatedItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.UnevaluatedItemsKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Int32&,System.Collections.Generic.HashSet`1<System.Int32>)>   (component Json.Schema.EvaluationResults) [unconfirmed]
+  <Json.Schema.Keywords.UnevaluatedPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.UnevaluatedPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.UnevaluatedPropertiesKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Collections.Generic.HashSet`1<System.String>)>   (component Json.Schema.EvaluationResults) [unconfirmed]
+  <Json.Schema.Keywords.Draft202012.DynamicRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.Draft201909.RecursiveRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Int32&)>   (component Json.Schema.EvaluationResults) [unconfirmed]
+  <Json.Schema.Keywords.Draft06.AdditionalItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.Draft06.AdditionalItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.Draft06.ContainsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.Draft06.ContainsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.Draft06.DefinitionsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.Draft06.DependenciesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.Draft06.DependenciesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+  <Json.Schema.Keywords.Draft06.ItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   (component Json.Schema.KeywordData) [unconfirmed]
+  <Json.Schema.Keywords.Draft06.ItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   (component Json.Schema.KeywordData) [confirmed]
+
+TRIGGER   — traversals reachable from the entry point  [61]
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Void System.IDisposable.Dispose()>   <- entry <Json.Pointer.JsonPointer: System.Nullable`1<System.Text.Json.JsonElement> Evaluate(System.Text.Json.JsonElement)>
+      path: JsonPointer.Evaluate -> <Unwrap8>d__8`8.System.IDisposable.Dispose
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Boolean MoveNext()>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> <Unwrap8>d__8`8.MoveNext
+  <Json.More.ValueWriter/<Unwrap8>d__8`8: System.Void <>m__Finally1()>   <- entry <Json.Pointer.JsonPointer: System.Nullable`1<System.Text.Json.JsonElement> Evaluate(System.Text.Json.JsonElement)>
+      path: JsonPointer.Evaluate -> <Unwrap8>d__8`8.System.IDisposable.Dispose -> <Unwrap8>d__8`8.<>m__Finally1
+  <Json.Schema.JsonSchema: System.Boolean TryResolveReferences(Json.Schema.JsonSchemaNode,Json.Schema.BuildContext,System.Collections.Generic.HashSet`1<Json.Schema.JsonSchemaNode>)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.TryResolveReferences
+  <Json.Schema.JsonSchema: System.Void DetectCycles(Json.Schema.JsonSchemaNode,System.Collections.Generic.HashSet`1<Json.Schema.JsonSchemaNode>)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.DetectCycles
+  <Json.Schema.JsonSchemaNode: Json.Schema.EvaluationResults Evaluate(Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate
+  <Json.Schema.Keywords.AdditionalPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> AdditionalPropertiesKeyword.BuildSubschemas
+  <Json.Schema.Keywords.AdditionalPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> AdditionalPropertiesKeyword.Evaluate
+  <Json.Schema.Keywords.AllOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> AllOfKeyword.BuildSubschemas
+  <Json.Schema.Keywords.AllOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> AllOfKeyword.Evaluate
+  <Json.Schema.Keywords.AnyOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> AnyOfKeyword.BuildSubschemas
+  <Json.Schema.Keywords.AnyOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> AnyOfKeyword.Evaluate
+  <Json.Schema.Keywords.ContainsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> ContainsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.ContainsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> ContainsKeyword.Evaluate
+  <Json.Schema.Keywords.DefsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> DefsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.DependentSchemasKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> DependentSchemasKeyword.BuildSubschemas
+  <Json.Schema.Keywords.DependentSchemasKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> DependentSchemasKeyword.Evaluate
+  <Json.Schema.Keywords.DynamicRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> DynamicRefKeyword.Evaluate
+  <Json.Schema.Keywords.ElseKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> ElseKeyword.BuildSubschemas
+  <Json.Schema.Keywords.ElseKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> ElseKeyword.Evaluate
+  <Json.Schema.Keywords.IfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> IfKeyword.BuildSubschemas
+  <Json.Schema.Keywords.IfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> IfKeyword.Evaluate
+  <Json.Schema.Keywords.ItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> ItemsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.ItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> ItemsKeyword.Evaluate
+  <Json.Schema.Keywords.NotKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> NotKeyword.BuildSubschemas
+  <Json.Schema.Keywords.NotKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> NotKeyword.Evaluate
+  <Json.Schema.Keywords.OneOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> OneOfKeyword.BuildSubschemas
+  <Json.Schema.Keywords.OneOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> OneOfKeyword.Evaluate
+  <Json.Schema.Keywords.PatternPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> PatternPropertiesKeyword.BuildSubschemas
+  <Json.Schema.Keywords.PatternPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> PatternPropertiesKeyword.Evaluate
+  <Json.Schema.Keywords.PrefixItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> PrefixItemsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.PrefixItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> PrefixItemsKeyword.Evaluate
+  <Json.Schema.Keywords.PropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> PropertiesKeyword.BuildSubschemas
+  <Json.Schema.Keywords.PropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> PropertiesKeyword.Evaluate
+  <Json.Schema.Keywords.PropertyDependenciesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> PropertyDependenciesKeyword.BuildSubschemas
+  <Json.Schema.Keywords.PropertyDependenciesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> PropertyDependenciesKeyword.Evaluate
+  <Json.Schema.Keywords.PropertyNamesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> PropertyNamesKeyword.BuildSubschemas
+  <Json.Schema.Keywords.PropertyNamesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> PropertyNamesKeyword.Evaluate
+  <Json.Schema.Keywords.RefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> RefKeyword.Evaluate
+  <Json.Schema.Keywords.ThenKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> ThenKeyword.BuildSubschemas
+  <Json.Schema.Keywords.ThenKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> ThenKeyword.Evaluate
+  <Json.Schema.Keywords.UnevaluatedItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> UnevaluatedItemsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.UnevaluatedItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> UnevaluatedItemsKeyword.Evaluate
+  <Json.Schema.Keywords.UnevaluatedItemsKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Int32&,System.Collections.Generic.HashSet`1<System.Int32>)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> UnevaluatedItemsKeyword.Evaluate -> UnevaluatedItemsKeyword.GetLastEvaluatedIndex -> UnevaluatedItemsKeyword.GetNestedEvaluatedProperties
+  <Json.Schema.Keywords.UnevaluatedPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> UnevaluatedPropertiesKeyword.BuildSubschemas
+  <Json.Schema.Keywords.UnevaluatedPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> UnevaluatedPropertiesKeyword.Evaluate
+  <Json.Schema.Keywords.UnevaluatedPropertiesKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Collections.Generic.HashSet`1<System.String>)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> UnevaluatedPropertiesKeyword.Evaluate -> UnevaluatedPropertiesKeyword.GetEvaluatedProperties -> UnevaluatedPropertiesKeyword.GetNestedEvaluatedProperties
+  <Json.Schema.Keywords.Draft202012.DynamicRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> DynamicRefKeyword.Evaluate
+  <Json.Schema.Keywords.Draft201909.RecursiveRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> RecursiveRefKeyword.Evaluate
+  <Json.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> UnevaluatedItemsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> UnevaluatedItemsKeyword.Evaluate
+  <Json.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Int32&)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> UnevaluatedItemsKeyword.Evaluate -> UnevaluatedItemsKeyword.GetLastEvaluatedIndex -> UnevaluatedItemsKeyword.GetNestedEvaluatedProperties
+  <Json.Schema.Keywords.Draft06.AdditionalItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> AdditionalItemsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.Draft06.AdditionalItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> AdditionalItemsKeyword.Evaluate
+  <Json.Schema.Keywords.Draft06.ContainsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> ContainsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.Draft06.ContainsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> ContainsKeyword.Evaluate
+  <Json.Schema.Keywords.Draft06.DefinitionsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> DefinitionsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.Draft06.DependenciesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> DependenciesKeyword.BuildSubschemas
+  <Json.Schema.Keywords.Draft06.DependenciesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> DependenciesKeyword.Evaluate
+  <Json.Schema.Keywords.Draft06.ItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)>
+      path: JsonSchema.FromFile -> JsonSchema.FromText -> JsonSchema.Build -> JsonSchema.BuildImpl -> JsonSchema.BuildNode -> ItemsKeyword.BuildSubschemas
+  <Json.Schema.Keywords.Draft06.ItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)>   <- entry <Json.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)>
+      path: JsonSchema.Evaluate -> JsonSchemaNode.Evaluate -> ItemsKeyword.Evaluate
+
+JsonSchema.Net@9.7.1     time=  0.2s  topology=6     methods(composite)=306   traversals=61   triggered=61 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/JSONSchema/nuget/JsonSchema.Net/results/findings.json

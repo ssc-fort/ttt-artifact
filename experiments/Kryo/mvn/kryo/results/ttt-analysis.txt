@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Kryo/mvn/kryo/lib/kryo-5.6.2.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Kryo/mvn/kryo/lib/kryo-5.6.2.jar
 time: 13.5 s
 ==================================================================
 
@@ -636,5 +636,5 @@ TRIGGER   — traversals reachable from the entry point  [174]
   TriggeredTraversal[<com.esotericsoftware.asm.Handler: com.esotericsoftware.asm.Handler a(com.esotericsoftware.asm.Handler,com.esotericsoftware.asm.Label,com.esotericsoftware.asm.Label)>  reachable from getDefaultSerializer  (depth 9)]
       path: getDefaultSerializer -> newSerializer -> <init> -> rebuild -> addField -> get -> insertConstructor -> visitMaxs -> a
 
-$ARTIFACT_ROOT/experiments/Kryo/mvn/kryo/lib/kryo-5.6.2.jar time= 13.5s  topology=49    methods(composite)=991   traversals=174  triggered=174
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Kryo/mvn/kryo/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Kryo/mvn/kryo/lib/kryo-5.6.2.jar time= 13.5s  topology=49    methods(composite)=991   traversals=174  triggered=174
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Kryo/mvn/kryo/results/findings.json

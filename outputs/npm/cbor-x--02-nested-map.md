@@ -22,7 +22,7 @@ input at level 7239 is 14479 bytes, generated in 7ms and consumed in 355ms
 input at level 7240 started
 ...
 RangeError: Maximum call stack size exceeded
-    at read ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:243:14)
-    at read ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:388:57)
-    at read ($ARTIFACT_ROOT/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:388:68)
+    at read (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:243:14)
+    at read (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:388:57)
+    at read (/Users/jens/Development/TTT2.0/experiments/CBOR/npm/cbor-x/node_modules/cbor-x/dist/node.cjs:388:68)
 ```

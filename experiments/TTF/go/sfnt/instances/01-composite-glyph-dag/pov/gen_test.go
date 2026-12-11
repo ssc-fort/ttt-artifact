@@ -6,7 +6,7 @@ import (
 	"golang.org/x/image/font/sfnt"
 	"golang.org/x/image/math/fixed"
 
-	"go-ttt/ttfgen"
+	"github.com/ssc-fort/go-ttt/ttfgen"
 )
 
 // TestGeneratorKnownAnswers pins the in-process generator against the segment counts

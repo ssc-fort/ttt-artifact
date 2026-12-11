@@ -3,7 +3,7 @@
 - **pov**: `XSLT-XPath/mvn/saxon-he/instances/01-nested-parens/pov`
 - **timestamp**: 2026-08-12T23:35:06+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.saxon.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.saxon.Main`)
 
 ## trace
 

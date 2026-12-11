@@ -3,13 +3,13 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>anon.experiments</groupId>
+    <groupId>io.github.ssc_fort.experiments</groupId>
     <artifactId>re2j-experiment</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
     <properties><maven.compiler.release>11</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding></properties>
     <dependencies>
         <dependency><groupId>com.google.re2j</groupId><artifactId>re2j</artifactId><version>1.8</version></dependency>
-        <dependency><groupId>anon</groupId><artifactId>ttt-analysis</artifactId><version>1.0.0</version></dependency>
+        <dependency><groupId>io.github.ssc_fort</groupId><artifactId>ttt-analysis</artifactId><version>1.0.0</version></dependency>
     </dependencies>
 </project>

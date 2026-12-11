@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Markdown/mvn/commonmark/lib/commonmark-0.28.0.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Markdown/mvn/commonmark/lib/commonmark-0.28.0.jar
 time: 1.9 s
 ==================================================================
 
@@ -88,5 +88,5 @@ TRIGGER   — traversals reachable from the entry point  [3]
   TriggeredTraversal[<org.commonmark.internal.InlineParserImpl: void mergeTextNodesInclusive(org.commonmark.node.Node,org.commonmark.node.Node)>  reachable from parse  (depth 8)]
       path: parse -> parse -> finalizeAndProcess -> processInlines -> parseInlines -> parse -> mergeChildTextNodes -> mergeTextNodesInclusive
 
-$ARTIFACT_ROOT/experiments/Markdown/mvn/commonmark/lib/commonmark-0.28.0.jar time=  1.9s  topology=14    methods(composite)=138   traversals=3    triggered=3  
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Markdown/mvn/commonmark/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Markdown/mvn/commonmark/lib/commonmark-0.28.0.jar time=  1.9s  topology=14    methods(composite)=138   traversals=3    triggered=3  
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Markdown/mvn/commonmark/results/findings.json

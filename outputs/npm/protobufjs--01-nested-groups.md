@@ -25,16 +25,16 @@ timeout reached
 --- other exception stacktrace started here --- 
 at input level 2 (consumption)
 Error: max depth exceeded
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:747:15)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
-    at Reader.skipType ($ARTIFACT_ROOT/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:747:15)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
+    at Reader.skipType (/Users/jens/Development/TTT2.0/experiments/Protobuf/npm/protobufjs/node_modules/protobufjs/src/reader.js:772:22)
 --- other exception stacktrace ends here --- 
 note: Error first seen at level 2 (consumption); earlier level(s) consumed cleanly
 ```

@@ -3,7 +3,7 @@
 - **pov**: `PDF/mvn/pdfbox/instances/01-nested-array/pov`
 - **timestamp**: 2026-08-12T23:18:32+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.pdf.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.pdf.Main`)
 
 ## trace
 
@@ -33,8 +33,8 @@ java.io.IOException: Missing root object specification in trailer.
 	at org.apache.pdfbox.Loader.loadPDF(Loader.java:207)
 	at org.apache.pdfbox.Loader.loadPDF(Loader.java:187)
 	at org.apache.pdfbox.Loader.loadPDF(Loader.java:170)
-	at anon.pov.pdf.Main.consume(Main.java:133)
-	at anon.pov.pdf.Main.main(Main.java:95)
+	at io.github.ssc_fort.pov.pdf.Main.consume(Main.java:133)
+	at io.github.ssc_fort.pov.pdf.Main.main(Main.java:95)
 --- other exception stacktrace ends here --- 
 note: java.io.IOException first seen at level 249 (consumption); earlier level(s) consumed cleanly
 ```

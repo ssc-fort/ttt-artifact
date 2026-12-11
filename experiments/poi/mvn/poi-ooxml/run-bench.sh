@@ -8,7 +8,7 @@ ROOT="$(cd "$HERE/../../../.." && pwd)"
 MAX="${1:-20}"; CAP="${2:-8000}"; REPEATS="${3:-3}"
 
 echo "installing the analyzer into the local repo (provides harness classes)…"
-( cd "$ROOT" && mvn -q -DskipTests install )
+( cd "$ROOT/ttt/mvn" && mvn -q -DskipTests install )
 
 echo "running the POI sweep (depths 1..$MAX, cap ${CAP}ms, $REPEATS repeats)…"
 # Bench writes each workload's artifacts into instances/<id>/{analysis,input}.

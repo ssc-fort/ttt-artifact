@@ -2,7 +2,7 @@
 # Step 1 — run TTT on saxon-he using MULTIPLE parse-path entry classes, concatenated into one
 # ttt-analysis.txt. (was 'Processor' (0 traversals); now XPathCompiler.compile + the XPath/Expression parser.) Needs Maven Central.
 set -euo pipefail
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT"
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; ROOT="$(cd "$HERE/../../../.." && pwd)"; cd "$ROOT/ttt/mvn"
 [ -f target/ttt-analysis.jar ] || mvn -q -DskipTests package
 mvn -q -DskipTests install
 mvn -q -f "$HERE/bench/pom.xml" dependency:copy-dependencies -DoutputDirectory="$HERE/lib"

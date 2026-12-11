@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/mvn/networknt/instances/05-nested-allof/pov`
 - **timestamp**: 2026-08-12T22:59:36+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.jsonschema.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.jsonschema.Main`)
 
 ## trace
 

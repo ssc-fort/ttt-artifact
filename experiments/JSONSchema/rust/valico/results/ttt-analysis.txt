@@ -1,0 +1,110 @@
+crate valico
+
+TOPOLOGY: types that can contain themselves
+  json_dsl::coercers::ArrayCoercer
+      via sub_coercer: std::option::Option<std::boxed::Box<(dyn json_dsl::coercers::Coercer + std::marker::Send + std::marker::Sync + 'static)>> -> json_dsl::coercers::ArrayCoercer
+      drop: compiler-generated, recursive
+      returned by public: json_dsl::coercers::ArrayCoercer::new, json_dsl::coercers::ArrayCoercer::encoded, json_dsl::coercers::ArrayCoercer::encoded_of, json_dsl::coercers::ArrayCoercer::of_type
+  json_dsl::param::Param
+      via nest: std::option::Option<json_dsl::builder::Builder> -> json_dsl::builder::Builder
+      drop: compiler-generated, recursive
+      returned by public: json_dsl::builder::Builder::get_required, json_dsl::builder::Builder::get_optional, json_dsl::param::Param::new, json_dsl::param::Param::new_with_coercer, json_dsl::param::Param::new_with_nest (+1 more in the json)
+  json_dsl::builder::Builder
+      via requires: std::vec::Vec<json_dsl::param::Param> -> json_dsl::param::Param
+      via optional: std::vec::Vec<json_dsl::param::Param> -> json_dsl::param::Param
+      drop: compiler-generated, recursive
+      returned by public: json_dsl::builder::Builder::new, json_dsl::builder::Builder::build
+  json_schema::errors::OneOf
+      via states: std::vec::Vec<json_schema::validators::ValidationState> -> json_schema::validators::ValidationState
+      drop: compiler-generated, recursive
+  json_schema::errors::AnyOf
+      via states: std::vec::Vec<json_schema::validators::ValidationState> -> json_schema::validators::ValidationState
+      drop: compiler-generated, recursive
+  json_schema::validators::ValidationState
+      via errors: std::vec::Vec<std::boxed::Box<(dyn common::error::ValicoError + 'static)>> -> json_schema::errors::AnyOf
+      via errors: std::vec::Vec<std::boxed::Box<(dyn common::error::ValicoError + 'static)>> -> json_schema::errors::OneOf
+      drop: compiler-generated, recursive
+      returned by public: json_dsl::builder::Builder::process, json_dsl::builder::Builder::process_nest, json_schema::schema::ScopedSchema::<'a>::validate, json_schema::schema::ScopedSchema::<'a>::validate_in, <json_schema::validators::conditional::Conditional as json_schema::validators::Validator>::validate (+48 more in the json)
+  json_schema::keywords::format::Format
+      via formats: std::collections::HashMap<std::string::String, std::boxed::Box<(dyn json_schema::keywords::Keyword + std::marker::Send + std::marker::Sync + 'static)>> -> json_schema::keywords::format::Format
+      drop: compiler-generated, recursive
+      returned by public: json_schema::keywords::format::Format::new, json_schema::keywords::format::Format::with
+  json_schema::schema::Schema
+      via tree: std::collections::BTreeMap<std::string::String, json_schema::schema::Schema> -> json_schema::schema::Schema
+      drop: compiler-generated, recursive
+      returned by public: <json_schema::schema::ScopedSchema<'a> as std::ops::Deref>::deref, json_schema::schema::Schema::resolve, json_schema::schema::Schema::resolve_fragment, json_schema::schema::compile
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: json_dsl::param::Param::process passes a part of its argument to json_dsl::builder::Builder::process_nest
+      trigger (input-taking entry): json_dsl::param::Param::process
+      json_dsl::param::Param::process  (src/json_dsl/param.rs:140-194)
+          recurses at  src/json_dsl/param.rs:171  self.nest.as_ref().unwrap().process_nest(val, path, scope)
+      json_dsl::builder::Builder::process_object  (src/json_dsl/builder.rs:237-309)
+          recurses at  src/json_dsl/builder.rs:253  param.process(object.get_mut(name).unwrap(), param_path.as_ref(), scope)
+          recurses at  src/json_dsl/builder.rs:271  param.process(object.get_mut(name).unwrap(), param_path.as_ref(), scope)
+      json_dsl::builder::Builder::process_nest  (src/json_dsl/builder.rs:187-235)
+          recurses at  src/json_dsl/builder.rs:199  self.process_object(item, item_path.as_ref(), scope)
+          recurses at  src/json_dsl/builder.rs:211  self.process_object(val, path, scope)
+          in callee    <json_dsl::validators::at_least_one_of::AtLeastOneOf as json_dsl::validators::Validator>::validate  src/json_dsl/validators/at_least_one_of.rs:29  len >= 1
+          in callee    <json_dsl::validators::mutually_exclusive::MutuallyExclusive as json_dsl::validators::Validator>::validate  src/json_dsl/validators/mutually_exclusive.rs:28  matched.len() <= 1
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <json_dsl::coercers::ArrayCoercer as json_dsl::coercers::Coercer>::coerce -> json_dsl::coercers::ArrayCoercer::coerce_array
+      json_dsl::coercers::ArrayCoercer::coerce_array  (src/json_dsl/coercers.rs:254-281)
+          recurses at  src/json_dsl/coercers.rs:261  sub_coercer.coerce(&mut array[i], item_path.as_ref())
+      <json_dsl::coercers::ArrayCoercer as json_dsl::coercers::Coercer>::coerce  (src/json_dsl/coercers.rs:289-309)
+          recurses at  src/json_dsl/coercers.rs:291  self.coerce_array(val, path)
+          recurses at  src/json_dsl/coercers.rs:301  self.coerce_array(&mut array, path)
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <json_schema::validators::unevaluated::Unevaluated as json_schema::validators::Validator>::validate -> json_schema::validators::unevaluated::Unevaluated::check_one_item
+      json_schema::validators::unevaluated::Unevaluated::check_one_item  (src/json_schema/validators/unevaluated.rs:16-55)
+          recurses at  src/json_schema/validators/unevaluated.rs:41  schema.validate_in(item, item_path.as_ref())
+      <json_schema::validators::unevaluated::Unevaluated as json_schema::validators::Validator>::validate  (src/json_schema/validators/unevaluated.rs:59-117)
+          recurses at  src/json_schema/validators/unevaluated.rs:83  self.check_one_item(item_path, item, scope)
+          recurses at  src/json_schema/validators/unevaluated.rs:101  self.check_one_item(item_path, item, scope)
+      <json_schema::validators::ref_::Ref as json_schema::validators::Validator>::validate  (src/json_schema/validators/ref_.rs:11-27)
+          recurses at  src/json_schema/validators/ref_.rs:21  schema.validate_in(val, path)
+      <json_schema::validators::property_names::PropertyNames as json_schema::validators::Validator>::validate  (src/json_schema/validators/property_names.rs:11-33)
+          recurses at  src/json_schema/validators/property_names.rs:26  schema.validate_in(&Value::from(key.clone()), item_path.as_ref())
+      <json_schema::validators::properties::Properties as json_schema::validators::Validator>::validate  (src/json_schema/validators/properties.rs:23-136)
+          recurses at  src/json_schema/validators/properties.rs:53  schema.validate_in(&object[key], value_path.as_ref())
+          recurses at  src/json_schema/validators/properties.rs:78  schema.validate_in(&object[key], value_path.as_ref())
+          recurses at  src/json_schema/validators/properties.rs:115  schema.validate_in(&object[key], value_path.as_ref())
+      <json_schema::validators::of::OneOf as json_schema::validators::Validator>::validate  (src/json_schema/validators/of.rs:139-185)
+          recurses at  src/json_schema/validators/of.rs:156  schema.validate_in(&val, path)
+      <json_schema::validators::of::AnyOf as json_schema::validators::Validator>::validate  (src/json_schema/validators/of.rs:82-130)
+          recurses at  src/json_schema/validators/of.rs:100  schema.validate_in(&val, path)
+      <json_schema::validators::of::AllOf as json_schema::validators::Validator>::validate  (src/json_schema/validators/of.rs:14-73)
+          recurses at  src/json_schema/validators/of.rs:39  schema.validate_in(&val, path)
+          recurses at  src/json_schema/validators/of.rs:54  schema.validate_in(&second, path)
+      (+7 more functions in the json)
+          in callee    <json_schema::validators::contains::Contains as json_schema::validators::Validator>::validate::{closure#0}  src/json_schema/validators/contains.rs:52  matched_count > max
+          in callee    <json_schema::validators::contains::Contains as json_schema::validators::Validator>::validate::{closure#1}  src/json_schema/validators/contains.rs:62  matched_count < min
+          in callee    <json_schema::validators::maxmin::Maximum as json_schema::validators::Validator>::validate  src/json_schema/validators/maxmin.rs:21  number <= self.number
+          in callee    <json_schema::validators::maxmin::ExclusiveMaximum as json_schema::validators::Validator>::validate  src/json_schema/validators/maxmin.rs:46  number < self.number
+          in callee    <json_schema::validators::maxmin::Minimum as json_schema::validators::Validator>::validate  src/json_schema/validators/maxmin.rs:71  number >= self.number
+          in callee    <json_schema::validators::maxmin::ExclusiveMinimum as json_schema::validators::Validator>::validate  src/json_schema/validators/maxmin.rs:96  number > self.number
+          in callee    <json_schema::validators::maxmin_items::MaxItems as json_schema::validators::Validator>::validate  src/json_schema/validators/maxmin_items.rs:21  (array.len() as u64) <= self.length
+          in callee    <json_schema::validators::maxmin_items::MinItems as json_schema::validators::Validator>::validate  src/json_schema/validators/maxmin_items.rs:46  (array.len() as u64) >= self.length
+          (+5 more callee conditions in the json)
+  #4 [A: child-passing traversal]
+      evidence: json_schema::schema::Schema::add_defaults_recursive passes a part of its argument to json_schema::schema::Schema::add_defaults_recursive
+      trigger (public entry): json_schema::schema::Schema::add_defaults -> json_schema::schema::Schema::add_defaults_recursive
+      json_schema::schema::Schema::add_defaults_recursive  (src/json_schema/schema.rs:249-320)
+          recurses at  src/json_schema/schema.rs:257  schema.add_defaults_recursive(top, id, scope)
+          recurses at  src/json_schema/schema.rs:273  schema.add_defaults_recursive(top, id, scope)
+  #5 [A: child-passing traversal]
+      evidence: json_dsl::builder::Builder::build_schemes passes a part of its argument to json_dsl::builder::Builder::build_schemes
+      trigger (public entry): json_dsl::builder::Builder::build_schemes
+      json_dsl::builder::Builder::build_schemes  (src/json_dsl/builder.rs:153-177)
+          recurses at  src/json_dsl/builder.rs:166  param.nest.as_mut().unwrap().build_schemes(scope)
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <json_schema::keywords::format::Format as json_schema::keywords::Keyword>::compile
+      <json_schema::keywords::format::Format as json_schema::keywords::Keyword>::compile  (src/json_schema/keywords/format.rs:167-182)
+          recurses at  src/json_schema/keywords/format.rs:173  keyword.compile(def, ctx)
+          in callee    <json_schema::keywords::multiple_of::MultipleOf as json_schema::keywords::Keyword>::compile  src/json_schema/keywords/multiple_of.rs:14  multiple_of > 0f64
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): json_schema::schema::compile -> json_schema::schema::Schema::compile -> json_schema::schema::Schema::compile_sub
+      json_schema::schema::Schema::compile_sub  (src/json_schema/schema.rs:388-514)
+          recurses at  src/json_schema/schema.rs:453  Schema::compile_sub(value.clone(), &mut context, keywords, is_schema)
+          recurses at  src/json_schema/schema.rs:482  Schema::compile_sub(value.clone(), &mut context, keywords, true)

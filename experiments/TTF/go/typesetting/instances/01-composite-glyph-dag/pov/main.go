@@ -36,8 +36,8 @@ import (
 
 	gtfont "github.com/go-text/typesetting/font"
 
-	"go-ttt/escalate"
-	"go-ttt/ttfgen"
+	"github.com/ssc-fort/go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/ttfgen"
 )
 
 var (

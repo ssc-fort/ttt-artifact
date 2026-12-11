@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/EL/mvn/spring-expression/lib/spring-expression-7.0.8.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/EL/mvn/spring-expression/lib/spring-expression-7.0.8.jar
 time: 9.6 s
 ==================================================================
 
@@ -527,5 +527,5 @@ TRIGGER   — traversals reachable from the entry point  [124]
   TriggeredTraversal[<org.springframework.util.FilteredMap$lambda_entrySet_0__9: boolean test(java.lang.Object)>  reachable from <init>  (depth 6)]
       path: <init> -> <clinit> -> valueOf -> valueOf -> get -> test
 
-$ARTIFACT_ROOT/experiments/EL/mvn/spring-expression/lib/spring-expression-7.0.8.jar time=  9.6s  topology=86    methods(composite)=1068  traversals=128  triggered=124
-wrote findings JSON to $ARTIFACT_ROOT/experiments/EL/mvn/spring-expression/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/EL/mvn/spring-expression/lib/spring-expression-7.0.8.jar time=  9.6s  topology=86    methods(composite)=1068  traversals=128  triggered=124
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/EL/mvn/spring-expression/results/findings.json

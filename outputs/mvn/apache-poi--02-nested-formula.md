@@ -3,7 +3,7 @@
 - **pov**: `poi/mvn/poi-ooxml/instances/02-nested-formula/pov`
 - **timestamp**: 2026-08-12T23:44:54+1200
 - **result**: stackoverflow
-- **runner**: java (`anon.pov.poi.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.poi.Main`)
 
 ## trace
 

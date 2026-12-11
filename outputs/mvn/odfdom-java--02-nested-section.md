@@ -3,7 +3,7 @@
 - **pov**: `ODF/mvn/odfdom/instances/02-nested-section/pov`
 - **timestamp**: 2026-08-12T23:11:19+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.odfdom.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.odfdom.Main`)
 
 ## trace
 

@@ -1,0 +1,157 @@
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+==================================================================
+TTT analysis report: /private/tmp/claude-503/-Users-rasheesh-projects-ttt2-0/d733e2b4-601d-47df-b97d-4bbd7872c998/scratchpad/fb/fontbox-3.0.8.jar
+time: 1.9 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [8]
+  Composite[cont=CFFCIDFont$PrivateType1CharStringReader, comp=CFFCIDFont$PrivateType1CharStringReader, field=this$0 via CFFCIDFont, kind=INDIRECT]
+  Composite[cont=CFFCIDFont, comp=CFFCIDFont, field=reader via CFFCIDFont$PrivateType1CharStringReader, kind=INDIRECT]
+  Composite[cont=CFFType1Font$PrivateType1CharStringReader, comp=CFFType1Font$PrivateType1CharStringReader, field=this$0 via CFFType1Font, kind=INDIRECT]
+  Composite[cont=CFFType1Font, comp=CFFType1Font, field=reader via CFFType1Font$PrivateType1CharStringReader, kind=INDIRECT]
+  Composite[cont=EmbeddedCharset, comp=CFFCharset, field=charset, kind=FIELD]
+  Composite[cont=GlyfCompositeDescript, comp=GlyphDescription, field=descriptions, kind=COLLECTION]
+  Composite[cont=TTCDataStream, comp=TTFDataStream, field=stream, kind=FIELD]
+  Composite[cont=Type1Font, comp=Type1CharStringReader, field=charStringCache via Type1CharString, kind=INDIRECT]
+
+METHODS with a composite-typed parameter  [271]
+  <org.apache.fontbox.cff.CFFCIDFont$PrivateType1CharStringReader: void <init>(org.apache.fontbox.cff.CFFCIDFont)>
+  <org.apache.fontbox.cff.CFFCIDFont$PrivateType1CharStringReader: org.apache.fontbox.cff.Type1CharString getType1CharString(java.lang.String)>
+  <org.apache.fontbox.cff.CFFCIDFont$PrivateType1CharStringReader: void <init>(org.apache.fontbox.cff.CFFCIDFont,org.apache.fontbox.cff.CFFCIDFont$1)>
+  <org.apache.fontbox.cff.CFFCIDFont: void <init>()>
+  <org.apache.fontbox.cff.CFFCIDFont: java.lang.String getRegistry()>
+  <org.apache.fontbox.cff.CFFCIDFont: void setRegistry(java.lang.String)>
+  <org.apache.fontbox.cff.CFFCIDFont: java.lang.String getOrdering()>
+  <org.apache.fontbox.cff.CFFCIDFont: void setOrdering(java.lang.String)>
+  <org.apache.fontbox.cff.CFFCIDFont: int getSupplement()>
+  <org.apache.fontbox.cff.CFFCIDFont: void setSupplement(int)>
+  <org.apache.fontbox.cff.CFFCIDFont: java.util.List getFontDicts()>
+  <org.apache.fontbox.cff.CFFCIDFont: void setFontDict(java.util.List)>
+  <org.apache.fontbox.cff.CFFCIDFont: java.util.List getPrivDicts()>
+  <org.apache.fontbox.cff.CFFCIDFont: void setPrivDict(java.util.List)>
+  <org.apache.fontbox.cff.CFFCIDFont: org.apache.fontbox.cff.FDSelect getFdSelect()>
+  <org.apache.fontbox.cff.CFFCIDFont: void setFdSelect(org.apache.fontbox.cff.FDSelect)>
+  <org.apache.fontbox.cff.CFFCIDFont: int getDefaultWidthX(int)>
+  <org.apache.fontbox.cff.CFFCIDFont: int getNominalWidthX(int)>
+  <org.apache.fontbox.cff.CFFCIDFont: byte[][] getLocalSubrIndex(int)>
+  <org.apache.fontbox.cff.CFFCIDFont: org.apache.fontbox.cff.CIDKeyedType2CharString getType2CharString(int)>
+  <org.apache.fontbox.cff.CFFCIDFont: org.apache.fontbox.cff.Type2CharStringParser getParser()>
+  <org.apache.fontbox.cff.CFFCIDFont: java.awt.geom.GeneralPath getPath(java.lang.String)>
+  <org.apache.fontbox.cff.CFFCIDFont: float getWidth(java.lang.String)>
+  <org.apache.fontbox.cff.CFFCIDFont: boolean hasGlyph(java.lang.String)>
+  <org.apache.fontbox.cff.CFFCIDFont: int selectorToCID(java.lang.String)>
+  <org.apache.fontbox.cff.CFFCIDFont: org.apache.fontbox.cff.Type2CharString getType2CharString(int)>
+  <org.apache.fontbox.cff.CFFType1Font$PrivateType1CharStringReader: void <init>(org.apache.fontbox.cff.CFFType1Font)>
+  <org.apache.fontbox.cff.CFFType1Font$PrivateType1CharStringReader: org.apache.fontbox.cff.Type1CharString getType1CharString(java.lang.String)>
+  <org.apache.fontbox.cff.CFFType1Font$PrivateType1CharStringReader: void <init>(org.apache.fontbox.cff.CFFType1Font,org.apache.fontbox.cff.CFFType1Font$1)>
+  <org.apache.fontbox.cff.CFFType1Font: void <init>()>
+  <org.apache.fontbox.cff.CFFType1Font: java.awt.geom.GeneralPath getPath(java.lang.String)>
+  <org.apache.fontbox.cff.CFFType1Font: float getWidth(java.lang.String)>
+  <org.apache.fontbox.cff.CFFType1Font: boolean hasGlyph(java.lang.String)>
+  <org.apache.fontbox.cff.CFFType1Font: org.apache.fontbox.cff.Type1CharString getType1CharString(java.lang.String)>
+  <org.apache.fontbox.cff.CFFType1Font: int nameToGID(java.lang.String)>
+  <org.apache.fontbox.cff.CFFType1Font: org.apache.fontbox.cff.Type2CharString getType2CharString(int)>
+  <org.apache.fontbox.cff.CFFType1Font: org.apache.fontbox.cff.Type2CharString getType2CharString(int,java.lang.String)>
+  <org.apache.fontbox.cff.CFFType1Font: org.apache.fontbox.cff.Type2CharStringParser getParser()>
+  <org.apache.fontbox.cff.CFFType1Font: java.util.Map getPrivateDict()>
+  <org.apache.fontbox.cff.CFFType1Font: void addToPrivateDict(java.lang.String,java.lang.Object)>
+  <org.apache.fontbox.cff.CFFType1Font: org.apache.fontbox.cff.CFFEncoding getEncoding()>
+  <org.apache.fontbox.cff.CFFType1Font: void setEncoding(org.apache.fontbox.cff.CFFEncoding)>
+  <org.apache.fontbox.cff.CFFType1Font: byte[][] getLocalSubrIndex()>
+  <org.apache.fontbox.cff.CFFType1Font: java.lang.Object getProperty(java.lang.String)>
+  <org.apache.fontbox.cff.CFFType1Font: int getDefaultWidthX()>
+  <org.apache.fontbox.cff.CFFType1Font: int getNominalWidthX()>
+  <org.apache.fontbox.cff.CFFType1Font: org.apache.fontbox.encoding.Encoding getEncoding()>
+  <org.apache.fontbox.cff.EmbeddedCharset: void <init>(boolean)>
+  <org.apache.fontbox.cff.EmbeddedCharset: int getCIDForGID(int)>
+  <org.apache.fontbox.cff.EmbeddedCharset: boolean isCIDFont()>
+  ... (221 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [27]
+  Traversal[<org.apache.fontbox.cff.EmbeddedCharset: void addSID(int,int,java.lang.String)>  on EmbeddedCharset (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.EmbeddedCharset: void addCID(int,int)>  on EmbeddedCharset (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.cff.EmbeddedCharset: int getSIDForGID(int)>  on EmbeddedCharset (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.CFFTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.CmapTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: void <init>(org.apache.fontbox.ttf.TTFDataStream,org.apache.fontbox.ttf.GlyphTable,int)>  on GlyfCompositeDescript]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: void resolve()>  on GlyfCompositeDescript (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: int getEndPtOfContours(int)>  on GlyfCompositeDescript (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: byte getFlags(int)>  on GlyfCompositeDescript (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: short getXCoordinate(int)>  on GlyfCompositeDescript (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: short getYCoordinate(int)>  on GlyfCompositeDescript (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: int getPointCount()>  on GlyfCompositeDescript (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: int getContourCount()>  on GlyfCompositeDescript (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: void initDescriptions(int)>  on GlyfCompositeDescript]
+  Traversal[<org.apache.fontbox.ttf.GlyphData: void initData(org.apache.fontbox.ttf.GlyphTable,org.apache.fontbox.ttf.TTFDataStream,int,int)>  on TTFDataStream]
+  Traversal[<org.apache.fontbox.ttf.GlyphTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.HorizontalMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.IndexToLocationTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.PostScriptTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: int read()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: long readLong()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: void seek(long)>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: int read(byte[],int,int)>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: long getCurrentPosition()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: java.io.InputStream getOriginalData()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.TTCDataStream: long getOriginalDataSize()>  on TTCDataStream (flow unconfirmed)]
+  Traversal[<org.apache.fontbox.ttf.VerticalMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  on TTFDataStream (flow unconfirmed)]
+
+TRIGGER   — traversals reachable from the entry point  [27]
+  TriggeredTraversal[<org.apache.fontbox.cff.EmbeddedCharset: void addSID(int,int,java.lang.String)>  reachable from close  (depth 20)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> readCharset -> readFormat0Charset -> addSID
+  TriggeredTraversal[<org.apache.fontbox.cff.EmbeddedCharset: void addCID(int,int)>  reachable from close  (depth 20)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> readCharset -> readFormat0Charset -> addCID
+  TriggeredTraversal[<org.apache.fontbox.cff.EmbeddedCharset: int getSIDForGID(int)>  reachable from close  (depth 21)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> parse -> parse -> parseFont -> parseType1Dicts -> readEncoding -> readFormat0Encoding -> getSIDForGID
+  TriggeredTraversal[<org.apache.fontbox.ttf.CFFTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.CmapTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: void <init>(org.apache.fontbox.ttf.TTFDataStream,org.apache.fontbox.ttf.GlyphTable,int)>  reachable from getPath  (depth 6)]
+      path: getPath -> getGlyph -> getGlyph -> getGlyphData -> initData -> <init>
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: void resolve()>  reachable from getPath  (depth 5)]
+      path: getPath -> getGlyph -> getGlyph -> getGlyphData -> resolve
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: int getEndPtOfContours(int)>  reachable from getPath  (depth 5)]
+      path: getPath -> getPath -> getPath -> describe -> getEndPtOfContours
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: byte getFlags(int)>  reachable from getPath  (depth 5)]
+      path: getPath -> getPath -> getPath -> describe -> getFlags
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: short getXCoordinate(int)>  reachable from getPath  (depth 5)]
+      path: getPath -> getPath -> getPath -> describe -> getXCoordinate
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: short getYCoordinate(int)>  reachable from getPath  (depth 5)]
+      path: getPath -> getPath -> getPath -> describe -> getYCoordinate
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: int getPointCount()>  reachable from getPath  (depth 5)]
+      path: getPath -> getPath -> getPath -> describe -> getPointCount
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: int getContourCount()>  reachable from getPath  (depth 6)]
+      path: getPath -> getGlyph -> getGlyph -> getGlyphData -> resolve -> getContourCount
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyfCompositeDescript: void initDescriptions(int)>  reachable from getPath  (depth 7)]
+      path: getPath -> getGlyph -> getGlyph -> getGlyphData -> initData -> <init> -> initDescriptions
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphData: void initData(org.apache.fontbox.ttf.GlyphTable,org.apache.fontbox.ttf.TTFDataStream,int,int)>  reachable from getPath  (depth 5)]
+      path: getPath -> getGlyph -> getGlyph -> getGlyphData -> initData
+  TriggeredTraversal[<org.apache.fontbox.ttf.GlyphTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.HorizontalMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.IndexToLocationTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.PostScriptTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: int read()>  reachable from close  (depth 16)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readUnsignedShort -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: long readLong()>  reachable from close  (depth 16)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> readInternationalDate -> readLong
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: void seek(long)>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> seek
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: int read(byte[],int,int)>  reachable from close  (depth 16)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> read -> read
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: long getCurrentPosition()>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> getCurrentPosition
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: java.io.InputStream getOriginalData()>  reachable from getOriginalData  (depth 2)]
+      path: getOriginalData -> getOriginalData
+  TriggeredTraversal[<org.apache.fontbox.ttf.TTCDataStream: long getOriginalDataSize()>  reachable from close  (depth 15)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read -> getOriginalDataSize
+  TriggeredTraversal[<org.apache.fontbox.ttf.VerticalMetricsTable: void read(org.apache.fontbox.ttf.TrueTypeFont,org.apache.fontbox.ttf.TTFDataStream)>  reachable from close  (depth 14)]
+      path: close -> close -> close -> accept -> accept -> forEachElement -> next -> <init> -> valueOf -> toString -> getNaming -> getTable -> readTable -> read
+
+/private/tmp/claude-503/-Users-rasheesh-projects-ttt2-0/d733e2b4-601d-47df-b97d-4bbd7872c998/scratchpad/fb/fontbox-3.0.8.jar time=  1.9s  topology=8     methods(composite)=271   traversals=27   triggered=27 

@@ -3,7 +3,7 @@
 - **pov**: `HOCON/pypi/pyhocon/instances/03-substitution-bomb/pov`
 - **timestamp**: 2026-08-13T10:30:22+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/HOCON/pypi/pyhocon/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/HOCON/pypi/pyhocon/.venv/bin/python`)
 
 ## trace
 

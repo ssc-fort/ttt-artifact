@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/Templating/mvn/velocity/lib/velocity-engine-core-2.4.1.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/Templating/mvn/velocity/lib/velocity-engine-core-2.4.1.jar
 time: 17.7 s
 ==================================================================
 
@@ -1150,5 +1150,5 @@ TRIGGER   — traversals reachable from the entry point  [350]
   TriggeredTraversal[<org.apache.commons.lang3.text.translate.AggregateTranslator: int translate(java.lang.CharSequence,int,java.io.Writer)>  reachable from <init>  (depth 11)]
       path: <init> -> setProperties -> toString -> appendFieldsIn -> append -> append -> appendFieldStart -> escapeJson -> translate -> translate -> translate
 
-$ARTIFACT_ROOT/experiments/Templating/mvn/velocity/lib/velocity-engine-core-2.4.1.jar time= 17.7s  topology=35    methods(composite)=1381  traversals=350  triggered=350
-wrote findings JSON to $ARTIFACT_ROOT/experiments/Templating/mvn/velocity/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/Templating/mvn/velocity/lib/velocity-engine-core-2.4.1.jar time= 17.7s  topology=35    methods(composite)=1381  traversals=350  triggered=350
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/Templating/mvn/velocity/results/findings.json

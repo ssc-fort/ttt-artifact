@@ -3,7 +3,7 @@
 - **pov**: `Markdown/mvn/commonmark/instances/03-nested-emphasis/pov`
 - **timestamp**: 2026-08-12T23:03:49+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.commonmark.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.commonmark.Main`)
 
 ## trace
 

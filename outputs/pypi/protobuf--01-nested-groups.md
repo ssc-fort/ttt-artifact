@@ -3,7 +3,7 @@
 - **pov**: `Protobuf/pypi/protobuf/instances/01-nested-groups/pov`
 - **timestamp**: 2026-08-13T10:53:22+1200
 - **result**: other error (DecodeError)
-- **runner**: python (`$ARTIFACT_ROOT/experiments/Protobuf/pypi/protobuf/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/Protobuf/pypi/protobuf/.venv/bin/python`)
 
 ## trace
 
@@ -51,10 +51,10 @@ reached level 102275
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/Protobuf/pypi/protobuf/instances/01-nested-groups/pov/main.py", line 76, in main
+  File "/Users/jens/Development/TTT2.0/experiments/Protobuf/pypi/protobuf/instances/01-nested-groups/pov/main.py", line 76, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/Protobuf/pypi/protobuf/instances/01-nested-groups/pov/main.py", line 19, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/Protobuf/pypi/protobuf/instances/01-nested-groups/pov/main.py", line 19, in consume
     empty_pb2.Empty().ParseFromString(data)
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
 google.protobuf.message.DecodeError: Error parsing message with type 'google.protobuf.Empty': Wire format was corrupt
@@ -64,10 +64,10 @@ input at level 102276 started
 --- other exception stacktrace started here --- 
 at input level 1 (consumption)
 Traceback (most recent call last):
-  File "$ARTIFACT_ROOT/experiments/Protobuf/pypi/protobuf/instances/01-nested-groups/pov/main.py", line 76, in main
+  File "/Users/jens/Development/TTT2.0/experiments/Protobuf/pypi/protobuf/instances/01-nested-groups/pov/main.py", line 76, in main
     consume(data); t2 = time.perf_counter_ns()
     ~~~~~~~^^^^^^
-  File "$ARTIFACT_ROOT/experiments/Protobuf/pypi/protobuf/instances/01-nested-groups/pov/main.py", line 19, in consume
+  File "/Users/jens/Development/TTT2.0/experiments/Protobuf/pypi/protobuf/instances/01-nested-groups/pov/main.py", line 19, in consume
     empty_pb2.Empty().ParseFromString(data)
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
 google.protobuf.message.DecodeError: Error parsing message with type 'google.protobuf.Empty': Wire format was corrupt

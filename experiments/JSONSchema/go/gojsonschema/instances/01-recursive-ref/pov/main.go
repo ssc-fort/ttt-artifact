@@ -19,7 +19,7 @@ import (
 
 	"github.com/xeipuuv/gojsonschema"
 
-	"go-ttt/escalate"
+	"github.com/ssc-fort/go-ttt/escalate"
 )
 
 var (

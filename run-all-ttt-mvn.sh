@@ -7,6 +7,7 @@
 # jars, and writes results/ttt-analysis.txt (+ results/findings.json). Requires a JDK + Maven with
 # Maven Central access. If mvn/java are not on PATH the script skips gracefully (exit 0) so the
 # run-all-ttt.sh dispatcher can continue with the other ecosystems.
+# The analyser project is ttt/mvn/pom.xml; each experiment's launcher builds/runs it from ttt/mvn/.
 #
 # Usage:  ./run-all-ttt-mvn.sh [filter-substring] [--force]     (FORCE=1 also works)
 #

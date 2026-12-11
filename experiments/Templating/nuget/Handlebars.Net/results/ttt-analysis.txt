@@ -1,0 +1,395 @@
+==================================================================
+TTT analysis report (Cecil/IL backend): Handlebars.Net@2.5.0
+assemblies: Handlebars 2.5.0.0
+call graph: 2673 methods, 14386 edges (CHA)
+time: 0.3 s
+==================================================================
+
+TOPOLOGY  — composites (self-referential many-to-many types)  [74]
+  HandlebarsDotNet.BindingContext -> HandlebarsDotNet.BindingContext [FIELD] (Descriptor)
+  HandlebarsDotNet.BindingContext -> HandlebarsDotNet.BindingContext [COLLECTION] (InlinePartialTemplates)
+  HandlebarsDotNet.BindingContext -> HandlebarsDotNet.BindingContext [INDIRECT] (Helpers via HelperOptions)
+  HandlebarsDotNet.BindingContext -> HandlebarsDotNet.BindingContext [INDIRECT] (BlockHelpers via BlockHelperOptions)
+  HandlebarsDotNet.BindingContext -> HandlebarsDotNet.BindingContext [FIELD] (ParentContext)
+  HandlebarsDotNet.BindingContext -> HandlebarsDotNet.BindingContext [FIELD] (Root)
+  HandlebarsDotNet.BlockHelperOptions -> HandlebarsDotNet.BlockHelperOptions [INDIRECT] (Frame via BindingContext)
+  HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (source)
+  HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__source)
+  HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  HandlebarsDotNet.HelperOptions -> HandlebarsDotNet.HelperOptions [INDIRECT] (Frame via BindingContext)
+  HandlebarsDotNet.TextEncoderWrapper -> HandlebarsDotNet.ITextEncoder [FIELD] (_underlyingEncoder)
+  HandlebarsDotNet.ObjectDescriptors.ObjectDescriptor -> HandlebarsDotNet.ObjectDescriptors.ObjectDescriptor [FIELD] (GetProperties)
+  HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory -> HandlebarsDotNet.ObjectDescriptors.IObjectDescriptorProvider [COLLECTION] (_providers)
+  HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory -> HandlebarsDotNet.ObjectDescriptors.IObjectDescriptorProvider [FIELD] (_observer)
+  HandlebarsDotNet.MemberAccessors.MergedMemberAccessor -> HandlebarsDotNet.MemberAccessors.IMemberAccessor [ARRAY] (_accessors)
+  HandlebarsDotNet.Iterators.DynamicObjectIterator -> HandlebarsDotNet.Iterators.IIterator [INDIRECT] (_descriptor via ObjectDescriptor)
+  HandlebarsDotNet.Iterators.ObjectIterator -> HandlebarsDotNet.Iterators.IIterator [INDIRECT] (_descriptor via ObjectDescriptor)
+  HandlebarsDotNet.IO.FormatterProvider -> HandlebarsDotNet.IO.IFormatterProvider [COLLECTION] (_formatterProviders)
+  HandlebarsDotNet.Compiler.BlockAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.BlockAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.BlockAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  HandlebarsDotNet.Compiler.ExpressionScopeConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.ExpressionScopeConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.ExpressionScopeConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.HashParameterConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.HashParameterConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.HashParameterConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.HashParametersAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.HashParametersAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.HashParametersAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.HelperArgumentAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.HelperArgumentAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.HelperArgumentAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.HelperConverter/<ConvertTokens>d__4 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.HelperConverter/<ConvertTokens>d__4 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.HelperConverter/<ConvertTokens>d__4 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.InverseSeparatorConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.InverseSeparatorConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  HandlebarsDotNet.Compiler.PartialConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.PartialConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.PartialConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>3__enumerator)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectParameters>d__5 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectParameters>d__5 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>3__enumerator)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap3)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>3__enumerator)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4 -> System.Collections.Generic.IEnumerable`1 [INDIRECT] (helperExpression via HelperExpression)
+  HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap2)
+  HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  HandlebarsDotNet.Compiler.SubExpressionConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (sequence)
+  HandlebarsDotNet.Compiler.SubExpressionConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerable`1 [COLLECTION] (<>3__sequence)
+  HandlebarsDotNet.Compiler.SubExpressionConverter/<ConvertTokens>d__3 -> System.Collections.Generic.IEnumerator`1 [FIELD] (enumerator)
+  HandlebarsDotNet.Collections.CascadeIndex`3 -> HandlebarsDotNet.Collections.IReadOnlyIndexed`2 [COLLECTION] (Outer)
+  HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19 -> System.Collections.Generic.IEnumerator`1 [FIELD] (<>7__wrap1)
+  HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21 -> System.Collections.Generic.IEnumerator`1 [FIELD] (outerEnumerator)
+  HandlebarsDotNet.Collections.ImmutableStack`1/Node -> HandlebarsDotNet.Collections.ImmutableStack`1/Node [FIELD] (Parent)
+
+METHODS with a composite-typed parameter  [604]
+  <Expressions.Shortcuts.BlockBuilder: Expressions.Shortcuts.BlockBuilder Lines(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>)>
+  <Expressions.Shortcuts.BlockBuilder: System.Linq.Expressions.Expression`1<T> Lambda(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.ParameterExpression>)>
+  <Expressions.Shortcuts.ExpressionShortcuts: Expressions.Shortcuts.ExpressionContainer`1<T[]> Array(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>)>
+  <Expressions.Shortcuts.ExpressionUtils: System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression> ReplaceParameters(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,System.Collections.Generic.IList`1<System.Linq.Expressions.Expression>)>
+  <Expressions.Shortcuts.ParameterReplacerVisitor: System.Void .ctor(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,System.Boolean)>
+  <HandlebarsDotNet.BindingContext/<>c: HandlebarsDotNet.ObjectDescriptors.ObjectDescriptor <.ctor>b__2_0(HandlebarsDotNet.BindingContext)>
+  <HandlebarsDotNet.BindingContext/BindingContextPool/BindingContextPolicy: System.Boolean Return(HandlebarsDotNet.BindingContext)>
+  <HandlebarsDotNet.BindingContext/BindingContextPool: HandlebarsDotNet.BindingContext CreateContext(HandlebarsDotNet.ICompiledHandlebarsConfiguration,System.Object,HandlebarsDotNet.BindingContext,HandlebarsDotNet.Compiler.TemplateDelegate)>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.BindingContext Create(HandlebarsDotNet.ICompiledHandlebarsConfiguration,System.Object,HandlebarsDotNet.BindingContext,HandlebarsDotNet.Compiler.TemplateDelegate)>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.BindingContext CreateChildContext(System.Object,HandlebarsDotNet.Compiler.TemplateDelegate)>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.BindingContext CreateFrame(System.Object)>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.BindingContext get_ParentContext()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.BindingContext get_Root()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.CascadeIndex`3<System.String,HandlebarsDotNet.Helpers.IHelperDescriptor`1<HandlebarsDotNet.BlockHelperOptions>,HandlebarsDotNet.EqualityComparers.StringEqualityComparer> get_BlockHelpers()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.CascadeIndex`3<System.String,HandlebarsDotNet.Helpers.IHelperDescriptor`1<HandlebarsDotNet.HelperOptions>,HandlebarsDotNet.EqualityComparers.StringEqualityComparer> get_Helpers()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.CascadeIndex`3<System.String,System.Action`2<HandlebarsDotNet.EncodedTextWriter,HandlebarsDotNet.BindingContext>,HandlebarsDotNet.EqualityComparers.StringEqualityComparer> get_InlinePartialTemplates()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.CascadeIndex`3<System.String,System.Object,HandlebarsDotNet.EqualityComparers.StringEqualityComparer> get_Bag()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.FixedSizeDictionary`3<HandlebarsDotNet.PathStructure.ChainSegment,System.Object,HandlebarsDotNet.PathStructure.ChainSegment/ChainSegmentEqualityComparer> get_BlockParamsObject()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.FixedSizeDictionary`3<HandlebarsDotNet.PathStructure.ChainSegment,System.Object,HandlebarsDotNet.PathStructure.ChainSegment/ChainSegmentEqualityComparer> get_ContextDataObject()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.IIndexed`2<System.String,HandlebarsDotNet.Helpers.IHelperDescriptor`1<HandlebarsDotNet.BlockHelperOptions>> HandlebarsDotNet.IHelpersRegistry.GetBlockHelpers()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.IIndexed`2<System.String,HandlebarsDotNet.Helpers.IHelperDescriptor`1<HandlebarsDotNet.HelperOptions>> HandlebarsDotNet.IHelpersRegistry.GetHelpers()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Collections.IIndexed`2<System.String,System.Object> get_Extensions()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.Compiler.TemplateDelegate get_PartialBlockTemplate()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.ICompiledHandlebarsConfiguration get_Configuration()>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.ValueProviders.BlockParamsValues BlockParams(HandlebarsDotNet.PathStructure.ChainSegment[])>
+  <HandlebarsDotNet.BindingContext: HandlebarsDotNet.ValueProviders.DataValues get_Data()>
+  <HandlebarsDotNet.BindingContext: System.Boolean TryGetContextVariable(HandlebarsDotNet.PathStructure.ChainSegment,System.Object&)>
+  <HandlebarsDotNet.BindingContext: System.Boolean TryGetVariable(HandlebarsDotNet.PathStructure.ChainSegment,System.Object&)>
+  <HandlebarsDotNet.BindingContext: System.Boolean get_HasFrameHelpers()>
+  <HandlebarsDotNet.BindingContext: System.Int16 get_PartialDepth()>
+  <HandlebarsDotNet.BindingContext: System.Object get_Value()>
+  <HandlebarsDotNet.BindingContext: System.Void .ctor()>
+  <HandlebarsDotNet.BindingContext: System.Void Dispose()>
+  <HandlebarsDotNet.BindingContext: System.Void Initialize()>
+  <HandlebarsDotNet.BindingContext: System.Void SetDataObject(System.Object)>
+  <HandlebarsDotNet.BindingContext: System.Void set_Configuration(HandlebarsDotNet.ICompiledHandlebarsConfiguration)>
+  <HandlebarsDotNet.BindingContext: System.Void set_HasFrameHelpers(System.Boolean)>
+  <HandlebarsDotNet.BindingContext: System.Void set_ParentContext(HandlebarsDotNet.BindingContext)>
+  <HandlebarsDotNet.BindingContext: System.Void set_PartialBlockTemplate(HandlebarsDotNet.Compiler.TemplateDelegate)>
+  <HandlebarsDotNet.BindingContext: System.Void set_PartialDepth(System.Int16)>
+  <HandlebarsDotNet.BindingContext: System.Void set_Root(HandlebarsDotNet.BindingContext)>
+  <HandlebarsDotNet.BindingContext: System.Void set_Value(System.Object)>
+  <HandlebarsDotNet.BlockDecoratorOptions: System.Void .ctor(HandlebarsDotNet.PathStructure.PathInfo,HandlebarsDotNet.Compiler.TemplateDelegate,HandlebarsDotNet.PathStructure.ChainSegment[],HandlebarsDotNet.BindingContext)>
+  <HandlebarsDotNet.BlockDecoratorOptions: System.Void Template(HandlebarsDotNet.EncodedTextWriter&,HandlebarsDotNet.BindingContext)>
+  <HandlebarsDotNet.BlockHelperOptions: HandlebarsDotNet.BindingContext CreateFrame(HandlebarsDotNet.Context)>
+  <HandlebarsDotNet.BlockHelperOptions: HandlebarsDotNet.BindingContext CreateFrame(System.Object)>
+  <HandlebarsDotNet.BlockHelperOptions: HandlebarsDotNet.BindingContext get_Frame()>
+  <HandlebarsDotNet.BlockHelperOptions: HandlebarsDotNet.PathStructure.PathInfo get_Name()>
+  <HandlebarsDotNet.BlockHelperOptions: HandlebarsDotNet.ValueProviders.DataValues get_Data()>
+  <HandlebarsDotNet.BlockHelperOptions: System.String Inverse()>
+  ... (554 more)
+
+TRAVERSAL — recursive methods over a composite (flow-confirmed)  [89]
+  <HandlebarsDotNet.EnumerableExtensions: System.Boolean IsOneOf(System.Collections.Generic.IEnumerable`1<TSource>)>   (component System.Collections.Generic.IEnumerable`1) [unconfirmed]
+  <HandlebarsDotNet.EnumerableExtensions: System.Boolean IsMultiple(System.Collections.Generic.IEnumerable`1<T>)>   (component System.Collections.Generic.IEnumerable`1) [unconfirmed]
+  <HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2) [confirmed]
+  <HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2: System.Boolean MoveNext()>   (component HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2) [unconfirmed]
+  <HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2: System.Void <>m__Finally1()>   (component HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2) [unconfirmed]
+  <HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2) [confirmed]
+  <HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2: System.Boolean MoveNext()>   (component HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2) [unconfirmed]
+  <HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2: System.Void <>m__Finally1()>   (component HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2) [unconfirmed]
+  <HandlebarsDotNet.TextEncoderWrapper: System.Void Encode(System.Text.StringBuilder,System.IO.TextWriter)>   (component HandlebarsDotNet.TextEncoderWrapper) [unconfirmed]
+  <HandlebarsDotNet.TextEncoderWrapper: System.Void Encode(System.String,System.IO.TextWriter)>   (component HandlebarsDotNet.TextEncoderWrapper) [unconfirmed]
+  <HandlebarsDotNet.TextEncoderWrapper: System.Void Encode(T,System.IO.TextWriter)>   (component HandlebarsDotNet.TextEncoderWrapper) [unconfirmed]
+  <HandlebarsDotNet.LayoutViewModel/Iterator: System.Void Iterate(HandlebarsDotNet.EncodedTextWriter&,HandlebarsDotNet.BindingContext,HandlebarsDotNet.PathStructure.ChainSegment[],System.Object,HandlebarsDotNet.Compiler.TemplateDelegate,HandlebarsDotNet.Compiler.TemplateDelegate)>   (component HandlebarsDotNet.BindingContext) [unconfirmed]
+  <HandlebarsDotNet.LayoutViewModel/Iterator: System.Void HandlebarsDotNet.Iterators.IIterator.Iterate(HandlebarsDotNet.EncodedTextWriter& modreq(System.Runtime.InteropServices.InAttribute),HandlebarsDotNet.BindingContext,HandlebarsDotNet.PathStructure.ChainSegment[],System.Object,HandlebarsDotNet.Compiler.TemplateDelegate,HandlebarsDotNet.Compiler.TemplateDelegate)>   (component HandlebarsDotNet.BindingContext) [confirmed]
+  <HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory: System.Void OnCompleted()>   (component HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory) [unconfirmed]
+  <HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory: System.Void OnError(System.Exception)>   (component HandlebarsDotNet.ObjectDescriptors.ObjectDescriptorFactory) [unconfirmed]
+  <HandlebarsDotNet.MemberAccessors.MergedMemberAccessor: System.Boolean TryGetValue(System.Object,HandlebarsDotNet.PathStructure.ChainSegment,System.Object&)>   (component HandlebarsDotNet.MemberAccessors.MergedMemberAccessor) [unconfirmed]
+  <HandlebarsDotNet.Compiler.FunctionBuilder: Expressions.Shortcuts.ExpressionContainer`1<HandlebarsDotNet.Compiler.TemplateDelegate> CreateExpression(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,HandlebarsDotNet.Compiler.CompilationContext,System.Collections.Generic.IReadOnlyList`1<HandlebarsDotNet.Compiler.DecoratorDefinition>&)>   (component System.Collections.Generic.IEnumerable`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.FunctionBuilder: HandlebarsDotNet.Compiler.TemplateDelegate Compile(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,HandlebarsDotNet.Compiler.CompilationContext,System.Collections.Generic.IReadOnlyList`1<HandlebarsDotNet.Compiler.DecoratorDefinition>&)>   (component System.Collections.Generic.IEnumerable`1) [confirmed]
+  <HandlebarsDotNet.Compiler.BlockAccumulator: System.Linq.Expressions.Expression AccumulateBlock(System.Linq.Expressions.Expression,System.Collections.Generic.IEnumerator`1<System.Object>,HandlebarsDotNet.Compiler.BlockAccumulatorContext)>   (component System.Collections.Generic.IEnumerator`1) [confirmed]
+  <HandlebarsDotNet.Compiler.BlockAccumulator: System.Linq.Expressions.Expression AccumulateChainedElse(System.Linq.Expressions.Expression,HandlebarsDotNet.Compiler.BlockAccumulatorContext,HandlebarsDotNet.Compiler.HelperExpression,System.Collections.Generic.IEnumerator`1<System.Object>)>   (component HandlebarsDotNet.Compiler.HelperExpression) [confirmed]
+  <HandlebarsDotNet.Compiler.BlockAccumulator/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.BlockAccumulator/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.ConditionalBlockAccumulatorContext: System.Linq.Expressions.Expression SinglifyExpressions(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>)>   (component System.Collections.Generic.IEnumerable`1) [confirmed]
+  <HandlebarsDotNet.Compiler.BlockParamsConverter: System.Collections.Generic.IEnumerable`1<System.Object> ConvertTokens(System.Collections.Generic.IEnumerable`1<System.Object>)>   (component System.Collections.Generic.IEnumerable`1) [confirmed]
+  <HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.ExpressionScopeConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.ExpressionScopeConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.ExpressionScopeConverter/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.HashParameterConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.HashParameterConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.HashParameterConverter/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.HashParametersAccumulator: System.Collections.Generic.Dictionary`2<System.String,System.Linq.Expressions.Expression> AccumulateParameters(System.Collections.Generic.IEnumerator`1<System.Object>,System.Boolean&)>   (component System.Collections.Generic.IEnumerator`1) [confirmed]
+  <HandlebarsDotNet.Compiler.HashParametersAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.HashParametersAccumulator/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.HashParametersAccumulator/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.HelperArgumentAccumulator: System.Collections.Generic.List`1<System.Linq.Expressions.Expression> AccumulateArguments(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [confirmed]
+  <HandlebarsDotNet.Compiler.HelperArgumentAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.HelperArgumentAccumulator/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.HelperArgumentAccumulator/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.HelperConverter: System.Boolean IsUnregisteredBlockHelperName(System.String,System.Boolean,System.Collections.Generic.IEnumerable`1<System.Object>)>   (component System.Collections.Generic.IEnumerable`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.HelperConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.HelperConverter/<ConvertTokens>d__4: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.HelperConverter/<ConvertTokens>d__4) [confirmed]
+  <HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.PartialConverter: System.Collections.Generic.List`1<System.Linq.Expressions.Expression> AccumulateArguments(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [confirmed]
+  <HandlebarsDotNet.Compiler.PartialConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.PartialConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.PartialConverter/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6) [confirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6) [confirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6) [unconfirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectParameters>d__5: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectParameters>d__5) [unconfirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4) [confirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4) [confirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4) [unconfirmed]
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4: System.Void <>m__Finally2()>   (component HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4) [unconfirmed]
+  <HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3) [unconfirmed]
+  <HandlebarsDotNet.Compiler.SubExpressionConverter: HandlebarsDotNet.SubExpressionExpression BuildSubExpression(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [confirmed]
+  <HandlebarsDotNet.Compiler.SubExpressionConverter: System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression> AccumulateSubExpression(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [confirmed]
+  <HandlebarsDotNet.Compiler.SubExpressionConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   (component System.Collections.Generic.IEnumerator`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.SubExpressionConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   (component HandlebarsDotNet.Compiler.SubExpressionConverter/<ConvertTokens>d__3) [confirmed]
+  <HandlebarsDotNet.Compiler.BlockHelperFunctionBinder/<>c__DisplayClass6_0: System.Linq.Expressions.Expression <VisitBlockHelperExpression>g__BindByRef|3(HandlebarsDotNet.PathStructure.PathInfo,HandlebarsDotNet.Runtime.Ref`1<HandlebarsDotNet.Helpers.IHelperDescriptor`1<HandlebarsDotNet.BlockHelperOptions>>)>   (component HandlebarsDotNet.BlockHelperOptions) [unconfirmed]
+  <HandlebarsDotNet.Compiler.DecoratorDefinitionsExtensions/<>c__DisplayClass0_0: HandlebarsDotNet.Compiler.TemplateDelegate <Compile>b__0(HandlebarsDotNet.EncodedTextWriter,HandlebarsDotNet.BindingContext,HandlebarsDotNet.Compiler.TemplateDelegate)>   (component HandlebarsDotNet.BindingContext) [unconfirmed]
+  <HandlebarsDotNet.Compiler.FunctionBinderHelpers: Expressions.Shortcuts.ExpressionContainer`1<HandlebarsDotNet.Arguments> CreateArguments(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,HandlebarsDotNet.Compiler.CompilationContext)>   (component System.Collections.Generic.IEnumerable`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.HandlebarsExpressionVisitor: System.Linq.Expressions.Expression VisitHelperExpression(HandlebarsDotNet.Compiler.HelperExpression)>   (component HandlebarsDotNet.Compiler.HelperExpression) [confirmed]
+  <HandlebarsDotNet.Compiler.HandlebarsExpressionVisitor: System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression> VisitExpressionList(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>)>   (component System.Collections.Generic.IEnumerable`1) [unconfirmed]
+  <HandlebarsDotNet.Compiler.HelperFunctionBinder: System.Linq.Expressions.Expression VisitHelperExpression(HandlebarsDotNet.Compiler.HelperExpression)>   (component HandlebarsDotNet.Compiler.HelperExpression) [confirmed]
+  <HandlebarsDotNet.Compiler.HelperFunctionBinder: HandlebarsDotNet.Compiler.DecoratorDefinition VisitDecoratorExpression(HandlebarsDotNet.Compiler.HelperExpression)>   (component HandlebarsDotNet.Compiler.HelperExpression) [confirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Void AddOrReplace(TKey&,TValue&)>   (component HandlebarsDotNet.Collections.CascadeIndex`3) [unconfirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3: HandlebarsDotNet.Collections.DictionarySlim`3<TKey,TValue,TComparer> BeginScope()>   (component HandlebarsDotNet.Collections.CascadeIndex`3) [unconfirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Boolean ContainsKey(TKey&)>   (component HandlebarsDotNet.Collections.CascadeIndex`3) [unconfirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Boolean TryGetValue(TKey&,TValue&)>   (component HandlebarsDotNet.Collections.CascadeIndex`3) [unconfirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Void HandlebarsDotNet.Collections.IIndexed<TKey,TValue>.AddOrReplace(TKey& modreq(System.Runtime.InteropServices.InAttribute),TValue& modreq(System.Runtime.InteropServices.InAttribute))>   (component HandlebarsDotNet.Collections.CascadeIndex`3) [confirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Boolean HandlebarsDotNet.Collections.IReadOnlyIndexed<TKey,TValue>.ContainsKey(TKey& modreq(System.Runtime.InteropServices.InAttribute))>   (component HandlebarsDotNet.Collections.CascadeIndex`3) [confirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Boolean HandlebarsDotNet.Collections.IReadOnlyIndexed<TKey,TValue>.TryGetValue(TKey& modreq(System.Runtime.InteropServices.InAttribute),TValue&)>   (component HandlebarsDotNet.Collections.CascadeIndex`3) [confirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19) [confirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19: System.Boolean MoveNext()>   (component HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19) [unconfirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19) [unconfirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19: System.Void <>m__Finally2()>   (component HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19) [unconfirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21: System.Void System.IDisposable.Dispose()>   (component HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21) [confirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21: System.Boolean MoveNext()>   (component HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21) [confirmed]
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21: System.Void <>m__Finally1()>   (component HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21) [unconfirmed]
+  <Expressions.Shortcuts.ExpressionUtils: System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression> ReplaceParameters(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,System.Collections.Generic.IList`1<System.Linq.Expressions.Expression>)>   (component System.Collections.Generic.IEnumerable`1) [unconfirmed]
+
+TRIGGER   — traversals reachable from the entry point  [82]
+  <HandlebarsDotNet.EnumerableExtensions: System.Boolean IsOneOf(System.Collections.Generic.IEnumerable`1<TSource>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> FunctionBuilder.Compile -> FunctionBuilder.CreateExpression -> EnumerableExtensions.IsOneOf
+  <HandlebarsDotNet.EnumerableExtensions: System.Boolean IsMultiple(System.Collections.Generic.IEnumerable`1<T>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> BlockAccumulator.AccumulateBlock -> ConditionalBlockAccumulatorContext.HandleElement -> ConditionalBlockAccumulatorContext.SinglifyExpressions -> EnumerableExtensions.IsMultiple
+  <HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <Append>d__4`2.System.IDisposable.Dispose
+  <HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <Append>d__4`2.MoveNext
+  <HandlebarsDotNet.EnumerableExtensions/<Append>d__4`2: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <Append>d__4`2.System.IDisposable.Dispose -> <Append>d__4`2.<>m__Finally1
+  <HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ApplyOn>d__3`2.System.IDisposable.Dispose
+  <HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ApplyOn>d__3`2.MoveNext
+  <HandlebarsDotNet.EnumerableExtensions/<ApplyOn>d__3`2: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ApplyOn>d__3`2.System.IDisposable.Dispose -> <ApplyOn>d__3`2.<>m__Finally1
+  <HandlebarsDotNet.MemberAccessors.MergedMemberAccessor: System.Boolean TryGetValue(System.Object,HandlebarsDotNet.PathStructure.ChainSegment,System.Object&)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <>c__DisplayClass19_0.<Compile>b__0 -> BindingContext.SetDataObject -> ObjectAccessor.get_Item -> MergedMemberAccessor.TryGetValue
+  <HandlebarsDotNet.Compiler.FunctionBuilder: Expressions.Shortcuts.ExpressionContainer`1<HandlebarsDotNet.Compiler.TemplateDelegate> CreateExpression(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,HandlebarsDotNet.Compiler.CompilationContext,System.Collections.Generic.IReadOnlyList`1<HandlebarsDotNet.Compiler.DecoratorDefinition>&)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> FunctionBuilder.Compile -> FunctionBuilder.CreateExpression
+  <HandlebarsDotNet.Compiler.FunctionBuilder: HandlebarsDotNet.Compiler.TemplateDelegate Compile(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,HandlebarsDotNet.Compiler.CompilationContext,System.Collections.Generic.IReadOnlyList`1<HandlebarsDotNet.Compiler.DecoratorDefinition>&)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> FunctionBuilder.Compile
+  <HandlebarsDotNet.Compiler.BlockAccumulator: System.Linq.Expressions.Expression AccumulateBlock(System.Linq.Expressions.Expression,System.Collections.Generic.IEnumerator`1<System.Object>,HandlebarsDotNet.Compiler.BlockAccumulatorContext)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> BlockAccumulator.AccumulateBlock
+  <HandlebarsDotNet.Compiler.BlockAccumulator: System.Linq.Expressions.Expression AccumulateChainedElse(System.Linq.Expressions.Expression,HandlebarsDotNet.Compiler.BlockAccumulatorContext,HandlebarsDotNet.Compiler.HelperExpression,System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> BlockAccumulator.AccumulateBlock -> BlockAccumulator.AccumulateChainedElse
+  <HandlebarsDotNet.Compiler.BlockAccumulator/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.ConditionalBlockAccumulatorContext: System.Linq.Expressions.Expression SinglifyExpressions(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> BlockAccumulator.AccumulateBlock -> ConditionalBlockAccumulatorContext.HandleElement -> ConditionalBlockAccumulatorContext.SinglifyExpressions
+  <HandlebarsDotNet.Compiler.BlockParamsConverter: System.Collections.Generic.IEnumerable`1<System.Object> ConvertTokens(System.Collections.Generic.IEnumerable`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> HashParametersAccumulator.Visit -> BlockParamsConverter.ConvertTokens
+  <HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose
+  <HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.CommentAndLayoutConverter/<ConvertTokens>d__3: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose -> <ConvertTokens>d__3.<>m__Finally1
+  <HandlebarsDotNet.Compiler.ExpressionScopeConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> ExpressionScopeConverter.GetNext
+  <HandlebarsDotNet.Compiler.ExpressionScopeConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.HashParameterConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> HashParameterConverter.GetNext
+  <HandlebarsDotNet.Compiler.HashParameterConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.HashParametersAccumulator: System.Collections.Generic.Dictionary`2<System.String,System.Linq.Expressions.Expression> AccumulateParameters(System.Collections.Generic.IEnumerator`1<System.Object>,System.Boolean&)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> HashParametersAccumulator.AccumulateParameters
+  <HandlebarsDotNet.Compiler.HashParametersAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> HashParametersAccumulator.AccumulateParameters -> HashParametersAccumulator.GetNext
+  <HandlebarsDotNet.Compiler.HashParametersAccumulator/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.HelperArgumentAccumulator: System.Collections.Generic.List`1<System.Linq.Expressions.Expression> AccumulateArguments(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> HelperArgumentAccumulator.AccumulateArguments
+  <HandlebarsDotNet.Compiler.HelperArgumentAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> HelperArgumentAccumulator.AccumulateArguments -> HelperArgumentAccumulator.GetNext
+  <HandlebarsDotNet.Compiler.HelperArgumentAccumulator/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.HelperConverter: System.Boolean IsUnregisteredBlockHelperName(System.String,System.Boolean,System.Collections.Generic.IEnumerable`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__4.MoveNext -> HelperConverter.IsUnregisteredBlockHelperName
+  <HandlebarsDotNet.Compiler.HelperConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__4.MoveNext -> HelperConverter.GetNext
+  <HandlebarsDotNet.Compiler.HelperConverter/<ConvertTokens>d__4: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__4.MoveNext
+  <HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose
+  <HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.LiteralConverter/<ConvertTokens>d__3: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose -> <ConvertTokens>d__3.<>m__Finally1
+  <HandlebarsDotNet.Compiler.PartialConverter: System.Collections.Generic.List`1<System.Linq.Expressions.Expression> AccumulateArguments(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> PartialConverter.AccumulateArguments
+  <HandlebarsDotNet.Compiler.PartialConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> PartialConverter.AccumulateArguments -> PartialConverter.GetNext
+  <HandlebarsDotNet.Compiler.PartialConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose
+  <HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.PathConverter/<ConvertTokens>d__3: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose -> <ConvertTokens>d__3.<>m__Finally1
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <CollectBody>d__6.MoveNext -> RawHelperAccumulator.GetNext
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <CollectBody>d__6.System.IDisposable.Dispose
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <CollectBody>d__6.MoveNext
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectBody>d__6: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <CollectBody>d__6.System.IDisposable.Dispose -> <CollectBody>d__6.<>m__Finally1
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<CollectParameters>d__5: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <CollectParameters>d__5.MoveNext
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<ConvertTokens>d__3: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose -> <ConvertTokens>d__3.<>m__Finally1
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <HandleRawStart>d__4.System.IDisposable.Dispose
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <HandleRawStart>d__4.MoveNext
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <HandleRawStart>d__4.System.IDisposable.Dispose -> <HandleRawStart>d__4.<>m__Finally1
+  <HandlebarsDotNet.Compiler.RawHelperAccumulator/<HandleRawStart>d__4: System.Void <>m__Finally2()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <HandleRawStart>d__4.System.IDisposable.Dispose -> <HandleRawStart>d__4.<>m__Finally2
+  <HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose
+  <HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.StaticConverter/<ConvertTokens>d__3: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <ConvertTokens>d__3.System.IDisposable.Dispose -> <ConvertTokens>d__3.<>m__Finally1
+  <HandlebarsDotNet.Compiler.SubExpressionConverter: HandlebarsDotNet.SubExpressionExpression BuildSubExpression(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> SubExpressionConverter.BuildSubExpression
+  <HandlebarsDotNet.Compiler.SubExpressionConverter: System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression> AccumulateSubExpression(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> SubExpressionConverter.BuildSubExpression -> SubExpressionConverter.AccumulateSubExpression
+  <HandlebarsDotNet.Compiler.SubExpressionConverter: System.Object GetNext(System.Collections.Generic.IEnumerator`1<System.Object>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext -> SubExpressionConverter.BuildSubExpression -> SubExpressionConverter.GetNext
+  <HandlebarsDotNet.Compiler.SubExpressionConverter/<ConvertTokens>d__3: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <ConvertTokens>d__3.MoveNext
+  <HandlebarsDotNet.Compiler.BlockHelperFunctionBinder/<>c__DisplayClass6_0: System.Linq.Expressions.Expression <VisitBlockHelperExpression>g__BindByRef|3(HandlebarsDotNet.PathStructure.PathInfo,HandlebarsDotNet.Runtime.Ref`1<HandlebarsDotNet.Helpers.IHelperDescriptor`1<HandlebarsDotNet.BlockHelperOptions>>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> FunctionBuilder.Compile -> FunctionBuilder.CreateExpression -> FunctionBuilder.Reduce -> HandlebarsExpressionVisitor.Visit -> BlockHelperFunctionBinder.VisitBlockHelperExpression -> <>c__DisplayClass6_0.<VisitBlockHelperExpression>g__BindByRef|3
+  <HandlebarsDotNet.Compiler.DecoratorDefinitionsExtensions/<>c__DisplayClass0_0: HandlebarsDotNet.Compiler.TemplateDelegate <Compile>b__0(HandlebarsDotNet.EncodedTextWriter,HandlebarsDotNet.BindingContext,HandlebarsDotNet.Compiler.TemplateDelegate)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> DecoratorDefinitionsExtensions.Compile -> <>c__DisplayClass0_0.<Compile>b__0
+  <HandlebarsDotNet.Compiler.FunctionBinderHelpers: Expressions.Shortcuts.ExpressionContainer`1<HandlebarsDotNet.Arguments> CreateArguments(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,HandlebarsDotNet.Compiler.CompilationContext)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <VisitDecoratorBlockExpression>d__7.MoveNext -> FunctionBinderHelpers.CreateArguments
+  <HandlebarsDotNet.Compiler.HandlebarsExpressionVisitor: System.Linq.Expressions.Expression VisitHelperExpression(HandlebarsDotNet.Compiler.HelperExpression)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> FunctionBuilder.Compile -> FunctionBuilder.CreateExpression -> FunctionBuilder.Reduce -> HandlebarsExpressionVisitor.Visit -> HandlebarsExpressionVisitor.VisitHelperExpression
+  <HandlebarsDotNet.Compiler.HandlebarsExpressionVisitor: System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression> VisitExpressionList(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> FunctionBuilder.Compile -> FunctionBuilder.CreateExpression -> FunctionBuilder.Reduce -> HandlebarsExpressionVisitor.Visit -> HandlebarsExpressionVisitor.VisitHelperExpression -> HandlebarsExpressionVisitor.VisitExpressionList
+  <HandlebarsDotNet.Compiler.HelperFunctionBinder: System.Linq.Expressions.Expression VisitHelperExpression(HandlebarsDotNet.Compiler.HelperExpression)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> FunctionBuilder.Compile -> FunctionBuilder.CreateExpression -> FunctionBuilder.Reduce -> HandlebarsExpressionVisitor.Visit -> HelperFunctionBinder.VisitHelperExpression
+  <HandlebarsDotNet.Compiler.HelperFunctionBinder: HandlebarsDotNet.Compiler.DecoratorDefinition VisitDecoratorExpression(HandlebarsDotNet.Compiler.HelperExpression)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> FunctionBuilder.Compile -> FunctionBuilder.CreateExpression -> FunctionBuilder.Reduce -> HandlebarsExpressionVisitor.Visit -> HelperFunctionBinder.VisitHelperExpression -> HelperFunctionBinder.VisitDecoratorExpression
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Void AddOrReplace(TKey&,TValue&)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <VisitDecoratorBlockExpression>d__7.MoveNext -> CascadeIndex`3.HandlebarsDotNet.Collections.IIndexed<TKey,TValue>.AddOrReplace -> CascadeIndex`3.AddOrReplace
+  <HandlebarsDotNet.Collections.CascadeIndex`3: HandlebarsDotNet.Collections.DictionarySlim`3<TKey,TValue,TComparer> BeginScope()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> DecoratorDefinitionsExtensions.Compile -> <>c__DisplayClass0_0.<Compile>b__0 -> CascadeIndex`3.BeginScope
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Boolean ContainsKey(TKey&)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> MissingHelperFeature.OnCompiling -> CascadeIndex`3.HandlebarsDotNet.Collections.IReadOnlyIndexed<TKey,TValue>.ContainsKey -> CascadeIndex`3.ContainsKey
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Boolean TryGetValue(TKey&,TValue&)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <VisitDecoratorBlockExpression>d__7.MoveNext -> CascadeIndex`3.HandlebarsDotNet.Collections.IReadOnlyIndexed<TKey,TValue>.TryGetValue -> CascadeIndex`3.TryGetValue
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Void HandlebarsDotNet.Collections.IIndexed<TKey,TValue>.AddOrReplace(TKey& modreq(System.Runtime.InteropServices.InAttribute),TValue& modreq(System.Runtime.InteropServices.InAttribute))>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <VisitDecoratorBlockExpression>d__7.MoveNext -> CascadeIndex`3.HandlebarsDotNet.Collections.IIndexed<TKey,TValue>.AddOrReplace
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Boolean HandlebarsDotNet.Collections.IReadOnlyIndexed<TKey,TValue>.ContainsKey(TKey& modreq(System.Runtime.InteropServices.InAttribute))>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsCompiler.Compile -> HandlebarsCompiler.CompileTemplate -> MissingHelperFeature.OnCompiling -> CascadeIndex`3.HandlebarsDotNet.Collections.IReadOnlyIndexed<TKey,TValue>.ContainsKey
+  <HandlebarsDotNet.Collections.CascadeIndex`3: System.Boolean HandlebarsDotNet.Collections.IReadOnlyIndexed<TKey,TValue>.TryGetValue(TKey& modreq(System.Runtime.InteropServices.InAttribute),TValue&)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <VisitDecoratorBlockExpression>d__7.MoveNext -> CascadeIndex`3.HandlebarsDotNet.Collections.IReadOnlyIndexed<TKey,TValue>.TryGetValue
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <GetEnumerator>d__19.System.IDisposable.Dispose
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <GetEnumerator>d__19.MoveNext
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <GetEnumerator>d__19.System.IDisposable.Dispose -> <GetEnumerator>d__19.<>m__Finally1
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<GetEnumerator>d__19: System.Void <>m__Finally2()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <GetEnumerator>d__19.System.IDisposable.Dispose -> <GetEnumerator>d__19.<>m__Finally2
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21: System.Void System.IDisposable.Dispose()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <OuterEnumerable>d__21.System.IDisposable.Dispose
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21: System.Boolean MoveNext()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <OuterEnumerable>d__21.MoveNext
+  <HandlebarsDotNet.Collections.CascadeIndex`3/<OuterEnumerable>d__21: System.Void <>m__Finally1()>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> <OuterEnumerable>d__21.System.IDisposable.Dispose -> <OuterEnumerable>d__21.<>m__Finally1
+  <Expressions.Shortcuts.ExpressionUtils: System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression> ReplaceParameters(System.Collections.Generic.IEnumerable`1<System.Linq.Expressions.Expression>,System.Collections.Generic.IList`1<System.Linq.Expressions.Expression>)>   <- entry <HandlebarsDotNet.Handlebars: HandlebarsDotNet.HandlebarsTemplate`3<System.IO.TextWriter,System.Object,System.Object> Compile(System.IO.TextReader)>
+      path: Handlebars.Compile -> HandlebarsEnvironment.Compile -> HandlebarsConfigurationAdapter..ctor -> EnumerableExtensions.AddMany -> <VisitDecoratorBlockExpression>d__7.MoveNext -> FunctionBinderHelpers.CreateArguments -> ExpressionShortcuts.New -> ExpressionUtils.ProcessCallLambda -> ExpressionUtils.ProcessCall -> ExpressionUtils.ReplaceParameters
+
+Handlebars.Net@2.5.0     time=  0.3s  topology=74    methods(composite)=604   traversals=89   triggered=82 
+wrote findings JSON to /Users/rasheesh/projects/ttt2.0/experiments/Templating/nuget/Handlebars.Net/results/findings.json

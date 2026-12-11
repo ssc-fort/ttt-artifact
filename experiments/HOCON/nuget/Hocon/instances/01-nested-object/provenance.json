@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential object composite (HoconObject -> IHoconElement, HoconMergedObject -> HoconObject); triggered parse traversal reachable from HoconParser.Parse that descends once per nested object.",
+  "param": "experiments/HOCON/nuget/Hocon/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on Hocon 2.0.4 (akkadotnet/HOCON): a HOCON object nested n deep ({a:{a:{...0...}}}), parsed by HoconParser.Parse. RESULT: timeout — no crash and no guard exception; the parser consumed every level cleanly to depth ~2518 within a 240s budget, but per-level parse cost rises with depth (≈0ms at shallow depth to ≈290ms at 2518), so total work is superlinear and the escalating run ends in the watchdog timeout rather than a stack overflow. (The mvn typesafe-config sibling eventually stack-overflows, but only near depth ~10,000.) Same nested-object payload family as the mvn typesafe-config / pypi pyhocon instances."
+}

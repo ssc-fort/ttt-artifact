@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   JSON Schema experiment bench (networknt json-schema-validator, Jackson-based).
-  Prerequisite: mvn -q -DskipTests install   (from the repo root)
+  Prerequisite: mvn -q -f ttt/mvn/pom.xml -DskipTests install   (from the repo root)
   Run:          mvn -f experiments/JSONSchema/mvn/networknt/bench/pom.xml -q compile exec:java \
                     -Dexec.args="20 8000 3 experiments/JSONSchema/mvn/networknt"
 -->
@@ -10,7 +10,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>anon.experiments</groupId>
+    <groupId>io.github.ssc_fort.experiments</groupId>
     <artifactId>jsonschema-networknt-experiment</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
@@ -33,7 +33,7 @@
             <version>2.22.1</version>
         </dependency>
         <dependency>
-            <groupId>anon</groupId>
+            <groupId>io.github.ssc_fort</groupId>
             <artifactId>ttt-analysis</artifactId>
             <version>1.0.0</version>
         </dependency>
@@ -46,7 +46,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.2.0</version>
                 <configuration>
-                    <mainClass>anon.experiments.jsonschema.Bench</mainClass>
+                    <mainClass>io.github.ssc_fort.experiments.jsonschema.Bench</mainClass>
                 </configuration>
             </plugin>
         </plugins>

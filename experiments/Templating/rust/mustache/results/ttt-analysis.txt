@@ -1,0 +1,46 @@
+crate mustache
+
+TOPOLOGY: types that can contain themselves
+  data::Data
+      via Vec.0: std::vec::Vec<data::Data> -> data::Data
+      via Map.0: std::collections::HashMap<std::string::String, data::Data> -> data::Data
+      drop: compiler-generated, recursive
+      returned by public: builder::MapBuilder::build, builder::VecBuilder::build, <encoder::Encoder as serde::Serializer>::serialize_bool, <encoder::Encoder as serde::Serializer>::serialize_char, <encoder::Encoder as serde::Serializer>::serialize_u8 (+26 more in the json)
+  parser::Token
+      via Section.2: std::vec::Vec<parser::Token> -> parser::Token
+      drop: compiler-generated, recursive
+      returned by public: <parser::Token as std::clone::Clone>::clone
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: template::RenderContext::<'a>::render_section passes a part of its argument to template::RenderContext::<'a>::render
+      trigger (input-taking entry): template::Template::render_data -> template::RenderContext::<'a>::render -> template::RenderContext::<'a>::render_token -> template::RenderContext::<'a>::render_partial
+      template::RenderContext::<'a>::render_partial  (src/template.rs:301-318)
+          recurses at  src/template.rs:312  self.render(wr, stack, &tokens)
+      template::RenderContext::<'a>::render_section  (src/template.rs:251-299)
+          recurses at  src/template.rs:267  self.render(wr, stack, children)
+          recurses at  src/template.rs:273  self.render(wr, stack, children)
+          recurses at  src/template.rs:280  self.render(wr, stack, children)
+          recurses at  src/template.rs:286  self.render(wr, stack, children)
+          recurses at  src/template.rs:292  self.render(wr, stack, &tokens)
+      template::RenderContext::<'a>::render_inverted_section  (src/template.rs:233-249)
+          recurses at  src/template.rs:248  self.render(wr, stack, children)
+      template::RenderContext::<'a>::render_utag  (src/template.rs:197-231)
+          recurses at  src/template.rs:220  self.render(wr, stack, &tokens)
+      template::RenderContext::<'a>::render_etag  (src/template.rs:166-195)
+          recurses at  src/template.rs:169  self.render_utag(&mut bytes, stack, path)
+      template::RenderContext::<'a>::render_token  (src/template.rs:87-111)
+          recurses at  src/template.rs:93  self.render_etag(wr, stack, path)
+          recurses at  src/template.rs:96  self.render_utag(wr, stack, path)
+          recurses at  src/template.rs:99  self.render_inverted_section(wr, stack, path, children)
+          recurses at  src/template.rs:102  self.render_section(wr, stack, path, children, src, otag, ctag)
+          recurses at  src/template.rs:105  self.render_partial(wr, stack, name, indent)
+      template::RenderContext::<'a>::render  (src/template.rs:79-85)
+          recurses at  src/template.rs:81  self.render_token(wr, stack, token)
+          in callee    template::RenderContext::<'a>::render_text  src/template.rs:140  pos < len
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): context::Context::compile -> compiler::Compiler::<T>::compile
+      compiler::Compiler::<T>::compile  (src/compiler.rs:51-97)
+          recurses at  src/compiler.rs:79  compiler.compile()
+          in callee    parser::Parser::<'a, T>::parse  src/parser.rs:171  self.opening_tag_chars.len() > 1
+          in callee    parser::Parser::<'a, T>::parse  src/parser.rs:211  self.closing_tag_chars.len() > 1

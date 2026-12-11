@@ -3,7 +3,7 @@
 - **pov**: `poi/instances/03-group-shape-tree/pov`
 - **timestamp**: 2026-07-28T14:25:02+1200
 - **result**: timeout
-- **main**: `anon.pov.poi.Main`
+- **main**: `io.github.ssc_fort.pov.poi.Main`
 
 ## trace
 

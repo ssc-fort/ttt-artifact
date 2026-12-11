@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Recursive MessagePack array deserialization reachable from MessagePackSerializer.Deserialize (one of 14 triggered traversals); the array formatter re-enters the object deserializer once per nested array element.",
+  "param": "experiments/MessagePack/nuget/MessagePack/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on MessagePack 3.1.12 (MessagePack-CSharp): a fixarray-of-one header (0x91) nested n deep around an empty fixarray (0x90), deserialized into object with the standard resolver. RESULT: guarded — the deserializer caps nesting depth at 500 and throws a caught MessagePackSerializationException at level 501 (a catchable exception, not an uncatchable stack overflow) rather than overflowing the stack. Same nested-array payload family as the mvn/pypi/npm MessagePack instances."
+}

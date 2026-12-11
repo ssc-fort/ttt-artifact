@@ -1,0 +1,183 @@
+{
+  "target": "Samboy063.Tomlet@6.2.0",
+  "backend": "cecil",
+  "analysisMillis": 101,
+  "assemblies": [
+    "Tomlet 6.2.0.0"
+  ],
+  "callGraph": {
+    "methods": 504,
+    "edges": 1025
+  },
+  "composites": [
+    {
+      "container": "Tomlet.Models.TomlArray",
+      "component": "Tomlet.Models.TomlValue",
+      "intermediate": null,
+      "field": "ArrayValues",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Tomlet.Models.TomlTable",
+      "component": "Tomlet.Models.TomlValue",
+      "intermediate": null,
+      "field": "Entries",
+      "kind": "COLLECTION"
+    }
+  ],
+  "compositeParamMethods": 92,
+  "traversals": [
+    {
+      "method": "\u003CTomlet.TomlCompositeDeserializer: System.Object CreateInstance(System.Type,Tomlet.Models.TomlValue,Tomlet.TomlSerializerOptions,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E\u0026)\u003E",
+      "componentType": "Tomlet.Models.TomlValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.TomlCompositeDeserializer/\u003C\u003Ec__DisplayClass0_0: System.Object \u003CFor\u003Eb__9(Tomlet.Models.TomlValue)\u003E",
+      "componentType": "Tomlet.Models.TomlValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.TomlCompositeDeserializer/\u003C\u003Ec__DisplayClass0_2: System.Object \u003CFor\u003Eb__10(Tomlet.Models.TomlValue)\u003E",
+      "componentType": "Tomlet.Models.TomlValue",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.TomlParser: System.Void ReadKeyValuePair(Tomlet.TomletStringReader,System.String\u0026,Tomlet.Models.TomlValue\u0026)\u003E",
+      "componentType": "Tomlet.Models.TomlValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.TomlSerializationMethods/\u003C\u003Ec__DisplayClass19_0: System.Object \u003CArrayDeserializerFor\u003Eb__0(Tomlet.Models.TomlValue)\u003E",
+      "componentType": "Tomlet.Models.TomlValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.TomlSerializationMethods/\u003C\u003Ec__DisplayClass20_0: System.Object \u003CListDeserializerFor\u003Eb__0(Tomlet.Models.TomlValue)\u003E",
+      "componentType": "Tomlet.Models.TomlValue",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlArray: System.Void Add(T)\u003E",
+      "componentType": "Tomlet.Models.TomlArray",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlArray: System.String get_SerializedValue()\u003E",
+      "componentType": "Tomlet.Models.TomlArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlArray: System.String SerializeInline(System.Boolean)\u003E",
+      "componentType": "Tomlet.Models.TomlArray",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlArray: System.String SerializeTableArray(System.String)\u003E",
+      "componentType": "Tomlet.Models.TomlArray",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.String get_SerializedValue()\u003E",
+      "componentType": "Tomlet.Models.TomlTable",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.String SerializeNonInlineTable(System.String,System.Boolean)\u003E",
+      "componentType": "Tomlet.Models.TomlTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Void WriteValueToStringBuilder(System.String,System.String,System.Text.StringBuilder)\u003E",
+      "componentType": "Tomlet.Models.TomlTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Void ParserPutValue(System.String,Tomlet.Models.TomlValue,System.Int32)\u003E",
+      "componentType": "Tomlet.Models.TomlTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Void PutValue(System.String,Tomlet.Models.TomlValue,System.Boolean)\u003E",
+      "componentType": "Tomlet.Models.TomlTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Void InternalPutValue(System.String,Tomlet.Models.TomlValue,System.Nullable\u00601\u003CSystem.Int32\u003E,System.Boolean)\u003E",
+      "componentType": "Tomlet.Models.TomlTable",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Boolean ContainsKey(System.String)\u003E",
+      "componentType": "Tomlet.Models.TomlTable",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: Tomlet.Models.TomlValue GetValue(System.String)\u003E",
+      "componentType": "Tomlet.Models.TomlTable",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable/\u003C\u003Ec: System.String \u003Cget_SerializedValue\u003Eb__18_0(System.Collections.Generic.KeyValuePair\u00602\u003CSystem.String,Tomlet.Models.TomlValue\u003E)\u003E",
+      "componentType": "Tomlet.Models.TomlValue",
+      "flowConfirmed": false
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CTomlet.TomlCompositeDeserializer: System.Object CreateInstance(System.Type,Tomlet.Models.TomlValue,Tomlet.TomlSerializerOptions,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E\u0026)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CTomlet.TomlCompositeDeserializer/\u003C\u003Ec__DisplayClass0_0: System.Object \u003CFor\u003Eb__9(Tomlet.Models.TomlValue)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlet.TomlCompositeDeserializer/\u003C\u003Ec__DisplayClass0_2: System.Object \u003CFor\u003Eb__10(Tomlet.Models.TomlValue)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlet.TomlParser: System.Void ReadKeyValuePair(Tomlet.TomletStringReader,System.String\u0026,Tomlet.Models.TomlValue\u0026)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CTomlet.TomlSerializationMethods/\u003C\u003Ec__DisplayClass19_0: System.Object \u003CArrayDeserializerFor\u003Eb__0(Tomlet.Models.TomlValue)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlet.TomlSerializationMethods/\u003C\u003Ec__DisplayClass20_0: System.Object \u003CListDeserializerFor\u003Eb__0(Tomlet.Models.TomlValue)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Void ParserPutValue(System.String,Tomlet.Models.TomlValue,System.Int32)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 4
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Void PutValue(System.String,Tomlet.Models.TomlValue,System.Boolean)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Void InternalPutValue(System.String,Tomlet.Models.TomlValue,System.Nullable\u00601\u003CSystem.Int32\u003E,System.Boolean)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: System.Boolean ContainsKey(System.String)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CTomlet.Models.TomlTable: Tomlet.Models.TomlValue GetValue(System.String)\u003E",
+      "entryPoint": "\u003CTomlet.TomletMain: T To(System.String,Tomlet.TomlSerializerOptions)\u003E",
+      "callPathLength": 5
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/OOXML/nuget/NPOI/results/ttt-analysis.txt",
+  "match": "self-referential WordprocessingML body composite (NPOI's CT_/XWPF body container nests sdt content); triggered parse traversal reachable from reading a .docx (XWPFDocument) that descends once per nested element.",
+  "note": "Built from the .NET TTT finding above on NPOI 2.8.1: a minimal .docx whose word/document.xml body nests <w:sdt><w:sdtContent> structured-document-tags n deep around a paragraph, read by new XWPFDocument(stream). RESULT: CRASH — NPOI's WordprocessingML body parser recurses once per nesting level with no depth cap and overflows the stack (uncatchable StackOverflowException, process abort, exit 134) at ~level 506, from a ~1.3 KB file. This is an unguarded recursive descent: a real denial-of-service. OOXML nested-markup amplification."
+}

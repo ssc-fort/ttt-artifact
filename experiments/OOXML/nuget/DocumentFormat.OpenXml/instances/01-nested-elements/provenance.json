@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "param": "experiments/OOXML/nuget/DocumentFormat.OpenXml/results/ttt-analysis.txt",
+  "match": "composite OpenXmlCompositeElement -> OpenXmlElement [COLLECTION] (_lastChild); triggered DOM-build traversal reachable from WordprocessingDocument.Open that descends once per nested element.",
+  "note": "Built from the .NET TTT finding above on DocumentFormat.OpenXml 3.5.1: a minimal .docx whose word/document.xml body nests <w:sdt><w:sdtContent> structured-document-tags n deep around a paragraph, opened by WordprocessingDocument.Open; accessing MainDocumentPart.Document builds the element tree. RESULT: timeout — no StackOverflowException and no guard exception, but per-level DOM-build cost rises with depth (≈0ms shallow to ≈81ms at depth ~1,209), so total work is superlinear and the escalating run ends in the watchdog timeout. OOXML nested-markup amplification; mirrors the deeply-nested-element DoS class of the other document-format loaders."
+}

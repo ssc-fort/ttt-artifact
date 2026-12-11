@@ -2,7 +2,7 @@ SLF4J(W): No SLF4J providers were found.
 SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ==================================================================
-TTT analysis report: $ARTIFACT_ROOT/experiments/EL/mvn/ognl/lib/ognl-3.4.7.jar
+TTT analysis report: /Users/jens/Development/TTT2.0/experiments/EL/mvn/ognl/lib/ognl-3.4.7.jar
 time: 15.6 s
 ==================================================================
 
@@ -589,5 +589,5 @@ TRIGGER   — traversals reachable from the entry point  [156]
   TriggeredTraversal[<javassist.bytecode.stackmap.TypeData$ArrayType: java.lang.String toString2(java.util.Set)>  reachable from parseExpression  (depth 15)]
       path: parseExpression -> topLevelExpression -> jj_consume_token -> getNextToken -> TokenLexicalActions -> makeFloat -> valueOf -> parseFloat -> parseFloat -> floatValue -> rightInplaceSub -> <init> -> valueOf -> toString -> toString2
 
-$ARTIFACT_ROOT/experiments/EL/mvn/ognl/lib/ognl-3.4.7.jar time= 15.6s  topology=56    methods(composite)=1172  traversals=156  triggered=156
-wrote findings JSON to $ARTIFACT_ROOT/experiments/EL/mvn/ognl/results/findings.json
+/Users/jens/Development/TTT2.0/experiments/EL/mvn/ognl/lib/ognl-3.4.7.jar time= 15.6s  topology=56    methods(composite)=1172  traversals=156  triggered=156
+wrote findings JSON to /Users/jens/Development/TTT2.0/experiments/EL/mvn/ognl/results/findings.json

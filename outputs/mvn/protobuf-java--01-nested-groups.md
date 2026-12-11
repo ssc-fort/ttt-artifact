@@ -3,7 +3,7 @@
 - **pov**: `Protobuf/mvn/protobuf-java/instances/01-nested-groups/pov`
 - **timestamp**: 2026-08-12T23:20:36+1200
 - **result**: other error (com.google.protobuf.InvalidProtocolBufferException)
-- **runner**: java (`anon.pov.protobuf.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.protobuf.Main`)
 
 ## trace
 

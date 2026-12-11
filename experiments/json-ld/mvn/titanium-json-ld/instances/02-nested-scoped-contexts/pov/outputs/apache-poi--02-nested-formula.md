@@ -3,7 +3,7 @@
 - **pov**: `poi/instances/02-nested-formula/pov`
 - **timestamp**: 2026-07-28T14:24:05+1200
 - **result**: other (rc=1)
-- **main**: `anon.pov.poi.Main`
+- **main**: `io.github.ssc_fort.pov.poi.Main`
 
 ## trace
 

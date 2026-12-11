@@ -1,0 +1,1067 @@
+{
+  "target": "YamlDotNet@18.1.0",
+  "backend": "cecil",
+  "analysisMillis": 496,
+  "assemblies": [
+    "YamlDotNet 18.0.0.0"
+  ],
+  "callGraph": {
+    "methods": 2361,
+    "edges": 6724
+  },
+  "composites": [
+    {
+      "container": "YamlDotNet.Serialization.PropertyDescriptor",
+      "component": "YamlDotNet.Serialization.IPropertyDescriptor",
+      "intermediate": null,
+      "field": "baseDescriptor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.YamlAttributeOverridesInspector",
+      "component": "YamlDotNet.Serialization.ITypeInspector",
+      "intermediate": null,
+      "field": "innerTypeDescriptor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "component": "YamlDotNet.Serialization.IPropertyDescriptor",
+      "intermediate": null,
+      "field": "baseDescriptor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.YamlAttributesTypeInspector",
+      "component": "YamlDotNet.Serialization.ITypeInspector",
+      "intermediate": null,
+      "field": "innerTypeDescriptor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.ValueDeserializers.AliasValueDeserializer",
+      "component": "YamlDotNet.Serialization.IValueDeserializer",
+      "intermediate": null,
+      "field": "innerDeserializer",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.ValueDeserializers.MaximumRecursionValueDeserializer",
+      "component": "YamlDotNet.Serialization.IValueDeserializer",
+      "intermediate": null,
+      "field": "innerDeserializer",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.TypeInspectors.CachedTypeInspector",
+      "component": "YamlDotNet.Serialization.ITypeInspector",
+      "intermediate": null,
+      "field": "innerTypeDescriptor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector",
+      "component": "YamlDotNet.Serialization.ITypeInspector",
+      "intermediate": null,
+      "field": "typeInspectors",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "YamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector",
+      "component": "YamlDotNet.Serialization.ITypeInspector",
+      "intermediate": null,
+      "field": "innerTypeDescriptor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector",
+      "component": "YamlDotNet.Serialization.ITypeInspector",
+      "intermediate": null,
+      "field": "innerTypeDescriptor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.ObjectGraphVisitors.ChainedObjectGraphVisitor",
+      "component": "YamlDotNet.Serialization.IObjectGraphVisitor\u00601",
+      "intermediate": null,
+      "field": "nextVisitor",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.EventEmitters.ChainedEventEmitter",
+      "component": "YamlDotNet.Serialization.IEventEmitter",
+      "intermediate": null,
+      "field": "nextEmitter",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Serialization.BufferedDeserialization.TypeDiscriminatingNodeDeserializer",
+      "component": "YamlDotNet.Serialization.INodeDeserializer",
+      "intermediate": null,
+      "field": "innerDeserializers",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "component": "YamlDotNet.RepresentationModel.YamlNode",
+      "intermediate": null,
+      "field": "children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "YamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap3",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "component": "YamlDotNet.RepresentationModel.YamlNode",
+      "intermediate": null,
+      "field": "children",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "YamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap2",
+      "kind": "FIELD"
+    },
+    {
+      "container": "YamlDotNet.Core.MergingParser",
+      "component": "YamlDotNet.Core.IParser",
+      "intermediate": null,
+      "field": "innerParser",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 493,
+  "traversals": [
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Boolean get_AllowNulls()\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Boolean get_Required()\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Type get_Type()\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Type get_TypeOverride()\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Void set_TypeOverride(System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Type get_ConverterType()\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: YamlDotNet.Core.ScalarStyle get_ScalarStyle()\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Void set_ScalarStyle(YamlDotNet.Core.ScalarStyle)\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Boolean get_CanWrite()\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Void Write(System.Object,System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: T GetCustomAttribute()\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: YamlDotNet.Serialization.IObjectDescriptor Read(System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.PropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.SerializerBuilder/ValueSerializer/\u003C\u003Ec__DisplayClass6_0: YamlDotNet.Serialization.EmissionPhaseObjectGraphVisitorArgs \u003CSerializeValue\u003Eb__1(YamlDotNet.Serialization.IObjectGraphVisitor\u00601\u003CYamlDotNet.Core.IEmitter\u003E)\u003E",
+      "componentType": "YamlDotNet.Serialization.IObjectGraphVisitor\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.StaticSerializerBuilder/ValueSerializer/\u003C\u003Ec__DisplayClass6_0: YamlDotNet.Serialization.EmissionPhaseObjectGraphVisitorArgs \u003CSerializeValue\u003Eb__1(YamlDotNet.Serialization.IObjectGraphVisitor\u00601\u003CYamlDotNet.Core.IEmitter\u003E)\u003E",
+      "componentType": "YamlDotNet.Serialization.IObjectGraphVisitor\u00601",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.String get_Name()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Boolean get_Required()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Boolean get_AllowNulls()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Boolean get_CanWrite()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Type get_Type()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Type get_TypeOverride()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Void set_TypeOverride(System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Type get_ConverterType()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Int32 get_Order()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Void set_Order(System.Int32)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: YamlDotNet.Core.ScalarStyle get_ScalarStyle()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Void set_ScalarStyle(YamlDotNet.Core.ScalarStyle)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Void Write(System.Object,System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: T GetCustomAttribute()\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: YamlDotNet.Serialization.IObjectDescriptor Read(System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.String GetEnumValue(System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.YamlAttributesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ValueDeserializers.AliasValueDeserializer: System.Object DeserializeValue(YamlDotNet.Core.IParser,System.Type,YamlDotNet.Serialization.Utilities.SerializerState,YamlDotNet.Serialization.IValueDeserializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.ValueDeserializers.AliasValueDeserializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ValueDeserializers.MaximumRecursionValueDeserializer: System.Object DeserializeValue(YamlDotNet.Core.IParser,System.Type,YamlDotNet.Serialization.Utilities.SerializerState,YamlDotNet.Serialization.IValueDeserializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.ValueDeserializers.MaximumRecursionValueDeserializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ValueDeserializers.NodeValueDeserializer: System.Object DeserializeValue(YamlDotNet.Core.IParser,System.Type,YamlDotNet.Serialization.Utilities.SerializerState,YamlDotNet.Serialization.IValueDeserializer)\u003E",
+      "componentType": "YamlDotNet.Core.IParser",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ValueDeserializers.NodeValueDeserializer/\u003C\u003Ec__DisplayClass6_0: System.Object \u003CDeserializeValue\u003Eb__1(YamlDotNet.Core.IParser,System.Type)\u003E",
+      "componentType": "YamlDotNet.Core.IParser",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.Utilities.TypeConverter: System.Object ChangeType(System.Object,System.Type,System.Globalization.CultureInfo,YamlDotNet.Serialization.INamingConvention,YamlDotNet.Serialization.ITypeInspector)\u003E",
+      "componentType": "YamlDotNet.Serialization.ITypeInspector",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CachedTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.String GetEnumValue(System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CachedTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CachedTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CachedTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CachedTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector/\u003C\u003Ec: System.String \u003CGetEnumName\u003Eb__6_1(System.String,System.ValueTuple\u00602\u003CSystem.Type,YamlDotNet.Serialization.ITypeInspector\u003E)\u003E",
+      "componentType": "YamlDotNet.Serialization.ITypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector/\u003C\u003Ec: System.String \u003CGetEnumValue\u003Eb__7_0(System.Object,System.ValueTuple\u00602\u003CSystem.Object,YamlDotNet.Serialization.ITypeInspector\u003E)\u003E",
+      "componentType": "YamlDotNet.Serialization.ITypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector/\u003C\u003Ec: System.Collections.Generic.List\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E \u003CGetProperties\u003Eb__8_0(System.Type,System.ValueTuple\u00602\u003CSystem.Object,YamlDotNet.Serialization.ITypeInspector\u003E)\u003E",
+      "componentType": "YamlDotNet.Serialization.ITypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector/\u003C\u003Ec: System.Boolean \u003CHasParseMethod\u003Eb__9_0(System.Type,YamlDotNet.Serialization.ITypeInspector)\u003E",
+      "componentType": "YamlDotNet.Serialization.ITypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.String GetEnumValue(System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector/\u003C\u003Ec__DisplayClass5_0: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E \u003CGetProperties\u003Eb__0(YamlDotNet.Serialization.ITypeInspector)\u003E",
+      "componentType": "YamlDotNet.Serialization.ITypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector/\u003C\u003Ec__DisplayClass6_0: System.Boolean \u003CHasParseMethod\u003Eb__0(YamlDotNet.Serialization.ITypeInspector)\u003E",
+      "componentType": "YamlDotNet.Serialization.ITypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.String GetEnumValue(System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.String GetEnumValue(System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "componentType": "YamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy: System.Void Traverse(YamlDotNet.Serialization.IPropertyDescriptor,System.Object,YamlDotNet.Serialization.IObjectDescriptor,YamlDotNet.Serialization.IObjectGraphVisitor\u00601\u003CTContext\u003E,TContext,System.Collections.Generic.Stack\u00601\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy/ObjectPathSegment\u003E,YamlDotNet.Serialization.ObjectSerializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.IPropertyDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy: System.Void TraverseObject(YamlDotNet.Serialization.IPropertyDescriptor,YamlDotNet.Serialization.IObjectDescriptor,YamlDotNet.Serialization.IObjectGraphVisitor\u00601\u003CTContext\u003E,TContext,System.Collections.Generic.Stack\u00601\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy/ObjectPathSegment\u003E,YamlDotNet.Serialization.ObjectSerializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.IPropertyDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy: System.Void TraverseDictionary(YamlDotNet.Serialization.IPropertyDescriptor,YamlDotNet.Serialization.IObjectDescriptor,YamlDotNet.Serialization.IObjectGraphVisitor\u00601\u003CTContext\u003E,System.Type,System.Type,TContext,System.Collections.Generic.Stack\u00601\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy/ObjectPathSegment\u003E,YamlDotNet.Serialization.ObjectSerializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.IPropertyDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy: System.Void TraverseList(YamlDotNet.Serialization.IPropertyDescriptor,YamlDotNet.Serialization.IObjectDescriptor,YamlDotNet.Serialization.IObjectGraphVisitor\u00601\u003CTContext\u003E,TContext,System.Collections.Generic.Stack\u00601\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy/ObjectPathSegment\u003E,YamlDotNet.Serialization.ObjectSerializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.IPropertyDescriptor",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy: System.Void TraverseProperties(YamlDotNet.Serialization.IObjectDescriptor,YamlDotNet.Serialization.IObjectGraphVisitor\u00601\u003CTContext\u003E,TContext,System.Collections.Generic.Stack\u00601\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy/ObjectPathSegment\u003E,YamlDotNet.Serialization.ObjectSerializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.IObjectGraphVisitor\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.RoundtripObjectGraphTraversalStrategy: System.Void TraverseProperties(YamlDotNet.Serialization.IObjectDescriptor,YamlDotNet.Serialization.IObjectGraphVisitor\u00601\u003CTContext\u003E,TContext,System.Collections.Generic.Stack\u00601\u003CYamlDotNet.Serialization.ObjectGraphTraversalStrategies.FullObjectGraphTraversalStrategy/ObjectPathSegment\u003E,YamlDotNet.Serialization.ObjectSerializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.IObjectGraphVisitor\u00601",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.EventEmitters.ChainedEventEmitter: System.Void Emit(YamlDotNet.Serialization.AliasEventInfo,YamlDotNet.Core.IEmitter)\u003E",
+      "componentType": "YamlDotNet.Serialization.EventEmitters.ChainedEventEmitter",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.EventEmitters.ChainedEventEmitter: System.Void Emit(YamlDotNet.Serialization.ScalarEventInfo,YamlDotNet.Core.IEmitter)\u003E",
+      "componentType": "YamlDotNet.Serialization.EventEmitters.ChainedEventEmitter",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.EventEmitters.ChainedEventEmitter: System.Void Emit(YamlDotNet.Serialization.MappingStartEventInfo,YamlDotNet.Core.IEmitter)\u003E",
+      "componentType": "YamlDotNet.Serialization.EventEmitters.ChainedEventEmitter",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.EventEmitters.ChainedEventEmitter: System.Void Emit(YamlDotNet.Serialization.MappingEndEventInfo,YamlDotNet.Core.IEmitter)\u003E",
+      "componentType": "YamlDotNet.Serialization.EventEmitters.ChainedEventEmitter",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.EventEmitters.ChainedEventEmitter: System.Void Emit(YamlDotNet.Serialization.SequenceStartEventInfo,YamlDotNet.Core.IEmitter)\u003E",
+      "componentType": "YamlDotNet.Serialization.EventEmitters.ChainedEventEmitter",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.EventEmitters.ChainedEventEmitter: System.Void Emit(YamlDotNet.Serialization.SequenceEndEventInfo,YamlDotNet.Core.IEmitter)\u003E",
+      "componentType": "YamlDotNet.Serialization.EventEmitters.ChainedEventEmitter",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.BufferedDeserialization.TypeDiscriminatingNodeDeserializer: System.Boolean Deserialize(YamlDotNet.Core.IParser,System.Type,System.Func\u00603\u003CYamlDotNet.Core.IParser,System.Type,System.Object\u003E,System.Object\u0026,YamlDotNet.Serialization.ObjectDeserializer)\u003E",
+      "componentType": "YamlDotNet.Serialization.BufferedDeserialization.TypeDiscriminatingNodeDeserializer",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlDocument/AnchorAssigningVisitor: System.Void Visit(YamlDotNet.RepresentationModel.YamlMappingNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlDocument/AnchorAssigningVisitor: System.Void Visit(YamlDotNet.RepresentationModel.YamlSequenceNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode: System.Void .ctor(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode: System.Void Load(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode: System.Void Emit(YamlDotNet.Core.IEmitter,YamlDotNet.RepresentationModel.EmitterState)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode: System.Void Accept(YamlDotNet.RepresentationModel.IYamlVisitor)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Boolean MoveNext()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Void \u003C\u003Em__Finally3()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlNode: YamlDotNet.RepresentationModel.YamlNode ParseNode(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "componentType": "YamlDotNet.Core.IParser",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlNode: System.Void Save(YamlDotNet.Core.IEmitter,YamlDotNet.RepresentationModel.EmitterState)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode: System.Void .ctor(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode: System.Void Load(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode: System.Void Emit(YamlDotNet.Core.IEmitter,YamlDotNet.RepresentationModel.EmitterState)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode: System.Void Accept(YamlDotNet.RepresentationModel.IYamlVisitor)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19: System.Boolean MoveNext()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19: System.Void \u003C\u003Em__Finally2()\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitor: System.Void VisitChildren(YamlDotNet.RepresentationModel.YamlSequenceNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitor: System.Void VisitChildren(YamlDotNet.RepresentationModel.YamlMappingNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitor: System.Void YamlDotNet.RepresentationModel.IYamlVisitor.Visit(YamlDotNet.RepresentationModel.YamlSequenceNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitor: System.Void YamlDotNet.RepresentationModel.IYamlVisitor.Visit(YamlDotNet.RepresentationModel.YamlMappingNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitorBase: System.Void Visit(YamlDotNet.RepresentationModel.YamlSequenceNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitorBase: System.Void Visit(YamlDotNet.RepresentationModel.YamlMappingNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitorBase: System.Void VisitPair(YamlDotNet.RepresentationModel.YamlNode,YamlDotNet.RepresentationModel.YamlNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitorBase: System.Void VisitChildren(YamlDotNet.RepresentationModel.YamlSequenceNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlSequenceNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlVisitorBase: System.Void VisitChildren(YamlDotNet.RepresentationModel.YamlMappingNode)\u003E",
+      "componentType": "YamlDotNet.RepresentationModel.YamlMappingNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Core.MergingParser: System.Boolean MoveNext()\u003E",
+      "componentType": "YamlDotNet.Core.MergingParser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Core.MergingParser: System.Void Merge()\u003E",
+      "componentType": "YamlDotNet.Core.MergingParser",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CYamlDotNet.Core.MergingParser: System.Boolean HandleMergeSequence(System.Collections.Generic.LinkedListNode\u00601\u003CYamlDotNet.Core.Events.ParsingEvent\u003E,System.Collections.Generic.LinkedListNode\u00601\u003CYamlDotNet.Core.Events.ParsingEvent\u003E)\u003E",
+      "componentType": "YamlDotNet.Core.MergingParser",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CYamlDotNet.Core.MergingParser: System.Boolean HandleSequence(System.Collections.Generic.LinkedListNode\u00601\u003CYamlDotNet.Core.Events.ParsingEvent\u003E)\u003E",
+      "componentType": "YamlDotNet.Core.MergingParser",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Boolean get_AllowNulls()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Boolean get_Required()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Type get_Type()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Void set_TypeOverride(System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Type get_ConverterType()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Void set_ScalarStyle(YamlDotNet.Core.ScalarStyle)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Boolean get_CanWrite()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: System.Void Write(System.Object,System.Object)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.PropertyDescriptor: T GetCustomAttribute()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.String get_Name()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Boolean get_Required()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Boolean get_AllowNulls()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Boolean get_CanWrite()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Type get_Type()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Void set_TypeOverride(System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Type get_ConverterType()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Int32 get_Order()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Void set_ScalarStyle(YamlDotNet.Core.ScalarStyle)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: System.Void Write(System.Object,System.Object)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributeOverridesInspector/OverridePropertyDescriptor: T GetCustomAttribute()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.YamlAttributesTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ValueDeserializers.AliasValueDeserializer: System.Object DeserializeValue(YamlDotNet.Core.IParser,System.Type,YamlDotNet.Serialization.Utilities.SerializerState,YamlDotNet.Serialization.IValueDeserializer)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ValueDeserializers.MaximumRecursionValueDeserializer: System.Object DeserializeValue(YamlDotNet.Core.IParser,System.Type,YamlDotNet.Serialization.Utilities.SerializerState,YamlDotNet.Serialization.IValueDeserializer)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ValueDeserializers.NodeValueDeserializer: System.Object DeserializeValue(YamlDotNet.Core.IParser,System.Type,YamlDotNet.Serialization.Utilities.SerializerState,YamlDotNet.Serialization.IValueDeserializer)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.ValueDeserializers.NodeValueDeserializer/\u003C\u003Ec__DisplayClass6_0: System.Object \u003CDeserializeValue\u003Eb__1(YamlDotNet.Core.IParser,System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.Utilities.TypeConverter: System.Object ChangeType(System.Object,System.Type,System.Globalization.CultureInfo,YamlDotNet.Serialization.INamingConvention,YamlDotNet.Serialization.ITypeInspector)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector/\u003C\u003Ec: System.String \u003CGetEnumName\u003Eb__6_1(System.String,System.ValueTuple\u00602\u003CSystem.Type,YamlDotNet.Serialization.ITypeInspector\u003E)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector/\u003C\u003Ec: System.Collections.Generic.List\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E \u003CGetProperties\u003Eb__8_0(System.Type,System.ValueTuple\u00602\u003CSystem.Object,YamlDotNet.Serialization.ITypeInspector\u003E)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CachedTypeInspector/\u003C\u003Ec: System.Boolean \u003CHasParseMethod\u003Eb__9_0(System.Type,YamlDotNet.Serialization.ITypeInspector)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector/\u003C\u003Ec__DisplayClass5_0: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E \u003CGetProperties\u003Eb__0(YamlDotNet.Serialization.ITypeInspector)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.CompositeTypeInspector/\u003C\u003Ec__DisplayClass6_0: System.Boolean \u003CHasParseMethod\u003Eb__0(YamlDotNet.Serialization.ITypeInspector)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.NamingConventionTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.String GetEnumName(System.Type,System.String)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.Collections.Generic.IEnumerable\u00601\u003CYamlDotNet.Serialization.IPropertyDescriptor\u003E GetProperties(System.Type,System.Object)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.Boolean HasParseMethod(System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.TypeInspectors.ReadableAndWritablePropertiesTypeInspector: System.Object Parse(System.String,System.Type)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Serialization.BufferedDeserialization.TypeDiscriminatingNodeDeserializer: System.Boolean Deserialize(YamlDotNet.Core.IParser,System.Type,System.Func\u00603\u003CYamlDotNet.Core.IParser,System.Type,System.Object\u003E,System.Object\u0026,YamlDotNet.Serialization.ObjectDeserializer)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode: System.Void .ctor(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode: System.Void Load(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlMappingNode/\u003CSafeAllNodes\u003Ed__23: System.Void \u003C\u003Em__Finally3()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlNode: YamlDotNet.RepresentationModel.YamlNode ParseNode(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 9
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode: System.Void .ctor(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode: System.Void Load(YamlDotNet.Core.IParser,YamlDotNet.RepresentationModel.DocumentLoadingState)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 8
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CYamlDotNet.RepresentationModel.YamlSequenceNode/\u003CSafeAllNodes\u003Ed__19: System.Void \u003C\u003Em__Finally2()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CYamlDotNet.Core.MergingParser: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CYamlDotNet.Core.MergingParser: System.Void Merge()\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 7
+    },
+    {
+      "method": "\u003CYamlDotNet.Core.MergingParser: System.Boolean HandleMergeSequence(System.Collections.Generic.LinkedListNode\u00601\u003CYamlDotNet.Core.Events.ParsingEvent\u003E,System.Collections.Generic.LinkedListNode\u00601\u003CYamlDotNet.Core.Events.ParsingEvent\u003E)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 10
+    },
+    {
+      "method": "\u003CYamlDotNet.Core.MergingParser: System.Boolean HandleSequence(System.Collections.Generic.LinkedListNode\u00601\u003CYamlDotNet.Core.Events.ParsingEvent\u003E)\u003E",
+      "entryPoint": "\u003CYamlDotNet.Serialization.Deserializer: T Deserialize(System.String)\u003E",
+      "callPathLength": 9
+    }
+  ]
+}

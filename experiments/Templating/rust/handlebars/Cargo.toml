@@ -1,0 +1,18 @@
+[package]
+name = "pov-handlebars"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+handlebars = "=6.4.4"
+
+[[bin]]
+name = "pov-01-block-render"
+path = "instances/01-block-render/pov/main.rs"
+
+[[bin]]
+name = "pov-02-subexpr"
+path = "instances/02-subexpr/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

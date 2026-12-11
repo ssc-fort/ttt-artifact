@@ -3,7 +3,7 @@
 - **pov**: `json-ld/instances/04-framing-cycle/pov`
 - **timestamp**: 2026-07-28T14:22:01+1200
 - **result**: timeout
-- **main**: `anon.pov.jsonld.Main`
+- **main**: `io.github.ssc_fort.pov.jsonld.Main`
 
 ## trace
 

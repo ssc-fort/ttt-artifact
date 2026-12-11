@@ -3,7 +3,7 @@
 - **pov**: `Ion/mvn/ion-java/instances/04-wide-struct/pov`
 - **timestamp**: 2026-08-12T22:50:54+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.ion.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.ion.Main`)
 
 ## trace
 

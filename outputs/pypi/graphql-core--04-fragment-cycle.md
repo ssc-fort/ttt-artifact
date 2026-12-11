@@ -3,7 +3,7 @@
 - **pov**: `GraphQL/pypi/graphql-core/instances/04-fragment-cycle/pov`
 - **timestamp**: 2026-08-13T10:29:22+1200
 - **result**: timeout
-- **runner**: python (`$ARTIFACT_ROOT/experiments/GraphQL/pypi/graphql-core/.venv/bin/python`)
+- **runner**: python (`/Users/jens/Development/TTT2.0/experiments/GraphQL/pypi/graphql-core/.venv/bin/python`)
 
 ## trace
 

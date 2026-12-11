@@ -1,0 +1,14 @@
+[package]
+name = "pov-usvg"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+usvg = "=0.50.0"
+
+[[bin]]
+name = "pov-01-text"
+path = "instances/01-text/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

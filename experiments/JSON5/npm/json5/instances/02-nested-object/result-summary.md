@@ -1,7 +1,7 @@
 # 02 — nested-object  (NPM PoV)
 
 > **kind = manual** — traceable to json5's recursive-descent parser (parse -> internalize) traversal. Originally traced to the js-callgraph TTT analysis.
-> Node PoV on `json5` via the shared harness (`npm/pov-runner.js`): worker-thread watchdog,
+> Node PoV on `json5` via the shared harness (`ttt/npm/pov-runner.js`): worker-thread watchdog,
 > `generate`/`consume` + escalating loop. Run `node pov/main.js` or `./run-all-povs-npm.sh json5`.
 
 ## 1. What it does

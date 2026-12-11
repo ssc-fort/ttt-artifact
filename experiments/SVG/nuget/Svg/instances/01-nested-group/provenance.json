@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential SVG group composite (SvgGroup -> SvgElement children); triggered parse traversal SvgDocument.Open recursing once per nested <g>.",
+  "param": "experiments/SVG/nuget/Svg/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on Svg 3.4.8 (svg-net/SVG): an SVG document with n nested <g> groups, parsed by SvgDocument.FromSvg<SvgDocument>. VERDICT NOT CAPTURED ON THIS HOST — Svg.NET depends on GDI+ (System.Drawing.Common); on this macOS/.NET host it throws SvgGdiPlusCannotBeLoadedException at level 1 (libgdiplus unavailable), so the escalation cannot run. The analysis (static, GDI+-independent) found 498 triggered traversals including the nested-group parse recursion; the PoV and inputs are committed to run on a GDI+-capable host. Same nested-group payload family as the mvn batik / npm svgson / pypi svgelements instances."
+}

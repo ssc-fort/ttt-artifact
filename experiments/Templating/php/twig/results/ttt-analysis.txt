@@ -1,0 +1,411 @@
+TTT static analysis: twig-twig-v3.31.1
+========================================
+272 classes, 1328 callables, 4978 call edges, 722 entry points
+73 input-reachable recursion cycles, 0 Kind-C candidate types
+
+CYCLE #33  [A (structure walk)]  mutual recursion  (95 members)
+    \Twig\Template::loadTemplate   (Template.php:376)
+    \Twig\TokenParser\WithTokenParser::parse   (WithTokenParser.php:27)
+    \Twig\TokenParser\UseTokenParser::parse   (UseTokenParser.php:37)
+    \Twig\TokenParser\SetTokenParser::parseMultitargetExpression   (SetTokenParser.php:75)
+    \Twig\TokenParser\SetTokenParser::parse   (SetTokenParser.php:34)
+    \Twig\TokenParser\SandboxTokenParser::parse   (SandboxTokenParser.php:34)
+    \Twig\Node\MacroNode::__construct   (MacroNode.php:45)
+    \Twig\TokenParser\MacroTokenParser::parseDefinition   (MacroTokenParser.php:78)
+    ... +87 more
+  reachable from: \Twig\Cache\ChainCache::load, \Twig\TokenParser\WithTokenParser::parse, \Twig\TokenParser\UseTokenParser::parse, \Twig\TokenParser\SetTokenParser::parse
+  guard-like conditions:
+    L46: \count($names) !== \count($values)
+    L52: \count($names) > 1
+    L85: \count($arguments)
+    L53: \count($targets) > 1
+    L237: 1 === \count($rv)
+    L288: 1 === \count($rv)
+
+CYCLE #42  [A (structure walk)]  mutual recursion  (4 members)
+    \Twig\TemplateWrapper::render   (TemplateWrapper.php:51)
+    \Twig\Sandbox\Sandbox::render   (Sandbox.php:47)
+    \Twig\Runtime\SandboxBridgeRuntime::render   (SandboxBridgeRuntime.php:27)
+    \Twig\Environment::render   (Environment.php:351)
+  reachable from: \Twig\TemplateWrapper::render, \Twig\Sandbox\Sandbox::render, \Twig\Runtime\SandboxBridgeRuntime::render, \Twig\Environment::render
+  guard-like conditions: none found
+
+CYCLE #38  [B (recursive descent)]  mutual recursion  (3 members)
+    \Twig\TemplateWrapper::renderBlock   (TemplateWrapper.php:76)
+    \Twig\Sandbox\Sandbox::renderBlock   (Sandbox.php:62)
+    \Twig\BlockChain::renderBlock   (BlockChain.php:112)
+  reachable from: \Twig\TemplateWrapper::renderBlock, \Twig\Sandbox\Sandbox::renderBlock, \Twig\BlockChain::renderBlock
+  guard-like conditions: none found
+
+CYCLE #43  [A (structure walk)]  mutual recursion  (3 members)
+    \Twig\TemplateWrapper::display   (TemplateWrapper.php:56)
+    \Twig\Sandbox\Sandbox::display   (Sandbox.php:52)
+    \Twig\Environment::display   (Environment.php:365)
+  reachable from: \Twig\TemplateWrapper::display, \Twig\Sandbox\Sandbox::display, \Twig\Environment::display
+  guard-like conditions: none found
+
+CYCLE #9  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\TemplateWrapper::getSourceContext   (TemplateWrapper.php:89)
+    \Twig\Loader\ChainLoader::getSourceContext   (ChainLoader.php:61)
+  reachable from: \Twig\Environment::loadTemplate, \Twig\Loader\ChainLoader::getSourceContext
+  guard-like conditions: none found
+
+CYCLE #10  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\Compiler::subcompile   (Compiler.php:89)
+    \Twig\Node\Node::compile   (Node.php:123)
+  reachable from: \Twig\Compiler::subcompile, \Twig\Node\Node::compile
+  guard-like conditions: none found
+
+CYCLE #14  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\Sandbox\SecurityChecker::checkMethodAllowed   (SecurityChecker.php:113)
+    \Twig\Extension\SandboxExtension::checkMethodAllowed   (SandboxExtension.php:118)
+  reachable from: \Twig\Sandbox\SecurityChecker::checkMethodAllowed, \Twig\Extension\SandboxExtension::checkMethodAllowed
+  guard-like conditions: none found
+
+CYCLE #15  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\Sandbox\SecurityChecker::ensureToStringAllowedForArray   (SecurityChecker.php:221)
+    \Twig\Sandbox\SecurityChecker::doEnsureToStringAllowed   (SecurityChecker.php:167)
+  reachable from: \Twig\Sandbox\SecurityChecker::ensureSpreadAllowed, \Twig\Sandbox\SecurityChecker::ensureToStringAllowed
+  guard-like conditions: none found
+
+CYCLE #17  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\Sandbox\SecurityChecker::checkPropertyAllowed   (SecurityChecker.php:127)
+    \Twig\Extension\SandboxExtension::checkPropertyAllowed   (SandboxExtension.php:123)
+  reachable from: \Twig\Sandbox\SecurityChecker::checkPropertyAllowed, \Twig\Extension\SandboxExtension::checkPropertyAllowed
+  guard-like conditions: none found
+
+CYCLE #19  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\Parser::getFilter   (Parser.php:540)
+    \Twig\Environment::getFilter   (Environment.php:813)
+  reachable from: \Twig\Parser::getFilter, \Twig\Environment::getFilter
+  guard-like conditions: none found
+
+CYCLE #21  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\Parser::getFunction   (Parser.php:510)
+    \Twig\Environment::getFunction   (Environment.php:887)
+  reachable from: \Twig\Parser::getFunction, \Twig\Environment::getFunction
+  guard-like conditions: none found
+
+CYCLE #24  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\Parser::getTest   (Parser.php:569)
+    \Twig\Environment::getTest   (Environment.php:863)
+  reachable from: \Twig\Environment::getTest
+  guard-like conditions: none found
+
+CYCLE #35  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\ExtensionSet::getGlobals   (ExtensionSet.php:392)
+    \Twig\Environment::getGlobals   (Environment.php:942)
+  reachable from: \Twig\BlockChain::hasBlock
+  guard-like conditions: none found
+
+CYCLE #39  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\Sandbox\Sandbox::displayBlock   (Sandbox.php:67)
+    \Twig\BlockChain::displayBlock   (BlockChain.php:126)
+  reachable from: \Twig\Sandbox\Sandbox::displayBlock, \Twig\BlockChain::displayBlock
+  guard-like conditions: none found
+
+CYCLE #46  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\ExtensionSet::addTokenParser   (ExtensionSet.php:341)
+    \Twig\Environment::addTokenParser   (Environment.php:753)
+  reachable from: \Twig\ExtensionSet::addTokenParser, \Twig\Environment::addTokenParser
+  guard-like conditions: none found
+
+CYCLE #48  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\ExtensionSet::addNodeVisitor   (ExtensionSet.php:320)
+    \Twig\Environment::addNodeVisitor   (Environment.php:787)
+  reachable from: \Twig\ExtensionSet::addNodeVisitor, \Twig\Environment::addNodeVisitor
+  guard-like conditions: none found
+
+CYCLE #49  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\ExtensionSet::addFilter   (ExtensionSet.php:264)
+    \Twig\Environment::addFilter   (Environment.php:805)
+  reachable from: \Twig\ExtensionSet::addFilter, \Twig\Environment::addFilter
+  guard-like conditions: none found
+
+CYCLE #51  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\ExtensionSet::addTest   (ExtensionSet.php:419)
+    \Twig\Environment::addTest   (Environment.php:845)
+  reachable from: \Twig\ExtensionSet::addTest, \Twig\Environment::addTest
+  guard-like conditions: none found
+
+CYCLE #53  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\ExtensionSet::addFunction   (ExtensionSet.php:208)
+    \Twig\Environment::addFunction   (Environment.php:879)
+  reachable from: \Twig\ExtensionSet::addFunction, \Twig\Environment::addFunction
+  guard-like conditions: none found
+
+CYCLE #65  [B (recursive descent)]  mutual recursion  (2 members)
+    \Twig\Sandbox\SecurityChecker::checkSecurity   (SecurityChecker.php:90)
+    \Twig\Extension\SandboxExtension::checkSecurity   (SandboxExtension.php:105)
+  reachable from: \Twig\Sandbox\SecurityChecker::checkSecurity, \Twig\Extension\SandboxExtension::checkSecurity
+  guard-like conditions: none found
+
+CYCLE #79  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\TemplateWrapper::hasBlock   (TemplateWrapper.php:63)
+    \Twig\Template::hasBlock   (Template.php:289)
+  reachable from: \Twig\TemplateWrapper::hasBlock, \Twig\Template::hasBlock
+  guard-like conditions: none found
+
+CYCLE #80  [A (structure walk)]  mutual recursion  (2 members)
+    \Twig\TemplateWrapper::getBlockNames   (TemplateWrapper.php:71)
+    \Twig\Template::getBlockNames   (Template.php:317)
+  reachable from: \Twig\TemplateWrapper::getBlockNames, \Twig\Template::getBlockNames
+  guard-like conditions: none found
+
+CYCLE #0  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\AbstractTwigCallable::triggerDeprecation   (AbstractTwigCallable.php:160)
+  reachable from: \Twig\AbstractTwigCallable::triggerDeprecation
+  guard-like conditions: none found
+
+CYCLE #1  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\TemplateWrapper::isOwnedBy   (TemplateWrapper.php:116)
+  reachable from: \Twig\TemplateWrapper::isOwnedBy
+  guard-like conditions: none found
+
+CYCLE #2  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Loader\ChainLoader::exists   (ChainLoader.php:80)
+  reachable from: \Twig\Loader\ChainLoader::exists
+  guard-like conditions: none found
+
+CYCLE #3  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Loader\ChainLoader::getCacheKey   (ChainLoader.php:95)
+  reachable from: \Twig\Loader\ChainLoader::getCacheKey
+  guard-like conditions: none found
+
+CYCLE #4  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::hasExtension   (Environment.php:657)
+  reachable from: \Twig\Environment::hasExtension
+  guard-like conditions: none found
+
+CYCLE #5  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\TemplateWrapper::getTemplateName   (TemplateWrapper.php:94)
+  reachable from: \Twig\MacroNamespace::call
+  guard-like conditions: none found
+
+CYCLE #6  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\ExtensionSet::getLastModified   (ExtensionSet.php:168)
+  reachable from: \Twig\Environment::isTemplateFresh
+  guard-like conditions: none found
+
+CYCLE #7  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Loader\ChainLoader::isFresh   (ChainLoader.php:114)
+  reachable from: \Twig\Loader\ChainLoader::isFresh
+  guard-like conditions: none found
+
+CYCLE #8  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Cache\ChainCache::getTimestamp   (ChainCache.php:59)
+  reachable from: \Twig\Cache\ChainCache::getTimestamp
+  guard-like conditions: none found
+
+CYCLE #11  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Cache\ChainCache::write   (ChainCache.php:37)
+  reachable from: \Twig\Cache\ChainCache::write
+  guard-like conditions: none found
+
+CYCLE #12  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Compiler::repr   (Compiler.php:162)
+  reachable from: \Twig\Compiler::repr
+  guard-like conditions: none found
+
+CYCLE #13  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Node\Node::setSourceContext   (Node.php:310)
+  reachable from: \Twig\Node\Node::setSourceContext
+  guard-like conditions: none found
+
+CYCLE #16  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Extension\SandboxExtension::ensureToStringAllowed   (SandboxExtension.php:131)
+  reachable from: \Twig\Extension\SandboxExtension::ensureToStringAllowed
+  guard-like conditions: none found
+
+CYCLE #18  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::getFilters   (Environment.php:837)
+  reachable from: \Twig\Parser::getFilter
+  guard-like conditions: none found
+
+CYCLE #20  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::getFunctions   (Environment.php:911)
+  reachable from: \Twig\Parser::getFunction
+  guard-like conditions: none found
+
+CYCLE #22  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\TokenStream::test   (TokenStream.php:107)
+  reachable from: \Twig\TokenStream::test
+  guard-like conditions: none found
+
+CYCLE #23  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::getTests   (Environment.php:855)
+  reachable from: \Twig\Environment::getTest
+  guard-like conditions: none found
+
+CYCLE #25  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::getExpressionParsers   (Environment.php:974)
+  reachable from: \Twig\Parser::__construct
+  guard-like conditions: none found
+
+CYCLE #26  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::getNodeVisitors   (Environment.php:797)
+  reachable from: \Twig\Parser::parse
+  guard-like conditions: none found
+
+CYCLE #27  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::getTokenParser   (Environment.php:771)
+  reachable from: \Twig\Environment::getTokenParser
+  guard-like conditions: none found
+
+CYCLE #28  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::getTokenParsers   (Environment.php:763)
+  reachable from: \Twig\Parser::subparse
+  guard-like conditions: none found
+
+CYCLE #29  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\TokenParser\MacroTokenParser::checkConstantExpression   (MacroTokenParser.php:131)
+  reachable from: \Twig\TokenParser\MacroTokenParser::parse
+  guard-like conditions: none found
+
+CYCLE #30  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\NodeTraverser::traverseForVisitor   (NodeTraverser.php:60)
+  reachable from: \Twig\NodeTraverser::traverse
+  guard-like conditions: none found
+
+CYCLE #31  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Environment::tokenize   (Environment.php:558)
+  reachable from: \Twig\Environment::tokenize
+  guard-like conditions: none found
+
+CYCLE #32  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\NodeVisitor\SandboxNodeVisitor::isAlwaysAllowedInSandbox   (SandboxNodeVisitor.php:301)
+  reachable from: \Twig\Environment::getTemplateClass
+  guard-like conditions: none found
+
+CYCLE #34  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\BlockChain::resolveBlocks   (BlockChain.php:142)
+  reachable from: \Twig\BlockChain::hasBlock
+  guard-like conditions: none found
+
+CYCLE #36  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\BlockChain::entryTemplate   (BlockChain.php:219)
+  reachable from: \Twig\BlockChain::streamBlock
+  guard-like conditions: none found
+
+CYCLE #37  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Template::yieldBlock   (Template.php:487)
+  reachable from: \Twig\Template::yieldBlock
+  guard-like conditions: none found
+
+CYCLE #40  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Cache\ChainCache::remove   (ChainCache.php:72)
+  reachable from: \Twig\Cache\ChainCache::remove
+  guard-like conditions: none found
+
+CYCLE #41  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Environment::addExtension   (Environment.php:725)
+  reachable from: \Twig\Environment::addExtension
+  guard-like conditions: none found
+
+CYCLE #44  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Environment::setExtensions   (Environment.php:736)
+  reachable from: \Twig\Environment::setExtensions
+  guard-like conditions: none found
+
+CYCLE #45  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Environment::getExtensions   (Environment.php:745)
+  reachable from: \Twig\Template::__construct
+  guard-like conditions: none found
+
+CYCLE #57  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Extension\SandboxExtension::isSandboxed   (SandboxExtension.php:80)
+  reachable from: \Twig\Extension\SandboxExtension::isSandboxed
+  guard-like conditions: none found
+
+CYCLE #58  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Extension\SandboxExtension::getSecurityPolicy   (SandboxExtension.php:100)
+  reachable from: \Twig\Extension\CoreExtension::column
+  guard-like conditions: none found
+
+CYCLE #59  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Extension\EscaperExtension::setEscaper   (EscaperExtension.php:150)
+  reachable from: \Twig\Extension\EscaperExtension::setEscaper
+  guard-like conditions: none found
+
+CYCLE #60  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Extension\EscaperExtension::setSafeClasses   (EscaperExtension.php:181)
+  reachable from: \Twig\Extension\EscaperExtension::setSafeClasses
+  guard-like conditions: none found
+
+CYCLE #61  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Extension\EscaperExtension::addSafeClass   (EscaperExtension.php:191)
+  reachable from: \Twig\Extension\EscaperExtension::addSafeClass
+  guard-like conditions: none found
+
+CYCLE #62  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Extension\ProfilerExtension::leave   (ProfilerExtension.php:38)
+  reachable from: \Twig\Extension\ProfilerExtension::leave
+  guard-like conditions:
+    L43: 1 === \count($this->actives)
+
+CYCLE #64  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Extension\SandboxExtension::setSecurityPolicy   (SandboxExtension.php:95)
+  reachable from: \Twig\Extension\SandboxExtension::setSecurityPolicy
+  guard-like conditions: none found
+
+CYCLE #66  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Extension\SandboxExtension::ensureSpreadAllowed   (SandboxExtension.php:143)
+  reachable from: \Twig\Extension\SandboxExtension::ensureSpreadAllowed
+  guard-like conditions: none found
+
+CYCLE #68  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\NodeVisitor\CorrectnessNodeVisitor::isEmptyOutputNode   (CorrectnessNodeVisitor.php:235)
+  reachable from: \Twig\NodeVisitor\CorrectnessNodeVisitor::enterNode
+  guard-like conditions: none found
+
+CYCLE #69  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\NodeVisitor\EscaperNodeVisitor::escapeConditional   (EscaperNodeVisitor.php:104)
+  reachable from: \Twig\NodeVisitor\EscaperNodeVisitor::leaveNode
+  guard-like conditions: none found
+
+CYCLE #70  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\NodeVisitor\SandboxNodeVisitor::wrapNode   (SandboxNodeVisitor.php:212)
+  reachable from: \Twig\NodeVisitor\SandboxNodeVisitor::enterNode
+  guard-like conditions: none found
+
+CYCLE #71  [A (structure walk)]  self-recursive  (1 members)
+    \Twig\Util\CallableParameters::isStringCoercionSafe   (CallableParameters.php:78)
+  reachable from: \Twig\Util\CallableParameters::isStringCoercionSafe
+  guard-like conditions: none found
+
+CYCLE #72  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Profiler\Profile::getDuration   (Profile.php:87)
+  reachable from: \Twig\Profiler\Dumper\BaseDumper::dump
+  guard-like conditions: none found
+
+CYCLE #73  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Profiler\Dumper\BaseDumper::dumpProfile   (BaseDumper.php:39)
+  reachable from: \Twig\Profiler\Dumper\BaseDumper::dump
+  guard-like conditions: none found
+
+CYCLE #74  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Profiler\Dumper\BlackfireDumper::dumpChildren   (BlackfireDumper.php:43)
+  reachable from: \Twig\Profiler\Dumper\BlackfireDumper::dump
+  guard-like conditions: none found
+
+CYCLE #75  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Runtime\EscaperRuntime::escape   (EscaperRuntime.php:118)
+  reachable from: \Twig\Runtime\EscaperRuntime::escape
+  guard-like conditions:
+    L311: 1 === \strlen($chr)
+
+CYCLE #76  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Sandbox\Sandbox::stream   (Sandbox.php:57)
+  reachable from: \Twig\Sandbox\Sandbox::stream
+  guard-like conditions: none found
+
+CYCLE #77  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Sandbox\Sandbox::streamBlock   (Sandbox.php:72)
+  reachable from: \Twig\Sandbox\Sandbox::streamBlock
+  guard-like conditions: none found
+
+CYCLE #78  [B (recursive descent)]  self-recursive  (1 members)
+    \Twig\Sandbox\Sandbox::createTemplate   (Sandbox.php:77)
+  reachable from: \Twig\Sandbox\Sandbox::createTemplate
+  guard-like conditions: none found
+

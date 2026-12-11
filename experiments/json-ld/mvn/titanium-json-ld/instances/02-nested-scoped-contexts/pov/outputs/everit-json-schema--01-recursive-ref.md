@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/erosb/instances/01-recursive-ref/pov`
 - **timestamp**: 2026-07-28T14:13:08+1200
 - **result**: other (rc=1)
-- **main**: `anon.pov.jsonschema.Main`
+- **main**: `io.github.ssc_fort.pov.jsonschema.Main`
 
 ## trace
 

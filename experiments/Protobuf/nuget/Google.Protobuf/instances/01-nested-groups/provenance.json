@@ -1,0 +1,6 @@
+{
+  "kind": "ttt",
+  "match": "Self-referential composite UnknownFieldSet -> groupList -> UnknownField; triggered traversal UnknownFieldSet.MergeFieldFrom -> ParsingPrimitivesMessages.ReadGroup -> UnknownFieldSet.MergeGroupFrom, reachable from a message's ParseFrom.",
+  "param": "experiments/Protobuf/nuget/Google.Protobuf/results/ttt-analysis.txt",
+  "note": "Built from the .NET TTT finding above on Google.Protobuf 3.36.2 (CVE-2024-7254 nested-groups vector): start-group (0x0b) / end-group (0x0c) tags on field 1, nested well past the default recursion limit, parsed into an empty message so the groups collect as unknown fields. RESULT: guarded — the parser enforces a default recursion limit of 100 and throws a caught InvalidProtocolBufferException ('too many levels of nesting') rather than overflowing the stack. See 02-raised-limit for the behaviour once the limit is lifted. Same nested-groups payload family as the mvn/pypi/go Protobuf instances."
+}

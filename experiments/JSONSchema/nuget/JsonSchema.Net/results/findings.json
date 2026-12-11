@@ -1,0 +1,673 @@
+{
+  "target": "JsonSchema.Net@9.7.1",
+  "backend": "cecil",
+  "analysisMillis": 238,
+  "assemblies": [
+    "Json.More 3.0.0.0",
+    "JsonPointer.Net 7.0.0.0",
+    "JsonSchema.Net 9.0.0.0"
+  ],
+  "callGraph": {
+    "methods": 2285,
+    "edges": 5149
+  },
+  "composites": [
+    {
+      "container": "Json.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608",
+      "component": "System.Collections.Generic.IEnumerator\u00601",
+      "intermediate": null,
+      "field": "\u003C\u003E7__wrap1",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Json.Schema.EvaluationResults",
+      "component": "Json.Schema.EvaluationResults",
+      "intermediate": null,
+      "field": "Details",
+      "kind": "COLLECTION"
+    },
+    {
+      "container": "Json.Schema.EvaluationResults",
+      "component": "Json.Schema.EvaluationResults",
+      "intermediate": null,
+      "field": "Parent",
+      "kind": "FIELD"
+    },
+    {
+      "container": "Json.Schema.JsonSchemaNode",
+      "component": "Json.Schema.JsonSchemaNode",
+      "intermediate": "Json.Schema.KeywordData",
+      "field": "Keywords",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Json.Schema.KeywordData",
+      "component": "Json.Schema.KeywordData",
+      "intermediate": "Json.Schema.JsonSchemaNode",
+      "field": "Subschemas",
+      "kind": "INDIRECT"
+    },
+    {
+      "container": "Json.Schema.SchemaRegistry",
+      "component": "Json.Schema.SchemaRegistry",
+      "intermediate": null,
+      "field": "_fetch",
+      "kind": "FIELD"
+    }
+  ],
+  "compositeParamMethods": 306,
+  "traversals": [
+    {
+      "method": "\u003CJson.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608: System.Void System.IDisposable.Dispose()\u003E",
+      "componentType": "Json.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608: System.Boolean MoveNext()\u003E",
+      "componentType": "Json.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608: System.Void \u003C\u003Em__Finally1()\u003E",
+      "componentType": "Json.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.JsonSchema: System.Boolean TryResolveReferences(Json.Schema.JsonSchemaNode,Json.Schema.BuildContext,System.Collections.Generic.HashSet\u00601\u003CJson.Schema.JsonSchemaNode\u003E)\u003E",
+      "componentType": "Json.Schema.JsonSchemaNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.JsonSchema: System.Void DetectCycles(Json.Schema.JsonSchemaNode,System.Collections.Generic.HashSet\u00601\u003CJson.Schema.JsonSchemaNode\u003E)\u003E",
+      "componentType": "Json.Schema.JsonSchemaNode",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.JsonSchemaNode: Json.Schema.EvaluationResults Evaluate(Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.JsonSchemaNode",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AdditionalPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AdditionalPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AllOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AllOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AnyOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AnyOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ContainsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ContainsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.DefsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.DependentSchemasKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.DependentSchemasKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.DynamicRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ElseKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ElseKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.IfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.IfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.NotKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.NotKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.OneOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.OneOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PatternPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PatternPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PrefixItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PrefixItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertyDependenciesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertyDependenciesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertyNamesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertyNamesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.RefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ThenKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ThenKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedItemsKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Int32\u0026,System.Collections.Generic.HashSet\u00601\u003CSystem.Int32\u003E)\u003E",
+      "componentType": "Json.Schema.EvaluationResults",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedPropertiesKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E)\u003E",
+      "componentType": "Json.Schema.EvaluationResults",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft202012.DynamicRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft201909.RecursiveRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Int32\u0026)\u003E",
+      "componentType": "Json.Schema.EvaluationResults",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.AdditionalItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.AdditionalItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.ContainsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.ContainsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.DefinitionsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.DependenciesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.DependenciesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.ItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": false
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.ItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "componentType": "Json.Schema.KeywordData",
+      "flowConfirmed": true
+    }
+  ],
+  "triggeredTraversals": [
+    {
+      "method": "\u003CJson.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608: System.Void System.IDisposable.Dispose()\u003E",
+      "entryPoint": "\u003CJson.Pointer.JsonPointer: System.Nullable\u00601\u003CSystem.Text.Json.JsonElement\u003E Evaluate(System.Text.Json.JsonElement)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CJson.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608: System.Boolean MoveNext()\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.More.ValueWriter/\u003CUnwrap8\u003Ed__8\u00608: System.Void \u003C\u003Em__Finally1()\u003E",
+      "entryPoint": "\u003CJson.Pointer.JsonPointer: System.Nullable\u00601\u003CSystem.Text.Json.JsonElement\u003E Evaluate(System.Text.Json.JsonElement)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.JsonSchema: System.Boolean TryResolveReferences(Json.Schema.JsonSchemaNode,Json.Schema.BuildContext,System.Collections.Generic.HashSet\u00601\u003CJson.Schema.JsonSchemaNode\u003E)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CJson.Schema.JsonSchema: System.Void DetectCycles(Json.Schema.JsonSchemaNode,System.Collections.Generic.HashSet\u00601\u003CJson.Schema.JsonSchemaNode\u003E)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CJson.Schema.JsonSchemaNode: Json.Schema.EvaluationResults Evaluate(Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 2
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AdditionalPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AdditionalPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AllOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AllOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AnyOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.AnyOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ContainsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ContainsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.DefsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.DependentSchemasKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.DependentSchemasKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.DynamicRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ElseKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ElseKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.IfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.IfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.NotKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.NotKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.OneOfKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.OneOfKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PatternPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PatternPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PrefixItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PrefixItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertyDependenciesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertyDependenciesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertyNamesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.PropertyNamesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.RefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ThenKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.ThenKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedItemsKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Int32\u0026,System.Collections.Generic.HashSet\u00601\u003CSystem.Int32\u003E)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedPropertiesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedPropertiesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.UnevaluatedPropertiesKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Collections.Generic.HashSet\u00601\u003CSystem.String\u003E)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft202012.DynamicRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft201909.RecursiveRefKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft201909.UnevaluatedItemsKeyword: System.Boolean GetNestedEvaluatedProperties(Json.Schema.EvaluationResults,System.Int32\u0026)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 5
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.AdditionalItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.AdditionalItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.ContainsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.ContainsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.DefinitionsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.DependenciesKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.DependenciesKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.ItemsKeyword: System.Void BuildSubschemas(Json.Schema.KeywordData,Json.Schema.BuildContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.JsonSchema FromFile(System.String,Json.Schema.BuildOptions,System.Uri)\u003E",
+      "callPathLength": 6
+    },
+    {
+      "method": "\u003CJson.Schema.Keywords.Draft06.ItemsKeyword: Json.Schema.KeywordEvaluation Evaluate(Json.Schema.KeywordData,Json.Schema.EvaluationContext)\u003E",
+      "entryPoint": "\u003CJson.Schema.JsonSchema: Json.Schema.EvaluationResults Evaluate(System.Text.Json.JsonElement,Json.Schema.EvaluationOptions)\u003E",
+      "callPathLength": 3
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 - **pov**: `Kryo/mvn/kryo/instances/04-hashset-bomb/pov`
 - **timestamp**: 2026-08-12T23:00:44+1200
 - **result**: timeout
-- **runner**: java (`anon.pov.kryo.Main`)
+- **runner**: java (`io.github.ssc_fort.pov.kryo.Main`)
 
 ## trace
 

@@ -1,0 +1,23 @@
+[package]
+name = "pov-boon"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+boon = "=0.6.1"
+serde_json = "1"
+
+[[bin]]
+name = "pov-01-defs"
+path = "instances/01-defs/pov/main.rs"
+
+[[bin]]
+name = "pov-02-instance"
+path = "instances/02-instance/pov/main.rs"
+
+[[bin]]
+name = "pov-03-refptr"
+path = "instances/03-refptr/pov/main.rs"
+
+[profile.release]
+panic = "unwind"

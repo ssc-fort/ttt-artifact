@@ -3,7 +3,7 @@
 - **pov**: `JSONSchema/networknt/instances/04-redos-pattern/pov`
 - **timestamp**: 2026-07-28T14:18:55+1200
 - **result**: timeout
-- **main**: `anon.pov.jsonschema.Main`
+- **main**: `io.github.ssc_fort.pov.jsonschema.Main`
 
 ## trace
 
