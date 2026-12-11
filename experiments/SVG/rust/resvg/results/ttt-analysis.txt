@@ -1,0 +1,47 @@
+crate resvg
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): render_node -> render::render_node -> render::render_group -> render::render_layer -> filter::apply -> filter::apply_inner -> filter::get_input
+      filter::get_input  (src/filter/mod.rs:534-575)
+          recurses at  src/filter/mod.rs:571  get_input(&usvg::filter::Input::SourceGraphic, region, source, results)
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): render_node -> render::render_node -> render::render_group -> render::render_layer -> mask::apply
+      mask::apply  (src/mask.rs:6-46)
+          recurses at  src/mask.rs:30  crate::render::render_nodes(mask.root(), ctx, transform, &mut mask_pixmap.as_mut())
+          recurses at  src/mask.rs:36  self::apply(mask, ctx, transform, pixmap)
+      filter::apply_image  (src/filter/mod.rs:873-901)
+          recurses at  src/filter/mod.rs:895  crate::render::render_nodes(fe.root(), &ctx, transform, &mut pixmap.as_mut())
+      filter::apply_inner  (src/filter/mod.rs:357-532)
+          recurses at  src/filter/mod.rs:435  apply_image(fe, region, subregion, ts)
+      filter::apply  (src/filter/mod.rs:335-355)
+          recurses at  src/filter/mod.rs:340  apply_inner(filter, ts, source)
+      render::render_layer  (src/render.rs:101-172)
+          recurses at  src/render.rs:155  render_nodes(group, ctx, transform, &mut sub_pixmap.as_mut())
+          recurses at  src/render.rs:159  crate::filter::apply(filter, transform, &mut sub_pixmap)
+          recurses at  src/render.rs:164  crate::clip::apply(clip_path, transform, &mut sub_pixmap)
+          recurses at  src/render.rs:168  crate::mask::apply(mask, ctx, transform, &mut sub_pixmap)
+          condition    src/render.rs:112  (bbox.x().floor() as i32).checked_sub(2)
+          condition    src/render.rs:113  (bbox.y().floor() as i32).checked_sub(2)
+          condition    src/render.rs:114  (bbox.width().ceil() as u32).checked_add(4)
+          condition    src/render.rs:115  (bbox.height().ceil() as u32).checked_add(4)
+      render::render_group  (src/render.rs:49-98)
+          recurses at  src/render.rs:58  render_nodes(group, ctx, transform, pixmap)
+          recurses at  src/render.rs:80  render_layer(group, &Context { max_bbox }, inv_rest.pre_concat(transform))
+      path::stroke_path  (src/path.rs:77-116)
+          recurses at  src/path.rs:98  render_pattern_pixmap(pattern, ctx, transform)
+      path::render  (src/path.rs:6-24)
+          recurses at  src/path.rs:18  fill_path(path, blend_mode, ctx, transform, pixmap)
+          recurses at  src/path.rs:19  stroke_path(path, blend_mode, ctx, transform, pixmap)
+          recurses at  src/path.rs:21  stroke_path(path, blend_mode, ctx, transform, pixmap)
+          recurses at  src/path.rs:22  fill_path(path, blend_mode, ctx, transform, pixmap)
+      (+11 more functions in the json)
+          in callee    filter::apply_morphology  src/filter/mod.rs:960  rx > 0.0
+          in callee    filter::apply_morphology  src/filter/mod.rs:960  ry > 0.0
+          in callee    geom::fit_to_rect  src/geom.rs:10  left < bounds.left()
+          in callee    geom::fit_to_rect  src/geom.rs:15  top < bounds.top()
+          in callee    geom::fit_to_rect  src/geom.rs:20  right > bounds.right()
+          in callee    geom::fit_to_rect  src/geom.rs:25  bottom > bounds.bottom()

@@ -1,0 +1,432 @@
+crate pdf
+
+TOPOLOGY: types that can contain themselves
+  parser::ParseFlags
+      via 0: <parser::ParseFlags as bitflags::__private::PublicFlags>::Internal -> parser::ParseFlags
+      drop: compiler-generated, recursive
+      returned by public: <parser::ParseFlags as std::clone::Clone>::clone, <parser::ParseFlags as bitflags::Flags>::from_bits_retain, parser::_::InternalBitFlags::iter, parser::_::InternalBitFlags::iter_names, parser::_::<impl parser::ParseFlags>::empty (+19 more in the json)
+  error::PdfError
+      via Shared.source: std::sync::Arc<error::PdfError> -> error::PdfError
+      via Parse.source: std::boxed::Box<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)> -> error::PdfError
+      via Encoding.source: std::boxed::Box<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)> -> error::PdfError
+      via FromPrimitive.source: std::boxed::Box<error::PdfError> -> error::PdfError
+      via Try.source: std::boxed::Box<error::PdfError> -> error::PdfError
+      via Either.left_e: std::boxed::Box<error::PdfError> -> error::PdfError
+      via Either.right_e: std::boxed::Box<error::PdfError> -> error::PdfError
+      drop: compiler-generated, recursive
+      returned by public: <error::EOFSnafu as snafu::IntoError<error::PdfError>>::into_error, <error::SharedSnafu as snafu::IntoError<error::PdfError>>::into_error, <error::NoOpArgSnafu as snafu::IntoError<error::PdfError>>::into_error, <error::ParseSnafu as snafu::IntoError<error::PdfError>>::into_error, <error::EncodingSnafu as snafu::IntoError<error::PdfError>>::into_error (+640 more in the json)
+  primitive::PdfStream
+      via info: primitive::Dictionary -> primitive::Dictionary
+      drop: compiler-generated, recursive
+      returned by public: object::stream::Stream::<I>::to_pdf_stream, <primitive::PdfStream as std::clone::Clone>::clone, <primitive::PdfStream as object::Object>::from_primitive, <primitive::PdfStream as object::DeepClone>::deep_clone, primitive::Primitive::into_stream (+2 more in the json)
+  primitive::Primitive
+      via Stream.0: primitive::PdfStream -> primitive::PdfStream
+      via Dictionary.0: primitive::Dictionary -> primitive::Dictionary
+      via Array.0: std::vec::Vec<primitive::Primitive> -> primitive::Primitive
+      drop: compiler-generated, recursive
+      returned by public: <object::color::IccInfo as object::ObjectWrite>::to_primitive, <object::color::ColorSpace as object::ObjectWrite>::to_primitive, <object::function::RawFunction as object::ObjectWrite>::to_primitive, <object::function::Function as object::ObjectWrite>::to_primitive, <object::stream::Stream<I> as object::ObjectWrite>::to_primitive (+136 more in the json)
+  primitive::Dictionary
+      via dict: indexmap::IndexMap<primitive::Name, primitive::Primitive> -> primitive::Primitive
+      drop: compiler-generated, recursive
+      returned by public: <object::color::IccInfo as object::ToDict>::to_dict, <object::function::RawFunction as object::ToDict>::to_dict, <object::types::form::FormDict as object::ToDict>::to_dict, <object::types::form::InteractiveFormDictionary as object::ToDict>::to_dict, <object::types::form::SeedValueDictionary as object::ToDict>::to_dict (+56 more in the json)
+  object::types::FileSpec
+      via ef: std::option::Option<object::types::Files<object::Ref<object::stream::Stream<object::types::EmbeddedFile>>>> -> object::stream::Stream
+      drop: compiler-generated, recursive
+      returned by public: <object::types::FileSpec as object::FromDict>::from_dict, <object::types::FileSpec as object::Object>::from_primitive, <object::types::FileSpec as std::clone::Clone>::clone, <object::types::FileSpec as object::DeepClone>::deep_clone
+  enc::JBIG2DecodeParams
+      via globals: std::option::Option<object::stream::Stream<()>> -> object::stream::Stream
+      drop: compiler-generated, recursive
+      returned by public: <enc::JBIG2DecodeParams as object::FromDict>::from_dict, <enc::JBIG2DecodeParams as object::Object>::from_primitive, <enc::JBIG2DecodeParams as std::clone::Clone>::clone, <enc::JBIG2DecodeParams as object::DeepClone>::deep_clone
+  enc::StreamFilter
+      via JBIG2Decode.0: enc::JBIG2DecodeParams -> enc::JBIG2DecodeParams
+      drop: compiler-generated, recursive
+      returned by public: object::stream::StreamInfo::<T>::get_filters, object::types::xobject::ImageXObject::raw_image_data, <enc::StreamFilter as std::clone::Clone>::clone, <enc::StreamFilter as object::DeepClone>::deep_clone, enc::StreamFilter::from_kind_and_params
+  object::stream::StreamInfo
+      via filters: std::vec::Vec<enc::StreamFilter> -> enc::StreamFilter
+      via file: std::option::Option<object::types::FileSpec> -> object::types::FileSpec
+      via file_filters: std::vec::Vec<enc::StreamFilter> -> enc::StreamFilter
+      drop: compiler-generated, recursive
+      returned by public: <object::stream::Stream<I> as std::ops::Deref>::deref, <object::stream::StreamInfo<I> as std::clone::Clone>::clone, <object::stream::StreamInfo<I> as object::DeepClone>::deep_clone, <object::stream::StreamInfo<I> as std::default::Default>::default, <object::stream::StreamInfo<T> as object::Object>::from_primitive
+  object::stream::Stream
+      via info: object::stream::StreamInfo<I> -> object::stream::StreamInfo
+      drop: compiler-generated, recursive
+      returned by public: <object::stream::Stream<I> as std::clone::Clone>::clone, object::stream::Stream::<I>::from_stream, object::stream::Stream::<I>::new_with_filters, object::stream::Stream::<I>::new, object::stream::Stream::<I>::from_compressed (+4 more in the json)
+  object::color::ColorSpace
+      via DeviceN.alt: std::boxed::Box<object::color::ColorSpace> -> object::color::ColorSpace
+      via Indexed.0: std::boxed::Box<object::color::ColorSpace> -> object::color::ColorSpace
+      via Separation.1: std::boxed::Box<object::color::ColorSpace> -> object::color::ColorSpace
+      via Icc.0: object::RcRef<object::stream::Stream<object::color::IccInfo>> -> object::color::IccInfo
+      drop: compiler-generated, recursive
+      returned by public: <object::color::ColorSpace as std::clone::Clone>::clone, <object::color::ColorSpace as object::DeepClone>::deep_clone, <object::color::ColorSpace as object::Object>::from_primitive
+  object::color::IccInfo
+      via alternate: std::option::Option<std::boxed::Box<object::color::ColorSpace>> -> object::color::ColorSpace
+      drop: compiler-generated, recursive
+      returned by public: <object::color::IccInfo as object::FromDict>::from_dict, <object::color::IccInfo as object::Object>::from_primitive, <object::color::IccInfo as object::DeepClone>::deep_clone
+  font::Type0Font
+      via descendant_fonts: std::vec::Vec<object::MaybeRef<font::Font>> -> font::Font
+      drop: compiler-generated, recursive
+      returned by public: <font::Type0Font as object::FromDict>::from_dict, <font::Type0Font as object::Object>::from_primitive, <font::Type0Font as object::DeepClone>::deep_clone
+  font::FontData
+      via Type0.0: font::Type0Font -> font::Type0Font
+      drop: compiler-generated, recursive
+      returned by public: <font::FontData as object::DeepClone>::deep_clone
+  font::Font
+      via data: font::FontData -> font::FontData
+      drop: compiler-generated, recursive
+      returned by public: <font::Font as object::DeepClone>::deep_clone, font::Font::standard, <font::Font as object::Object>::from_primitive
+  object::types::xobject::ImageDict
+      via smask: std::option::Option<object::Ref<object::stream::Stream<object::types::xobject::ImageDict>>> -> object::types::xobject::ImageDict
+      drop: compiler-generated, recursive
+      returned by public: <object::types::xobject::ImageXObject as std::ops::Deref>::deref, <object::types::xobject::ImageDict as object::FromDict>::from_dict, <object::types::xobject::ImageDict as object::Object>::from_primitive, <object::types::xobject::ImageDict as std::clone::Clone>::clone, <object::types::xobject::ImageDict as object::DeepClone>::deep_clone (+1 more in the json)
+  object::types::form::FormDict
+      via resources: std::option::Option<object::MaybeRef<object::types::Resources>> -> object::types::Resources
+      drop: compiler-generated, recursive
+      returned by public: <object::types::form::FormDict as object::FromDict>::from_dict, <object::types::form::FormDict as object::Object>::from_primitive, <object::types::form::FormDict as object::DeepClone>::deep_clone, <object::types::form::FormDict as std::clone::Clone>::clone, <object::types::form::FormDict as std::default::Default>::default (+1 more in the json)
+  content::FormXObject
+      via stream: object::stream::Stream<object::types::form::FormDict> -> object::types::form::FormDict
+      drop: compiler-generated, recursive
+      returned by public: object::types::xobject::XObject::as_form_ref, <content::FormXObject as object::DeepClone>::deep_clone, <content::FormXObject as std::clone::Clone>::clone, <content::FormXObject as object::Object>::from_primitive
+  object::types::xobject::XObject
+      via Form.0: content::FormXObject -> content::FormXObject
+      drop: compiler-generated, recursive
+      returned by public: <object::types::xobject::XObject as object::Object>::from_primitive, <object::types::xobject::XObject as object::DeepClone>::deep_clone
+  object::types::pattern::PatternDict
+      via resources: object::Ref<object::types::Resources> -> object::types::Resources
+      drop: compiler-generated, recursive
+      returned by public: <object::types::pattern::PatternDict as object::FromDict>::from_dict, <object::types::pattern::PatternDict as object::Object>::from_primitive, <object::types::pattern::PatternDict as std::clone::Clone>::clone, <object::types::pattern::PatternDict as object::DeepClone>::deep_clone, object::types::pattern::Pattern::dict
+  object::types::pattern::Pattern
+      via Dict.0: object::types::pattern::PatternDict -> object::types::pattern::PatternDict
+      via Stream.0: object::types::pattern::PatternDict -> object::types::pattern::PatternDict
+      drop: compiler-generated, recursive
+      returned by public: <object::types::pattern::Pattern as object::Object>::from_primitive, <object::types::pattern::Pattern as object::DeepClone>::deep_clone
+  object::types::Resources
+      via pattern: std::collections::HashMap<primitive::Name, object::Ref<object::types::pattern::Pattern>> -> object::types::pattern::Pattern
+      via xobjects: std::collections::HashMap<primitive::Name, object::Ref<object::types::xobject::XObject>> -> object::types::xobject::XObject
+      drop: compiler-generated, recursive
+      returned by public: object::types::page::Page::resources, <object::types::Resources as object::FromDict>::from_dict, <object::types::Resources as object::Object>::from_primitive, <object::types::Resources as std::default::Default>::default, <object::types::Resources as object::DeepClone>::deep_clone (+1 more in the json)
+  object::types::AppearanceStreamEntry
+      via Dict.0: std::collections::HashMap<primitive::Name, object::types::AppearanceStreamEntry> -> object::types::AppearanceStreamEntry
+      drop: compiler-generated, recursive
+      returned by public: <object::types::AppearanceStreamEntry as std::clone::Clone>::clone, <object::types::AppearanceStreamEntry as object::DeepClone>::deep_clone, <object::types::AppearanceStreamEntry as object::Object>::from_primitive
+  object::types::page::AdditionalPageActions
+      via open: std::option::Option<object::types::Action> -> object::types::Action
+      via close: std::option::Option<object::types::Action> -> object::types::Action
+      drop: compiler-generated, recursive
+      returned by public: <object::types::page::AdditionalPageActions as object::FromDict>::from_dict, <object::types::page::AdditionalPageActions as object::Object>::from_primitive, <object::types::page::AdditionalPageActions as std::clone::Clone>::clone, <object::types::page::AdditionalPageActions as object::DeepClone>::deep_clone, <object::types::page::AdditionalPageActions as std::default::Default>::default
+  object::types::Action
+      via d: std::option::Option<object::types::dest::MaybeNamedDest> -> object::types::dest::MaybeNamedDest
+      drop: compiler-generated, recursive
+      returned by public: <object::types::Action as object::FromDict>::from_dict, <object::types::Action as object::Object>::from_primitive, <object::types::Action as std::clone::Clone>::clone, <object::types::Action as object::DeepClone>::deep_clone, object::types::Action::new
+  object::types::page::PageRc
+      via 0: object::RcRef<object::types::pagesnode::PagesNode> -> object::types::pagesnode::PagesNode
+      drop: compiler-generated, recursive
+      returned by public: <object::types::page::PageRc as std::clone::Clone>::clone, object::types::page::PageRc::create, object::types::page::PageRc::update, <object::types::page::PageRc as object::Object>::from_primitive, object::types::pagesnode::PageTree::page (+1 more in the json)
+  object::types::form::Annot
+      via page: std::option::Option<object::types::page::PageRc> -> object::types::page::PageRc
+      via action: std::option::Option<object::MaybeRef<object::types::Action>> -> object::types::Action
+      drop: compiler-generated, recursive
+      returned by public: <object::types::form::Annot as object::FromDict>::from_dict, <object::types::form::Annot as object::Object>::from_primitive, <object::types::form::Annot as std::clone::Clone>::clone, object::types::form::Annot::new
+  object::types::pagesnode::PageTree
+      via parent: std::option::Option<object::types::page::PagesRc> -> object::types::page::PagesRc
+      via kids: std::vec::Vec<object::Ref<object::types::pagesnode::PagesNode>> -> object::types::pagesnode::PagesNode
+      drop: compiler-generated, recursive
+      returned by public: <object::types::page::PagesRc as std::ops::Deref>::deref, <object::types::pagesnode::PageTree as object::FromDict>::from_dict, <object::types::pagesnode::PageTree as object::Object>::from_primitive, <object::types::pagesnode::PageTree as std::default::Default>::default, <object::types::pagesnode::PageTree as std::clone::Clone>::clone (+1 more in the json)
+  object::types::pagesnode::PagesNode
+      via Tree.0: object::types::pagesnode::PageTree -> object::types::pagesnode::PageTree
+      via Leaf.0: object::types::page::Page -> object::types::page::Page
+      drop: compiler-generated, recursive
+      returned by public: <object::types::pagesnode::PagesNode as std::clone::Clone>::clone, <object::types::pagesnode::PagesNode as object::DeepClone>::deep_clone, <object::types::pagesnode::PagesNode as object::Object>::from_primitive
+  object::types::page::PagesRc
+      via inner: object::RcRef<object::types::pagesnode::PagesNode> -> object::types::pagesnode::PagesNode
+      drop: compiler-generated, recursive
+      returned by public: <object::types::page::PagesRc as std::clone::Clone>::clone, <object::types::page::PagesRc as object::DeepClone>::deep_clone, object::types::page::PagesRc::create, <object::types::page::PagesRc as object::Object>::from_primitive
+  object::types::page::Page
+      via parent: object::types::page::PagesRc -> object::types::page::PagesRc
+      via annotations: object::Lazy<std::vec::Vec<object::MaybeRef<object::types::form::Annot>>> -> object::types::form::Annot
+      via aa: std::option::Option<object::types::page::AdditionalPageActions> -> object::types::page::AdditionalPageActions
+      drop: compiler-generated, recursive
+      returned by public: <object::types::page::PageRc as std::ops::Deref>::deref, <object::types::page::Page as object::FromDict>::from_dict, <object::types::page::Page as object::Object>::from_primitive, <object::types::page::Page as std::clone::Clone>::clone, <object::types::page::Page as object::DeepClone>::deep_clone (+1 more in the json)
+  object::types::dest::Dest
+      via page: std::option::Option<object::Ref<object::types::page::Page>> -> object::types::page::Page
+      drop: compiler-generated, recursive
+      returned by public: <object::types::dest::Dest as std::clone::Clone>::clone, <object::types::dest::Dest as object::DeepClone>::deep_clone, <object::types::dest::Dest as object::Object>::from_primitive
+  object::types::dest::MaybeNamedDest
+      via Direct.0: object::types::dest::Dest -> object::types::dest::Dest
+      drop: compiler-generated, recursive
+      returned by public: <object::types::dest::MaybeNamedDest as std::clone::Clone>::clone, <object::types::dest::MaybeNamedDest as object::DeepClone>::deep_clone, <object::types::dest::MaybeNamedDest as object::Object>::from_primitive
+  object::types::form::FieldDictionary
+      via parent: std::option::Option<object::Ref<object::types::form::FieldDictionary>> -> object::types::form::FieldDictionary
+      via kids: std::vec::Vec<object::Ref<object::Merged<object::types::form::FieldDictionary, object::types::form::Annot>>> -> object::types::form::FieldDictionary
+      drop: compiler-generated, recursive
+      returned by public: <object::types::form::FieldDictionary as object::FromDict>::from_dict, <object::types::form::FieldDictionary as object::Object>::from_primitive, <object::types::form::FieldDictionary as std::clone::Clone>::clone, object::types::form::FieldDictionary::new
+  object::types::form::TextFieldFlags
+      via 0: <object::types::form::TextFieldFlags as bitflags::__private::PublicFlags>::Internal -> object::types::form::TextFieldFlags
+      drop: compiler-generated, recursive
+      returned by public: <object::types::form::TextFieldFlags as bitflags::Flags>::from_bits_retain, object::types::form::_::InternalBitFlags::iter, object::types::form::_::InternalBitFlags::iter_names, object::types::form::_::<impl object::types::form::TextFieldFlags>::empty, object::types::form::_::<impl object::types::form::TextFieldFlags>::all (+18 more in the json)
+  object::types::form::ButtonFieldFlags
+      via 0: <object::types::form::ButtonFieldFlags as bitflags::__private::PublicFlags>::Internal -> object::types::form::ButtonFieldFlags
+      drop: compiler-generated, recursive
+      returned by public: <object::types::form::ButtonFieldFlags as bitflags::Flags>::from_bits_retain, object::types::form::_::InternalBitFlags::iter, object::types::form::_::InternalBitFlags::iter_names, object::types::form::_::<impl object::types::form::ButtonFieldFlags>::empty, object::types::form::_::<impl object::types::form::ButtonFieldFlags>::all (+18 more in the json)
+  object::types::nametree::NameTree
+      via node: object::types::nametree::NameTreeNode<T> -> object::types::nametree::NameTreeNode
+      drop: compiler-generated, recursive
+      returned by public: <object::types::nametree::NameTree<T> as object::Object>::from_primitive, object::types::nametree::NameTree::<T>::build_flat, object::types::nametree::NameTree::<T>::build_tree
+  object::types::nametree::NameTreeNode
+      via Intermediate.0: std::vec::Vec<object::Ref<object::types::nametree::NameTree<T>>> -> object::types::nametree::NameTree
+      drop: compiler-generated, recursive
+  object::types::numbertree::NumberTreeNode
+      via Intermediate.0: std::vec::Vec<object::Ref<object::types::numbertree::NumberTree<T>>> -> object::types::numbertree::NumberTree
+      drop: compiler-generated, recursive
+      returned by public: <object::types::numbertree::NumberTreeNode<T> as std::clone::Clone>::clone
+  object::types::numbertree::NumberTree
+      via node: object::types::numbertree::NumberTreeNode<T> -> object::types::numbertree::NumberTreeNode
+      drop: compiler-generated, recursive
+      returned by public: <object::types::numbertree::NumberTree<T> as std::clone::Clone>::clone, <object::types::numbertree::NumberTree<T> as object::Object>::from_primitive
+  object::types::outline::OutlineItem
+      via prev: std::option::Option<object::Ref<object::types::outline::OutlineItem>> -> object::types::outline::OutlineItem
+      via next: std::option::Option<object::Ref<object::types::outline::OutlineItem>> -> object::types::outline::OutlineItem
+      via first: std::option::Option<object::Ref<object::types::outline::OutlineItem>> -> object::types::outline::OutlineItem
+      via last: std::option::Option<object::Ref<object::types::outline::OutlineItem>> -> object::types::outline::OutlineItem
+      drop: compiler-generated, recursive
+      returned by public: <object::types::outline::OutlineItem as object::FromDict>::from_dict, <object::types::outline::OutlineItem as object::Object>::from_primitive, <object::types::outline::OutlineItem as std::clone::Clone>::clone
+  object::types::structtree::StructElem
+      via parent: object::Ref<object::types::structtree::StructElem> -> object::types::structtree::StructElem
+      drop: compiler-generated, recursive
+      returned by public: <object::types::structtree::StructElem as object::FromDict>::from_dict, <object::types::structtree::StructElem as object::Object>::from_primitive, <object::types::structtree::StructElem as std::clone::Clone>::clone
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: <content::FormXObject as std::clone::Clone>::clone passes a part of its argument to <object::stream::Stream<I> as std::clone::Clone>::clone
+      trigger (input-taking entry): <error::BoundsSnafu<__T0, __T1> as std::clone::Clone>::clone -> <content::FormXObject as std::clone::Clone>::clone
+      <content::FormXObject as std::clone::Clone>::clone  (src/content.rs:519-519)
+          recurses at  src/content.rs:519  Clone
+      <object::stream::StreamInfo<I> as std::clone::Clone>::clone  (src/object/stream.rs:223-223)
+          recurses at  src/object/stream.rs:223  Clone
+      <object::stream::Stream<I> as std::clone::Clone>::clone  (src/object/stream.rs:36-36)
+          recurses at  src/object/stream.rs:36  Clone
+      <object::types::xobject::ImageXObject as std::clone::Clone>::clone  (src/object/types/xobject.rs:36-36)
+          recurses at  src/object/types/xobject.rs:36  Clone
+  #2 [A: child-passing traversal]
+      evidence: error::PdfError::is_eof passes a part of its argument to error::PdfError::is_eof
+      trigger (input-taking entry): file::Storage::<B, OC, SC, L>::scan -> file::Storage::<B, OC, SC, L>::scan::{closure#0} -> error::PdfError::is_eof
+      error::PdfError::is_eof  (src/error.rs:231-237)
+          recurses at  src/error.rs:234  source.is_eof()
+  #3 [A: child-passing traversal]
+      evidence: <primitive::Dictionary as object::Object>::from_primitive passes a part of its argument to <primitive::Dictionary as object::Object>::from_primitive
+      trigger (input-taking entry): <primitive::Dictionary as object::Object>::from_primitive
+      <primitive::Dictionary as object::Object>::from_primitive  (src/object/mod.rs:651-660)
+          recurses at  src/object/mod.rs:654  Dictionary::from_primitive(r.resolve(id)?, r)
+  #4 [A: child-passing traversal]
+      evidence: <primitive::PdfString as object::Object>::from_primitive passes a part of its argument to <primitive::PdfString as object::Object>::from_primitive
+      trigger (input-taking entry): <primitive::PdfString as object::Object>::from_primitive
+      <primitive::PdfString as object::Object>::from_primitive  (src/primitive.rs:451-457)
+          recurses at  src/primitive.rs:454  PdfString::from_primitive(r.resolve(id)?, &NoResolve)
+  #5 [A: child-passing traversal]
+      evidence: <primitive::PdfStream as object::Object>::from_primitive passes a part of its argument to <primitive::PdfStream as object::Object>::from_primitive
+      trigger (input-taking entry): <primitive::PdfStream as object::Object>::from_primitive
+      <primitive::PdfStream as object::Object>::from_primitive  (src/primitive.rs:296-305)
+          recurses at  src/primitive.rs:299  PdfStream::from_primitive(resolve.resolve(r)?, resolve)
+  #6 [A: child-passing traversal]
+      evidence: <encoding::Encoding as object::Object>::from_primitive passes a part of its argument to <encoding::Encoding as object::Object>::from_primitive
+      trigger (input-taking entry): <encoding::Encoding as object::Object>::from_primitive
+      <encoding::Encoding as object::Object>::from_primitive  (src/encoding.rs:30-63)
+          recurses at  src/encoding.rs:60  Self::from_primitive(Primitive::Dictionary(s.info), resolve)
+          recurses at  src/encoding.rs:59  Self::from_primitive(resolve.resolve(r)?, resolve)
+  #7 [A: child-passing traversal]
+      evidence: <crypt::CryptFilter as object::Object>::from_primitive passes a part of its argument to <crypt::CryptFilter as object::FromDict>::from_dict
+      trigger (input-taking entry): <std::boxed::Box<T> as object::Object>::from_primitive
+      <std::boxed::Box<T> as object::Object>::from_primitive  (src/object/mod.rs:858-860)
+          recurses at  src/object/mod.rs:859  T::from_primitive(p, resolve)
+      <std::vec::Vec<T> as object::Object>::from_primitive::{closure#0}  (src/object/mod.rs:682-682)
+          recurses at  src/object/mod.rs:682  T::from_primitive(p, r)
+      <crypt::CryptFilter as object::FromDict>::from_dict  (src/crypt.rs:117-117)
+          recurses at  src/crypt.rs:117  Object
+      <crypt::CryptFilter as object::Object>::from_primitive  (src/crypt.rs:117-117)
+          recurses at  src/crypt.rs:117  Object
+      <crypt::CryptDict as object::FromDict>::from_dict  (src/crypt.rs:64-64)
+          recurses at  src/crypt.rs:64  Object
+      <crypt::CryptDict as object::Object>::from_primitive  (src/crypt.rs:64-64)
+          recurses at  src/crypt.rs:64  Object
+      <font::CIDFont as object::Object>::from_primitive  (src/font.rs:418-418)
+          recurses at  src/font.rs:418  Object
+      <font::Type0Font as object::Object>::from_primitive  (src/font.rs:409-409)
+          recurses at  src/font.rs:409  Object
+      (+116 more functions in the json)
+          in callee    primitive::Primitive::as_u32  src/primitive.rs:593  n >= 0
+          in callee    parser::lexer::Lexer::<'a>::new_substr  src/parser/lexer/mod.rs:230  range.start > range.end
+          in callee    parser::lexer::Lexer::<'a>::set_pos  src/parser/lexer/mod.rs:246  self.pos < new_pos
+          in callee    parser::lexer::Lexer::<'a>::seek_substr  src/parser/lexer/mod.rs:287  self.pos >= self.buf.len()
+  #8 [A: child-passing traversal]
+      evidence: <primitive::PdfStream as object::DeepClone>::deep_clone passes a part of its argument to <primitive::Dictionary as object::DeepClone>::deep_clone
+      trigger (input-taking entry): <primitive::PdfStream as object::DeepClone>::deep_clone
+      <primitive::PdfStream as object::DeepClone>::deep_clone  (src/primitive.rs:342-353)
+          recurses at  src/primitive.rs:350  self.info.deep_clone(cloner)
+      <primitive::Primitive as object::DeepClone>::deep_clone::{closure#0}  (src/object/mod.rs:747-747)
+          recurses at  src/object/mod.rs:747  p.deep_clone(cloner)
+      <primitive::Primitive as object::DeepClone>::deep_clone  (src/object/mod.rs:742-760)
+          recurses at  src/object/mod.rs:757  s.deep_clone(cloner)
+          recurses at  src/object/mod.rs:751  dict.deep_clone(cloner)
+      <primitive::Dictionary as object::DeepClone>::deep_clone::{closure#0}  (src/primitive.rs:210-210)
+          recurses at  src/primitive.rs:210  value.deep_clone(cloner)
+      <primitive::Dictionary as object::DeepClone>::deep_clone  (src/primitive.rs:205-213)
+  #9 [A: child-passing traversal]
+      evidence: <enc::StreamFilter as object::DeepClone>::deep_clone passes a part of its argument to <enc::JBIG2DecodeParams as object::DeepClone>::deep_clone
+      trigger (input-taking entry): <std::boxed::Box<T> as object::DeepClone>::deep_clone
+      <std::boxed::Box<T> as object::DeepClone>::deep_clone  (src/object/mod.rs:953-955)
+          recurses at  src/object/mod.rs:954  (&**self).deep_clone(cloner)
+      <enc::StreamFilter as object::DeepClone>::deep_clone  (src/enc.rs:84-84)
+          recurses at  src/enc.rs:84  DeepClone
+      <enc::JBIG2DecodeParams as object::DeepClone>::deep_clone  (src/enc.rs:79-79)
+          recurses at  src/enc.rs:79  DeepClone
+      <enc::DCTDecodeParams as object::DeepClone>::deep_clone  (src/enc.rs:41-41)
+          recurses at  src/enc.rs:41  DeepClone
+      <font::FontDescriptor as object::DeepClone>::deep_clone  (src/font.rs:439-439)
+          recurses at  src/font.rs:439  DeepClone
+      <font::CIDFont as object::DeepClone>::deep_clone  (src/font.rs:418-418)
+          recurses at  src/font.rs:418  DeepClone
+      <font::Type0Font as object::DeepClone>::deep_clone  (src/font.rs:409-409)
+          recurses at  src/font.rs:409  DeepClone
+      <font::TFont as object::DeepClone>::deep_clone  (src/font.rs:389-389)
+          recurses at  src/font.rs:389  DeepClone
+      (+38 more functions in the json)
+  #10 [A: child-passing traversal]
+      evidence: primitive::PdfStream::serialize passes a part of its argument to primitive::Dictionary::serialize
+      trigger (input-taking entry): primitive::PdfStream::serialize
+      primitive::PdfStream::serialize  (src/primitive.rs:316-331)
+          recurses at  src/primitive.rs:324  self.info.serialize(out)
+      primitive::Dictionary::serialize  (src/primitive.rs:222-236)
+          recurses at  src/primitive.rs:231  val.serialize(out)
+      primitive::serialize_list  (src/primitive.rs:100-112)
+          recurses at  src/primitive.rs:104  first.serialize(out)
+          recurses at  src/primitive.rs:108  p.serialize(out)
+      primitive::Primitive::serialize  (src/primitive.rs:63-77)
+          recurses at  src/primitive.rs:71  d.serialize(out)
+          recurses at  src/primitive.rs:70  s.serialize(out)
+          recurses at  src/primitive.rs:72  serialize_list(arr, out)
+          in callee    primitive::Primitive::as_usize  src/primitive.rs:600  n >= 0
+          in callee    primitive::serialize_name  src/primitive.rs:119  c > '~'
+  #11 [A: child-passing traversal]
+      evidence: <enc::JBIG2DecodeParams as object::ToDict>::to_dict passes a part of its argument to <std::option::Option<T> as object::ObjectWrite>::to_primitive
+      trigger (input-taking entry): <std::boxed::Box<T> as object::ObjectWrite>::to_primitive
+      <std::boxed::Box<T> as object::ObjectWrite>::to_primitive  (src/object/mod.rs:863-865)
+          recurses at  src/object/mod.rs:864  (**self).to_primitive(update)
+      <enc::JBIG2DecodeParams as object::ToDict>::to_dict  (src/enc.rs:79-79)
+          recurses at  src/enc.rs:79  ObjectWrite
+      <enc::JBIG2DecodeParams as object::ObjectWrite>::to_primitive  (src/enc.rs:79-79)
+          recurses at  src/enc.rs:79  ObjectWrite
+      <enc::DCTDecodeParams as object::ToDict>::to_dict  (src/enc.rs:41-41)
+          recurses at  src/enc.rs:41  ObjectWrite
+      <enc::DCTDecodeParams as object::ObjectWrite>::to_primitive  (src/enc.rs:41-41)
+          recurses at  src/enc.rs:41  ObjectWrite
+      <font::CIDFont as object::ObjectWrite>::to_primitive  (src/font.rs:418-418)
+          recurses at  src/font.rs:418  ObjectWrite
+      <font::Type0Font as object::ObjectWrite>::to_primitive  (src/font.rs:409-409)
+          recurses at  src/font.rs:409  ObjectWrite
+      <font::TFont as object::ObjectWrite>::to_primitive  (src/font.rs:389-389)
+          recurses at  src/font.rs:389  ObjectWrite
+      (+94 more functions in the json)
+          in callee    <primitive::Date as object::ObjectWrite>::to_primitive  src/primitive.rs:897  year > 9999
+          in callee    <primitive::Date as object::ObjectWrite>::to_primitive  src/primitive.rs:898  day > 99
+          in callee    <primitive::Date as object::ObjectWrite>::to_primitive  src/primitive.rs:899  hour > 23
+          in callee    <primitive::Date as object::ObjectWrite>::to_primitive  src/primitive.rs:900  minute >= 60
+          in callee    <primitive::Date as object::ObjectWrite>::to_primitive  src/primitive.rs:901  second >= 60
+          in callee    <primitive::Date as object::ObjectWrite>::to_primitive  src/primitive.rs:902  tz_hour >= 24
+          in callee    <primitive::Date as object::ObjectWrite>::to_primitive  src/primitive.rs:903  tz_minute >= 60
+          in callee    content::serialize_ops  src/content.rs:559  ops.len() > 0
+          (+1 more callee conditions in the json)
+  #12 [A: child-passing traversal]
+      evidence: <object::types::numbertree::NumberTreeNode<T> as datasize::DataSize>::estimate_heap_size passes a part of its argument to <object::types::form::AppearanceStreams as datasize::DataSize>::estimate_heap_size
+      trigger (input-taking entry): <object::Either<T, U> as datasize::DataSize>::estimate_heap_size
+      <object::Either<T, U> as datasize::DataSize>::estimate_heap_size  (src/object/mod.rs:873-873)
+          recurses at  src/object/mod.rs:873  DataSize
+      <object::types::NameTreeNode<T> as datasize::DataSize>::estimate_heap_size  (src/object/types.rs:273-273)
+          recurses at  src/object/types.rs:273  DataSize
+      <object::types::StringOrStream as datasize::DataSize>::estimate_heap_size  (src/object/types.rs:176-176)
+          recurses at  src/object/types.rs:176  DataSize
+      <object::types::numbertree::NumberTreeNode<T> as datasize::DataSize>::estimate_heap_size  (src/object/types/numbertree.rs:9-9)
+          recurses at  src/object/types/numbertree.rs:9  DataSize
+      <object::types::numbertree::NumberTree<T> as datasize::DataSize>::estimate_heap_size  (src/object/types/numbertree.rs:3-3)
+          recurses at  src/object/types/numbertree.rs:3  DataSize
+      <object::types::nametree::NameTree<T> as datasize::DataSize>::estimate_heap_size  (src/object/types/nametree.rs:28-28)
+          recurses at  src/object/types/nametree.rs:28  DataSize
+      <object::types::nametree::NameTreeNode<T> as datasize::DataSize>::estimate_heap_size  (src/object/types/nametree.rs:19-19)
+          recurses at  src/object/types/nametree.rs:19  DataSize
+      <object::MaybeRef<T> as datasize::DataSize>::estimate_heap_size  (src/object/mod.rs:366-366)
+          recurses at  src/object/mod.rs:366  DataSize
+      (+1 more functions in the json)
+  #13 [A: child-passing traversal]
+      evidence: object::types::nametree::NameTree::<T>::walk passes a part of its argument to object::types::nametree::NameTree::<T>::walk
+      trigger (input-taking entry): object::types::nametree::NameTree::<T>::walk
+      object::types::nametree::NameTree::<T>::walk  (src/object/types/nametree.rs:34-49)
+          recurses at  src/object/types/nametree.rs:44  tree.walk(r, callback)
+  #14 [A: child-passing traversal]
+      evidence: object::types::numbertree::NumberTree::<T>::walk passes a part of its argument to object::types::numbertree::NumberTree::<T>::walk
+      trigger (input-taking entry): object::types::numbertree::NumberTree::<T>::walk
+      object::types::numbertree::NumberTree::<T>::walk  (src/object/types/numbertree.rs:98-113)
+          recurses at  src/object/types/numbertree.rs:108  tree.walk(r, callback)
+  #15 [A: child-passing traversal]
+      evidence: object::types::pagesnode::PageTree::page_limited passes a part of its argument to object::types::pagesnode::PageTree::page_limited
+      trigger (input-taking entry): object::types::pagesnode::PageTree::page -> object::types::pagesnode::PageTree::page_limited
+      object::types::pagesnode::PageTree::page_limited  (src/object/types/pagesnode.rs:58-81)
+          recurses at  src/object/types/pagesnode.rs:68  tree.page_limited(resolve, page_nr - pos, depth - 1)
+  #16 [A: child-passing traversal]
+      evidence: font::Font::embedded_data::{closure#0} passes a part of its argument to font::Font::embedded_data
+      trigger (input-taking entry): font::Font::embedded_data -> font::Font::embedded_data::{closure#0}
+      font::Font::embedded_data::{closure#0}  (src/font.rs:287-287)
+          recurses at  src/font.rs:287  f.embedded_data(resolve)
+      font::Font::embedded_data  (src/font.rs:282-296)
+  #17 [A: child-passing traversal]
+      evidence: font::Font::widths passes a part of its argument to font::Font::widths
+      trigger (input-taking entry): font::Font::widths
+      font::Font::widths  (src/font.rs:325-382)
+          recurses at  src/font.rs:327  t0.descendant_fonts[0].widths(resolve)
+          in callee    primitive::Primitive::as_usize  src/primitive.rs:600  n >= 0
+          in callee    font::Widths::ensure_cid  src/font.rs:235  cid.checked_sub(self.first_char)
+  #18 [A: child-passing traversal]
+      evidence: build::ImporterMap::<R>::compare_dict passes a part of its argument to build::ImporterMap::<R>::compare_prim
+      trigger (input-taking entry): build::ImporterMap::<R>::verify -> build::ImporterMap::<R>::compare_prim
+      build::ImporterMap::<R>::compare_prim  (src/build.rs:319-380)
+          recurses at  src/build.rs:349  self.compare_dict(&a_s.info, &b_s.info, new_resolve)
+          recurses at  src/build.rs:342  self.compare_dict(a_dict, b_dict, new_resolve)
+          recurses at  src/build.rs:335  self.compare_prim(a, b, new_resolve)
+          recurses at  src/build.rs:365  self.compare_prim(&a, b, new_resolve)
+          recurses at  src/build.rs:369  self.compare_prim(a, &b, new_resolve)
+      build::ImporterMap::<R>::compare_dict  (src/build.rs:294-318)
+          recurses at  src/build.rs:304  self.compare_prim(a_val, b_val, new_resolve)
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): content::parse_ops -> content::OpBuilder::parse -> content::OpBuilder::add -> content::inline_image -> content::inline_image::{closure#1} -> content::expand_abbr -> content::expand_abbr::{closure#0}
+      content::expand_abbr::{closure#0}  (src/content.rs:123-123)
+          recurses at  src/content.rs:123  expand_abbr(p, alt)
+      content::expand_abbr  (src/content.rs:120-126)
+  #20 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <object::types::form::_::InternalBitFlags as std::iter::Extend<object::types::form::_::InternalBitFlags>>::extend -> <parser::lexer::str::StringLexerIter<'a, 'b> as std::iter::Iterator>::next -> parser::lexer::str::StringLexer::<'a>::next_lexeme
+      parser::lexer::str::StringLexer::<'a>::next_lexeme  (src/parser/lexer/str.rs:48-115)
+          recurses at  src/parser/lexer/str.rs:67  self.next_lexeme()
+          recurses at  src/parser/lexer/str.rs:74  self.next_lexeme()
+          condition    src/parser/lexer/str.rs:105  self.nested < 0
+          in callee    parser::lexer::str::StringLexer::<'a>::next_byte  src/parser/lexer/str.rs:118  self.pos < self.buf.len()
+          in callee    parser::lexer::str::StringLexer::<'a>::back  src/parser/lexer/str.rs:126  self.pos > 0
+          in callee    parser::lexer::str::StringLexer::<'a>::peek_byte  src/parser/lexer/str.rs:134  self.pos < self.buf.len()
+  #21 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::parse_object::parse_indirect_stream -> parser::parse_stream_with_lexer -> parser::parse_dictionary_object
+      parser::parse_dictionary_object  (src/parser/mod.rs:74-90)
+          recurses at  src/parser/mod.rs:81  parse_with_lexer_ctx(lexer, r, ctx, ParseFlags::ANY, max_depth)
+      parser::_parse_with_lexer_ctx  (src/parser/mod.rs:140-290)
+          recurses at  src/parser/mod.rs:151  parse_dictionary_object(lexer, r, ctx, max_depth-1)
+          recurses at  src/parser/mod.rs:231  parse_with_lexer_ctx(lexer, r, ctx, ParseFlags::ANY, max_depth-1)
+          condition    src/parser/mod.rs:204  high << 4
+      parser::parse_with_lexer_ctx  (src/parser/mod.rs:130-139)
+          recurses at  src/parser/mod.rs:132  _parse_with_lexer_ctx(lexer, r, ctx, flags, max_depth)
+          in callee    parser::lexer::Lexer::<'a>::set_pos  src/parser/lexer/mod.rs:246  self.pos < new_pos
+          in callee    parser::lexer::Lexer::<'a>::read_n  src/parser/lexer/mod.rs:323  self.pos >= self.buf.len()
+          in callee    parser::lexer::Lexer::<'a>::read_n  src/parser/lexer/mod.rs:326  start_pos < self.buf.len()
+          in callee    parser::lexer::Substr::<'a>::is_integer  src/parser/lexer/mod.rs:402  slice.len() < 2
+          in callee    parser::lexer::Substr::<'a>::real_number  src/parser/lexer/mod.rs:418  slice.len() < 2
+          in callee    parser::parse_stream_object  src/parser/mod.rs:96  n >= 0
+  #22 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <primitive::Primitive as object::Trace>::trace -> <primitive::Primitive as object::Trace>::trace::{closure#1}
+      <primitive::Primitive as object::Trace>::trace::{closure#1}  (src/object/mod.rs:768-768)
+          recurses at  src/object/mod.rs:768  p.trace(cb)
+      <primitive::Primitive as object::Trace>::trace::{closure#0}  (src/object/mod.rs:767-767)
+          recurses at  src/object/mod.rs:767  p.trace(cb)
+      <primitive::Primitive as object::Trace>::trace  (src/object/mod.rs:764-771)

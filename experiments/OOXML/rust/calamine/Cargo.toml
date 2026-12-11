@@ -1,0 +1,19 @@
+[package]
+name = "driver_calamine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+calamine = "=0.38.0"
+# build the .xlsb (zip of BIFF12 streams) payload
+zip = { version = "=9.0.0", default-features = false, features = ["deflate"] }
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+# keep panics unwinding (exit 101) so we can tell a panic from an abort (SO/OOM)
+panic = "unwind"
+debug = false

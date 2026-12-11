@@ -1,75 +1,34 @@
-// PoV: basic-toml / arr — nested arrays `a=[[[ … ]]]` — value->array->value, no depth limit
-// Amplifier: nested arrays `a=[[[ … ]]]` — value->array->value, no depth limit
-// Expected terminal signal: stack overflow (StackOverflow analog).
-//
-//   cargo run --release --bin pov-01-nested-array        # escalate
+//! Sweep driver for basic-toml (TOML): depth + width shapes.
+use harness_rt::{run, Case, Load};
 
-fn generate(n: u64) -> Vec<u8> {
+fn nested_array(n: u64) -> Vec<u8> {
     let n = n as usize;
-    let mut s = String::from("a=");
+    let mut s = String::with_capacity(2 * n + 2);
+    s.push_str("a=");
     for _ in 0..n { s.push('['); }
     for _ in 0..n { s.push(']'); }
     s.into_bytes()
 }
 
-fn consume(data: &[u8]) -> Result<(), String> {
-    match basic_toml::from_str::<serde::de::IgnoredAny>(std::str::from_utf8(data).map_err(|e| e.to_string())?) {
-        Ok(_) => Ok(()),
-        Err(e) => Err(e.to_string()),
-    }
+// width: n flat top-level key=value pairs (benign-intended)
+fn wide_table(n: u64) -> Vec<u8> {
+    let n = n as usize;
+    let mut s = String::with_capacity(8 * n);
+    for i in 0..n { s.push_str(&format!("k{i}={i}\n")); }
+    s.into_bytes()
 }
 
-// --- self-contained escalation runtime (matches the ttt2.0 PoV output protocol) ---
-use std::io::Write;
-use std::time::Instant;
-
-fn bounded(msg: &str) -> String {
-    let lines: Vec<&str> = msg.lines().take(40).collect();
-    lines.join("\n")
-}
-
-fn escalate<G, C>(generate: G, consume: C)
-where
-    G: Fn(u64) -> Vec<u8>,
-    C: Fn(&[u8]) -> Result<(), String>,
-{
-    // 60s watchdog: a background thread prints the terminal lines and exits.
-    std::thread::spawn(|| {
-        std::thread::sleep(std::time::Duration::from_secs(60));
-        println!("timeout reached");
-        let _ = std::io::stdout().flush();
-        std::process::exit(3);
-    });
-    let mut level: u64 = 1;
-    loop {
-        println!("input at level {} started", level);
-        let _ = std::io::stdout().flush();
-        let t0 = Instant::now();
-        let data = generate(level);
-        let gen_us = t0.elapsed().as_micros();
-        let t1 = Instant::now();
-        // A recoverable Err is a benign per-level domain error (a guard): report and continue.
-        // A stack overflow / allocation failure aborts the process uncaught (the real finding).
-        match consume(&data) {
-            Ok(()) => {
-                let load_us = t1.elapsed().as_micros();
-                println!(
-                    "input at level {} is {} bytes, generated in {}ms and consumed in {}ms",
-                    level, data.len(), gen_us, load_us
-                );
-            }
-            Err(e) => {
-                println!("--- other exception stacktrace started here --- ");
-                println!("at input level {} (consumption)", level);
-                println!("{}", bounded(&e));
-                println!("--- other exception stacktrace ends here --- ");
-            }
-        }
-        let _ = std::io::stdout().flush();
-        level = level.saturating_mul(2);
+fn load(bytes: &[u8]) -> Load {
+    let Ok(text) = std::str::from_utf8(bytes) else { return Load::Domain("not utf-8".into()); };
+    match basic_toml::from_str::<serde::de::IgnoredAny>(text) {
+        Ok(_) => Load::Parsed,
+        Err(e) => Load::Domain(e.to_string()),
     }
 }
 
 fn main() {
-    escalate(generate, consume);
+    run(&[
+        Case { name: "nested-array", gen: nested_array, load },
+        Case { name: "wide-table",   gen: wide_table,   load },
+    ]);
 }

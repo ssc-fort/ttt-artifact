@@ -1,0 +1,170 @@
+crate comrak
+
+TOPOLOGY: types that can contain themselves
+  arena_tree::Node
+      via parent: std::cell::Cell<std::option::Option<&'a arena_tree::Node<'a, T>>> -> arena_tree::Node
+      via previous_sibling: std::cell::Cell<std::option::Option<&'a arena_tree::Node<'a, T>>> -> arena_tree::Node
+      via next_sibling: std::cell::Cell<std::option::Option<&'a arena_tree::Node<'a, T>>> -> arena_tree::Node
+      via first_child: std::cell::Cell<std::option::Option<&'a arena_tree::Node<'a, T>>> -> arena_tree::Node
+      via last_child: std::cell::Cell<std::option::Option<&'a arena_tree::Node<'a, T>>> -> arena_tree::Node
+      drop: compiler-generated, recursive
+      returned by public: arena_tree::Node::<'a, T>::new, arena_tree::Node::<'a, T>::parent, arena_tree::Node::<'a, T>::first_child, arena_tree::Node::<'a, T>::last_child, arena_tree::Node::<'a, T>::previous_sibling (+13 more in the json)
+  cm::CommonMarkFormatter
+      via output: &'w mut (dyn std::fmt::Write + 'w) -> html::context::Context
+      via output: &'w mut (dyn std::fmt::Write + 'w) -> cm::CommonMarkFormatter
+      drop: compiler-generated, recursive
+  html::context::Context
+      via output: &'o mut (dyn std::fmt::Write + 'o) -> html::context::Context
+      via output: &'o mut (dyn std::fmt::Write + 'o) -> cm::CommonMarkFormatter
+      drop: compiler-generated, recursive
+  parser::inlines::Delimiter
+      via prev: std::cell::Cell<std::option::Option<&'d parser::inlines::Delimiter<'a, 'd>>> -> parser::inlines::Delimiter
+      via next: std::cell::Cell<std::option::Option<&'d parser::inlines::Delimiter<'a, 'd>>> -> parser::inlines::Delimiter
+      drop: compiler-generated, recursive
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::output passes a part of its argument to cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::write_prefix
+      trigger (input-taking entry): <cm::CommonMarkFormatter<'_, '_, '_, '_> as std::fmt::Write>::write_str -> cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::output -> cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::outc
+      cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::outc  (src/cm.rs:330-422)
+          recurses at  src/cm.rs:413  self.write(&out)
+          recurses at  src/cm.rs:417  self.write(&cs)
+          condition    src/cm.rs:345  (c as u64) < 0x80
+          condition    src/cm.rs:348  (c as u64) < 0x20
+      cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::write_prefix  (src/cm.rs:213-226)
+          recurses at  src/cm.rs:218  self.output.write_str(&self.prefix)
+      cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::write  (src/cm.rs:172-211)
+          recurses at  src/cm.rs:193  self.output.write_str(s)
+          recurses at  src/cm.rs:196  self.output.write_str(&self.wrap_buffer)
+          recurses at  src/cm.rs:197  self.output.write_str(s)
+          condition    src/cm.rs:177  s.len() > 1
+          condition    src/cm.rs:185  self.window.len() < 2
+      cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::output  (src/cm.rs:228-328)
+          recurses at  src/cm.rs:248  self.write_prefix()
+          recurses at  src/cm.rs:252  self.write("\n")
+          recurses at  src/cm.rs:254  self.write_prefix()
+          recurses at  src/cm.rs:268  self.write_prefix()
+          recurses at  src/cm.rs:275  self.write("\\")
+          recurses at  src/cm.rs:282  self.write(" ")
+          recurses at  src/cm.rs:295  self.write("\n")
+          recurses at  src/cm.rs:298  self.write(&cs)
+          recurses at  src/cm.rs:304  self.outc(c, escaping, nextb)
+          recurses at  src/cm.rs:314  self.output .write_str(&self.wrap_buffer[..self.last_breakable])
+          recurses at  src/cm.rs:316  self.output.write_str("\n")
+          condition    src/cm.rs:232  self.need_cr > 1
+          condition    src/cm.rs:242  self.need_cr > 0
+          condition    src/cm.rs:245  last_crs_consume > 0
+          condition    src/cm.rs:247  self.need_cr > 1
+          condition    src/cm.rs:253  self.need_cr > 1
+          condition    src/cm.rs:309  self.width > 0
+          condition    src/cm.rs:310  self.column > self.width
+          condition    src/cm.rs:312  self.last_breakable > 0
+      <cm::CommonMarkFormatter<'_, '_, '_, '_> as std::fmt::Write>::write_str  (src/cm.rs:127-129)
+          recurses at  src/cm.rs:128  self.output(s, false, Escaping::Literal)
+      <html::context::Context<'_, '_, T> as std::fmt::Write>::write_str  (src/html/context.rs:102-108)
+          recurses at  src/html/context.rs:107  self.output.write_str(s)
+          condition    src/html/context.rs:104  l > 0
+          in callee    ctype::isspace_char  src/ctype.rs:27  (ch as u64) < 256
+          in callee    ctype::ispunct_char  src/ctype.rs:35  (ch as u64) < 256
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::lazy_prefix  src/cm.rs:955  self.prefix.len() > LAZY_PREFIX_THRESHOLD
+  #2 [A: child-passing traversal]
+      evidence: cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_node passes a part of its argument to cm::grid_table::<impl cm::CommonMarkFormatter<'a, '_, '_, '_>>::format_grid_table
+      trigger (input-taking entry): cm::format_document_with_plugins -> cm::format_internal -> cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format -> cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_node
+      cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_node  (src/cm.rs:523-638)
+          recurses at  src/cm.rs:581  self.format_grid_table(node)
+      cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format  (src/cm.rs:491-521)
+          recurses at  src/cm.rs:509  self.format_node(node, false)
+          recurses at  src/cm.rs:501  self.format_node(node, true)
+      cm::grid_table::<impl cm::CommonMarkFormatter<'a, '_, '_, '_>>::format_grid_table  (src/cm/grid_table.rs:123-320)
+          recurses at  src/cm/grid_table.rs:150  formatter.format(cell)
+          condition    src/cm/grid_table.rs:186  have < need
+          condition    src/cm/grid_table.rs:191  have < cell.lines.len()
+          condition    src/cm/grid_table.rs:202  area > remaining
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::blankline  src/cm.rs:443  self.callout_title_depth > 0
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_item  src/cm.rs:733  current_len < self.options.render.ol_width.min(12).max(min_width)
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_item  src/cm.rs:753  self.prefix.len() > marker_width
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_heading  src/cm.rs:789  nh.level <= 2
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_code_block  src/cm.rs:842  self.callout_title_depth > 0
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_code_block  src/cm.rs:863  info.len() > 0
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_code_block  src/cm.rs:864  literal.len() <= 2
+          in callee    cm::CommonMarkFormatter::<'a, 'o, 'c, 'w>::format_html_block  src/cm.rs:914  self.callout_title_depth > 0
+          (+14 more callee conditions in the json)
+  #3 [A: child-passing traversal]
+      evidence: parser::Parser::<'a, 'o, 'c, 'd>::add_text_to_container passes a part of its argument to parser::Parser::<'a, 'o, 'c, 'd>::add_child
+      trigger (input-taking entry): parser::parse_document -> parser::parse_cancellable -> parser::Parser::<'a, 'o, 'c, 'd>::parse -> parser::Parser::<'a, 'o, 'c, 'd>::handle_front_matter -> parser::Parser::<'a, 'o, 'c, 'd>::finalize -> parser::Parser::<'a, 'o, 'c, 'd>::finalize_borrowed -> parser::grid_table::<impl parser::Parser<'a, 'o, 'c, 'd>>::finalize_grid_table -> parser::grid_table::<impl parser::Parser<'a, 'o, 'c, 'd>>::build_grid_table
+      parser::grid_table::<impl parser::Parser<'a, 'o, 'c, 'd>>::build_grid_table  (src/parser/grid_table/mod.rs:201-282)
+          recurses at  src/parser/grid_table/mod.rs:268  self.parse_fragments(cell_node, &fragments, false)
+          condition    src/parser/grid_table/mod.rs:223  row.bottom > row.top + 1
+      parser::Parser::<'a, 'o, 'c, 'd>::finalize_blocks  (src/parser/mod.rs:2554-2564)
+          recurses at  src/parser/mod.rs:2562  self.finalize(self.root)
+          recurses at  src/parser/mod.rs:2559  self.finalize(self.current)
+      parser::Parser::<'a, 'o, 'c, 'd>::add_text_to_container  (src/parser/mod.rs:2270-2485)
+          recurses at  src/parser/mod.rs:2323  self.add_child(callout, NodeValue::Paragraph, self.first_nonspace + 1)
+          recurses at  src/parser/mod.rs:2330  self.close_unmatched_blocks()
+          recurses at  src/parser/mod.rs:2364  self.finalize(container)
+          recurses at  src/parser/mod.rs:2392  self.finalize(container)
+          recurses at  src/parser/mod.rs:2408  self.finalize(container)
+          recurses at  src/parser/mod.rs:2415  self.open_new_blocks(&mut container, line, true, false)
+          recurses at  src/parser/mod.rs:2416  self.add_text_to_container(container, line, None)
+          recurses at  src/parser/mod.rs:2471  self.add_child( container, NodeValue::Paragraph, self.first_nonspace + 1, )
+          condition    src/parser/mod.rs:2460  self.first_nonspace <= line.len()
+      parser::Parser::<'a, 'o, 'c, 'd>::finish_callout_titles  (src/parser/mod.rs:1180-1193)
+          recurses at  src/parser/mod.rs:1185  self.finalize(self.current)
+          recurses at  src/parser/mod.rs:1183  self.finalize(self.current)
+      parser::table::try_opening_row  (src/parser/table.rs:168-242)
+          recurses at  src/parser/table.rs:186  parser.add_child( container, NodeValue::TableRow(NodeTableRow::new(false)), start_column, )
+          recurses at  src/parser/table.rs:201  parser.add_child( new_row, NodeValue::TableCell, start_column + cell.start_offset, )
+          recurses at  src/parser/table.rs:227  parser.add_child(new_row, NodeValue::TableCell, last_column + 1)
+          condition    src/parser/table.rs:178  parser.autocompleted_cells > parser.max_autocompleted_cells
+      parser::table::try_opening_header  (src/parser/table.rs:36-166)
+          recurses at  src/parser/table.rs:109  parser.add_child( table, NodeValue::TableRow(NodeTableRow::new(true)), start.column, )
+          recurses at  src/parser/table.rs:130  parser.add_child( header, NodeValue::TableCell, start.column + cell.start_offset - header_row.row_start, )
+          condition    src/parser/table.rs:70  header_row.paragraph_offset > 0
+          condition    src/parser/table.rs:125  i < header_row.cells.len()
+      parser::table::try_opening_block  (src/parser/table.rs:19-34)
+          recurses at  src/parser/table.rs:31  try_opening_header(parser, container, line)
+          recurses at  src/parser/table.rs:32  try_opening_row(parser, container, aligns, line)
+      parser::Parser::<'a, 'o, 'c, 'd>::detect_table  (src/parser/mod.rs:2189-2200)
+          recurses at  src/parser/mod.rs:2196  table::try_opening_block(self, container, line)
+      (+41 more functions in the json)
+          in callee    parser::Cancellation::<'o>::step  src/parser/mod.rs:144  countdown > 0
+          in callee    parser::Parser::<'a, 'o, 'c, 'd>::find_first_nonspace  src/parser/mod.rs:711  self.first_nonspace <= self.offset
+          in callee    parser::Parser::<'a, 'o, 'c, 'd>::has_unclosed_heex_directive  src/parser/mod.rs:1718  scanned <= content.len()
+          in callee    parser::Parser::<'a, 'o, 'c, 'd>::advance_offset  src/parser/mod.rs:2208  count > 0
+          in callee    parser::Parser::<'a, 'o, 'c, 'd>::advance_offset  src/parser/mod.rs:2213  self.partially_consumed_tab = chars_to_tab > count
+          in callee    parser::Parser::<'a, 'o, 'c, 'd>::add_line  src/parser/mod.rs:2506  self.offset < line.len()
+          in callee    scanners::html_block_end_1  src/scanners.rs:1413  cursor < len
+          in callee    scanners::html_block_end_1  src/scanners.rs:1383  cursor < len
+          (+107 more callee conditions in the json)
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <<arena_tree::Node<'a, std::cell::RefCell<T>> as std::fmt::Debug>::fmt::Children<'_, T> as std::fmt::Debug>::fmt
+      <<arena_tree::Node<'a, std::cell::RefCell<T>> as std::fmt::Debug>::fmt::Children<'_, T> as std::fmt::Debug>::fmt  (src/arena_tree.rs:39-45)
+          recurses at  src/arena_tree.rs:40  f.debug_list() .entries(std::iter::successors(self.0, |child| { child.next_sibling.get() }))
+      <arena_tree::Node<'a, std::cell::RefCell<T>> as std::fmt::Debug>::fmt  (src/arena_tree.rs:36-60)
+          recurses at  src/arena_tree.rs:57  write!(f, " {:?}", &Children(Some(first_child)))
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): parser::parse_document -> parser::parse_cancellable -> parser::Parser::<'a, 'o, 'c, 'd>::parse -> parser::Parser::<'a, 'o, 'c, 'd>::finalize_document -> parser::Parser::<'a, 'o, 'c, 'd>::process_inlines -> parser::Parser::<'a, 'o, 'c, 'd>::parse_inlines -> parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::parse_inline -> parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::handle_inline_footnote
+      parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::handle_inline_footnote  (src/parser/inlines.rs:1227-1345)
+          recurses at  src/parser/inlines.rs:1311  subj.parse_inline(para_node, self.line, &line_offsets)
+      parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::parse_inline  (src/parser/inlines.rs:260-458)
+          recurses at  src/parser/inlines.rs:403  self.handle_inline_footnote(line_offsets)
+          condition    src/parser/inlines.rs:400  self.inline_footnote_depth < MAX_INLINE_FOOTNOTE_DEPTH
+          in callee    parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::adjust_node_newlines  src/parser/inlines.rs:2434  newlines > 0
+          in callee    parser::Cancellation::<'o>::step  src/parser/mod.rs:144  countdown > 0
+          in callee    parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::handle_newline  src/parser/inlines.rs:502  nlpos > 1
+          in callee    parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::handle_pointy_brace  src/parser/inlines.rs:705  self.scanner.pos + 2 <= self.input.len()
+          in callee    parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::handle_pointy_brace  src/parser/inlines.rs:724  self.scanner.pos + 3 <= self.input.len()
+          in callee    parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::handle_pointy_brace  src/parser/inlines.rs:732  self.scanner.pos + m + 5 > self.input.len()
+          in callee    parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::handle_pointy_brace  src/parser/inlines.rs:742  self.scanner.pos + m + 2 > self.input.len()
+          in callee    parser::inlines::Subject::<'a, 'r, 'o, 'd, 'c, 'p>::handle_pointy_brace  src/parser/inlines.rs:755  self.scanner.pos + m + 3 > self.input.len()
+          (+7 more callee conditions in the json)
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): cm::format_document_with_plugins -> cm::minimize_commonmark
+      cm::minimize_commonmark  (src/cm.rs:1803-1836)
+          recurses at  src/cm.rs:1826  format_document(root, &options_without, &mut out)
+          condition    src/cm.rs:1813  ixs.len().saturating_mul(text.len()) > MINIMIZE_BUDGET
+      cm::format_document_with_plugins  (src/cm.rs:46-61)
+          recurses at  src/cm.rs:58  minimize_commonmark(&mut result, options)
+      cm::format_document  (src/cm.rs:33-43)
+          recurses at  src/cm.rs:42  format_document_with_plugins(root, options, output, &Plugins::default())
+          in callee    <html::context::Context<'_, '_, T> as std::fmt::Write>::write_str  src/html/context.rs:104  l > 0

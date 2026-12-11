@@ -1,0 +1,62 @@
+crate serde_cbor_2
+
+TOPOLOGY: types that can contain themselves
+  value::Value
+      via Array.0: std::vec::Vec<value::Value> -> value::Value
+      via Map.0: std::collections::BTreeMap<value::Value, value::Value> -> value::Value
+      via Tag.1: std::boxed::Box<value::Value> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: value::de::<impl serde::Deserialize<'de> for value::Value>::deserialize, <value::de::<impl serde::Deserialize<'de> for value::Value>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_str, <value::de::<impl serde::Deserialize<'de> for value::Value>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_string, <value::de::<impl serde::Deserialize<'de> for value::Value>::deserialize::ValueVisitor as serde::de::Visitor<'de>>::visit_map, <value::ser::Serializer as serde::Serializer>::serialize_bool (+45 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: value::ser::<impl serde::Serialize for value::Value>::serialize passes a part of its argument to <tags::Tagged<T> as serde::Serialize>::serialize
+      trigger (input-taking entry): <value::ser::Serializer as serde::Serializer>::serialize_newtype_struct
+      <value::ser::Serializer as serde::Serializer>::serialize_newtype_struct  (src/value/ser.rs:148-153)
+          recurses at  src/value/ser.rs:152  value.serialize(self)
+      <tags::Tagged<T> as serde::Serialize>::serialize  (src/tags.rs:31-36)
+          recurses at  src/tags.rs:33  s.serialize_newtype_struct(CBOR_NEWTYPE_NAME, &self.value)
+      value::ser::<impl serde::Serialize for value::Value>::serialize  (src/value/ser.rs:19-35)
+          recurses at  src/value/ser.rs:29  Tagged::new(Some(tag), v).serialize(serializer)
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_any -> de::Deserializer::<R>::parse_value
+      de::Deserializer::<R>::parse_value  (src/de.rs:582-774)
+          recurses at  src/de.rs:730  self.handle_tagged_value(tag, visitor)
+          recurses at  src/de.rs:734  self.handle_tagged_value(tag.into(), visitor)
+          recurses at  src/de.rs:738  self.handle_tagged_value(tag.into(), visitor)
+          recurses at  src/de.rs:742  self.handle_tagged_value(tag.into(), visitor)
+          recurses at  src/de.rs:746  self.handle_tagged_value(tag, visitor)
+          condition    src/de.rs:624  value > i64::MAX as u64
+          condition    src/de.rs:647  len > usize::MAX as u64
+          condition    src/de.rs:671  len > usize::MAX as u64
+          condition    src/de.rs:695  len > usize::MAX as u64
+          condition    src/de.rs:719  len > usize::MAX as u64
+      de::Deserializer::<R>::handle_tagged_value::{closure#0}  (src/de.rs:422-422)
+          recurses at  src/de.rs:422  de.parse_value(visitor)
+      de::Deserializer::<R>::handle_tagged_value  (src/de.rs:418-423)
+          in callee    de::Deserializer::<R>::parse_indefinite_bytes  src/de.rs:312  len > usize::MAX as u64
+          in callee    de::Deserializer::<R>::parse_str  src/de.rs:345  self.read.offset().checked_add(len as u64)
+          in callee    de::Deserializer::<R>::parse_indefinite_str  src/de.rs:379  len > usize::MAX as u64
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <&mut de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:806-811)
+          recurses at  src/de.rs:810  visitor.visit_newtype_struct(self)
+      <&mut de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:792-803)
+          recurses at  src/de.rs:801  visitor.visit_some(self)
+          in callee    <&mut de::Deserializer<R> as serde::Deserializer<'de>>::deserialize_enum  src/de.rs:848  len > usize::MAX as u64
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_tuple_variant
+      <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_tuple_variant  (src/ser.rs:460-476)
+          recurses at  src/ser.rs:469  variant.serialize(&mut *self)
+      <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_newtype_variant  (src/ser.rs:417-437)
+          recurses at  src/ser.rs:429  variant.serialize(&mut *self)
+          condition    src/ser.rs:432  (4 << 5)
+          in callee    ser::Serializer::<W>::write_u64  src/ser.rs:175  value <= u64::from(u32::MAX)
+          in callee    ser::Serializer::<W>::write_u64  src/ser.rs:178  (major << 5)
+          in callee    <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_i8  src/ser.rs:233  value < 0
+          in callee    <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_i16  src/ser.rs:242  value < 0
+          in callee    <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_i32  src/ser.rs:251  value < 0
+          in callee    <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_i64  src/ser.rs:260  value < 0
+          in callee    <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_i128  src/ser.rs:269  value < 0
+          in callee    <&'a mut ser::Serializer<W> as serde::Serializer>::serialize_i128  src/ser.rs:270  -(value + 1) > i128::from(u64::MAX)
+          (+4 more callee conditions in the json)

@@ -1,0 +1,156 @@
+crate skrifa
+
+TOPOLOGY: types that can contain themselves
+  outline::ErasedPen
+      via 0: &'a mut (dyn raw::model::glyph::outline::PathSink + 'a) -> outline::ErasedPen
+      drop: compiler-generated, recursive
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <outline::cff::hint::HintingSink<'_, S> as raw::ps::charstring::CommandSink>::counter_mask -> outline::cff::hint::HintMap::build
+      outline::cff::hint::HintMap::build  (src/outline/cff/hint.rs:739-857)
+          recurses at  src/outline/cff/hint.rs:755  initial_map.build(state, Some(HintMask::all()), None, stems, origin, true)
+          in callee    outline::cff::hint::HintMap::insert  src/outline/cff/hint.rs:542  self.len + edge_count > MAX_HINTS
+          in callee    outline::cff::hint::HintMap::insert  src/outline/cff/hint.rs:548  insert_ix < self.len
+          in callee    outline::cff::hint::HintMap::insert  src/outline/cff/hint.rs:555  insert_ix < self.len
+          in callee    outline::cff::hint::HintMap::insert  src/outline/cff/hint.rs:585  insert_ix > 0
+          in callee    outline::cff::hint::HintMap::insert  src/outline/cff/hint.rs:589  insert_ix < self.len
+          in callee    outline::cff::hint::HintMap::adjust  src/outline/cff/hint.rs:630  i < limit
+          in callee    outline::cff::hint::HintMap::adjust  src/outline/cff/hint.rs:660  j >= self.len - 1
+          in callee    outline::cff::hint::HintMap::adjust  src/outline/cff/hint.rs:694  j < self.len - 1
+          (+5 more callee conditions in the json)
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): outline::hint::HintingInstance::reconfigure -> outline::autohint::instance::Instance::new -> outline::autohint::instance::Instance::new::{closure#0} -> outline::autohint::instance::GlyphStyles::from_context -> outline::autohint::style::GlyphStyleMap::new -> outline::autohint::style::GlyphStyleMap::new_inner -> outline::autohint::shape::Shaper::<'a>::compute_coverage -> outline::autohint::shape::GsubHandler::<'a, 'b>::process_lookup -> outline::autohint::shape::GsubHandler::<'a, 'b>::process_lookup_inner
+      outline::autohint::shape::GsubHandler::<'a, 'b>::process_lookup_inner  (src/outline/autohint/shape.rs:543-839)
+          recurses at  src/outline/autohint/shape.rs:684  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:697  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:712  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:727  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:734  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:739  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:758  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:773  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:790  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:807  self.process_lookup(rec.lookup_list_index())
+          recurses at  src/outline/autohint/shape.rs:814  self.process_lookup(rec.lookup_list_index())
+      outline::autohint::shape::GsubHandler::<'a, 'b>::process_lookup  (src/outline/autohint/shape.rs:525-540)
+          recurses at  src/outline/autohint/shape.rs:536  self.process_lookup_inner(lookup_index)
+          in callee    outline::autohint::shape::VisitedLookupSet::<'a>::insert  src/outline/autohint/shape.rs:907  1 << (lookup_index % 8) as u8
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): scaler::ScalerOutline::<'_>::draw -> scaler::ScalerOutline::<'_>::draw_dyn -> outline::autohint::instance::Instance::draw -> <outline::autohint::context::FontRefContext<'_> as outline::autohint::context::AutohintContext>::fill_outline -> outline::autohint::context::FontRefContext::<'a>::resolve -> outline::OutlineGlyphCollection::<'a>::get -> outline::glyf::Outlines::<'a>::outline -> outline::glyf::Outlines::<'_>::outline_rec
+      outline::glyf::Outlines::<'_>::outline_rec  (src/outline/glyf/mod.rs:227-292)
+          recurses at  src/outline/glyf/mod.rs:269  self.outline_rec( component_glyph, outline, component_depth + count, recurse_depth + 1, total_components, )
+          condition    src/outline/glyf/mod.rs:235  recurse_depth > MAX_RECURSION_DEPTH
+          condition    src/outline/glyf/mod.rs:244  outline.points > MAX_OUTLINE_POINTS
+          condition    src/outline/glyf/mod.rs:266  *total_components > MAX_COMPOSITE_EDGES
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): scaler::ScalerOutline::<'_>::draw -> scaler::ScalerOutline::<'_>::draw_dyn -> outline::autohint::instance::Instance::draw -> <outline::autohint::context::FontRefContext<'_> as outline::autohint::context::AutohintContext>::fill_outline -> outline::autohint::context::FontRefContext::<'a>::resolve -> outline::OutlineGlyphCollection::<'a>::get -> outline::varc::Outlines::<'a>::outline -> outline::varc::Outlines::<'a>::compute_max_component_memory -> outline::varc::Outlines::<'a>::max_component_memory_for_glyph
+      outline::varc::Outlines::<'a>::max_component_memory_for_glyph  (src/outline/varc/mod.rs:235-279)
+          recurses at  src/outline/varc/mod.rs:266  self.max_component_memory_for_glyph( component_gid, coverage_index, stack, edges_left, )
+          condition    src/outline/varc/mod.rs:247  stack.len() >= MAX_RECURSION_DEPTH
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::move_to
+      <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::move_to  (src/outline/varc/mod.rs:873-876)
+          recurses at  src/outline/varc/mod.rs:875  self.pen.move_to(x, y)
+      <outline::ErasedPen<'_> as raw::model::glyph::outline::PathSink>::move_to  (src/outline/mod.rs:108-110)
+          recurses at  src/outline/mod.rs:109  self.0.move_to(x, y)
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::line_to
+      <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::line_to  (src/outline/varc/mod.rs:878-881)
+          recurses at  src/outline/varc/mod.rs:880  self.pen.line_to(x, y)
+      <outline::ErasedPen<'_> as raw::model::glyph::outline::PathSink>::line_to  (src/outline/mod.rs:111-113)
+          recurses at  src/outline/mod.rs:112  self.0.line_to(x, y)
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::curve_to
+      <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::curve_to  (src/outline/varc/mod.rs:889-894)
+          recurses at  src/outline/varc/mod.rs:893  self.pen.curve_to(cx0, cy0, cx1, cy1, x, y)
+      <outline::ErasedPen<'_> as raw::model::glyph::outline::PathSink>::curve_to  (src/outline/mod.rs:117-119)
+          recurses at  src/outline/mod.rs:118  self.0.curve_to(cx0, cy0, cx1, cy1, x, y)
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::close
+      <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::close  (src/outline/varc/mod.rs:896-898)
+          recurses at  src/outline/varc/mod.rs:897  self.pen.close()
+      <outline::ErasedPen<'_> as raw::model::glyph::outline::PathSink>::close  (src/outline/mod.rs:120-122)
+          recurses at  src/outline/mod.rs:121  self.0.close()
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): outline::OutlineGlyph::<'a>::with_scaled_glyf_outline -> outline::OutlineGlyph::<'a>::with_scaled_glyf_outline::{closure#0} -> outline::glyf::FreeTypeScaler::<'a>::scale -> outline::glyf::Scaler::load -> <outline::glyf::HarfBuzzScaler<'_> as outline::glyf::Scaler>::load_composite
+      <outline::glyf::HarfBuzzScaler<'_> as outline::glyf::Scaler>::load_composite  (src/outline/glyf/mod.rs:1287-1424)
+          recurses at  src/outline/glyf/mod.rs:1342  self.load(&component_glyph, component.glyph, recurse_depth + 1)
+      <outline::glyf::FreeTypeScaler<'_> as outline::glyf::Scaler>::load_composite  (src/outline/glyf/mod.rs:856-1138)
+          recurses at  src/outline/glyf/mod.rs:916  self.load(&component_glyph, component.glyph, recurse_depth + 1)
+      outline::glyf::Scaler::load  (src/outline/glyf/mod.rs:329-356)
+          recurses at  src/outline/glyf/mod.rs:352  self.load_composite(composite, glyph_id, recurse_depth)
+          condition    src/outline/glyf/mod.rs:335  recurse_depth > MAX_RECURSION_DEPTH
+          in callee    <outline::glyf::FreeTypeScaler<'_> as outline::glyf::Scaler>::load_composite::hypot  src/outline/glyf/mod.rs:977  a > b
+          in callee    <outline::glyf::FreeTypeScaler<'_> as outline::glyf::Scaler>::load_composite::hypot  src/outline/glyf/mod.rs:978  ((3 * b) >> 3)
+          in callee    <outline::glyf::FreeTypeScaler<'_> as outline::glyf::Scaler>::load_composite::hypot  src/outline/glyf/mod.rs:980  ((3 * a) >> 3)
+          in callee    <outline::glyf::FreeTypeScaler<'_> as outline::glyf::Scaler>::load_simple  src/outline/glyf/mod.rs:690  end_pt < last_end_pt
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): scaler::ScalerOutline::<'_>::draw -> scaler::ScalerOutline::<'_>::draw_dyn -> outline::autohint::instance::Instance::draw -> outline::autohint::metrics::UnscaledStyleMetricsSet::get -> outline::autohint::metrics::UnscaledStyleMetricsSet::get::{closure#0} -> outline::autohint::metrics::scale::compute_unscaled_style_metrics -> outline::autohint::metrics::widths::compute_widths -> outline::autohint::metrics::widths::compute_widths::{closure#0}
+      outline::autohint::metrics::widths::compute_widths::{closure#0}  (src/outline/autohint/metrics/widths.rs:32-42)
+          recurses at  src/outline/autohint/metrics/widths.rs:38  context.fill_outline(glyph.id, &mut outline, quirks)
+      outline::autohint::metrics::widths::compute_widths  (src/outline/autohint/metrics/widths.rs:19-95)
+          condition    src/outline/autohint/metrics/widths.rs:62  link_ix > segment_ix
+          condition    src/outline/autohint/metrics/widths.rs:64  widths.len() < MAX_WIDTHS
+      outline::autohint::metrics::blues::compute_cjk_blues  (src/outline/autohint/metrics/blues.rs:609-718)
+          recurses at  src/outline/autohint/metrics/blues.rs:649  context.draw_unscaled(glyph, &mut outline_buf)
+          condition    src/outline/autohint/metrics/blues.rs:628  blues.len() >= MAX_BLUES
+          condition    src/outline/autohint/metrics/blues.rs:655  outline.points.len() <= 2
+          condition    src/outline/autohint/metrics/blues.rs:703  blue_shoot < blue_ref
+      outline::OutlineGlyph::<'a>::draw_unhinted::{closure#1}  (src/outline/mod.rs:481-484)
+          recurses at  src/outline/mod.rs:482  varc.draw(outline, buf, size, coords, path_style, pen)
+      outline::OutlineGlyph::<'a>::draw_unhinted  (src/outline/mod.rs:428-487)
+      outline::hint::HintingInstance::draw::{closure#1}  (src/outline/hint.rs:465-468)
+          recurses at  src/outline/hint.rs:466  varc.draw(outline, buf, self.size, &self.coords, path_style, pen)
+      outline::autohint::metrics::UnscaledStyleMetricsSet::get::{closure#0}  (src/outline/autohint/metrics/mod.rs:196-203)
+          recurses at  src/outline/autohint/metrics/mod.rs:198  compute_unscaled_style_metrics( &shaper, style_class, QuirksMode::default(), )
+      outline::autohint::metrics::UnscaledStyleMetricsSet::get  (src/outline/autohint/metrics/mod.rs:172-210)
+      (+17 more functions in the json)
+          in callee    outline::autohint::shape::ClusterShaper::<'_>::shape  src/outline/autohint/shape.rs:347  output.len() > 1
+          in callee    outline::autohint::shape::ClusterShaper::<'_>::shape  src/outline/autohint/shape.rs:355  glyph_ix < output.len()
+          in callee    outline::autohint::metrics::sort_and_quantize_widths  src/outline/autohint/metrics/mod.rs:420  widths.len() <= 1
+          in callee    outline::autohint::metrics::sort_and_quantize_widths  src/outline/autohint/metrics/mod.rs:431  ix < table.len()
+          in callee    outline::autohint::metrics::sort_and_quantize_widths  src/outline/autohint/metrics/mod.rs:432  (table[ix] - cur_val) > threshold
+          in callee    outline::autohint::metrics::sort_and_quantize_widths  src/outline/autohint/metrics/mod.rs:435  (table[ix] - cur_val <= threshold)
+          in callee    outline::autohint::metrics::sort_and_quantize_widths  src/outline/autohint/metrics/mod.rs:443  ix < last_ix
+          in callee    outline::cff::Outlines::<'a>::subfont  src/outline/cff/mod.rs:165  upem > 0
+          (+6 more callee conditions in the json)
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): scaler::ScalerFont::unhinted -> scaler::ScalerFont::configure -> outline::autohint::instance::LocatedState::of_outlines -> outline::autohint::instance::LocatedState::of_outlines::{closure#0}
+      outline::autohint::instance::LocatedState::of_outlines::{closure#0}  (src/outline/autohint/instance.rs:122-132)
+          recurses at  src/outline/autohint/instance.rs:129  Self::of_outlines(&default, outlines)
+      outline::autohint::instance::LocatedState::of_outlines  (src/outline/autohint/instance.rs:120-143)
+          recurses at  src/outline/autohint/instance.rs:141  build()
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <bitmap::BdtTables<L, D> as std::clone::Clone>::clone -> <bitmap::StrikeKind<'a> as std::clone::Clone>::clone
+      <bitmap::StrikeKind<'a> as std::clone::Clone>::clone  (src/bitmap.rs:212-212)
+          recurses at  src/bitmap.rs:212  Clone
+      <bitmap::BitmapStrike<'a> as std::clone::Clone>::clone  (src/bitmap.rs:138-138)
+          recurses at  src/bitmap.rs:138  Clone
+      <bitmap::BdtTables<L, D> as std::clone::Clone>::clone  (src/bitmap.rs:219-219)
+          recurses at  src/bitmap.rs:219  Clone
+      <bitmap::StrikesKind<'a> as std::clone::Clone>::clone  (src/bitmap.rs:129-129)
+          recurses at  src/bitmap.rs:129  Clone
+      <bitmap::BitmapStrikes<'a> as std::clone::Clone>::clone  (src/bitmap.rs:14-14)
+          recurses at  src/bitmap.rs:14  Clone
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): color::ColorGlyph::<'a>::paint -> color::traversal::traverse_with_callbacks -> color::traversal::traverse_unresolved_paint
+      color::traversal::traverse_unresolved_paint  (src/color/traversal.rs:258-266)
+          recurses at  src/color/traversal.rs:265  traverse_with_callbacks(&resolved_paint, state, decycler, recurse_depth)
+      color::traversal::traverse_with_callbacks  (src/color/traversal.rs:103-256)
+          recurses at  src/color/traversal.rs:121  traverse_with_callbacks( &state.resolve_paint(&layer_paint)?, state, &mut cycle_guard, recurse_depth + 1, )
+          recurses at  src/color/traversal.rs:178  traverse_with_callbacks(&next_paint, state, decycler, recurse_depth + 1)
+          recurses at  src/color/traversal.rs:199  traverse_unresolved_paint( &base_glyph, state, &mut cycle_guard, recurse_depth + 1, )
+          recurses at  src/color/traversal.rs:233  traverse_unresolved_paint(next_paint, state, decycler, recurse_depth + 1)
+          recurses at  src/color/traversal.rs:244  traverse_unresolved_paint(backdrop_paint, state, decycler, recurse_depth + 1)
+          recurses at  src/color/traversal.rs:250  traverse_unresolved_paint(source_paint, state, decycler, recurse_depth + 1)
+          condition    src/color/traversal.rs:109  recurse_depth >= MAX_RECURSION_DEPTH
+          in callee    color::traversal::TraversalState::<'a, P>::resolve_paint  src/color/traversal.rs:95  self .nodes_left .checked_sub(1)
+          in callee    color::instance::ResolvedPaint::<'a>::as_brush  src/color/instance.rs:652  start_angle_scaled >= end_angle_scaled
+          in callee    decycler::Decycler::<T, D>::enter  src/decycler.rs:56  self.depth < D
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::quad_to -> <outline::ErasedPen<'_> as raw::model::glyph::outline::PathSink>::quad_to
+      <outline::ErasedPen<'_> as raw::model::glyph::outline::PathSink>::quad_to  (src/outline/mod.rs:114-116)
+          recurses at  src/outline/mod.rs:115  self.0.quad_to(cx, cy, x, y)
+      <outline::varc::TransformPen<'_, P> as raw::model::glyph::outline::PathSink>::quad_to  (src/outline/varc/mod.rs:883-887)
+          recurses at  src/outline/varc/mod.rs:886  self.pen.quad_to(cx0, cy0, x, y)

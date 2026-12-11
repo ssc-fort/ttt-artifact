@@ -1,18 +1,16 @@
 [package]
-name = "pov-mustache"
+name = "driver_mustache"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 mustache = "=0.9.0"
 
 [[bin]]
-name = "pov-01-compile"
-path = "instances/01-compile/pov/main.rs"
-
-[[bin]]
-name = "pov-02-render"
-path = "instances/02-render/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
 panic = "unwind"
+debug = false

@@ -1,0 +1,1 @@
+struct_value { fields { key: "k0" value { number_value: 1 } } }

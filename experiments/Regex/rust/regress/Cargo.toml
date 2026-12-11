@@ -1,14 +1,16 @@
 [package]
-name = "pov-regress"
+name = "driver_regress"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 regress = "=0.12.0"
 
 [[bin]]
-name = "pov-01-alt"
-path = "instances/01-alt/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
 panic = "unwind"
+debug = false

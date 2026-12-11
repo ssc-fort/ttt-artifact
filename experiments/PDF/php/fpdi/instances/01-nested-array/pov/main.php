@@ -1,14 +1,20 @@
 <?php
 declare(strict_types=1);
-/* PoV: fpdi / nested_array — n-deep nested array as /MediaBox -> readValue/PdfArray::parse recursion, no depth counter
- * Amplifier: n-deep nested array as /MediaBox -> readValue/PdfArray::parse recursion, no depth counter
- * Expected terminal signal: out-of-memory.
- *   composer install && php instances/01-nested-array/pov/main.php
- */
-require __DIR__ . '/../../../vendor/autoload.php';
+// setasign/fpdi — canonical PDF shape menu (depth + width).
+// Reuses the existing driver's load entry EXACTLY (drivers/fpdi/driver.php):
+// PdfParser(StreamReader) -> PdfReader -> getPage(1), which resolves the page
+// dict and parses its /MediaBox value via readValue. src/PdfParser has no depth
+// counter, so a nested array recurses readValue/PdfArray::parse per level.
+require __DIR__ . '/../../drivers/fpdi/vendor/autoload.php';
+require __DIR__ . '/../../harness_rt.php';
 
-function generate(int $n): string {
-    $build_pdf = function (string $box): string {
+use setasign\Fpdi\PdfParser\StreamReader;
+use setasign\Fpdi\PdfParser\PdfParser;
+use setasign\Fpdi\PdfReader\PdfReader;
+
+/** Minimal PDF: catalog(1) -> pages(2) -> page(3); the page's /MediaBox is $box. */
+function build_pdf(string $box): string
+{
     $objs = [
         1 => '<< /Type /Catalog /Pages 2 0 R >>',
         2 => '<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
@@ -30,55 +36,24 @@ function generate(int $n): string {
     $trailer = "trailer\n<< /Size 4 /Root 1 0 R >>\n";
 
     return $body . $xref . $trailer . "startxref\n$xrefOffset\n%%EOF\n";
+}
+
+$load = function (string $s): void {
+    $parser = new PdfParser(StreamReader::createByString($s));
+    $reader = new PdfReader($parser);   // builds CrossReference from the xref table
+    $reader->getPage(1);                // getIndirectObject(page) -> readValue recursion
 };
-return $build_pdf(str_repeat('[', $n) . '0 0 1 1' . str_repeat(']', $n));
-}
 
-function consume(string $data): void {
-    $parser = new \setasign\Fpdi\PdfParser\PdfParser(\setasign\Fpdi\PdfParser\StreamReader::createByString($data));
-$reader = new \setasign\Fpdi\PdfReader\PdfReader($parser);
-$reader->getPage(1);
-}
-
-/* --- self-contained escalation runtime (matches the ttt2.0 PoV output protocol) --- */
-function pov_bounded(\Throwable $e): string {
-    $lines = explode("\n", $e->getMessage() . "\n" . $e->getTraceAsString());
-    if (count($lines) > 40) { $lines = array_slice($lines, 0, 40); }
-    return implode("\n", $lines);
-}
-function pov_escalate(callable $generate, callable $consume): void {
-    // 60s watchdog via pcntl if available; a hard fatal (OOM / stack) aborts uncaught.
-    if (function_exists('pcntl_async_signals') && function_exists('pcntl_alarm')) {
-        pcntl_async_signals(true);
-        pcntl_signal(SIGALRM, function () {
-            echo "timeout reached\n";
-            flush();
-            exit(3);
-        });
-        pcntl_alarm(60);
-    }
-    $level = 1;
-    while (true) {
-        echo "input at level {$level} started\n"; flush();
-        $t0 = hrtime(true);
-        $data = $generate($level);
-        $genUs = intdiv(hrtime(true) - $t0, 1000);
-        $t1 = hrtime(true);
-        try {
-            $consume($data);
-            $loadUs = intdiv(hrtime(true) - $t1, 1000);
-            $bytes = strlen($data);
-            echo "input at level {$level} is {$bytes} bytes, generated in {$genUs}ms and consumed in {$loadUs}ms\n";
-        } catch (\Throwable $e) {
-            // benign per-level domain error (a guard): report and continue
-            echo "--- other exception stacktrace started here --- \n";
-            echo "at input level {$level} (consumption)\n";
-            echo pov_bounded($e) . "\n";
-            echo "--- other exception stacktrace ends here --- \n";
-        }
-        flush();
-        $level *= 2;
-    }
-}
-
-pov_escalate('generate', 'consume');
+Harness::run([
+    // depth: n-deep nested array as /MediaBox -> readValue/PdfArray::parse recursion.
+    'nested-array' => [
+        'gen'  => fn(int $n) => build_pdf(str_repeat('[', $n) . '0 0 1 1' . str_repeat(']', $n)),
+        'load' => $load,
+    ],
+    // width: one flat PDF array of n elements as /MediaBox (benign-intended; valid,
+    // single-level, so it is actually processed rather than rejected).
+    'wide-array' => [
+        'gen'  => fn(int $n) => build_pdf('[' . str_repeat('0 ', $n) . ']'),
+        'load' => $load,
+    ],
+]);

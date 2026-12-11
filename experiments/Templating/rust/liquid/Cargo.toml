@@ -1,0 +1,16 @@
+[package]
+name = "driver_liquid"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+liquid = "=0.26.11"
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+panic = "unwind"
+debug = false

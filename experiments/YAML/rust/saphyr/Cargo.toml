@@ -1,14 +1,17 @@
 [package]
-name = "pov-saphyr"
+name = "driver_saphyr"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 saphyr = "=0.4.0"
 
 [[bin]]
-name = "pov-01-block"
-path = "instances/01-block/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
+# keep panics unwinding (exit 101) so we can tell a panic from an abort (SO/OOM)
 panic = "unwind"
+debug = false

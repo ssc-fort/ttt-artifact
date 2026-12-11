@@ -1,32 +1,3 @@
-TTT static analysis: sop-asn1-4.1.2
-========================================
-57 classes, 294 callables, 499 call edges, 56 entry points
-4 input-reachable recursion cycles, 0 Kind-C candidate types
+# sop-asn1 4.1.2
 
-CYCLE #3  [B (recursive descent)]  mutual recursion  (5 members)
-    \Sop\ASN1\Type\Tagged\DERTaggedType::_decodeFromDER   (DERTaggedType.php:123)
-    \Sop\ASN1\Type\Structure::_decodeDefiniteLength   (Structure.php:337)
-    \Sop\ASN1\Type\Structure::_decodeIndefiniteLength   (Structure.php:363)
-    \Sop\ASN1\Type\Structure::_decodeFromDER   (Structure.php:309)
-    \Sop\ASN1\Element::fromDER   (Element.php:201)
-  reachable from: \Sop\ASN1\Element::fromDER
-  guard-like conditions: none found
-
-CYCLE #1  [B (recursive descent)]  mutual recursion  (4 members)
-    \Sop\ASN1\Type\UnspecifiedType::isConstructed   (UnspecifiedType.php:606)
-    \Sop\ASN1\Type\Tagged\ImplicitlyTaggedType::isConstructed   (ImplicitlyTaggedType.php:38)
-    \Sop\ASN1\Type\Tagged\DERTaggedType::isConstructed   (DERTaggedType.php:93)
-    \Sop\ASN1\DERData::isConstructed   (DERData.php:65)
-  reachable from: \Sop\ASN1\Type\Structure::explodeDER
-  guard-like conditions: none found
-
-CYCLE #2  [B (recursive descent)]  self-recursive  (1 members)
-    \Sop\ASN1\Type\UnspecifiedType::isType   (UnspecifiedType.php:614)
-  reachable from: \Sop\ASN1\Element::fromDER
-  guard-like conditions: none found
-
-CYCLE #6  [B (recursive descent)]  self-recursive  (1 members)
-    \Sop\ASN1\Type\UnspecifiedType::tag   (UnspecifiedType.php:598)
-  reachable from: \Sop\ASN1\Type\Constructed\ConstructedString::create
-  guard-like conditions: none found
-
+PHP uniform four-shape sweep driver (ASN.1). Provenance: ttt.

@@ -1,15 +1,19 @@
 [package]
-name = "pov-rmp-serde"
+name = "driver_rmp_serde"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 rmp-serde = "=1.3.1"
+# needed to express the case target types (recursive enum, IgnoredAny)
 serde = { version = "1", features = ["derive"] }
 
 [[bin]]
-name = "pov-01-enum"
-path = "instances/01-enum/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
+# keep panics unwinding (exit 101) so we can tell a panic from an abort (SO/OOM)
 panic = "unwind"
+debug = false

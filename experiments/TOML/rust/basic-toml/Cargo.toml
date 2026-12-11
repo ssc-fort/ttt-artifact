@@ -1,23 +1,17 @@
 [package]
-name = "pov-basic-toml"
+name = "driver_basic_toml"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 basic-toml = "=0.1.10"
 serde = "1"
 
 [[bin]]
-name = "pov-01-nested-array"
-path = "instances/01-nested-array/pov/main.rs"
-
-[[bin]]
-name = "pov-02-nested-inline-table"
-path = "instances/02-nested-inline-table/pov/main.rs"
-
-[[bin]]
-name = "pov-03-dotted-key"
-path = "instances/03-dotted-key/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
 panic = "unwind"
+debug = false

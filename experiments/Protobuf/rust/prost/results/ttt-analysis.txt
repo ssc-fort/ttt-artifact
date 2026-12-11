@@ -1,0 +1,17 @@
+crate prost
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): encoding::skip_field
+      encoding::skip_field  (src/encoding.rs:166-199)
+          recurses at  src/encoding.rs:187  skip_field(inner_wire_type, inner_tag, buf, ctx.enter_recursion())
+          condition    src/encoding.rs:193  len > buf.remaining() as u64
+          in callee    encoding::varint::decode_varint  src/encoding/varint.rs:45  byte < 0x80
+          in callee    encoding::varint::decode_varint  src/encoding/varint.rs:48  len > 10
+          in callee    encoding::varint::decode_varint  src/encoding/varint.rs:48  bytes[len - 1] < 0x80
+          in callee    encoding::decode_key  src/encoding.rs:117  key > u64::from(u32::MAX)
+          in callee    encoding::decode_key  src/encoding.rs:121  key as u32 >> 3
+          in callee    encoding::decode_key  src/encoding.rs:123  tag < MIN_TAG

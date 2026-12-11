@@ -1,0 +1,16 @@
+[package]
+name = "driver_meval"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+meval = "=0.2.0"
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+panic = "unwind"
+debug = false

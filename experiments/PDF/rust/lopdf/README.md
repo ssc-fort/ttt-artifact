@@ -1,22 +1,3 @@
-# experiments/PDF/rust/lopdf — Rust PoV (lopdf 0.47.0)
+# experiments/PDF/rust/lopdf — Rust sweep PoV (lopdf 0.47.0)
 
-Rust port of the resource-exhaustion PoVs for `lopdf`, ported from the laughter-scanner study
-(`rust/harness/drivers/lopdf`). Each instance is a self-contained Cargo binary whose
-`pov/main.rs` carries `generate(n)` + `consume(data)` and an escalating runner; the target
-crate is pinned in `Cargo.toml`. No tests are ported.
-
-```
-Cargo.toml         pins lopdf 0.47.0; one [[bin]] per instance
-results/ttt-analysis.txt   the TTT finding these instances come from
-instances/
-  instances/01-chain/   chain -> stack overflow (StackOverflow analog)
-```
-
-## Run one PoV
-```
-cd experiments/PDF/rust/lopdf
-cargo run --release --bin pov-01-chain
-```
-The runner escalates the input and ends on an uncaught stack overflow / allocation abort
-(the finding) or the 60-second watchdog (`timeout reached`). Per-level output matches the
-other ecosystems' PoVs so the same capture/analysis applies.
+Uniform four-shape sweep driver for `lopdf`, from the laughter-scanner study (`rust/harness/sweep-drivers/lopdf`). Each instance is one canonical shape (depth / width / aliasing / declared-length) fed to the crate's public entry point.

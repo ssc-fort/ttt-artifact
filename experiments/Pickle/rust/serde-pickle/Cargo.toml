@@ -1,18 +1,17 @@
 [package]
-name = "pov-serde-pickle"
+name = "driver_serde_pickle"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 serde-pickle = "=1.2.0"
 
 [[bin]]
-name = "pov-01-serde"
-path = "instances/01-serde/pov/main.rs"
-
-[[bin]]
-name = "pov-02-value"
-path = "instances/02-value/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
+# keep panics unwinding (exit 101) so we can tell a panic from an abort (SO/OOM)
 panic = "unwind"
+debug = false

@@ -1,0 +1,404 @@
+crate tera
+
+TOPOLOGY: types that can contain themselves
+  value::ValueInner
+      via Array.0: std::sync::Arc<std::vec::Vec<value::Value>> -> value::Value
+      via Map.0: std::sync::Arc<std::collections::HashMap<value::key::Key<'static>, value::Value>> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: <value::ValueInner as std::clone::Clone>::clone
+  value::Value
+      via inner: value::ValueInner -> value::ValueInner
+      drop: compiler-generated, recursive
+      returned by public: args::<impl std::convert::TryFrom<value::Value> for u8>::try_from, args::<impl std::convert::TryFrom<value::Value> for u16>::try_from, args::<impl std::convert::TryFrom<value::Value> for u32>::try_from, args::<impl std::convert::TryFrom<value::Value> for u64>::try_from, args::<impl std::convert::TryFrom<value::Value> for u128>::try_from (+131 more in the json)
+  errors::Error
+      via source: std::option::Option<std::boxed::Box<(dyn std::error::Error + std::marker::Send + std::marker::Sync + 'static)>> -> errors::Error
+      drop: compiler-generated, recursive
+      returned by public: <u8 as args::ArgFromValue<'k>>::from_value, <u16 as args::ArgFromValue<'k>>::from_value, <u32 as args::ArgFromValue<'k>>::from_value, <u64 as args::ArgFromValue<'k>>::from_value, <u128 as args::ArgFromValue<'k>>::from_value (+59 more in the json)
+  vm::state::State
+      via component_parent: std::option::Option<&'tera vm::state::State<'tera>> -> vm::state::State
+      via include_parent: std::option::Option<&'tera vm::state::State<'tera>> -> vm::state::State
+      via filters: std::option::Option<&'tera std::collections::HashMap<std::borrow::Cow<'static, str>, filters::StoredFilter>> -> filters::StoredFilter
+      drop: compiler-generated, recursive
+      returned by public: vm::state::State::<'t>::new
+  filters::StoredFilter
+      via func: std::sync::Arc<(dyn for<'a, 'b, 'c> std::ops::Fn(&'a value::Value, args::Kwargs, &'b vm::state::State<'c>) -> std::result::Result<value::Value, errors::Error> + std::marker::Send + std::marker::Sync + 'static)> -> vm::state::State
+      drop: compiler-generated, recursive
+      returned by public: <filters::StoredFilter as std::clone::Clone>::clone
+  parsing::ast::BinaryOperation
+      via left: parsing::ast::Expression -> parsing::ast::Expression
+      via right: parsing::ast::Expression -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::BinaryOperation as std::clone::Clone>::clone
+  parsing::ast::UnaryOperation
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::UnaryOperation as std::clone::Clone>::clone
+  parsing::ast::FunctionCall
+      via kwargs: std::collections::BTreeMap<std::string::String, parsing::ast::Expression> -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::FunctionCall as std::clone::Clone>::clone
+  parsing::ast::FilterSection
+      via filters: std::vec::Vec<parsing::ast::Expression> -> parsing::ast::Expression
+      via body: std::vec::Vec<parsing::ast::Node> -> parsing::ast::Node
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::FilterSection as std::clone::Clone>::clone
+  parsing::ast::If
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      via body: std::vec::Vec<parsing::ast::Node> -> parsing::ast::Node
+      via false_body: std::vec::Vec<parsing::ast::Node> -> parsing::ast::Node
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::If as std::clone::Clone>::clone
+  parsing::ast::ForLoop
+      via target: parsing::ast::Expression -> parsing::ast::Expression
+      via body: std::vec::Vec<parsing::ast::Node> -> parsing::ast::Node
+      via else_body: std::vec::Vec<parsing::ast::Node> -> parsing::ast::Node
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::ForLoop as std::clone::Clone>::clone
+  parsing::ast::Block
+      via body: std::vec::Vec<parsing::ast::Node> -> parsing::ast::Node
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Block as std::clone::Clone>::clone
+  parsing::ast::BlockSet
+      via filters: std::vec::Vec<parsing::ast::Expression> -> parsing::ast::Expression
+      via body: std::vec::Vec<parsing::ast::Node> -> parsing::ast::Node
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::BlockSet as std::clone::Clone>::clone
+  parsing::ast::Set
+      via value: parsing::ast::Expression -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Set as std::clone::Clone>::clone
+  parsing::ast::Node
+      via Expression.0: parsing::ast::Expression -> parsing::ast::Expression
+      via Set.0: parsing::ast::Set -> parsing::ast::Set
+      via BlockSet.0: parsing::ast::BlockSet -> parsing::ast::BlockSet
+      via Block.0: parsing::ast::Block -> parsing::ast::Block
+      via ForLoop.0: parsing::ast::ForLoop -> parsing::ast::ForLoop
+      via If.0: parsing::ast::If -> parsing::ast::If
+      via FilterSection.0: parsing::ast::FilterSection -> parsing::ast::FilterSection
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Node as std::clone::Clone>::clone
+  parsing::ast::ComponentCall
+      via kwargs: std::vec::Vec<parsing::ast::MapEntry> -> parsing::ast::MapEntry
+      via body: std::vec::Vec<parsing::ast::Node> -> parsing::ast::Node
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::ComponentCall as std::clone::Clone>::clone
+  parsing::ast::ListComprehension
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      via target: parsing::ast::Expression -> parsing::ast::Expression
+      via condition: std::option::Option<parsing::ast::Expression> -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::ListComprehension as std::clone::Clone>::clone
+  parsing::ast::Ternary
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      via true_expr: parsing::ast::Expression -> parsing::ast::Expression
+      via false_expr: parsing::ast::Expression -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Ternary as std::clone::Clone>::clone
+  parsing::ast::Test
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      via kwargs: std::collections::BTreeMap<std::string::String, parsing::ast::Expression> -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Test as std::clone::Clone>::clone
+  parsing::ast::Filter
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      via kwargs: std::collections::BTreeMap<std::string::String, parsing::ast::Expression> -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Filter as std::clone::Clone>::clone
+  parsing::ast::Slice
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      via start: std::option::Option<parsing::ast::Expression> -> parsing::ast::Expression
+      via end: std::option::Option<parsing::ast::Expression> -> parsing::ast::Expression
+      via step: std::option::Option<parsing::ast::Expression> -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Slice as std::clone::Clone>::clone
+  parsing::ast::GetItem
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      via sub_expr: parsing::ast::Expression -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::GetItem as std::clone::Clone>::clone
+  parsing::ast::GetAttr
+      via expr: parsing::ast::Expression -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::GetAttr as std::clone::Clone>::clone
+  parsing::ast::MapEntry
+      via KeyValue.value: parsing::ast::Expression -> parsing::ast::Expression
+      via Spread.0: parsing::ast::Expression -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::MapEntry as std::clone::Clone>::clone
+  parsing::ast::Map
+      via entries: std::vec::Vec<parsing::ast::MapEntry> -> parsing::ast::MapEntry
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Map as std::clone::Clone>::clone
+  parsing::ast::ArrayEntry
+      via Item.0: parsing::ast::Expression -> parsing::ast::Expression
+      via Spread.0: parsing::ast::Expression -> parsing::ast::Expression
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::ArrayEntry as std::clone::Clone>::clone
+  parsing::ast::Array
+      via items: std::vec::Vec<parsing::ast::ArrayEntry> -> parsing::ast::ArrayEntry
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Array as std::clone::Clone>::clone
+  parsing::ast::Expression
+      via Array.0: utils::Spanned<parsing::ast::Array> -> parsing::ast::Array
+      via Map.0: utils::Spanned<parsing::ast::Map> -> parsing::ast::Map
+      via GetAttr.0: utils::Spanned<parsing::ast::GetAttr> -> parsing::ast::GetAttr
+      via GetItem.0: utils::Spanned<parsing::ast::GetItem> -> parsing::ast::GetItem
+      via Slice.0: utils::Spanned<parsing::ast::Slice> -> parsing::ast::Slice
+      via Filter.0: utils::Spanned<parsing::ast::Filter> -> parsing::ast::Filter
+      via Test.0: utils::Spanned<parsing::ast::Test> -> parsing::ast::Test
+      via Ternary.0: utils::Spanned<parsing::ast::Ternary> -> parsing::ast::Ternary
+      via ListComprehension.0: utils::Spanned<parsing::ast::ListComprehension> -> parsing::ast::ListComprehension
+      via ComponentCall.0: utils::Spanned<parsing::ast::ComponentCall> -> parsing::ast::ComponentCall
+      via FunctionCall.0: utils::Spanned<parsing::ast::FunctionCall> -> parsing::ast::FunctionCall
+      via UnaryOperation.0: utils::Spanned<parsing::ast::UnaryOperation> -> parsing::ast::UnaryOperation
+      via BinaryOperation.0: utils::Spanned<parsing::ast::BinaryOperation> -> parsing::ast::BinaryOperation
+      drop: compiler-generated, recursive
+      returned by public: <parsing::ast::Expression as std::clone::Clone>::clone
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: value::format_map passes a part of its argument to value::Value::format
+      trigger (input-taking entry): args::Kwargs::get -> <std::string::String as args::ArgFromValue<'k>>::from_value -> <value::Value as std::fmt::Display>::fmt -> value::Value::format -> value::format_map
+      value::format_map  (src/value/mod.rs:34-58)
+          recurses at  src/value/mod.rs:54  value.format(f)
+          condition    src/value/mod.rs:42  idx > 0
+      value::Value::format  (src/value/mod.rs:476-541)
+          recurses at  src/value/mod.rs:492  elem.format(f)
+          recurses at  src/value/mod.rs:497  format_map(v, f)
+          condition    src/value/mod.rs:486  idx > 0
+  #2 [A: child-passing traversal]
+      evidence: value::Value::serialize_inner passes a part of its argument to <value::ser::SerializeSeq as serde::ser::SerializeSeq>::serialize_element
+      trigger (input-taking entry): <value::ser::MapKeySerializer as serde::Serializer>::serialize_newtype_struct
+      <value::ser::MapKeySerializer as serde::Serializer>::serialize_newtype_struct  (src/value/ser.rs:432-438)
+          recurses at  src/value/ser.rs:437  value.serialize(self)
+      <value::ser::ValueSerializer as serde::Serializer>::serialize_newtype_struct  (src/value/ser.rs:153-164)
+          recurses at  src/value/ser.rs:163  value.serialize(self)
+      value::ser::serialize_value  (src/value/ser.rs:28-39)
+          recurses at  src/value/ser.rs:33  value.serialize_inner(serializer)
+          recurses at  src/value/ser.rs:36  serializer.serialize_newtype_struct(VALUE_PASSTHROUGH_NAME, &ValueBody(value))
+      <value::Value as serde::Serialize>::serialize  (src/value/mod.rs:1062-1067)
+          recurses at  src/value/mod.rs:1066  ser::serialize_value(self, serializer)
+      <value::ser::SerializeSeq as serde::ser::SerializeSeq>::serialize_element  (src/value/ser.rs:248-251)
+          recurses at  src/value/ser.rs:249  value.serialize(ValueSerializer)
+      value::Value::serialize_inner  (src/value/mod.rs:1072-1101)
+          recurses at  src/value/mod.rs:1089  seq.serialize_element(val)
+          recurses at  src/value/mod.rs:1096  m.serialize_entry(key, val)
+      <value::ser::ValueBody<'_> as serde::Serialize>::serialize  (src/value/ser.rs:45-47)
+          recurses at  src/value/ser.rs:46  self.0.serialize_inner(serializer)
+  #3 [A: child-passing traversal]
+      evidence: parsing::compiler::Compiler::compile_block passes a part of its argument to parsing::compiler::Compiler::compile_node
+      trigger (input-taking entry): tera::Tera::render_str_to -> template::Template::new -> parsing::compiler::Compiler::compile -> parsing::compiler::Compiler::compile_node -> parsing::compiler::Compiler::compile_block
+      parsing::compiler::Compiler::compile_block  (src/parsing/compiler.rs:421-441)
+          recurses at  src/parsing/compiler.rs:430  self.compile_node(node)
+      parsing::compiler::Compiler::compile_node  (src/parsing/compiler.rs:463-640)
+          recurses at  src/parsing/compiler.rs:596  self.compile_expr(i.expr)
+          recurses at  src/parsing/compiler.rs:532  self.compile_expr(forloop.target)
+          recurses at  src/parsing/compiler.rs:529  self.compile_block(b)
+          recurses at  src/parsing/compiler.rs:473  self.compile_expr(s.value)
+          recurses at  src/parsing/compiler.rs:469  self.compile_expr(expr)
+          recurses at  src/parsing/compiler.rs:490  self.compile_node(node)
+          recurses at  src/parsing/compiler.rs:498  self.compile_kwargs(filter.kwargs)
+          recurses at  src/parsing/compiler.rs:549  self.compile_node(node)
+          recurses at  src/parsing/compiler.rs:582  self.compile_node(node)
+          recurses at  src/parsing/compiler.rs:602  self.compile_node(node)
+          recurses at  src/parsing/compiler.rs:611  self.compile_node(node)
+          recurses at  src/parsing/compiler.rs:620  self.compile_node(node)
+          recurses at  src/parsing/compiler.rs:628  self.compile_kwargs(filter.kwargs)
+      parsing::compiler::Compiler::compile_map_entries  (src/parsing/compiler.rs:74-110)
+          recurses at  src/parsing/compiler.rs:90  self.compile_expr(expr)
+          recurses at  src/parsing/compiler.rs:86  self.compile_expr(value)
+          recurses at  src/parsing/compiler.rs:105  self.compile_expr(value)
+      parsing::compiler::Compiler::compile_expr  (src/parsing/compiler.rs:112-419)
+          recurses at  src/parsing/compiler.rs:120  self.compile_map_entries(map.entries, Some(span))
+          recurses at  src/parsing/compiler.rs:139  self.compile_expr(expr)
+          recurses at  src/parsing/compiler.rs:135  self.compile_expr(expr)
+          recurses at  src/parsing/compiler.rs:151  self.compile_expr(expr)
+          recurses at  src/parsing/compiler.rs:177  self.compile_expr(attr.expr)
+          recurses at  src/parsing/compiler.rs:187  self.compile_expr(item.expr)
+          recurses at  src/parsing/compiler.rs:188  self.compile_expr(item.sub_expr)
+          recurses at  src/parsing/compiler.rs:197  self.compile_expr(slice.expr)
+          recurses at  src/parsing/compiler.rs:199  self.compile_expr(start)
+          recurses at  src/parsing/compiler.rs:205  self.compile_expr(end)
+          recurses at  src/parsing/compiler.rs:211  self.compile_expr(step)
+          recurses at  src/parsing/compiler.rs:224  self.compile_expr(filter.expr)
+          recurses at  src/parsing/compiler.rs:225  self.compile_kwargs(filter.kwargs)
+          recurses at  src/parsing/compiler.rs:235  self.compile_expr(test.expr)
+          recurses at  src/parsing/compiler.rs:236  self.compile_kwargs(test.kwargs)
+          recurses at  src/parsing/compiler.rs:245  self.compile_expr(ternary.expr)
+          recurses at  src/parsing/compiler.rs:248  self.compile_expr(ternary.true_expr)
+          recurses at  src/parsing/compiler.rs:252  self.compile_expr(ternary.false_expr)
+          recurses at  src/parsing/compiler.rs:260  self.compile_expr(list_comp.target)
+          recurses at  src/parsing/compiler.rs:277  self.compile_expr(c)
+          recurses at  src/parsing/compiler.rs:282  self.compile_expr(list_comp.expr)
+          recurses at  src/parsing/compiler.rs:315  self.compile_node(node)
+          recurses at  src/parsing/compiler.rs:320  self.compile_map_entries(component_call.kwargs, None)
+          recurses at  src/parsing/compiler.rs:336  self.compile_kwargs(func.kwargs)
+          recurses at  src/parsing/compiler.rs:346  self.compile_expr(op.expr)
+          recurses at  src/parsing/compiler.rs:373  self.compile_expr(op.left)
+          recurses at  src/parsing/compiler.rs:388  self.compile_expr(op.right)
+          recurses at  src/parsing/compiler.rs:414  self.compile_expr(op.left)
+          recurses at  src/parsing/compiler.rs:415  self.compile_expr(op.right)
+      parsing::compiler::Compiler::compile_kwargs  (src/parsing/compiler.rs:61-72)
+          recurses at  src/parsing/compiler.rs:69  self.compile_expr(value)
+  #4 [A: child-passing traversal]
+      evidence: vm::state::State::<'t>::get_value passes a part of its argument to vm::state::State::<'t>::get_value
+      trigger (input-taking entry): vm::state::State::<'t>::get -> vm::state::State::<'t>::get_value
+      vm::state::State::<'t>::get_value  (src/vm/state.rs:115-144)
+          recurses at  src/vm/state.rs:127  parent.get_value(name)
+  #5 [A: child-passing traversal]
+      evidence: vm::state::State::<'t>::get_implicit_value passes a part of its argument to vm::state::State::<'t>::get_implicit_value
+      trigger (input-taking entry): tera::Tera::render_component_to -> tera::Tera::inner_render_component -> tera::Tera::inner_render_component::{closure#3} -> vm::state::State::<'t>::get_implicit_value
+      vm::state::State::<'t>::get_implicit_value  (src/vm/state.rs:148-158)
+          recurses at  src/vm/state.rs:155  parent.get_implicit_value(name)
+  #6 [A: child-passing traversal]
+      evidence: vm::interpreter::VirtualMachine::<'tera>::render_include passes a part of its argument to vm::interpreter::VirtualMachine::<'tera>::interpret
+      trigger (input-taking entry): tera::Tera::render_to -> vm::interpreter::VirtualMachine::<'tera>::render_to -> vm::interpreter::VirtualMachine::<'tera>::interpret -> vm::interpreter::VirtualMachine::<'tera>::render_include
+      vm::interpreter::VirtualMachine::<'tera>::render_include  (src/vm/interpreter.rs:1001-1029)
+          recurses at  src/vm/interpreter.rs:1027  vm.interpret(&mut include_state, output)
+      vm::interpreter::VirtualMachine::<'tera>::render_component_to  (src/vm/interpreter.rs:976-999)
+          recurses at  src/vm/interpreter.rs:998  vm.interpret(&mut state, output)
+          condition    src/vm/interpreter.rs:984  depth > MAX_COMPONENT_RECURSION_DEPTH
+      vm::interpreter::VirtualMachine::<'tera>::render_component  (src/vm/interpreter.rs:965-974)
+          recurses at  src/vm/interpreter.rs:972  self.render_component_to(chunk, context, parent, &mut output)
+      vm::interpreter::VirtualMachine::<'tera>::interpret  (src/vm/interpreter.rs:54-872)
+          recurses at  src/vm/interpreter.rs:370  self.render_include(name, state, output)
+          recurses at  src/vm/interpreter.rs:374  self.render_include(name, state, &mut buf)
+          recurses at  src/vm/interpreter.rs:502  self.interpret(state, &mut super_output)
+          recurses at  src/vm/interpreter.rs:558  component!(name, current_ip, true, false)
+          recurses at  src/vm/interpreter.rs:561  component!(name, current_ip, false, true)
+          recurses at  src/vm/interpreter.rs:564  component!(name, current_ip, true, true)
+          recurses at  src/vm/interpreter.rs:567  component!(name, current_ip, false, false)
+          recurses at  src/vm/interpreter.rs:588  self.interpret(state, &mut buf)
+          recurses at  src/vm/interpreter.rs:592  self.interpret(state, output)
+          condition    src/vm/interpreter.rs:491  level + 1 >= lineage.len()
+          condition    src/vm/interpreter.rs:792  num_attrs > 0
+          condition    src/vm/interpreter.rs:811  k + 1 < num_attrs
+          condition    src/vm/interpreter.rs:846  num_attrs > 0
+          in callee    value::number::add  src/value/number.rs:141  math!(add, checked_add, +)
+          in callee    value::number::sub  src/value/number.rs:142  math!(sub, checked_sub, -)
+          in callee    value::number::mul  src/value/number.rs:143  math!(mul, checked_mul, *)
+          in callee    value::number::rem  src/value/number.rs:158  a.checked_rem_euclid(b)
+          in callee    value::number::floor_div  src/value/number.rs:201  a.checked_div_euclid(b)
+          in callee    value::number::pow  src/value/number.rs:221  b < 0
+          in callee    value::number::pow  src/value/number.rs:234  a.checked_pow(exp)
+          in callee    value::number::negate  src/value/number.rs:257  f.checked_neg()
+          (+1 more callee conditions in the json)
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): args::Kwargs::get -> <u8 as args::ArgFromValue<'k>>::from_value -> args::int_from_value -> args::<impl std::convert::TryFrom<value::Value> for isize>::try_from
+      args::<impl std::convert::TryFrom<value::Value> for isize>::try_from  (src/args.rs:110-112)
+          recurses at  src/args.rs:135  impl_for_int!(isize)
+      args::<impl std::convert::TryFrom<value::Value> for i128>::try_from  (src/args.rs:110-112)
+          recurses at  src/args.rs:134  impl_for_int!(i128)
+      args::<impl std::convert::TryFrom<value::Value> for i64>::try_from  (src/args.rs:110-112)
+          recurses at  src/args.rs:133  impl_for_int!(i64)
+      args::<impl std::convert::TryFrom<value::Value> for i32>::try_from  (src/args.rs:110-112)
+          recurses at  src/args.rs:132  impl_for_int!(i32)
+      args::<impl std::convert::TryFrom<value::Value> for i16>::try_from  (src/args.rs:110-112)
+          recurses at  src/args.rs:131  impl_for_int!(i16)
+      args::<impl std::convert::TryFrom<value::Value> for i8>::try_from  (src/args.rs:110-112)
+          recurses at  src/args.rs:130  impl_for_int!(i8)
+      args::<impl std::convert::TryFrom<value::Value> for usize>::try_from  (src/args.rs:110-112)
+          recurses at  src/args.rs:129  impl_for_int!(usize)
+      args::<impl std::convert::TryFrom<value::Value> for u128>::try_from  (src/args.rs:110-112)
+          recurses at  src/args.rs:128  impl_for_int!(u128)
+      (+5 more functions in the json)
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): tera::Tera::render_str_to -> template::Template::new -> parsing::parser::Parser::<'a>::parse -> parsing::parser::Parser::<'a>::parse_until -> parsing::parser::Parser::<'a>::parse_until_inner -> parsing::parser::Parser::<'a>::parse_tag -> parsing::parser::Parser::<'a>::parse_component_with_body -> parsing::parser::Parser::<'a>::parse_component_attributes
+      parsing::parser::Parser::<'a>::parse_component_attributes  (src/parsing/parser.rs:454-535)
+          recurses at  src/parsing/parser.rs:486  self.parse_expression(0)
+          recurses at  src/parsing/parser.rs:525  self.parse_expression(0)
+      parsing::parser::Parser::<'a>::parse_inline_component_call  (src/parsing/parser.rs:957-1013)
+          recurses at  src/parsing/parser.rs:964  self.parse_component_attributes()
+      parsing::parser::Parser::<'a>::parse_list_comprehension  (src/parsing/parser.rs:1072-1138)
+          recurses at  src/parsing/parser.rs:1108  self.inner_parse_expression(TERNARY_L_BP + 1)
+          recurses at  src/parsing/parser.rs:1112  self.inner_parse_expression(TERNARY_L_BP + 1)
+      parsing::parser::Parser::<'a>::parse_array  (src/parsing/parser.rs:649-705)
+          recurses at  src/parsing/parser.rs:678  self.inner_parse_expression(0)
+          recurses at  src/parsing/parser.rs:684  self.inner_parse_expression(0)
+          recurses at  src/parsing/parser.rs:688  self.parse_list_comprehension(expr, span)
+          condition    src/parsing/parser.rs:652  self.array_dimension > MAX_DIMENSION_ARRAY
+      parsing::parser::Parser::<'a>::parse_map  (src/parsing/parser.rs:577-647)
+          recurses at  src/parsing/parser.rs:599  self.inner_parse_expression(0)
+          recurses at  src/parsing/parser.rs:623  self.inner_parse_expression(0)
+      parsing::parser::Parser::<'a>::parse_test  (src/parsing/parser.rs:557-575)
+          recurses at  src/parsing/parser.rs:563  self.parse_kwargs()
+      parsing::parser::Parser::<'a>::parse_filter  (src/parsing/parser.rs:537-555)
+          recurses at  src/parsing/parser.rs:543  self.parse_kwargs()
+      parsing::parser::Parser::<'a>::parse_kwargs  (src/parsing/parser.rs:401-438)
+          recurses at  src/parsing/parser.rs:431  self.parse_expression(0)
+      (+5 more functions in the json)
+          in callee    parsing::parser::Parser::<'a>::bump_expression_complexity  src/parsing/parser.rs:709  self.expression_complexity > MAX_EXPRESSION_COMPLEXITY
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): tera::Tera::render_str_to -> template::Template::new -> parsing::parser::Parser::<'a>::parse -> parsing::parser::Parser::<'a>::parse_until -> parsing::parser::Parser::<'a>::parse_until_inner -> parsing::parser::Parser::<'a>::parse_tag -> parsing::parser::Parser::<'a>::parse_set
+      parsing::parser::Parser::<'a>::parse_set  (src/parsing/parser.rs:1516-1574)
+          recurses at  src/parsing/parser.rs:1555  self.parse_until(|tok| matches!(tok, Token::Ident("endset")))
+      parsing::parser::Parser::<'a>::parse_component_definition  (src/parsing/parser.rs:1251-1514)
+          recurses at  src/parsing/parser.rs:1500  self.parse_until(|tok| matches!(tok, Token::Ident("endcomponent")))
+      parsing::parser::Parser::<'a>::parse_if  (src/parsing/parser.rs:1192-1236)
+          recurses at  src/parsing/parser.rs:1197  self.parse_until(|tok| { matches!( tok, Token::Ident("endif") | Token::Ident("else") | Token::Ident("elif") ) })
+          recurses at  src/parsing/parser.rs:1207  self.parse_if()
+          recurses at  src/parsing/parser.rs:1212  self.parse_until(|tok| matches!(tok, Token::Ident("endif")))
+      parsing::parser::Parser::<'a>::parse_for_loop  (src/parsing/parser.rs:1140-1190)
+          recurses at  src/parsing/parser.rs:1172  self.parse_until(|tok| matches!(tok, Token::Ident("endfor") | Token::Ident("else")))
+          recurses at  src/parsing/parser.rs:1178  self.parse_until(|tok| matches!(tok, Token::Ident("endfor")))
+      parsing::parser::Parser::<'a>::parse_tag  (src/parsing/parser.rs:1578-1767)
+          recurses at  src/parsing/parser.rs:1677  self.parse_for_loop()
+          recurses at  src/parsing/parser.rs:1681  self.parse_if()
+          recurses at  src/parsing/parser.rs:1712  self.parse_component_definition()
+          recurses at  src/parsing/parser.rs:1582  self.parse_set(tag_token == Token::Ident("set_global"))
+          recurses at  src/parsing/parser.rs:1659  self.parse_until(|tok| matches!(tok, Token::Ident("endblock")))
+          recurses at  src/parsing/parser.rs:1706  self.parse_until(|tok| matches!(tok, Token::Ident("endfilter")))
+          recurses at  src/parsing/parser.rs:1752  self.parse_component_with_body()
+      parsing::parser::Parser::<'a>::parse_until_inner  (src/parsing/parser.rs:1793-1863)
+          recurses at  src/parsing/parser.rs:1846  self.parse_tag(is_first_non_ws)
+      parsing::parser::Parser::<'a>::parse_until  (src/parsing/parser.rs:1769-1782)
+          recurses at  src/parsing/parser.rs:1779  self.parse_until_inner(end_check_fn)
+          condition    src/parsing/parser.rs:1772  self.nesting_depth > MAX_RECURSION_DEPTH
+      parsing::parser::Parser::<'a>::parse_component_with_body  (src/parsing/parser.rs:1015-1066)
+          recurses at  src/parsing/parser.rs:1033  self.parse_until(|tok| matches!(tok, Token::ClosingTagStart))
+          in callee    parsing::parser::Parser::<'a>::parse_array  src/parsing/parser.rs:652  self.array_dimension > MAX_DIMENSION_ARRAY
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): tera::Tera::add_raw_templates -> tera::Tera::add_raw_templates::{closure#0} -> tera::Tera::finalize_templates -> template::check_include_cycles -> template::check_include_cycles::walk
+      template::check_include_cycles::walk  (src/template.rs:152-178)
+          recurses at  src/template.rs:173  walk(tera, &tera.templates[resolved], stack, visited)
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): tera::Tera::add_raw_templates -> tera::Tera::add_raw_templates::{closure#0} -> tera::Tera::finalize_templates -> template::find_parents
+      template::find_parents  (src/template.rs:184-209)
+          recurses at  src/template.rs:200  find_parents(tera, start, parent, parents)
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <value::de::ValueDeserializer as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <value::de::ValueDeserializer as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/value/de.rs:100-109)
+          recurses at  src/value/de.rs:108  visitor.visit_newtype_struct(self)
+      <value::de::ValueDeserializer as serde::Deserializer<'de>>::deserialize_option  (src/value/de.rs:49-57)
+          recurses at  src/value/de.rs:55  visitor.visit_some(self)
+  #13 [A: child-passing traversal]
+      evidence: <parsing::ast::ListComprehension as std::fmt::Display>::fmt passes a part of its argument to <parsing::ast::Expression as std::fmt::Display>::fmt
+      trigger (public entry): <parsing::ast::ListComprehension as std::fmt::Display>::fmt
+      <parsing::ast::ListComprehension as std::fmt::Display>::fmt  (src/parsing/ast.rs:900-913)
+          recurses at  src/parsing/ast.rs:908  format!(" if {condition}")
+          recurses at  src/parsing/ast.rs:912  write!(f, "[{} for {names} in {}{cond}]", self.expr, self.target)
+      <parsing::ast::GetItem as std::fmt::Display>::fmt  (src/parsing/ast.rs:571-577)
+          recurses at  src/parsing/ast.rs:573  write!(f, "{}?[{}]", self.expr, self.sub_expr)
+          recurses at  src/parsing/ast.rs:575  write!(f, "{}[{}]", self.expr, self.sub_expr)
+      <parsing::ast::Slice as std::fmt::Display>::fmt  (src/parsing/ast.rs:543-559)
+          recurses at  src/parsing/ast.rs:545  write!(f, "{}?[", self.expr)
+          recurses at  src/parsing/ast.rs:547  write!(f, "{}[", self.expr)
+          recurses at  src/parsing/ast.rs:550  write!(f, "{}", expr)
+          recurses at  src/parsing/ast.rs:553  write!(f, ":{}", expr)
+          recurses at  src/parsing/ast.rs:556  write!(f, ":{}", expr)
+      <parsing::ast::GetAttr as std::fmt::Display>::fmt  (src/parsing/ast.rs:523-529)
+          recurses at  src/parsing/ast.rs:525  write!(f, "{}?.{}", self.expr, self.name)
+          recurses at  src/parsing/ast.rs:527  write!(f, "{}.{}", self.expr, self.name)
+      <parsing::ast::Ternary as std::fmt::Display>::fmt  (src/parsing/ast.rs:493-499)
+          recurses at  src/parsing/ast.rs:494  write!( f, "{} if {} else {}", self.true_expr, self.expr, self.false_expr )
+      <parsing::ast::FunctionCall as std::fmt::Display>::fmt  (src/parsing/ast.rs:469-482)
+          recurses at  src/parsing/ast.rs:476  write!(f, "{}={}", k, self.kwargs[*k])
+          recurses at  src/parsing/ast.rs:478  write!(f, "{}={}, ", k, self.kwargs[*k])
+      <parsing::ast::Node as std::fmt::Debug>::fmt  (src/parsing/ast.rs:932-948)
+          recurses at  src/parsing/ast.rs:937  fmt::Debug::fmt(s, f)
+      <parsing::ast::ComponentCall as std::fmt::Display>::fmt  (src/parsing/ast.rs:433-459)
+          recurses at  src/parsing/ast.rs:438  write!(f, "{entry}")
+          recurses at  src/parsing/ast.rs:440  write!(f, "{entry}, ")
+          recurses at  src/parsing/ast.rs:451  write!(f, "{:?}", node)
+      (+10 more functions in the json)
+          in callee    value::format_map  src/value/mod.rs:42  idx > 0

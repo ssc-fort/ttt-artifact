@@ -1,0 +1,19 @@
+[package]
+name = "driver_serde_cbor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+serde_cbor = "=0.11.2"
+# needed to name the IgnoredAny target type in the load entry
+serde = "1"
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+# keep panics unwinding (exit 101) so we can tell a panic from an abort (SO/OOM)
+panic = "unwind"
+debug = false

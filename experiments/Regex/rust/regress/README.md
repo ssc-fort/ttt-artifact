@@ -1,22 +1,3 @@
-# experiments/Regex/rust/regress — Rust PoV (regress 0.12.0)
+# experiments/Regex/rust/regress — Rust sweep PoV (regress 0.12.0)
 
-Rust port of the resource-exhaustion PoVs for `regress`, ported from the laughter-scanner study
-(`rust/harness/drivers/regress`). Each instance is a self-contained Cargo binary whose
-`pov/main.rs` carries `generate(n)` + `consume(data)` and an escalating runner; the target
-crate is pinned in `Cargo.toml`. No tests are ported.
-
-```
-Cargo.toml         pins regress 0.12.0; one [[bin]] per instance
-results/ttt-analysis.txt   the TTT finding these instances come from
-instances/
-  instances/01-alt/   alt -> stack overflow (StackOverflow analog)
-```
-
-## Run one PoV
-```
-cd experiments/Regex/rust/regress
-cargo run --release --bin pov-01-alt
-```
-The runner escalates the input and ends on an uncaught stack overflow / allocation abort
-(the finding) or the 60-second watchdog (`timeout reached`). Per-level output matches the
-other ecosystems' PoVs so the same capture/analysis applies.
+Uniform four-shape sweep driver for `regress`, from the laughter-scanner study (`rust/harness/sweep-drivers/regress`). Each instance is one canonical shape (depth / width / aliasing / declared-length) fed to the crate's public entry point.

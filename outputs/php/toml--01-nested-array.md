@@ -1,20 +1,18 @@
 # toml — 01-nested-array
 
 - **pov**: `TOML/php/toml/instances/01-nested-array/pov`
-- **timestamp**: 2026-11-25T19:43:02+13:00
+- **timestamp**: 2026-12-11T20:44:52+13:00
 - **result**: out-of-memory
 - **depth at failure**: n ≈ 131,072 (nesting depth / element count), 262,149-byte input — reached over 17 doubling steps (n = 1, 2, 4, …)
-- **basis**: out-of-memory — the run's stderr matched PHP's `Allowed memory size of 134217728 bytes exhausted` fatal (memory_limit = 128M), exit 255
-- **runner**: php (laughter-scanner sandboxed run; bwrap no-net + ro-fs, memory_limit=128M, 64 MiB input cap, 60 s watchdog)
+- **basis**: out-of-memory — PHP fatal 'Allowed memory size of 134217728 bytes exhausted' (memory_limit=128M, exit 255)
+- **runner**: php (laughter-scanner sweep run; bwrap no-net + ro-fs, 128M memory_limit, 64 MiB input cap, 60 s watchdog; uniform four-shape sweep)
 
-*`n` is the attack parameter (nesting depth / element count); the harness doubles it each step, so the step count is log₂(n), not the depth. Per-level timings were not persisted by the study's runner.*
+*`n` is the attack parameter; the harness doubles it each step, so the step count is log₂(n). Per-level timings were not persisted.*
 
 ## trace
 
 ```
-captured stderr tail (last lines only; the PHP fatal error line precedes these,
-so this is the stack-trace footer that followed it — see **basis** above):
-Stack trace:
+captured stderr tail (PHP fatal / stack-trace footer):
 #0 /home/elliott/laughter-scanner/php/harness/drivers/toml/vendor/yosymfony/toml/src/Parser.php(389): Yosymfony\Toml\Parser->matchNext()
 #1 {main}
 ```

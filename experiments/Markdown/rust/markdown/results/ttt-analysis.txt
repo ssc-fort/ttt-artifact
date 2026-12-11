@@ -1,0 +1,137 @@
+crate markdown
+
+TOPOLOGY: types that can contain themselves
+  mdast::Paragraph
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Paragraph as core::clone::Clone>::clone
+  mdast::ListItem
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::ListItem as core::clone::Clone>::clone
+  mdast::TableCell
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::TableCell as core::clone::Clone>::clone
+  mdast::TableRow
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::TableRow as core::clone::Clone>::clone
+  mdast::Table
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Table as core::clone::Clone>::clone
+  mdast::Heading
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Heading as core::clone::Clone>::clone
+  mdast::Strong
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Strong as core::clone::Clone>::clone
+  mdast::LinkReference
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::LinkReference as core::clone::Clone>::clone
+  mdast::Link
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Link as core::clone::Clone>::clone
+  mdast::MdxJsxTextElement
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::MdxJsxTextElement as core::clone::Clone>::clone
+  mdast::Emphasis
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Emphasis as core::clone::Clone>::clone
+  mdast::Delete
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Delete as core::clone::Clone>::clone
+  mdast::List
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::List as core::clone::Clone>::clone
+  mdast::MdxJsxFlowElement
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::MdxJsxFlowElement as core::clone::Clone>::clone
+  mdast::FootnoteDefinition
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::FootnoteDefinition as core::clone::Clone>::clone
+  mdast::Blockquote
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Blockquote as core::clone::Clone>::clone
+  mdast::Root
+      via children: alloc::vec::Vec<mdast::Node> -> mdast::Node
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Root as core::clone::Clone>::clone
+  mdast::Node
+      via Root.0: mdast::Root -> mdast::Root
+      via Blockquote.0: mdast::Blockquote -> mdast::Blockquote
+      via FootnoteDefinition.0: mdast::FootnoteDefinition -> mdast::FootnoteDefinition
+      via MdxJsxFlowElement.0: mdast::MdxJsxFlowElement -> mdast::MdxJsxFlowElement
+      via List.0: mdast::List -> mdast::List
+      via Delete.0: mdast::Delete -> mdast::Delete
+      via Emphasis.0: mdast::Emphasis -> mdast::Emphasis
+      via MdxJsxTextElement.0: mdast::MdxJsxTextElement -> mdast::MdxJsxTextElement
+      via Link.0: mdast::Link -> mdast::Link
+      via LinkReference.0: mdast::LinkReference -> mdast::LinkReference
+      via Strong.0: mdast::Strong -> mdast::Strong
+      via Heading.0: mdast::Heading -> mdast::Heading
+      via Table.0: mdast::Table -> mdast::Table
+      via TableRow.0: mdast::TableRow -> mdast::TableRow
+      via TableCell.0: mdast::TableCell -> mdast::TableCell
+      via ListItem.0: mdast::ListItem -> mdast::ListItem
+      via Paragraph.0: mdast::Paragraph -> mdast::Paragraph
+      drop: compiler-generated, recursive
+      returned by public: <mdast::Node as core::clone::Clone>::clone, mdast::Node::children, mdast::Node::children_mut, to_mdast
+  tokenizer::Tokenizer
+      via tokenize_state: tokenizer::TokenizeState<'a> -> tokenizer::TokenizeState
+      drop: compiler-generated, recursive
+  tokenizer::TokenizeState
+      via document_child: core::option::Option<alloc::boxed::Box<tokenizer::Tokenizer<'a>>> -> tokenizer::Tokenizer
+      drop: compiler-generated, recursive
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: tokenizer::Tokenizer::<'a>::move_one passes a part of its argument to tokenizer::Tokenizer::<'a>::account_for_potential_skip
+      trigger (input-taking entry): to_html_with_options -> parser::parse -> tokenizer::Tokenizer::<'a>::push -> tokenizer::push_impl -> tokenizer::Tokenizer::<'a>::move_to
+      tokenizer::Tokenizer::<'a>::move_to  (src/tokenizer.rs:498-503)
+          recurses at  src/tokenizer.rs:501  self.move_one()
+          condition    src/tokenizer.rs:500  self.point.index < to_index
+          condition    src/tokenizer.rs:500  self.point.vs < to_vs
+      tokenizer::Tokenizer::<'a>::account_for_potential_skip  (src/tokenizer.rs:430-436)
+          recurses at  src/tokenizer.rs:434  self.move_to(self.column_start[at])
+      tokenizer::Tokenizer::<'a>::move_one  (src/tokenizer.rs:461-495)
+          recurses at  src/tokenizer.rs:486  self.account_for_potential_skip()
+          condition    src/tokenizer.rs:480  self.point.line - self.first_line + 1 > self.column_start.len()
+          in callee    tokenizer::byte_action  src/tokenizer.rs:786  point.index < bytes.len()
+          in callee    tokenizer::byte_action  src/tokenizer.rs:791  point.index < bytes.len() - 1
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): to_html_with_options -> parser::parse -> tokenizer::Tokenizer::<'a>::flush -> resolve::call
+      resolve::call  (src/resolve.rs:66-81)
+          recurses at  src/resolve.rs:74  construct::content::resolve(tokenizer)
+      tokenizer::Tokenizer::<'a>::flush  (src/tokenizer.rs:629-658)
+          recurses at  src/tokenizer.rs:647  call_resolve(self, resolvers[index])
+          condition    src/tokenizer.rs:646  index < resolvers.len()
+      subtokenize::subtokenize  (src/subtokenize.rs:78-184)
+          recurses at  src/subtokenize.rs:167  tokenizer.flush(state, true)
+          condition    src/subtokenize.rs:92  index < events.len()
+          condition    src/subtokenize.rs:122  index > 2
+      construct::content::resolve  (src/construct/content.rs:114-189)
+          recurses at  src/construct/content.rs:182  subtokenize( &mut tokenizer.events, tokenizer.parse_state, Some(&Content::Content), )
+          condition    src/construct/content.rs:117  index < tokenizer.events.len()
+          condition    src/construct/content.rs:137  enter_index < tokenizer.events.len()
+          in callee    construct::attention::resolve  src/construct/attention.rs:160  close < sequences.len()
+          in callee    construct::attention::resolve  src/construct/attention.rs:169  open > 0
+          in callee    construct::attention::resolve  src/construct/attention.rs:196  sequence_close.size > 2
+          in callee    construct::attention::resolve  src/construct/attention.rs:216  index < sequences.len()
+          in callee    construct::gfm_table::resolve  src/construct/gfm_table.rs:782  index < tokenizer.events.len()
+          in callee    construct::heading_atx::resolve  src/construct/heading_atx.rs:224  index < tokenizer.events.len()
+          in callee    construct::heading_setext::resolve  src/construct/heading_setext.rs:189  enter < tokenizer.events.len()
+          in callee    construct::heading_setext::resolve  src/construct/heading_setext.rs:224  exit + 3 < tokenizer.events.len()
+          (+20 more callee conditions in the json)

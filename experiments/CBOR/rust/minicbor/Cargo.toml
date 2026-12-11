@@ -1,0 +1,20 @@
+[package]
+name = "driver_minicbor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+# `std` implies `alloc`, which is required by the full Decoder::skip() (the
+# non-alloc skip refuses indefinite items nested in arrays/maps). No serde:
+# minicbor has its own Decode trait, so the permissive load is a raw skip().
+minicbor = { version = "=2.3.1", features = ["std"] }
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+# keep panics unwinding (exit 101) so we can tell a panic from an abort (SO/OOM)
+panic = "unwind"
+debug = false

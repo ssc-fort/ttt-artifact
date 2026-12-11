@@ -1,0 +1,41 @@
+crate onig
+
+TOPOLOGY: types that can contain themselves
+  flags::RegexOptions
+      via 0: <flags::RegexOptions as bitflags::__private::PublicFlags>::Internal -> flags::RegexOptions
+      drop: compiler-generated, recursive
+      returned by public: <flags::RegexOptions as std::clone::Clone>::clone, <flags::RegexOptions as bitflags::Flags>::from_bits_retain, flags::_::InternalBitFlags::iter, flags::_::InternalBitFlags::iter_names, flags::_::<impl flags::RegexOptions>::empty (+20 more in the json)
+  flags::SearchOptions
+      via 0: <flags::SearchOptions as bitflags::__private::PublicFlags>::Internal -> flags::SearchOptions
+      drop: compiler-generated, recursive
+      returned by public: <flags::SearchOptions as std::clone::Clone>::clone, <flags::SearchOptions as bitflags::Flags>::from_bits_retain, flags::_::InternalBitFlags::iter, flags::_::InternalBitFlags::iter_names, flags::_::<impl flags::SearchOptions>::empty (+19 more in the json)
+  flags::SyntaxOperator
+      via 0: <flags::SyntaxOperator as bitflags::__private::PublicFlags>::Internal -> flags::SyntaxOperator
+      drop: compiler-generated, recursive
+      returned by public: <flags::SyntaxOperator as std::clone::Clone>::clone, <flags::SyntaxOperator as bitflags::Flags>::from_bits_retain, flags::_::InternalBitFlags::iter, flags::_::InternalBitFlags::iter_names, flags::_::<impl flags::SyntaxOperator>::empty (+20 more in the json)
+  flags::SyntaxBehavior
+      via 0: <flags::SyntaxBehavior as bitflags::__private::PublicFlags>::Internal -> flags::SyntaxBehavior
+      drop: compiler-generated, recursive
+      returned by public: <flags::SyntaxBehavior as std::clone::Clone>::clone, <flags::SyntaxBehavior as bitflags::Flags>::from_bits_retain, flags::_::InternalBitFlags::iter, flags::_::InternalBitFlags::iter_names, flags::_::<impl flags::SyntaxBehavior>::empty (+20 more in the json)
+  flags::TraverseCallbackAt
+      via 0: <flags::TraverseCallbackAt as bitflags::__private::PublicFlags>::Internal -> flags::TraverseCallbackAt
+      drop: compiler-generated, recursive
+      returned by public: <flags::TraverseCallbackAt as std::clone::Clone>::clone, <flags::TraverseCallbackAt as bitflags::Flags>::from_bits_retain, flags::_::InternalBitFlags::iter, flags::_::InternalBitFlags::iter_names, flags::_::<impl flags::TraverseCallbackAt>::empty (+19 more in the json)
+  flags::MetaCharType
+      via 0: <flags::MetaCharType as bitflags::__private::PublicFlags>::Internal -> flags::MetaCharType
+      drop: compiler-generated, recursive
+      returned by public: <flags::MetaCharType as std::clone::Clone>::clone, <flags::MetaCharType as bitflags::Flags>::from_bits_retain, flags::_::InternalBitFlags::iter, flags::_::InternalBitFlags::iter_names, flags::_::<impl flags::MetaCharType>::empty (+19 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <flags::_::InternalBitFlags as std::iter::Extend<flags::_::InternalBitFlags>>::extend -> <find::FindMatches<'r, 't> as std::iter::Iterator>::next
+      <find::FindMatches<'r, 't> as std::iter::Iterator>::next  (src/find.rs:367-396)
+          recurses at  src/find.rs:389  self.next()
+          condition    src/find.rs:368  self.last_end > self.text.len()
+          in callee    region::Region::pos  src/region.rs:110  pos >= self.len()
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <flags::_::InternalBitFlags as std::iter::Extend<flags::_::InternalBitFlags>>::extend -> <find::FindCaptures<'r, 't> as std::iter::Iterator>::next
+      <find::FindCaptures<'r, 't> as std::iter::Iterator>::next  (src/find.rs:418-451)
+          recurses at  src/find.rs:441  self.next()
+          condition    src/find.rs:419  self.last_end > self.text.len()
+          in callee    region::Region::pos  src/region.rs:110  pos >= self.len()

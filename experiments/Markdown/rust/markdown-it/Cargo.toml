@@ -1,14 +1,16 @@
 [package]
-name = "pov-markdown-it"
+name = "driver_markdown_it"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 markdown-it = "=0.6.1"
 
 [[bin]]
-name = "pov-01-blockquote"
-path = "instances/01-blockquote/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
 panic = "unwind"
+debug = false

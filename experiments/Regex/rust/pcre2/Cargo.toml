@@ -1,0 +1,16 @@
+[package]
+name = "driver_pcre2"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+pcre2 = "=0.2.11"
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+panic = "unwind"
+debug = false

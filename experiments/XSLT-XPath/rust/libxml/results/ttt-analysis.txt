@@ -1,0 +1,172 @@
+crate libxml
+
+TOPOLOGY: types that can contain themselves
+  bindings::_IO_FILE
+      via _chain: *mut bindings::_IO_FILE -> bindings::_IO_FILE
+      via _freeres_list: *mut bindings::_IO_FILE -> bindings::_IO_FILE
+      via _prevchain: *mut *mut bindings::_IO_FILE -> bindings::_IO_FILE
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_IO_FILE as std::clone::Clone>::clone
+  bindings::_xmlEnumeration
+      via next: *mut bindings::_xmlEnumeration -> bindings::_xmlEnumeration
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlEnumeration as std::clone::Clone>::clone
+  bindings::_xmlID
+      via next: *mut bindings::_xmlID -> bindings::_xmlID
+      via attr: *mut bindings::_xmlAttr -> bindings::_xmlAttr
+      via doc: *mut bindings::_xmlDoc -> bindings::_xmlDoc
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlID as std::clone::Clone>::clone
+  bindings::_xmlAttr
+      via children: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via last: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via parent: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via next: *mut bindings::_xmlAttr -> bindings::_xmlAttr
+      via prev: *mut bindings::_xmlAttr -> bindings::_xmlAttr
+      via doc: *mut bindings::_xmlDoc -> bindings::_xmlDoc
+      via ns: *mut bindings::_xmlNs -> bindings::_xmlNs
+      via id: *mut bindings::_xmlID -> bindings::_xmlID
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlAttr as std::clone::Clone>::clone
+  bindings::_xmlNs
+      via next: *mut bindings::_xmlNs -> bindings::_xmlNs
+      via context: *mut bindings::_xmlDoc -> bindings::_xmlDoc
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlNs as std::clone::Clone>::clone, tree::namespace::Namespace::ns_ptr, tree::namespace::Namespace::ns_ptr_mut
+  bindings::_xmlDtd
+      via children: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via last: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via parent: *mut bindings::_xmlDoc -> bindings::_xmlDoc
+      via next: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via prev: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via doc: *mut bindings::_xmlDoc -> bindings::_xmlDoc
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlDtd as std::clone::Clone>::clone
+  bindings::_xmlDoc
+      via children: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via last: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via parent: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via next: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via prev: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via doc: *mut bindings::_xmlDoc -> bindings::_xmlDoc
+      via intSubset: *mut bindings::_xmlDtd -> bindings::_xmlDtd
+      via extSubset: *mut bindings::_xmlDtd -> bindings::_xmlDtd
+      via oldNs: *mut bindings::_xmlNs -> bindings::_xmlNs
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlDoc as std::clone::Clone>::clone, tree::document::Document::doc_ptr
+  bindings::_xmlNode
+      via children: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via last: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via parent: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via next: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via prev: *mut bindings::_xmlNode -> bindings::_xmlNode
+      via doc: *mut bindings::_xmlDoc -> bindings::_xmlDoc
+      via ns: *mut bindings::_xmlNs -> bindings::_xmlNs
+      via properties: *mut bindings::_xmlAttr -> bindings::_xmlAttr
+      via nsDef: *mut bindings::_xmlNs -> bindings::_xmlNs
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlNode as std::clone::Clone>::clone, tree::node::Node::node_ptr, tree::node::Node::node_ptr_mut, readonly::tree::RoNode::node_ptr
+  bindings::_xmlAttribute
+      via nexth: *mut bindings::_xmlAttribute -> bindings::_xmlAttribute
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlAttribute as std::clone::Clone>::clone
+  bindings::_xmlElementContent
+      via c1: *mut bindings::_xmlElementContent -> bindings::_xmlElementContent
+      via c2: *mut bindings::_xmlElementContent -> bindings::_xmlElementContent
+      via parent: *mut bindings::_xmlElementContent -> bindings::_xmlElementContent
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlElementContent as std::clone::Clone>::clone
+  bindings::_xmlRef
+      via next: *mut bindings::_xmlRef -> bindings::_xmlRef
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlRef as std::clone::Clone>::clone
+  bindings::_xmlDOMWrapCtxt
+      via getNsForNodeFunc: std::option::Option<unsafe extern "C" fn(*mut bindings::_xmlDOMWrapCtxt, *mut bindings::_xmlNode, *const u8, *const u8) -> *mut bindings::_xmlNs> -> bindings::_xmlDOMWrapCtxt
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlDOMWrapCtxt as std::clone::Clone>::clone
+  bindings::_xmlEntity
+      via nexte: *mut bindings::_xmlEntity -> bindings::_xmlEntity
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlEntity as std::clone::Clone>::clone
+  bindings::_xmlXPathAxis
+      via func: std::option::Option<unsafe extern "C" fn(*mut bindings::_xmlXPathParserContext, *mut bindings::_xmlXPathObject) -> *mut bindings::_xmlXPathObject> -> bindings::_xmlXPathParserContext
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlXPathAxis as std::clone::Clone>::clone
+  bindings::_xmlXPathContext
+      via axis: *mut bindings::_xmlXPathAxis -> bindings::_xmlXPathAxis
+      via funcLookupFunc: std::option::Option<unsafe extern "C" fn(*mut libc::c_void, *const u8, *const u8) -> std::option::Option<unsafe extern "C" fn(*mut bindings::_xmlXPathParserContext, i32)>> -> bindings::_xmlXPathParserContext
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlXPathContext as std::clone::Clone>::clone, xpath::Context::as_ptr
+  bindings::_xmlXPathParserContext
+      via context: *mut bindings::_xmlXPathContext -> bindings::_xmlXPathContext
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlXPathParserContext as std::clone::Clone>::clone
+  bindings::_xmlSchemaAnnot
+      via next: *mut bindings::_xmlSchemaAnnot -> bindings::_xmlSchemaAnnot
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaAnnot as std::clone::Clone>::clone
+  bindings::_xmlSchemaFacet
+      via next: *mut bindings::_xmlSchemaFacet -> bindings::_xmlSchemaFacet
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaFacet as std::clone::Clone>::clone
+  bindings::_xmlSchemaWildcardNs
+      via next: *mut bindings::_xmlSchemaWildcardNs -> bindings::_xmlSchemaWildcardNs
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaWildcardNs as std::clone::Clone>::clone
+  bindings::_xmlSchemaFacetLink
+      via next: *mut bindings::_xmlSchemaFacetLink -> bindings::_xmlSchemaFacetLink
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaFacetLink as std::clone::Clone>::clone
+  bindings::_xmlSchemaTypeLink
+      via next: *mut bindings::_xmlSchemaTypeLink -> bindings::_xmlSchemaTypeLink
+      via type_: *mut bindings::_xmlSchemaType -> bindings::_xmlSchemaType
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaTypeLink as std::clone::Clone>::clone
+  bindings::_xmlSchemaAttributeLink
+      via next: *mut bindings::_xmlSchemaAttributeLink -> bindings::_xmlSchemaAttributeLink
+      via attr: *mut bindings::_xmlSchemaAttribute -> bindings::_xmlSchemaAttribute
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaAttributeLink as std::clone::Clone>::clone
+  bindings::_xmlSchemaType
+      via next: *mut bindings::_xmlSchemaType -> bindings::_xmlSchemaType
+      via subtypes: *mut bindings::_xmlSchemaType -> bindings::_xmlSchemaType
+      via attributes: *mut bindings::_xmlSchemaAttribute -> bindings::_xmlSchemaAttribute
+      via baseType: *mut bindings::_xmlSchemaType -> bindings::_xmlSchemaType
+      via redef: *mut bindings::_xmlSchemaType -> bindings::_xmlSchemaType
+      via attributeUses: *mut *mut bindings::_xmlSchemaAttributeLink -> bindings::_xmlSchemaAttributeLink
+      via memberTypes: *mut bindings::_xmlSchemaTypeLink -> bindings::_xmlSchemaTypeLink
+      via contentTypeDef: *mut bindings::_xmlSchemaType -> bindings::_xmlSchemaType
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaType as std::clone::Clone>::clone
+  bindings::_xmlSchemaAttribute
+      via next: *mut bindings::_xmlSchemaAttribute -> bindings::_xmlSchemaAttribute
+      via base: *mut bindings::_xmlSchemaType -> bindings::_xmlSchemaType
+      via subtypes: *mut bindings::_xmlSchemaType -> bindings::_xmlSchemaType
+      via refDecl: *mut bindings::_xmlSchemaAttribute -> bindings::_xmlSchemaAttribute
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaAttribute as std::clone::Clone>::clone
+  bindings::_xmlSchemaAttributeGroup
+      via refItem: *mut bindings::_xmlSchemaAttributeGroup -> bindings::_xmlSchemaAttributeGroup
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaAttributeGroup as std::clone::Clone>::clone
+  bindings::_xmlSchemaElement
+      via refDecl: *mut bindings::_xmlSchemaElement -> bindings::_xmlSchemaElement
+      drop: compiler-generated, recursive
+      returned by public: <bindings::_xmlSchemaElement as std::clone::Clone>::clone
+  tree::node::_Node
+      via document: std::rc::Weak<std::cell::RefCell<tree::document::_Document>> -> tree::document::_Document
+      drop: custom Drop impl (check whether it is iterative)
+  tree::node::Node
+      via 0: std::rc::Rc<std::cell::RefCell<tree::node::_Node>> -> tree::node::_Node
+      drop: compiler-generated, recursive
+      returned by public: tree::document::Document::get_root_element, tree::document::Document::node_from_readonly, tree::document::Document::import_node, tree::document::Document::create_processing_instruction, tree::document::Document::as_node (+33 more in the json)
+  tree::document::_Document
+      via nodes: std::collections::HashMap<*mut bindings::_xmlNode, tree::node::Node, tree::document::BuildNodePtrHasher> -> tree::node::Node
+      drop: custom Drop impl (check whether it is iterative)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: c_helpers::xmlNodeRecursivelyRemoveNs passes a part of its argument to c_helpers::xmlNodeRecursivelyRemoveNs
+      trigger (public entry): tree::node::Node::recursively_remove_namespaces -> c_helpers::xmlNodeRecursivelyRemoveNs
+      c_helpers::xmlNodeRecursivelyRemoveNs  (src/c_helpers.rs:14-47)
+          recurses at  src/c_helpers.rs:24  xmlNodeRecursivelyRemoveNs(child)

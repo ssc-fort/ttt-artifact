@@ -1,0 +1,181 @@
+crate toml_edit
+
+TOPOLOGY: types that can contain themselves
+  array_of_tables::ArrayOfTables
+      via values: std::vec::Vec<item::Item> -> item::Item
+      drop: compiler-generated, recursive
+      returned by public: <array_of_tables::ArrayOfTables as std::clone::Clone>::clone, <array_of_tables::ArrayOfTables as std::default::Default>::default, array_of_tables::ArrayOfTables::new, <array_of_tables::ArrayOfTables as std::iter::FromIterator<table::Table>>::from_iter, <array_of_tables::ArrayOfTables as std::iter::IntoIterator>::into_iter (+4 more in the json)
+  table::Table
+      via items: indexmap::IndexMap<key::Key, item::Item> -> item::Item
+      drop: compiler-generated, recursive
+      returned by public: array_of_tables::ArrayOfTables::iter, array_of_tables::ArrayOfTables::iter_mut, array_of_tables::ArrayOfTables::get, array_of_tables::ArrayOfTables::get_mut, array_of_tables::ArrayOfTables::replace (+16 more in the json)
+  inline_table::InlineTable
+      via items: indexmap::IndexMap<key::Key, item::Item> -> item::Item
+      drop: compiler-generated, recursive
+      returned by public: <inline_table::InlineTable as std::default::Default>::default, <inline_table::InlineTable as std::clone::Clone>::clone, inline_table::InlineTable::new, <inline_table::InlineTable as std::iter::FromIterator<(K, V)>>::from_iter, <inline_table::InlineTable as std::iter::IntoIterator>::into_iter (+6 more in the json)
+  value::Value
+      via Array.0: array::Array -> array::Array
+      via InlineTable.0: inline_table::InlineTable -> inline_table::InlineTable
+      drop: compiler-generated, recursive
+      returned by public: array::Array::iter, array::Array::iter_mut, array::Array::get, array::Array::get_mut, array::Array::replace (+45 more in the json)
+  item::Item
+      via Value.0: value::Value -> value::Value
+      via Table.0: table::Table -> table::Table
+      via ArrayOfTables.0: array_of_tables::ArrayOfTables -> array_of_tables::ArrayOfTables
+      drop: compiler-generated, recursive
+      returned by public: document::Document::<S>::as_item, document::Document::<S>::into_item, document::Document::<S>::iter, document::DocumentMut::as_item, document::DocumentMut::as_item_mut (+68 more in the json)
+  array::Array
+      via values: std::vec::Vec<item::Item> -> item::Item
+      drop: compiler-generated, recursive
+      returned by public: <array::Array as std::default::Default>::default, <array::Array as std::clone::Clone>::clone, array::Array::new, <array::Array as std::iter::FromIterator<V>>::from_iter, <array::Array as std::iter::IntoIterator>::into_iter (+6 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: inline_table::InlineTable::despan passes a part of its argument to item::Item::despan
+      trigger (input-taking entry): <value::Value as std::str::FromStr>::from_str -> value::Value::despan -> inline_table::InlineTable::despan
+      inline_table::InlineTable::despan  (src/inline_table.rs:245-254)
+          recurses at  src/inline_table.rs:252  value.despan(input)
+      value::Value::despan  (src/value.rs:225-235)
+          recurses at  src/value.rs:233  t.despan(input)
+          recurses at  src/value.rs:232  a.despan(input)
+      table::Table::despan  (src/table.rs:293-301)
+          recurses at  src/table.rs:299  value.despan(input)
+      array_of_tables::ArrayOfTables::despan  (src/array_of_tables.rs:42-47)
+          recurses at  src/array_of_tables.rs:45  value.despan(input)
+      item::Item::despan  (src/item.rs:336-343)
+          recurses at  src/item.rs:341  v.despan(input)
+          recurses at  src/item.rs:340  v.despan(input)
+          recurses at  src/item.rs:339  v.despan(input)
+      array::Array::despan  (src/array.rs:96-103)
+          recurses at  src/array.rs:101  value.despan(input)
+  #2 [A: child-passing traversal]
+      evidence: table::Table::into_inline_table passes a part of its argument to item::Item::make_value
+      trigger (input-taking entry): inline_table::InlineTable::entry -> item::Item::into_value -> table::Table::into_inline_table
+      table::Table::into_inline_table  (src/table.rs:52-59)
+          recurses at  src/table.rs:54  value.make_value()
+      item::Item::make_value  (src/item.rs:145-149)
+          recurses at  src/item.rs:147  other.into_value()
+      array_of_tables::ArrayOfTables::into_array  (src/array_of_tables.rs:26-33)
+          recurses at  src/array_of_tables.rs:28  value.make_value()
+      item::Item::into_value  (src/item.rs:130-143)
+          recurses at  src/item.rs:139  v.into_array()
+          recurses at  src/item.rs:135  v.into_inline_table()
+  #3 [A: child-passing traversal]
+      evidence: <item::Item as std::clone::Clone>::clone passes a part of its argument to <value::Value as std::clone::Clone>::clone
+      trigger (input-taking entry): <repr::Formatted<T> as std::clone::Clone>::clone
+      <repr::Formatted<T> as std::clone::Clone>::clone  (src/repr.rs:8-8)
+          recurses at  src/repr.rs:8  Clone
+      <value::Value as std::clone::Clone>::clone  (src/value.rs:12-12)
+          recurses at  src/value.rs:12  Clone
+      <item::Item as std::clone::Clone>::clone  (src/item.rs:348-355)
+          recurses at  src/item.rs:351  v.clone()
+      <document::DocumentMut as std::clone::Clone>::clone  (src/document.rs:132-132)
+          recurses at  src/document.rs:132  Clone
+  #4 [A: child-passing traversal]
+      evidence: inline_table::InlineTable::sort_values_by_internal passes a part of its argument to inline_table::InlineTable::sort_values_by_internal
+      trigger (input-taking entry): inline_table::InlineTable::sort_values_by -> inline_table::InlineTable::sort_values_by_internal
+      inline_table::InlineTable::sort_values_by_internal  (src/inline_table.rs:150-173)
+          recurses at  src/inline_table.rs:168  table.sort_values_by_internal(compare)
+  #5 [A: child-passing traversal]
+      evidence: table::Table::sort_values_by_internal passes a part of its argument to table::Table::sort_values_by_internal
+      trigger (input-taking entry): table::Table::sort_values_by -> table::Table::sort_values_by_internal
+      table::Table::sort_values_by_internal  (src/table.rs:186-205)
+          recurses at  src/table.rs:200  table.sort_values_by_internal(compare)
+  #6 [A: child-passing traversal]
+      evidence: visit::visit_array passes a part of its argument to visit::Visit::visit_value
+      trigger (input-taking entry): visit::visit_array
+      visit::visit_array  (src/visit.rs:192-199)
+          recurses at  src/visit.rs:197  v.visit_value(value)
+      visit::Visit::visit_array  (src/visit.rs:110-112)
+          recurses at  src/visit.rs:111  visit_array(self, node)
+      visit::visit_inline_table  (src/visit.rs:169-174)
+          recurses at  src/visit.rs:173  v.visit_table_like(node)
+      visit::Visit::visit_inline_table  (src/visit.rs:98-100)
+          recurses at  src/visit.rs:99  visit_inline_table(self, node)
+      visit::visit_value  (src/visit.rs:210-223)
+          recurses at  src/visit.rs:221  v.visit_inline_table(table)
+          recurses at  src/visit.rs:220  v.visit_array(array)
+      visit::Visit::visit_value  (src/visit.rs:118-120)
+          recurses at  src/visit.rs:119  visit_value(self, node)
+      visit::visit_array_of_tables  (src/visit.rs:201-208)
+          recurses at  src/visit.rs:206  v.visit_table(table)
+      visit::Visit::visit_array_of_tables  (src/visit.rs:114-116)
+          recurses at  src/visit.rs:115  visit_array_of_tables(self, node)
+      (+8 more functions in the json)
+  #7 [A: child-passing traversal]
+      evidence: visit_mut::visit_array_mut passes a part of its argument to visit_mut::VisitMut::visit_value_mut
+      trigger (input-taking entry): visit_mut::visit_array_mut
+      visit_mut::visit_array_mut  (src/visit_mut.rs:209-216)
+          recurses at  src/visit_mut.rs:214  v.visit_value_mut(value)
+      visit_mut::VisitMut::visit_array_mut  (src/visit_mut.rs:127-129)
+          recurses at  src/visit_mut.rs:128  visit_array_mut(self, node)
+      visit_mut::visit_inline_table_mut  (src/visit_mut.rs:186-191)
+          recurses at  src/visit_mut.rs:190  v.visit_table_like_mut(node)
+      visit_mut::VisitMut::visit_inline_table_mut  (src/visit_mut.rs:113-115)
+          recurses at  src/visit_mut.rs:114  visit_inline_table_mut(self, node)
+      visit_mut::visit_value_mut  (src/visit_mut.rs:227-240)
+          recurses at  src/visit_mut.rs:238  v.visit_inline_table_mut(table)
+          recurses at  src/visit_mut.rs:237  v.visit_array_mut(array)
+      visit_mut::VisitMut::visit_value_mut  (src/visit_mut.rs:135-137)
+          recurses at  src/visit_mut.rs:136  visit_value_mut(self, node)
+      visit_mut::visit_array_of_tables_mut  (src/visit_mut.rs:218-225)
+          recurses at  src/visit_mut.rs:223  v.visit_table_mut(table)
+      visit_mut::VisitMut::visit_array_of_tables_mut  (src/visit_mut.rs:131-133)
+          recurses at  src/visit_mut.rs:132  visit_array_of_tables_mut(self, node)
+      (+8 more functions in the json)
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <value::Value as std::str::FromStr>::from_str -> parser::parse_value -> parser::value::value -> parser::inline_table::on_inline_table
+      parser::inline_table::on_inline_table  (src/parser/inline_table.rs:16-91)
+          recurses at  src/parser/inline_table.rs:65  on_array(event, input, source, errors)
+          recurses at  src/parser/inline_table.rs:61  on_inline_table(event, input, source, errors)
+      parser::array::on_array  (src/parser/array.rs:14-84)
+          recurses at  src/parser/array.rs:58  on_array(event, input, source, errors)
+          recurses at  src/parser/array.rs:54  on_inline_table(event, input, source, errors)
+          in callee    parser::key::on_key  src/parser/key.rs:67  super::LIMIT <= result_path.len() as u32
+  #9 [A: child-passing traversal]
+      evidence: table::Table::append_all_values passes a part of its argument to table::Table::append_all_values
+      trigger (public entry): inline_table::InlineTable::get_values -> inline_table::InlineTable::append_values -> table::Table::append_all_values
+      table::Table::append_all_values  (src/table.rs:110-136)
+          recurses at  src/table.rs:119  table.append_all_values(path, values)
+          recurses at  src/table.rs:124  table.append_values(path, values)
+      inline_table::InlineTable::append_values  (src/inline_table.rs:65-86)
+          recurses at  src/inline_table.rs:80  table.append_all_values(path, values)
+          recurses at  src/inline_table.rs:74  table.append_values(path, values)
+  #10 [A: child-passing traversal]
+      evidence: encode::encode_table passes a part of its argument to encode::encode_value
+      trigger (public entry): <inline_table::InlineTable as std::fmt::Display>::fmt -> encode::encode_table
+      encode::encode_table  (src/encode.rs:121-159)
+          recurses at  src/encode.rs:148  encode_value(value, buf, input, inner_decor)
+      encode::encode_value  (src/encode.rs:161-176)
+          recurses at  src/encode.rs:174  encode_table(table, buf, input, default_decor)
+          recurses at  src/encode.rs:173  encode_array(array, buf, input, default_decor)
+      encode::encode_array  (src/encode.rs:90-119)
+          recurses at  src/encode.rs:108  encode_value(elem, buf, input, inner_decor)
+  #11 [A: child-passing traversal]
+      evidence: encode::visit_nested_tables passes a part of its argument to encode::visit_nested_tables
+      trigger (public entry): encode::<impl std::fmt::Display for document::DocumentMut>::fmt -> encode::visit_nested_tables
+      encode::visit_nested_tables  (src/encode.rs:205-236)
+          recurses at  src/encode.rs:222  visit_nested_tables(t, path, false, callback)
+          recurses at  src/encode.rs:228  visit_nested_tables(t, path, true, callback)
+  #12 [A: child-passing traversal]
+      evidence: table::Table::append_values passes a part of its argument to table::Table::append_values
+      trigger (public entry): table::Table::get_values -> table::Table::append_values
+      table::Table::append_values  (src/table.rs:78-104)
+          recurses at  src/table.rs:87  table.append_values(path, values)
+  #13 [A: child-passing traversal]
+      evidence: inline_table::InlineTable::sort_values passes a part of its argument to inline_table::InlineTable::sort_values
+      trigger (public entry): inline_table::InlineTable::sort_values
+      inline_table::InlineTable::sort_values  (src/inline_table.rs:120-131)
+          recurses at  src/inline_table.rs:126  table.sort_values()
+  #14 [A: child-passing traversal]
+      evidence: item::Item::make_item passes a part of its argument to item::Item::into_array_of_tables
+      trigger (public entry): item::Item::into_array_of_tables -> item::Item::make_item
+      item::Item::make_item  (src/item.rs:186-197)
+          recurses at  src/item.rs:192  other.into_array_of_tables()
+      item::Item::into_array_of_tables  (src/item.rs:165-184)
+          recurses at  src/item.rs:175  value.make_item()
+  #15 [A: child-passing traversal]
+      evidence: table::Table::sort_values passes a part of its argument to table::Table::sort_values
+      trigger (public entry): table::Table::sort_values
+      table::Table::sort_values  (src/table.rs:153-164)
+          recurses at  src/table.rs:159  table.sort_values()

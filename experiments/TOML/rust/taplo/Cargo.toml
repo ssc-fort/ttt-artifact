@@ -1,22 +1,16 @@
 [package]
-name = "pov-taplo"
+name = "driver_taplo"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 taplo = "=0.14.0"
 
 [[bin]]
-name = "pov-01-arr"
-path = "instances/01-arr/pov/main.rs"
-
-[[bin]]
-name = "pov-02-format"
-path = "instances/02-format/pov/main.rs"
-
-[[bin]]
-name = "pov-03-tbl"
-path = "instances/03-tbl/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
 panic = "unwind"
+debug = false

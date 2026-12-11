@@ -1,0 +1,71 @@
+crate ciborium
+
+TOPOLOGY: types that can contain themselves
+  value::Value
+      via Tag.1: std::boxed::Box<value::Value> -> value::Value
+      via Array.0: std::vec::Vec<value::Value> -> value::Value
+      via Map.0: std::vec::Vec<(value::Value, value::Value)> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: value::canonical::<impl std::convert::From<value::canonical::CanonicalValue> for value::Value>::from, value::de::<impl serde::Deserialize<'de> for value::Value>::deserialize, <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_any, <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_bool, <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_f32 (+87 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_seq passes a part of its argument to <value::de::Visitor as serde::de::Visitor<'de>>::visit_seq
+      trigger (input-taking entry): <value::de::Visitor as serde::de::Visitor<'de>>::visit_some
+      <value::de::Visitor as serde::de::Visitor<'de>>::visit_some  (src/value/de.rs:94-99)
+          recurses at  src/value/de.rs:98  deserializer.deserialize_any(self)
+      <value::de::Visitor as serde::de::Visitor<'de>>::visit_newtype_struct  (src/value/de.rs:107-112)
+          recurses at  src/value/de.rs:111  deserializer.deserialize_any(self)
+      <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_enum::{closure#1}  (src/de/mod.rs:591-594)
+          recurses at  src/de/mod.rs:593  visitor.visit_enum(access)
+      <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_enum::{closure#0}  (src/de/mod.rs:577-580)
+          recurses at  src/de/mod.rs:579  visitor.visit_enum(access)
+      <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_enum  (src/de/mod.rs:562-596)
+      <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de/mod.rs:553-559)
+          recurses at  src/de/mod.rs:558  visitor.visit_newtype_struct(self)
+      <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_ignored_any  (src/de/mod.rs:512-517)
+          recurses at  src/de/mod.rs:516  self.deserialize_any(visitor)
+      <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_tuple_struct  (src/de/mod.rs:475-482)
+          recurses at  src/de/mod.rs:481  self.deserialize_seq(visitor)
+      (+23 more functions in the json)
+          in callee    <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_char  src/de/mod.rs:302  len <= 4
+          in callee    <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_str  src/de/mod.rs:327  len <= self.scratch.len()
+          in callee    <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_identifier  src/de/mod.rs:502  len <= self.scratch.len()
+          in callee    <&'a mut de::Deserializer<'b, R> as serde::Deserializer<'de>>::deserialize_identifier  src/de/mod.rs:494  len <= self.scratch.len()
+          in callee    <de::BytesAccess<R> as serde::de::SeqAccess<'de>>::next_element_seed  src/de/mod.rs:742  self.0 < self.1.len()
+          in callee    <tag::TagAccess<D> as serde::de::SeqAccess<'de>>::next_element_seed  src/tag.rs:195  self.state < 2
+  #2 [A: child-passing traversal]
+      evidence: value::ser::<impl serde::Serialize for value::Value>::serialize passes a part of its argument to <ser::CollectionSerializer<'a, W> as serde::ser::SerializeTupleVariant>::serialize_field
+      trigger (input-taking entry): <value::ser::Serializer<value::ser::Named<std::vec::Vec<value::Value>>> as serde::ser::SerializeTupleVariant>::serialize_field
+      <value::ser::Serializer<value::ser::Named<std::vec::Vec<value::Value>>> as serde::ser::SerializeTupleVariant>::serialize_field  (src/value/ser.rs:330-345)
+          recurses at  src/value/ser.rs:341  Value::serialized(value)
+          recurses at  src/value/ser.rs:338  Value::serialized(value)
+          recurses at  src/value/ser.rs:333  value.serialize(crate::tag::Serializer)
+      value::ser::<impl value::Value>::serialized  (src/value/ser.rs:435-437)
+          recurses at  src/value/ser.rs:436  value.serialize(Serializer(()))
+      <value::ser::Serializer<std::vec::Vec<value::Value>> as serde::ser::SerializeSeq>::serialize_element  (src/value/ser.rs:282-285)
+          recurses at  src/value/ser.rs:283  Value::serialized(&value)
+      <ser::CollectionSerializer<'a, W> as serde::ser::SerializeTupleVariant>::serialize_field  (src/ser/mod.rs:406-419)
+          recurses at  src/ser/mod.rs:411  value.serialize(&mut *self.encoder)
+          recurses at  src/ser/mod.rs:415  value.serialize(crate::tag::Serializer)
+      <ser::CollectionSerializer<'a, W> as serde::ser::SerializeSeq>::serialize_element  (src/ser/mod.rs:352-357)
+          recurses at  src/ser/mod.rs:356  value.serialize(&mut *self.encoder)
+      value::ser::<impl serde::Serialize for value::Value>::serialize  (src/value/ser.rs:11-80)
+          recurses at  src/value/ser.rs:20  acc.serialize_field(t)
+          recurses at  src/value/ser.rs:21  acc.serialize_field(v)
+          recurses at  src/value/ser.rs:64  map.serialize_element(v)
+          recurses at  src/value/ser.rs:74  map.serialize_entry(k, v)
+      <value::canonical::CanonicalValue as serde::Serialize>::serialize  (src/value/canonical.rs:90-95)
+          recurses at  src/value/canonical.rs:94  self.0.serialize(serializer)
+  #3 [A: child-passing traversal]
+      evidence: <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_enum passes a part of its argument to <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_enum
+      trigger (input-taking entry): <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_enum
+      <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_enum  (src/value/de.rs:478-501)
+          recurses at  src/value/de.rs:496  Deserializer(v.as_ref()).deserialize_enum(name, variants, visitor)
+  #4 [A: child-passing traversal]
+      evidence: <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_option passes a part of its argument to <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_option
+      trigger (input-taking entry): <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/value/de.rs:469-475)
+          recurses at  src/value/de.rs:474  visitor.visit_newtype_struct(self)
+      <value::de::Deserializer<&'a value::Value> as serde::Deserializer<'de>>::deserialize_option  (src/value/de.rs:444-449)
+          recurses at  src/value/de.rs:447  visitor.visit_some(Self(x))

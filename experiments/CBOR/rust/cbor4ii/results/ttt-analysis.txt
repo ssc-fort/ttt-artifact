@@ -1,0 +1,30 @@
+crate cbor4ii
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <core::dec::IgnoredAny as core::dec::Decode<'de>>::decode
+      <core::dec::IgnoredAny as core::dec::Decode<'de>>::decode  (src/core/dec.rs:854-922)
+          recurses at  src/core/dec.rs:883  IgnoredAny::decode(reader)
+          recurses at  src/core/dec.rs:886  IgnoredAny::decode(reader)
+          recurses at  src/core/dec.rs:893  IgnoredAny::decode(reader)
+          recurses at  src/core/dec.rs:896  IgnoredAny::decode(reader)
+          recurses at  src/core/dec.rs:903  IgnoredAny::decode(reader)
+          in callee    core::dec::TypeNum::new  src/core/dec.rs:181  major << 5
+          in callee    core::dec::TypeNum::decode_u64  src/core/dec.rs:235  (1 << (x-0x17-1))
+          in callee    core::dec::if_major  src/core/dec.rs:938  byte >> 5
+          in callee    <core::utils::SliceReader<'de> as core::dec::Read<'de>>::step_in  src/core/utils.rs:75  self.limit.checked_sub(1)
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <i128 as core::enc::Encode>::encode
+      <i128 as core::enc::Encode>::encode  (src/core/enc.rs:136-152)
+          recurses at  src/core/enc.rs:140  x.encode(writer)
+          recurses at  src/core/enc.rs:149  types::Tag(3, bytes).encode(writer)
+      <core::types::Tag<T> as core::enc::Encode>::encode  (src/core/enc.rs:304-307)
+          recurses at  src/core/enc.rs:306  self.1.encode(writer)
+          condition    src/core/enc.rs:305  major::TAG << 5
+      <u128 as core::enc::Encode>::encode  (src/core/enc.rs:121-131)
+          recurses at  src/core/enc.rs:128  types::Tag(2, bytes).encode(writer)
+          condition    src/core/enc.rs:124  major::UNSIGNED << 5
+          in callee    <core::types::Simple as core::enc::Encode>::encode  src/core/enc.rs:313  major::SIMPLE << 5

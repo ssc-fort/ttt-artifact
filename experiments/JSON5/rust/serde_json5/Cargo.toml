@@ -1,19 +1,17 @@
 [package]
-name = "pov-serde_json5"
+name = "driver_serde_json5"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 serde_json5 = "=0.2.1"
 serde_json = "1"
 
 [[bin]]
-name = "pov-01-arr"
-path = "instances/01-arr/pov/main.rs"
-
-[[bin]]
-name = "pov-02-obj"
-path = "instances/02-obj/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
 panic = "unwind"
+debug = false

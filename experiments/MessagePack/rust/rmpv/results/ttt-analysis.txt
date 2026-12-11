@@ -1,0 +1,75 @@
+crate rmpv
+
+TOPOLOGY: types that can contain themselves
+  Value
+      via Array.0: std::vec::Vec<Value> -> Value
+      via Map.0: std::vec::Vec<(Value, Value)> -> Value
+      drop: compiler-generated, recursive
+      returned by public: decode::value::read_value, decode::value::read_value_with_max_depth, <Value as std::clone::Clone>::clone, Value::as_array, Value::as_map (+35 more in the json)
+  ValueRef
+      via Array.0: std::vec::Vec<ValueRef<'a>> -> ValueRef
+      via Map.0: std::vec::Vec<(ValueRef<'a>, ValueRef<'a>)> -> ValueRef
+      drop: compiler-generated, recursive
+      returned by public: decode::value_ref::read_value_ref, decode::value_ref::read_value_ref_with_max_depth, Value::as_ref, <ValueRef<'a> as std::clone::Clone>::clone, ValueRef::<'_>::index (+26 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: encode::value::write_value passes a part of its argument to encode::value::write_value
+      trigger (input-taking entry): encode::value::write_value
+      encode::value::write_value  (src/encode/value.rs:17-68)
+          recurses at  src/encode/value.rs:51  write_value(wr, v)
+          recurses at  src/encode/value.rs:57  write_value(wr, key)
+          recurses at  src/encode/value.rs:58  write_value(wr, val)
+  #2 [A: child-passing traversal]
+      evidence: encode::value_ref::write_value_ref passes a part of its argument to encode::value_ref::write_value_ref
+      trigger (input-taking entry): encode::value_ref::write_value_ref
+      encode::value_ref::write_value_ref  (src/encode/value_ref.rs:29-80)
+          recurses at  src/encode/value_ref.rs:63  write_value_ref(wr, v)
+          recurses at  src/encode/value_ref.rs:69  write_value_ref(wr, key)
+          recurses at  src/encode/value_ref.rs:70  write_value_ref(wr, val)
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): decode::value::read_value -> decode::value::read_value_inner -> decode::value::read_map_data
+      decode::value::read_map_data  (src/decode/value.rs:28-41)
+          recurses at  src/decode/value.rs:36  read_value_inner(rd, depth)
+          condition    src/decode/value.rs:35  len > 0
+      decode::value::read_value_inner  (src/decode/value.rs:83-207)
+          recurses at  src/decode/value.rs:135  read_map_data(rd, len as usize, depth)
+          recurses at  src/decode/value.rs:121  read_array_data(rd, len as usize, depth)
+          recurses at  src/decode/value.rs:126  read_array_data(rd, len as usize, depth)
+          recurses at  src/decode/value.rs:131  read_array_data(rd, len as usize, depth)
+          recurses at  src/decode/value.rs:140  read_map_data(rd, len as usize, depth)
+          recurses at  src/decode/value.rs:145  read_map_data(rd, len as usize, depth)
+      decode::value::read_array_data  (src/decode/value.rs:13-26)
+          recurses at  src/decode/value.rs:21  read_value_inner(rd, depth)
+          condition    src/decode/value.rs:20  len > 0
+          in callee    decode::decrement_depth  src/decode/mod.rs:29  depth.checked_sub(1)
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): decode::value_ref::read_value_ref -> decode::value_ref::read_value_ref_inner -> decode::value_ref::read_map_data
+      decode::value_ref::read_map_data  (src/decode/value_ref.rs:70-87)
+          recurses at  src/decode/value_ref.rs:80  read_value_ref_inner(rd, depth)
+          recurses at  src/decode/value_ref.rs:81  read_value_ref_inner(rd, depth)
+          condition    src/decode/value_ref.rs:78  len > 0
+      decode::value_ref::read_value_ref_inner  (src/decode/value_ref.rs:133-262)
+          recurses at  src/decode/value_ref.rs:205  read_map_data(rd, len as usize, depth)
+          recurses at  src/decode/value_ref.rs:191  read_array_data(rd, len as usize, depth)
+          recurses at  src/decode/value_ref.rs:196  read_array_data(rd, len as usize, depth)
+          recurses at  src/decode/value_ref.rs:201  read_array_data(rd, len as usize, depth)
+          recurses at  src/decode/value_ref.rs:210  read_map_data(rd, len as usize, depth)
+          recurses at  src/decode/value_ref.rs:215  read_map_data(rd, len as usize, depth)
+      decode::value_ref::read_array_data  (src/decode/value_ref.rs:54-68)
+          recurses at  src/decode/value_ref.rs:63  read_value_ref_inner(rd, depth)
+          condition    src/decode/value_ref.rs:62  len > 0
+          in callee    decode::decrement_depth  src/decode/mod.rs:29  depth.checked_sub(1)
+          in callee    decode::value_ref::read_bin_data  src/decode/value_ref.rs:33  len > buf.len()
+  #5 [A: child-passing traversal]
+      evidence: <Value as std::fmt::Display>::fmt passes a part of its argument to <Value as std::fmt::Display>::fmt
+      trigger (public entry): <Value as std::fmt::Display>::fmt
+      <Value as std::fmt::Display>::fmt  (src/lib.rs:1196-1237)
+          recurses at  src/lib.rs:1220  write!(f, "{k}: {v}")
+          recurses at  src/lib.rs:1228  write!(f, ", {k}: {v}")
+  #6 [A: child-passing traversal]
+      evidence: <ValueRef<'_> as std::fmt::Display>::fmt passes a part of its argument to <ValueRef<'_> as std::fmt::Display>::fmt
+      trigger (public entry): <ValueRef<'_> as std::fmt::Display>::fmt
+      <ValueRef<'_> as std::fmt::Display>::fmt  (src/lib.rs:1546-1585)
+          recurses at  src/lib.rs:1568  write!(f, "{k}: {v}")
+          recurses at  src/lib.rs:1576  write!(f, ", {k}: {v}")

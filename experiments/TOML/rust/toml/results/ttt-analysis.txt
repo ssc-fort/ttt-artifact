@@ -1,0 +1,104 @@
+crate toml
+
+TOPOLOGY: types that can contain themselves
+  value::Value
+      via Array.0: std::vec::Vec<value::Value> -> value::Value
+      via Table.0: map::Map<std::string::String, value::Value> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: <value::Value as std::clone::Clone>::clone, value::Value::try_from, value::Value::get, value::Value::get_mut, value::Value::as_array (+144 more in the json)
+  de::parser::devalue::DeValue
+      via Array.0: de::parser::dearray::DeArray<'i> -> de::parser::dearray::DeArray
+      via Table.0: map::Map<serde_spanned::Spanned<std::borrow::Cow<'i, str>>, serde_spanned::Spanned<de::parser::devalue::DeValue<'i>>> -> de::parser::devalue::DeValue
+      drop: compiler-generated, recursive
+      returned by public: de::deserializer::value::<impl serde_core::de::IntoDeserializer<'de, de::error::Error> for serde_spanned::Spanned<de::parser::devalue::DeValue<'de>>>::into_deserializer, de::deserializer::<impl serde_core::de::IntoDeserializer<'de, de::error::Error> for serde_spanned::Spanned<map::Map<serde_spanned::Spanned<std::borrow::Cow<'de, str>>, serde_spanned::Spanned<de::parser::devalue::DeValue<'de>>>>>::into_deserializer, <de::parser::dearray::DeArray<'i> as std::ops::Deref>::deref, <de::parser::dearray::DeArray<'i> as std::ops::DerefMut>::deref_mut, <de::parser::dearray::DeArray<'i> as std::convert::AsRef<[serde_spanned::Spanned<de::parser::devalue::DeValue<'i>>]>>::as_ref (+15 more in the json)
+  de::parser::dearray::DeArray
+      via items: std::vec::Vec<serde_spanned::Spanned<de::parser::devalue::DeValue<'i>>> -> de::parser::devalue::DeValue
+      drop: compiler-generated, recursive
+      returned by public: <de::parser::dearray::DeArray<'i> as std::clone::Clone>::clone, de::parser::dearray::DeArray::<'i>::new, <de::parser::dearray::DeArray<'i> as std::ops::Index<I>>::index, <&'a de::parser::dearray::DeArray<'i> as std::iter::IntoIterator>::into_iter, <de::parser::dearray::DeArray<'i> as std::iter::IntoIterator>::into_iter (+3 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: table::<impl serde_core::Serialize for map::Map<std::string::String, value::Value>>::serialize passes a part of its argument to <value::ValueSerializeMap as serde_core::ser::SerializeMap>::serialize_entry
+      trigger (input-taking entry): <ser::value::map::SerializeTable<'d> as serde_core::ser::SerializeMap>::serialize_entry -> <ser::value::map::SerializeTable<'d> as serde_core::ser::SerializeMap>::serialize_entry::{closure#0}
+      <ser::value::map::SerializeTable<'d> as serde_core::ser::SerializeMap>::serialize_entry::{closure#0}  (src/ser/value/map.rs:274-274)
+          recurses at  src/ser/value/map.rs:274  key.serialize(KeySerializer { dst })
+      ser::value::map::SerializeTable::<'d>::write_entry  (src/ser/value/map.rs:195-233)
+          recurses at  src/ser/value/map.rs:207  value.serialize(value_serializer)
+      <ser::value::map::SerializeTable<'d> as serde_core::ser::SerializeMap>::serialize_entry  (src/ser/value/map.rs:269-275)
+          recurses at  src/ser/value/map.rs:274  self.write_entry(|dst| key.serialize(KeySerializer { dst }), value)
+      <ser::value::map::SerializeMap<'d> as serde_core::ser::SerializeMap>::serialize_entry  (src/ser/value/map.rs:62-71)
+          recurses at  src/ser/value/map.rs:69  s.serialize_entry(key, value)
+      <ser::document::map::SerializeDocumentTable<'d> as serde_core::ser::SerializeMap>::serialize_entry::{closure#0}  (src/ser/document/map.rs:119-119)
+          recurses at  src/ser/document/map.rs:119  key.serialize(KeySerializer { dst })
+      <ser::document::strategy::SerializationStrategy as std::convert::From<&T>>::from  (src/ser/document/strategy.rs:14-16)
+          recurses at  src/ser/document/strategy.rs:15  value.serialize(WalkValue)
+      ser::document::map::SerializeDocumentTable::<'d>::write_entry  (src/ser/document/map.rs:37-74)
+          recurses at  src/ser/document/map.rs:45  SerializationStrategy::from(value)
+          recurses at  src/ser/document/map.rs:54  value.serialize(value_serializer)
+          recurses at  src/ser/document/map.rs:61  value.serialize(value_serializer)
+          recurses at  src/ser/document/map.rs:66  value.serialize(value_serializer)
+      <ser::document::map::SerializeDocumentTable<'d> as serde_core::ser::SerializeMap>::serialize_entry  (src/ser/document/map.rs:114-120)
+          recurses at  src/ser/document/map.rs:119  self.write_entry(|dst| key.serialize(KeySerializer { dst }), value)
+      (+6 more functions in the json)
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): table::<impl serde_core::Deserializer<'de> for map::Map<std::string::String, value::Value>>::deserialize_any
+      table::<impl serde_core::Deserializer<'de> for map::Map<std::string::String, value::Value>>::deserialize_any  (src/table.rs:128-133)
+          recurses at  src/table.rs:132  Value::Table(self).deserialize_any(visitor)
+      <de::deserializer::Deserializer<'de> as serde_core::Deserializer<'de>>::deserialize_any  (src/de/deserializer/mod.rs:74-85)
+          recurses at  src/de/deserializer/mod.rs:79  self.into_table_de() .deserialize_any(visitor)
+      <de::deserializer::value::ValueDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_any  (src/de/deserializer/value.rs:87-126)
+          recurses at  src/de/deserializer/value.rs:116  visitor.visit_map(DatetimeDeserializer::new(v))
+          recurses at  src/de/deserializer/value.rs:117  ArrayDeserializer::new(v, span.clone()).deserialize_any(visitor)
+          recurses at  src/de/deserializer/value.rs:118  TableDeserializer::new(v, span.clone()).deserialize_any(visitor)
+      <de::deserializer::table::TableDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_any  (src/de/deserializer/table.rs:24-29)
+          recurses at  src/de/deserializer/table.rs:28  visitor.visit_map(TableMapAccess::new(self))
+      <de::deserializer::array::ArrayDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_any  (src/de/deserializer/array.rs:21-26)
+          recurses at  src/de/deserializer/array.rs:25  visitor.visit_seq(ArraySeqAccess::new(self.input))
+      <table::<impl serde_core::Deserialize<'de> for map::Map<std::string::String, value::Value>>::deserialize::Visitor as serde_core::de::Visitor<'de>>::visit_map  (src/table.rs:98-118)
+          recurses at  src/table.rs:107  visitor.next_value()
+      <<value::Value as serde_core::Deserialize<'de>>::deserialize::ValueVisitor as serde_core::de::Visitor<'de>>::visit_map  (src/value.rs:488-514)
+          recurses at  src/value.rs:500  visitor.next_value()
+          recurses at  src/value.rs:504  visitor.next_value()
+      <<value::Value as serde_core::Deserialize<'de>>::deserialize::ValueVisitor as serde_core::de::Visitor<'de>>::visit_seq  (src/value.rs:477-486)
+          recurses at  src/value.rs:482  visitor.next_element()
+      (+2 more functions in the json)
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): de::parser::devalue::DeValue::<'i>::parse -> de::parser::parse_value -> de::parser::value::value -> de::parser::inline_table::on_inline_table
+      de::parser::inline_table::on_inline_table  (src/de/parser/inline_table.rs:18-91)
+          recurses at  src/de/parser/inline_table.rs:67  on_array(event, input, source, errors)
+          recurses at  src/de/parser/inline_table.rs:63  on_inline_table(event, input, source, errors)
+      de::parser::array::on_array  (src/de/parser/array.rs:16-85)
+          recurses at  src/de/parser/array.rs:60  on_array(event, input, source, errors)
+          recurses at  src/de/parser/array.rs:56  on_inline_table(event, input, source, errors)
+          in callee    de::parser::key::on_key  src/de/parser/key.rs:67  super::LIMIT <= result_path.len() as u32
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <value::Value as serde_core::Deserializer<'de>>::deserialize_newtype_struct
+      <value::Value as serde_core::Deserializer<'de>>::deserialize_newtype_struct  (src/value.rs:604-613)
+          recurses at  src/value.rs:612  visitor.visit_newtype_struct(self)
+      <value::Value as serde_core::Deserializer<'de>>::deserialize_option  (src/value.rs:597-602)
+          recurses at  src/value.rs:601  visitor.visit_some(self)
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <de::deserializer::key::KeyDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_newtype_struct
+      <de::deserializer::key::KeyDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_newtype_struct  (src/de/deserializer/key.rs:174-183)
+          recurses at  src/de/deserializer/key.rs:182  visitor.visit_newtype_struct(self)
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <de::deserializer::table::TableDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_newtype_struct
+      <de::deserializer::table::TableDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_newtype_struct  (src/de/deserializer/table.rs:40-49)
+          recurses at  src/de/deserializer/table.rs:48  visitor.visit_newtype_struct(self)
+      <de::deserializer::table::TableDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_option  (src/de/deserializer/table.rs:33-38)
+          recurses at  src/de/deserializer/table.rs:37  visitor.visit_some(self)
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <de::deserializer::value::ValueDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_newtype_struct
+      <de::deserializer::value::ValueDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_newtype_struct  (src/de/deserializer/value.rs:157-174)
+          recurses at  src/de/deserializer/value.rs:166  visitor .visit_newtype_struct(self)
+      <de::deserializer::value::ValueDeserializer<'de> as serde_core::Deserializer<'de>>::deserialize_option  (src/de/deserializer/value.rs:144-155)
+          recurses at  src/de/deserializer/value.rs:149  visitor.visit_some(self)
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <ser::value::ValueSerializer<'d> as serde_core::Serializer>::serialize_bytes
+      <ser::value::ValueSerializer<'d> as serde_core::Serializer>::serialize_bytes  (src/ser/value/mod.rs:189-192)
+          recurses at  src/ser/value/mod.rs:191  value.serialize(self)
+  #9 [A: child-passing traversal]
+      evidence: de::parser::devalue::DeValue::<'i>::make_owned passes a part of its argument to de::parser::devalue::DeValue::<'i>::make_owned
+      trigger (public entry): de::parser::devalue::DeValue::<'i>::make_owned
+      de::parser::devalue::DeValue::<'i>::make_owned  (src/de/parser/devalue.rs:171-191)
+          recurses at  src/de/parser/devalue.rs:186  e.get_mut().make_owned()

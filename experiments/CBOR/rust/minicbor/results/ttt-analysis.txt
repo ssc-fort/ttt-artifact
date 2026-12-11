@@ -1,0 +1,45 @@
+crate minicbor
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <core::sync::atomic::Atomic<isize> as decode::Decode<'b, C>>::decode
+      <core::sync::atomic::Atomic<isize> as decode::Decode<'b, C>>::decode  (src/decode.rs:396-398)
+          recurses at  src/decode.rs:430  decode_atomic! { core::sync::atomic::AtomicUsize core::sync::atomic::AtomicIsize }
+      <core::sync::atomic::Atomic<usize> as decode::Decode<'b, C>>::decode  (src/decode.rs:396-398)
+          recurses at  src/decode.rs:430  decode_atomic! { core::sync::atomic::AtomicUsize core::sync::atomic::AtomicIsize }
+      <core::sync::atomic::Atomic<i64> as decode::Decode<'b, C>>::decode  (src/decode.rs:396-398)
+          recurses at  src/decode.rs:424  decode_atomic! { core::sync::atomic::AtomicU64 core::sync::atomic::AtomicI64 }
+      <core::sync::atomic::Atomic<u64> as decode::Decode<'b, C>>::decode  (src/decode.rs:396-398)
+          recurses at  src/decode.rs:424  decode_atomic! { core::sync::atomic::AtomicU64 core::sync::atomic::AtomicI64 }
+      <core::sync::atomic::Atomic<i32> as decode::Decode<'b, C>>::decode  (src/decode.rs:396-398)
+          recurses at  src/decode.rs:418  decode_atomic! { core::sync::atomic::AtomicU32 core::sync::atomic::AtomicI32 }
+      <core::sync::atomic::Atomic<u32> as decode::Decode<'b, C>>::decode  (src/decode.rs:396-398)
+          recurses at  src/decode.rs:418  decode_atomic! { core::sync::atomic::AtomicU32 core::sync::atomic::AtomicI32 }
+      <core::sync::atomic::Atomic<i16> as decode::Decode<'b, C>>::decode  (src/decode.rs:396-398)
+          recurses at  src/decode.rs:412  decode_atomic! { core::sync::atomic::AtomicU16 core::sync::atomic::AtomicI16 }
+      <core::sync::atomic::Atomic<u16> as decode::Decode<'b, C>>::decode  (src/decode.rs:396-398)
+          recurses at  src/decode.rs:412  decode_atomic! { core::sync::atomic::AtomicU16 core::sync::atomic::AtomicI16 }
+      (+4 more functions in the json)
+          in callee    <core::time::Duration as decode::Decode<'b, C>>::decode  src/decode.rs:612  core::time::Duration::from_secs(secs) .checked_add(core::time::Duration::from_nanos(nanos.into()))
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <core::net::SocketAddrV6 as encode::Encode<C>>::encode
+      <core::net::SocketAddrV6 as encode::Encode<C>>::encode  (src/encode.rs:976-981)
+          recurses at  src/encode.rs:977  e.array(2)? .encode_with(self.ip(), ctx)
+          recurses at  src/encode.rs:977  e.array(2)? .encode_with(self.ip(), ctx)? .encode_with(self.port(), ctx)
+      <core::net::SocketAddrV4 as encode::Encode<C>>::encode  (src/encode.rs:961-966)
+          recurses at  src/encode.rs:962  e.array(2)? .encode_with(self.ip(), ctx)
+          recurses at  src/encode.rs:962  e.array(2)? .encode_with(self.ip(), ctx)? .encode_with(self.port(), ctx)
+      <core::net::SocketAddr as encode::Encode<C>>::encode  (src/encode.rs:942-948)
+          recurses at  src/encode.rs:945  e.u32(0)?.encode_with(a, ctx)
+          recurses at  src/encode.rs:946  e.u32(1)?.encode_with(a, ctx)
+      <core::net::IpAddr as encode::Encode<C>>::encode  (src/encode.rs:899-905)
+          recurses at  src/encode.rs:902  e.u32(0)?.encode_with(a, ctx)
+          recurses at  src/encode.rs:903  e.u32(1)?.encode_with(a, ctx)
+      encode::encoder::Encoder::<W>::encode_with  (src/encode/encoder.rs:37-40)
+          recurses at  src/encode/encoder.rs:38  x.encode(self, ctx)
+      <core::time::Duration as encode::Encode<C>>::encode  (src/encode.rs:801-806)
+          recurses at  src/encode.rs:802  e.array(2)? .encode_with(self.as_secs(), ctx)
+          recurses at  src/encode.rs:802  e.array(2)? .encode_with(self.as_secs(), ctx)? .encode_with(self.subsec_nanos(), ctx)

@@ -1,0 +1,16 @@
+[package]
+name = "driver_pulldown_cmark"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+pulldown-cmark = "=0.13.6"
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+panic = "unwind"
+debug = false

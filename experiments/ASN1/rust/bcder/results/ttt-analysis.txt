@@ -1,0 +1,84 @@
+crate bcder
+
+TOPOLOGY: types that can contain themselves
+  decode::error::DecodeErrorKind
+      via Content.error: decode::error::ContentError -> decode::error::ContentError
+      drop: compiler-generated, recursive
+  decode::error::DecodeError
+      via inner: decode::error::DecodeErrorKind<S> -> decode::error::DecodeErrorKind
+      drop: compiler-generated, recursive
+      returned by public: decode::content::Content::<'a, S>::as_primitive, decode::content::Content::<'a, S>::as_constructed, decode::content::Content::<'a, S>::content_err, decode::content::Content::<'a, S>::to_u8, decode::content::Content::<'a, S>::skip_u8_if (+106 more in the json)
+  decode::error::ErrorMessage
+      via Boxed.0: std::boxed::Box<(dyn std::fmt::Display + std::marker::Send + std::marker::Sync + 'static)> -> decode::error::ContentError
+      via Boxed.0: std::boxed::Box<(dyn std::fmt::Display + std::marker::Send + std::marker::Sync + 'static)> -> decode::error::ErrorMessage
+      via Boxed.0: std::boxed::Box<(dyn std::fmt::Display + std::marker::Send + std::marker::Sync + 'static)> -> decode::error::DecodeError
+      drop: compiler-generated, recursive
+  decode::error::ContentError
+      via message: decode::error::ErrorMessage -> decode::error::ErrorMessage
+      drop: compiler-generated, recursive
+      returned by public: decode::content::<impl std::convert::From<decode::content::ExpectedTag> for decode::error::ContentError>::from, decode::content::<impl std::convert::From<decode::content::ExpectedIntValue<T>> for decode::error::ContentError>::from, decode::error::ContentError::from_static, decode::error::ContentError::from_boxed, <decode::error::ContentError as std::convert::From<&'static str>>::from (+2 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): decode::source::Source::take_opt_u8
+      decode::source::Source::take_opt_u8  (src/decode/source.rs:122-129)
+          recurses at  src/decode/source.rs:123  self.request(1)
+          condition    src/decode/source.rs:123  self.request(1)? < 1
+      tag::Tag::take_opt_from  (src/tag.rs:368-391)
+          recurses at  src/tag.rs:371  source.take_opt_u8()
+          recurses at  src/tag.rs:380  source.take_u8()
+      decode::source::Source::take_u8  (src/decode/source.rs:109-116)
+          recurses at  src/decode/source.rs:110  self.request(1)
+          condition    src/decode/source.rs:110  self.request(1)? < 1
+      length::Length::take_from  (src/length.rs:55-119)
+          recurses at  src/length.rs:59  source.take_u8()
+          recurses at  src/length.rs:101  source.take_u8()
+          recurses at  src/length.rs:89  source.take_u8()
+          recurses at  src/length.rs:78  source.take_u8()
+          recurses at  src/length.rs:68  source.take_u8()
+          recurses at  src/length.rs:79  source.take_u8()
+          recurses at  src/length.rs:90  source.take_u8()
+          recurses at  src/length.rs:91  source.take_u8()
+          recurses at  src/length.rs:102  source.take_u8()
+          recurses at  src/length.rs:103  source.take_u8()
+          recurses at  src/length.rs:104  source.take_u8()
+          condition    src/length.rs:69  len > 127
+          condition    src/length.rs:78  ((source.take_u8()? as usize) << 8)
+          condition    src/length.rs:80  len > 255
+          condition    src/length.rs:89  ((source.take_u8()? as usize) << 16)
+          condition    src/length.rs:90  ((source.take_u8()? as usize) << 8)
+          condition    src/length.rs:92  len > 0xFFFF
+          condition    src/length.rs:101  ((source.take_u8()? as usize) << 24)
+          condition    src/length.rs:102  ((source.take_u8()? as usize) << 16)
+          condition    src/length.rs:103  ((source.take_u8()? as usize) << 8)
+          condition    src/length.rs:105  len > 0x00FF_FFFF
+      string::octet::OctetStringSource::next_current  (src/string/octet.rs:542-569)
+          recurses at  src/string/octet.rs:547  Tag::take_opt_from( &mut self.remainder )
+          recurses at  src/string/octet.rs:550  Length::take_from( &mut self.remainder, Mode::Ber )
+      <string::octet::OctetStringSource as decode::source::Source>::request  (src/string/octet.rs:579-595)
+          recurses at  src/string/octet.rs:585  self.next_current()
+          condition    src/string/octet.rs:580  self.current.len() < len
+          condition    src/string/octet.rs:584  current.len() < len
+          in callee    <decode::source::BytesSource as decode::source::Source>::advance  src/decode/source.rs:291  len <= self.data.len()
+          in callee    <decode::source::SliceSource<'_> as decode::source::Source>::advance  src/decode/source.rs:355  len <= self.data.len()
+          in callee    <string::octet::OctetStringSource as decode::source::Source>::advance  src/string/octet.rs:598  len <= self.current.len()
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <decode::content::ExpectedIntValue<T> as std::clone::Clone>::clone -> <string::octet::OctetStringOctets<'a> as std::clone::Clone>::clone
+      <string::octet::OctetStringOctets<'a> as std::clone::Clone>::clone  (src/string/octet.rs:666-666)
+          recurses at  src/string/octet.rs:666  Clone
+      <string::octet::OctetStringIter<'a> as std::clone::Clone>::clone  (src/string/octet.rs:619-619)
+          recurses at  src/string/octet.rs:619  Clone
+      <string::octet::Inner<P, C> as std::clone::Clone>::clone  (src/string/octet.rs:61-61)
+          recurses at  src/string/octet.rs:61  Clone
+      <string::octet::OctetString as std::clone::Clone>::clone  (src/string/octet.rs:57-57)
+          recurses at  src/string/octet.rs:57  Clone
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <encode::values::Iter<T> as encode::values::Values>::encoded_len -> <encode::values::Iter<T> as encode::values::Values>::encoded_len::{closure#0}
+      <encode::values::Iter<T> as encode::values::Values>::encoded_len::{closure#0}  (src/encode/values.rs:376-376)
+          recurses at  src/encode/values.rs:376  item.encoded_len(mode)
+      <encode::values::Iter<T> as encode::values::Values>::encoded_len  (src/encode/values.rs:375-377)
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <encode::values::Iter<T> as encode::values::Values>::write_encoded -> <encode::values::Iter<T> as encode::values::Values>::write_encoded::{closure#0}
+      <encode::values::Iter<T> as encode::values::Values>::write_encoded::{closure#0}  (src/encode/values.rs:384-384)
+          recurses at  src/encode/values.rs:384  item.write_encoded(mode, target)
+      <encode::values::Iter<T> as encode::values::Values>::write_encoded  (src/encode/values.rs:379-385)

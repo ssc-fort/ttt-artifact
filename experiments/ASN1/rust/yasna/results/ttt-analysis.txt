@@ -1,0 +1,21 @@
+crate yasna
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): reader::BERReader::<'a, 'b>::read_bitvec_bytes -> reader::BERReader::<'a, 'b>::read_bitvec_impl -> reader::BERReader::<'a, 'b>::read_bitvec_impl::{closure#0} -> reader::BERReader::<'a, 'b>::read_bitvec_impl::{closure#0}::{closure#0}
+      reader::BERReader::<'a, 'b>::read_bitvec_impl::{closure#0}::{closure#0}  (src/reader/mod.rs:813-816)
+          recurses at  src/reader/mod.rs:814  BERReader::new(inner) .read_bitvec_impl(unused_bits, bytes)
+      reader::BERReader::<'a, 'b>::read_bitvec_impl::{closure#0}  (src/reader/mod.rs:786-825)
+          condition    src/reader/mod.rs:792  buf[0] >= 8
+          condition    src/reader/mod.rs:795  buf[0] > 0
+          condition    src/reader/mod.rs:800  (1<<buf[0])
+      reader::BERReader::<'a, 'b>::read_bitvec_impl  (src/reader/mod.rs:779-826)
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): reader::BERReader::<'a, 'b>::read_bytes -> reader::BERReader::<'a, 'b>::read_bytes_impl -> reader::BERReader::<'a, 'b>::read_bytes_impl::{closure#0} -> reader::BERReader::<'a, 'b>::read_bytes_impl::{closure#0}::{closure#0}
+      reader::BERReader::<'a, 'b>::read_bytes_impl::{closure#0}::{closure#0}  (src/reader/mod.rs:906-908)
+          recurses at  src/reader/mod.rs:907  BERReader::new(inner).read_bytes_impl(vec)
+      reader::BERReader::<'a, 'b>::read_bytes_impl::{closure#0}  (src/reader/mod.rs:895-917)
+      reader::BERReader::<'a, 'b>::read_bytes_impl  (src/reader/mod.rs:894-918)

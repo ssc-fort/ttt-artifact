@@ -1,0 +1,16 @@
+[package]
+name = "driver_toml_edit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+toml_edit = "=0.25.20"
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+panic = "unwind"
+debug = false

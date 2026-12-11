@@ -1,0 +1,16 @@
+[package]
+name = "driver_apollo_compiler"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+apollo-compiler = "=1.33.1"
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+panic = "unwind"
+debug = false

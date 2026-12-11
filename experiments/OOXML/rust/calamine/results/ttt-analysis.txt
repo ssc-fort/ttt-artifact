@@ -1,0 +1,32 @@
+crate calamine
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): xlsb::cells_reader::XlsbCellsReader::<'a, RS>::next_formula -> xlsb::parse_formula
+      xlsb::parse_formula  (src/xlsb/mod.rs:789-1089)
+          recurses at  src/xlsb/mod.rs:1069  parse_formula(&rgce[..cce], sheets, names)
+          condition    src/xlsb/mod.rs:985  iftab > crate::utils::FTAB_LEN
+          condition    src/xlsb/mod.rs:993  stack.len() < argc
+          condition    src/xlsb/mod.rs:996  argc > 0
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <datatype::Data as std::convert::From<std::option::Option<T>>>::from
+      <datatype::Data as std::convert::From<std::option::Option<T>>>::from  (src/datatype.rs:333-338)
+          recurses at  src/datatype.rs:335  From::from(v)
+  #3 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <de::DataDeserializer<'a> as serde::Deserializer<'de>>::deserialize_newtype_struct
+      <de::DataDeserializer<'a> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:785-794)
+          recurses at  src/de.rs:793  visitor.visit_newtype_struct(self)
+      <de::DataDeserializer<'a> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:775-783)
+          recurses at  src/de.rs:781  visitor.visit_some(self)
+  #4 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): datatype::ExcelDateTime::to_ymd_hms_milli -> datatype::ExcelDateTime::excel_to_standard_datetime
+      datatype::ExcelDateTime::excel_to_standard_datetime  (src/datatype.rs:837-989)
+          recurses at  src/datatype.rs:971  Self::excel_to_standard_datetime(excel_datetime.floor() + 1.0, is_1904)
+          condition    src/datatype.rs:859  days > YEAR_DAYS
+          condition    src/datatype.rs:875  days < YEAR_DAYS_100
+          condition    src/datatype.rs:894  days < YEAR_DAYS_4
+          condition    src/datatype.rs:912  days < YEAR_DAYS + 1
+          condition    src/datatype.rs:946  days > month_days

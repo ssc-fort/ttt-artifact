@@ -1,17 +1,3 @@
-TTT static analysis: 2tvenom-cborencode-1.0.2
-========================================
-3 classes, 18 callables, 20 call edges, 4 entry points
-2 input-reachable recursion cycles, 0 Kind-C candidate types
+# 2tvenom 1.0.2
 
-CYCLE #0  [B (recursive descent)]  mutual recursion  (2 members)
-    \CBOR\CBOREncoder::encode_array   (CBOREncoder.php:287)
-    \CBOR\CBOREncoder::encode   (CBOREncoder.php:65)
-  reachable from: \CBOR\CBOREncoder::encode
-  guard-like conditions: none found
-
-CYCLE #1  [B (recursive descent)]  self-recursive  (1 members)
-    \CBOR\CBOREncoder::decode   (CBOREncoder.php:100)
-  reachable from: \CBOR\CBOREncoder::decode
-  guard-like conditions:
-    L153: $elem_count > count($out)
-
+PHP uniform four-shape sweep driver (CBOR). Provenance: ttt.

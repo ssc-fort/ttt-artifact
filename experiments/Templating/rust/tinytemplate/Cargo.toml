@@ -1,19 +1,17 @@
 [package]
-name = "pov-tinytemplate"
+name = "driver_tinytemplate"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 tinytemplate = "=1.2.1"
 serde_json = "1"
 
 [[bin]]
-name = "pov-01-deepdata"
-path = "instances/01-deepdata/pov/main.rs"
-
-[[bin]]
-name = "pov-02-nested"
-path = "instances/02-nested/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
 panic = "unwind"
+debug = false

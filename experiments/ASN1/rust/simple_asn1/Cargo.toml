@@ -1,14 +1,17 @@
 [package]
-name = "pov-simple_asn1"
+name = "driver_simple_asn1"
 version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+harness_rt = { path = "../../harness_rt" }
 simple_asn1 = "=0.6.4"
 
 [[bin]]
-name = "pov-01-nest"
-path = "instances/01-nest/pov/main.rs"
+name = "driver"
+path = "src/main.rs"
 
 [profile.release]
+# keep panics unwinding (exit 101) so we can tell a panic from an abort (SO/OOM)
 panic = "unwind"
+debug = false

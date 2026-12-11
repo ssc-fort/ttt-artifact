@@ -1,0 +1,21 @@
+[package]
+name = "driver_cbor4ii"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+harness_rt = { path = "../../harness_rt" }
+# serde1 enables the `cbor4ii::serde` module (from_slice); use_std pulls in
+# std + alloc so the serde deserializer has a heap.
+cbor4ii = { version = "=1.2.5", features = ["serde1", "use_std"] }
+# needed to name the IgnoredAny target type in the load entry
+serde = "1"
+
+[[bin]]
+name = "driver"
+path = "src/main.rs"
+
+[profile.release]
+# keep panics unwinding (exit 101) so we can tell a panic from an abort (SO/OOM)
+panic = "unwind"
+debug = false

@@ -1,60 +1,26 @@
 <?php
 declare(strict_types=1);
-/* PoV: 2tvenom / nested_array — n nested single-element definite arrays (0x81)* + 0x00 leaf; 1 byte/level, no depth counter
- * Amplifier: n nested single-element definite arrays (0x81)* + 0x00 leaf; 1 byte/level, no depth counter
- * Expected terminal signal: out-of-memory.
- *   composer install && php instances/01-nested-array/pov/main.php
- */
-require __DIR__ . '/../../../vendor/autoload.php';
-
-function generate(int $n): string {
-    return str_repeat("\x81", $n) . "\x00";
-}
-
-function consume(string $data): void {
-    $bytes = $data;
-\CBOR\CBOREncoder::decode($bytes);
-}
-
-/* --- self-contained escalation runtime (matches the ttt2.0 PoV output protocol) --- */
-function pov_bounded(\Throwable $e): string {
-    $lines = explode("\n", $e->getMessage() . "\n" . $e->getTraceAsString());
-    if (count($lines) > 40) { $lines = array_slice($lines, 0, 40); }
-    return implode("\n", $lines);
-}
-function pov_escalate(callable $generate, callable $consume): void {
-    // 60s watchdog via pcntl if available; a hard fatal (OOM / stack) aborts uncaught.
-    if (function_exists('pcntl_async_signals') && function_exists('pcntl_alarm')) {
-        pcntl_async_signals(true);
-        pcntl_signal(SIGALRM, function () {
-            echo "timeout reached\n";
-            flush();
-            exit(3);
-        });
-        pcntl_alarm(60);
-    }
-    $level = 1;
-    while (true) {
-        echo "input at level {$level} started\n"; flush();
-        $t0 = hrtime(true);
-        $data = $generate($level);
-        $genUs = intdiv(hrtime(true) - $t0, 1000);
-        $t1 = hrtime(true);
-        try {
-            $consume($data);
-            $loadUs = intdiv(hrtime(true) - $t1, 1000);
-            $bytes = strlen($data);
-            echo "input at level {$level} is {$bytes} bytes, generated in {$genUs}ms and consumed in {$loadUs}ms\n";
-        } catch (\Throwable $e) {
-            // benign per-level domain error (a guard): report and continue
-            echo "--- other exception stacktrace started here --- \n";
-            echo "at input level {$level} (consumption)\n";
-            echo pov_bounded($e) . "\n";
-            echo "--- other exception stacktrace ends here --- \n";
-        }
-        flush();
-        $level *= 2;
-    }
-}
-
-pov_escalate('generate', 'consume');
+require __DIR__ . '/../../drivers/2tvenom/vendor/autoload.php';
+require __DIR__ . '/../../harness_rt.php';
+use CBOR\CBOREncoder;
+$decode = function (string $s): void { $b = $s; CBOREncoder::decode($b); };
+Harness::run([
+    'nested-array' => [   // depth: n nested 1-element arrays
+        'gen'  => fn(int $n) => str_repeat("\x81", $n) . "\x00",
+        'load' => $decode,
+    ],
+    'flat-array' => [     // width: one array of n small ints (0x1a header = array of n via 4-byte count)
+        'gen'  => function (int $n): string {
+            // major type 4 (array), 4-byte count 0x9a + n, then n items of 0x00
+            return "\x9a" . pack('N', $n) . str_repeat("\x00", $n);
+        },
+        'load' => $decode,
+    ],
+    'big-length-string' => [  // declared-length: byte string claiming 2^53 bytes, little data
+        'gen'  => function (int $n): string {
+            // 0x5b = byte string, 8-byte length; claim a huge length, supply few bytes
+            return "\x5b" . pack('J', 1 << 50) . str_repeat('A', min($n, 1024));
+        },
+        'load' => $decode,
+    ],
+]);

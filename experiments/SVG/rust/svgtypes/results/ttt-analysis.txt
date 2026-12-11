@@ -1,0 +1,10 @@
+crate svgtypes
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <path::SimplifyingPathParser<'_> as core::iter::Iterator>::next
+      <path::SimplifyingPathParser<'_> as core::iter::Iterator>::next  (src/path.rs:753-1052)
+          recurses at  src/path.rs:1048  self.next()

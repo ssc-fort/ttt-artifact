@@ -1,0 +1,18 @@
+crate pcre2
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <bytes::Matches<'r, 's> as std::iter::Iterator>::next
+      <bytes::Matches<'r, 's> as std::iter::Iterator>::next  (src/bytes.rs:1004-1033)
+          recurses at  src/bytes.rs:1026  self.next()
+          condition    src/bytes.rs:1005  self.last_end > self.subject.len()
+          in callee    bytes::Regex::find_at_with_match_data  src/bytes.rs:652  start <= subject.len()
+  #2 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <bytes::CaptureMatches<'r, 's> as std::iter::Iterator>::next
+      <bytes::CaptureMatches<'r, 's> as std::iter::Iterator>::next  (src/bytes.rs:1053-1084)
+          recurses at  src/bytes.rs:1073  self.next()
+          condition    src/bytes.rs:1054  self.last_end > self.subject.len()
+          in callee    bytes::Regex::captures_read_at  src/bytes.rs:699  start <= subject.len()

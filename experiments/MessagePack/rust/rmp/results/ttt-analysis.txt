@@ -1,0 +1,27 @@
+crate rmp
+
+TOPOLOGY: types that can contain themselves
+  (none)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): decode::est::MessageLen::incremental_len -> decode::est::MessageLen::read_sequence
+      decode::est::MessageLen::read_sequence  (src/decode/est.rs:238-259)
+          recurses at  src/decode/est.rs:245  self.read_one_item(data)
+          condition    src/decode/est.rs:240  self.current_depth > self.max_depth
+          condition    src/decode/est.rs:256  self.current_depth > 0
+      decode::est::MessageLen::read_marker_with_len  (src/decode/est.rs:187-236)
+          recurses at  src/decode/est.rs:222  self.read_sequence(data, len)
+          recurses at  src/decode/est.rs:226  self.read_sequence(data, len)
+          condition    src/decode/est.rs:189  wip.has < size
+          condition    src/decode/est.rs:189  size > 0
+          condition    src/decode/est.rs:189  size <= 4
+          condition    src/decode/est.rs:191  dest.len().checked_sub(wip.has as _)
+          condition    src/decode/est.rs:196  wip.has < size
+          condition    src/decode/est.rs:208  len >= self.max_len
+          condition    src/decode/est.rs:225  len.checked_mul(2)
+      decode::est::MessageLen::read_one_item  (src/decode/est.rs:143-185)
+          recurses at  src/decode/est.rs:164  self.read_marker_with_len(data, MarkerLen { marker, buf: [0; 4], has: 0 })
+          recurses at  src/decode/est.rs:148  self.read_sequence(data, u32::from(len) * 2)
+          recurses at  src/decode/est.rs:149  self.read_sequence(data, u32::from(len))
+          in callee    decode::est::MessageLen::read_marker_with_len::{closure#0}  src/decode/est.rs:225  l < self.max_len

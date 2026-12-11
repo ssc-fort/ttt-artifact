@@ -1,0 +1,214 @@
+crate serde_yaml_ng
+
+TOPOLOGY: types that can contain themselves
+  error::ErrorImpl
+      via Shared.0: std::sync::Arc<error::ErrorImpl> -> error::ErrorImpl
+      drop: compiler-generated, recursive
+  path::Path
+      via Seq.parent: &'a path::Path<'a> -> path::Path
+      via Map.parent: &'a path::Path<'a> -> path::Path
+      via Alias.parent: &'a path::Path<'a> -> path::Path
+      via Unknown.parent: &'a path::Path<'a> -> path::Path
+      drop: compiler-generated, recursive
+      returned by public: <path::Path<'a> as std::clone::Clone>::clone
+  value::tagged::TaggedValue
+      via value: value::Value -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: <value::tagged::TaggedValue as std::clone::Clone>::clone, <value::tagged::TaggedValue as serde::Deserialize<'de>>::deserialize, <value::tagged::TaggedValue as serde::Deserializer<'de>>::deserialize_bool, <value::tagged::TaggedValue as serde::Deserializer<'de>>::deserialize_i8, <value::tagged::TaggedValue as serde::Deserializer<'de>>::deserialize_i16 (+53 more in the json)
+  value::Value
+      via Sequence.0: std::vec::Vec<value::Value> -> value::Value
+      via Mapping.0: mapping::Mapping -> mapping::Mapping
+      via Tagged.0: std::boxed::Box<value::tagged::TaggedValue> -> value::tagged::TaggedValue
+      drop: compiler-generated, recursive
+      returned by public: mapping::Mapping::insert, mapping::Mapping::get, mapping::Mapping::get_mut, mapping::Mapping::remove, mapping::Mapping::remove_entry (+130 more in the json)
+  mapping::Mapping
+      via map: indexmap::IndexMap<value::Value, value::Value> -> value::Value
+      drop: compiler-generated, recursive
+      returned by public: <mapping::Mapping as std::clone::Clone>::clone, <mapping::Mapping as std::default::Default>::default, mapping::Mapping::new, mapping::Mapping::with_capacity, <mapping::Mapping as std::iter::FromIterator<(value::Value, value::Value)>>::from_iter (+6 more in the json)
+
+TRAVERSAL + TRIGGER: recursive cycles
+  #1 [A: child-passing traversal]
+      evidence: error::ErrorImpl::source passes a part of its argument to error::ErrorImpl::source
+      trigger (input-taking entry): <de::UnitVariantAccess<'de, 'document, 'variant> as serde::de::VariantAccess<'de>>::newtype_variant_seed -> <error::Error as std::error::Error>::source -> error::ErrorImpl::source
+      error::ErrorImpl::source  (src/error.rs:187-194)
+          recurses at  src/error.rs:191  err.source()
+  #2 [A: child-passing traversal]
+      evidence: <mapping::Mapping as std::hash::Hash>::hash passes a part of its argument to <value::Value as std::hash::Hash>::hash
+      trigger (input-taking entry): <mapping::Mapping as std::hash::Hash>::hash
+      <mapping::Mapping as std::hash::Hash>::hash  (src/mapping.rs:388-398)
+          recurses at  src/mapping.rs:393  k.hash(&mut hasher)
+          recurses at  src/mapping.rs:394  v.hash(&mut hasher)
+      <value::Value as std::hash::Hash>::hash  (src/value/mod.rs:678-689)
+          recurses at  src/value/mod.rs:686  v.hash(state)
+  #3 [A: child-passing traversal]
+      evidence: value::de::<impl serde::Deserializer<'de> for &'de value::Value>::deserialize_seq passes a part of its argument to value::de::visit_sequence_ref
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_any -> de::DeserializerFromEvents::<'de, 'document>::visit_sequence -> de::DeserializerFromEvents::<'de, 'document>::end_sequence
+      de::DeserializerFromEvents::<'de, 'document>::end_sequence  (src/de.rs:569-598)
+          recurses at  src/de.rs:576  de::SeqAccess::next_element::<IgnoredAny>(&mut seq)
+      <&'de value::tagged::TaggedValue as serde::Deserializer<'de>>::deserialize_string  (/home/elliott/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.229/src/macros.rs:125-133)
+          recurses at  src/value/tagged.rs:321  forward_to_deserialize_any! { bool i8 i16 i32 i64 u8 u16 u32 u64 f32 f64 char str string bytes byte_buf option unit u...
+      <value::tagged::TaggedValue as serde::Deserializer<'de>>::deserialize_string  (/home/elliott/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.229/src/macros.rs:125-133)
+          recurses at  src/value/tagged.rs:242  forward_to_deserialize_any! { bool i8 i16 i32 i64 u8 u16 u32 u64 f32 f64 char str string bytes byte_buf option unit u...
+      <value::de::MapRefDeserializer<'de> as serde::Deserializer<'de>>::deserialize_string  (/home/elliott/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.229/src/macros.rs:125-133)
+          recurses at  src/value/de.rs:1214  forward_to_deserialize_any! { bool i8 i16 i32 i64 u8 u16 u32 u64 f32 f64 char str string bytes byte_buf option unit u...
+      <value::de::SeqRefDeserializer<'de> as serde::Deserializer<'de>>::deserialize_string  (/home/elliott/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.229/src/macros.rs:125-133)
+          recurses at  src/value/de.rs:1120  forward_to_deserialize_any! { bool i8 i16 i32 i64 u8 u16 u32 u64 f32 f64 char str string bytes byte_buf option unit u...
+      <value::de::MapDeserializer as serde::de::MapAccess<'de>>::next_value_seed  (src/value/de.rs:668-676)
+          recurses at  src/value/de.rs:673  seed.deserialize(value)
+      <value::de::MapDeserializer as serde::de::MapAccess<'de>>::next_key_seed  (src/value/de.rs:655-666)
+          recurses at  src/value/de.rs:662  seed.deserialize(key)
+      <&'de value::tagged::TaggedValue as serde::Deserializer<'de>>::deserialize_any  (src/value/tagged.rs:307-312)
+          recurses at  src/value/tagged.rs:311  visitor.visit_enum(self)
+      (+79 more functions in the json)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::recursion_check  src/de.rs:638  previous_depth.checked_sub(1)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #4 [A: child-passing traversal]
+      evidence: <value::tagged::TaggedValue as serde::Serialize>::serialize passes a part of its argument to <&'a mut ser::Serializer<W> as serde::ser::SerializeMap>::serialize_entry
+      trigger (input-taking entry): <<value::ser::SerializeMap as serde::ser::SerializeMap>::serialize_entry::NotTag<value::ser::SerializeMap> as serde::ser::SerializeMap>::serialize_value
+      <<value::ser::SerializeMap as serde::ser::SerializeMap>::serialize_entry::NotTag<value::ser::SerializeMap> as serde::ser::SerializeMap>::serialize_value  (src/value/ser.rs:698-703)
+          recurses at  src/value/ser.rs:702  self.delegate.serialize_value(value)
+      <value::ser::SerializeMap as serde::ser::SerializeMap>::serialize_value  (src/value/ser.rs:385-398)
+          recurses at  src/value/ser.rs:394  to_value(value)
+      <with::singleton_map_recursive::SingletonMapRecursive<D> as serde::ser::SerializeMap>::serialize_value  (src/with.rs:1359-1365)
+          recurses at  src/with.rs:1363  self.delegate .serialize_value(&SingletonMapRecursive { delegate: value })
+      <<value::ser::SerializeMap as serde::ser::SerializeMap>::serialize_entry::NotTag<value::ser::SerializeMap> as serde::ser::SerializeMap>::serialize_key  (src/value/ser.rs:691-696)
+          recurses at  src/value/ser.rs:695  self.delegate.serialize_key(key)
+      value::to_value  (src/value/mod.rs:95-100)
+          recurses at  src/value/mod.rs:99  value.serialize(Serializer)
+      <value::ser::SerializeMap as serde::ser::SerializeMap>::serialize_key  (src/value/ser.rs:357-383)
+          recurses at  src/value/ser.rs:361  to_value(key)
+      <with::singleton_map_recursive::SingletonMapRecursive<D> as serde::ser::SerializeMap>::serialize_key  (src/with.rs:1351-1357)
+          recurses at  src/with.rs:1355  self.delegate .serialize_key(&SingletonMapRecursive { delegate: key })
+      <with::singleton_map_recursive::SingletonMapRecursive<D> as serde::Serialize>::serialize  (src/with.rs:1030-1037)
+          recurses at  src/with.rs:1034  self.delegate.serialize(SingletonMapRecursive { delegate: serializer, })
+      (+7 more functions in the json)
+  #5 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_str
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_str  (src/de.rs:1472-1493)
+          recurses at  src/de.rs:1489  self.jump(&mut pos)?.deserialize_str(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+          in callee    de::parse_borrowed_str  src/de.rs:916  borrowed_repr.len().checked_sub(expected_offset)
+          in callee    de::parse_borrowed_str  src/de.rs:917  expected_end.checked_sub(utf8_value.len())
+  #6 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_bool
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_bool  (src/de.rs:1266-1289)
+          recurses at  src/de.rs:1274  self.jump(&mut pos)?.deserialize_bool(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #7 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_i64
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_i64  (src/de.rs:1312-1335)
+          recurses at  src/de.rs:1320  self.jump(&mut pos)?.deserialize_i64(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #8 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_i128
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_i128  (src/de.rs:1337-1360)
+          recurses at  src/de.rs:1345  self.jump(&mut pos)?.deserialize_i128(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #9 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_u64
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_u64  (src/de.rs:1383-1406)
+          recurses at  src/de.rs:1391  self.jump(&mut pos)?.deserialize_u64(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #10 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_u128
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_u128  (src/de.rs:1408-1431)
+          recurses at  src/de.rs:1416  self.jump(&mut pos)?.deserialize_u128(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #11 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_f64
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_f64  (src/de.rs:1440-1463)
+          recurses at  src/de.rs:1448  self.jump(&mut pos)?.deserialize_f64(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #12 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_unit
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_unit  (src/de.rs:1563-1594)
+          recurses at  src/de.rs:1589  self.jump(&mut pos)?.deserialize_unit(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #13 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_seq
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_seq  (src/de.rs:1612-1639)
+          recurses at  src/de.rs:1618  self.jump(&mut pos)?.deserialize_seq(visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #14 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_enum
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_enum  (src/de.rs:1705-1781)
+          recurses at  src/de.rs:1738  self.jump(&mut pos)? .deserialize_enum(name, variants, visitor)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #15 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_newtype_struct -> <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_newtype_struct::{closure#0}
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_newtype_struct::{closure#0}  (src/de.rs:1609-1609)
+          recurses at  src/de.rs:1609  visitor.visit_newtype_struct(de)
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_newtype_struct  (src/de.rs:1604-1610)
+      <&mut de::DeserializerFromEvents<'de, 'document> as serde::Deserializer<'de>>::deserialize_option  (src/de.rs:1517-1561)
+          recurses at  src/de.rs:1524  self.jump(&mut pos)?.deserialize_option(visitor)
+          recurses at  src/de.rs:1555  visitor.visit_some(self)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::recursion_check  src/de.rs:638  previous_depth.checked_sub(1)
+          in callee    de::DeserializerFromEvents::<'de, 'document>::jump  src/de.rs:479  *self.jumpcount > self.document.events.len() * 100
+  #16 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <&'a mut ser::Serializer<W> as serde::ser::SerializeMap>::serialize_key -> ser::Serializer::<W>::flush_mapping_start
+      ser::Serializer::<W>::flush_mapping_start  (src/ser.rs:158-166)
+          recurses at  src/ser.rs:161  self.emit_mapping_start()
+      ser::Serializer::<W>::emit_mapping_start  (src/ser.rs:116-122)
+          recurses at  src/ser.rs:117  self.flush_mapping_start()
+  #17 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <with::singleton_map::SingletonMapAsEnum<V> as serde::de::Visitor<'de>>::visit_map
+      <with::singleton_map::SingletonMapAsEnum<V> as serde::de::Visitor<'de>>::visit_map  (src/with.rs:756-764)
+          recurses at  src/with.rs:760  self.delegate.visit_enum(SingletonMapAsEnum { name: self.name, delegate: map, })
+  #18 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <with::singleton_map_recursive::SingletonMapRecursive<V> as serde::de::Visitor<'de>>::visit_map
+      <with::singleton_map_recursive::SingletonMapRecursive<V> as serde::de::Visitor<'de>>::visit_map  (src/with.rs:1917-1923)
+          recurses at  src/with.rs:1921  self.delegate .visit_map(SingletonMapRecursive { delegate: map })
+      <with::singleton_map_recursive::SingletonMapRecursive<V> as serde::de::Visitor<'de>>::visit_seq  (src/with.rs:1909-1915)
+          recurses at  src/with.rs:1913  self.delegate .visit_seq(SingletonMapRecursive { delegate: seq })
+      <with::singleton_map_recursive::SingletonMapRecursive<V> as serde::de::Visitor<'de>>::visit_newtype_struct  (src/with.rs:1900-1907)
+          recurses at  src/with.rs:1904  self.delegate.visit_newtype_struct(SingletonMapRecursive { delegate: deserializer, })
+      <with::singleton_map_recursive::SingletonMapRecursive<V> as serde::de::Visitor<'de>>::visit_some  (src/with.rs:1884-1891)
+          recurses at  src/with.rs:1888  self.delegate.visit_some(SingletonMapRecursive { delegate: deserializer, })
+      <with::singleton_map_recursive::SingletonMapRecursive<D> as serde::Deserializer<'de>>::deserialize_u128  (src/with.rs:1528-1534)
+          recurses at  src/with.rs:1532  self.delegate .deserialize_u128(SingletonMapRecursive { delegate: visitor })
+      <with::singleton_map_recursive::SingletonMapRecursive<D> as serde::Deserializer<'de>>::deserialize_i128  (src/with.rs:1488-1494)
+          recurses at  src/with.rs:1492  self.delegate .deserialize_i128(SingletonMapRecursive { delegate: visitor })
+  #19 [B: other recursion (e.g. recursive descent)]
+      trigger (input-taking entry): <with::singleton_map_recursive::SingletonMapRecursiveAsEnum<V> as serde::de::Visitor<'de>>::visit_map
+      <with::singleton_map_recursive::SingletonMapRecursiveAsEnum<V> as serde::de::Visitor<'de>>::visit_map  (src/with.rs:2041-2049)
+          recurses at  src/with.rs:2045  self.delegate.visit_enum(SingletonMapRecursiveAsEnum { name: self.name, delegate: map, })
+  #20 [A: child-passing traversal]
+      evidence: error::ErrorImpl::mark passes a part of its argument to error::ErrorImpl::mark
+      trigger (public entry): error::Error::location -> error::ErrorImpl::location -> error::ErrorImpl::mark
+      error::ErrorImpl::mark  (src/error.rs:196-205)
+          recurses at  src/error.rs:202  err.mark()
+  #21 [A: child-passing traversal]
+      evidence: error::ErrorImpl::display passes a part of its argument to error::ErrorImpl::display
+      trigger (public entry): <error::Error as std::fmt::Display>::fmt -> error::ErrorImpl::display
+      error::ErrorImpl::display  (src/error.rs:248-262)
+          recurses at  src/error.rs:251  err.display(f)
+  #22 [A: child-passing traversal]
+      evidence: error::ErrorImpl::debug passes a part of its argument to error::ErrorImpl::debug
+      trigger (public entry): <error::Error as std::fmt::Debug>::fmt -> error::ErrorImpl::debug
+      error::ErrorImpl::debug  (src/error.rs:264-289)
+          recurses at  src/error.rs:267  err.debug(f)
+  #23 [A: child-passing traversal]
+      evidence: <path::Path<'a> as std::fmt::Display>::fmt passes a part of its argument to <path::Path<'a> as std::fmt::Display>::fmt
+      trigger (public entry): <<path::Path<'a> as std::fmt::Display>::fmt::Parent<'a> as std::fmt::Display>::fmt
+      <<path::Path<'a> as std::fmt::Display>::fmt::Parent<'a> as std::fmt::Display>::fmt  (src/path.rs:18-23)
+          recurses at  src/path.rs:21  write!(formatter, "{}.", path)
+      <path::Path<'a> as std::fmt::Display>::fmt  (src/path.rs:14-33)
+          recurses at  src/path.rs:31  write!(formatter, "{}?", Parent(parent))
+          recurses at  src/path.rs:30  write!(formatter, "{}", parent)
+          recurses at  src/path.rs:29  write!(formatter, "{}{}", Parent(parent), key)
+          recurses at  src/path.rs:28  write!(formatter, "{}[{}]", parent, index)
+  #24 [A: child-passing traversal]
+      evidence: value::debug::<impl std::fmt::Debug for value::Value>::fmt passes a part of its argument to value::debug::<impl std::fmt::Debug for value::Value>::fmt
+      trigger (public entry): value::debug::<impl std::fmt::Debug for value::Value>::fmt
+      value::debug::<impl std::fmt::Debug for value::Value>::fmt  (src/value/debug.rs:6-19)
+          recurses at  src/value/debug.rs:14  formatter.debug_list().entries(sequence)
+  #25 [B: other recursion (e.g. recursive descent)]
+      trigger (public entry): <de::Deserializer<'de> as std::iter::Iterator>::next
+      <de::Deserializer<'de> as std::iter::Iterator>::next  (src/de.rs:150-182)
+          recurses at  src/de.rs:172  self.next()
+  #26 [A: child-passing traversal]
+      evidence: <mapping::Mapping as std::cmp::PartialOrd>::partial_cmp::total_cmp::{closure#1} passes a part of its argument to <mapping::Mapping as std::cmp::PartialOrd>::partial_cmp::total_cmp
+      trigger: none (not reachable from the public API)
+      <mapping::Mapping as std::cmp::PartialOrd>::partial_cmp::total_cmp::{closure#1}  (src/mapping.rs:441-441)
+          recurses at  src/mapping.rs:441  total_cmp(&a.value, &b.value)
+      <mapping::Mapping as std::cmp::PartialOrd>::partial_cmp::total_cmp  (src/mapping.rs:408-443)
